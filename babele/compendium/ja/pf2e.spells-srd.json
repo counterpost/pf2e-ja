@@ -7190,7 +7190,7 @@
     },
     "Vindicator's Mark": {
       "name": "ヴィンディケーターズ・マーク/Vindicator's Mark",
-      "description": "<p>あなたはハント・プレイ(獲物)に魔法のダーツを放ち、あなただけが探知できる光輪でその対象をマークする。対象に対して呪文攻撃を行う。 命中すると、あなたは2d4の精神ダメージを与え、対象はあなただけが見ることのできる輝くエネルギーの光輪でマークされる。呪文の持続時間中、マークされた対象は、あなたのすべての武器攻撃または素手攻撃から追加で+2のダメージを受ける。 @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視} あなたの<em>ヴィンディケイターズ・マーク</em>によってマークされた対象は、{@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}}ではなく、あなたに対して{@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}}となる。</p>\n<p>あなたの直前のアクションが武器攻撃または素手攻撃で対象にダメージを与えていた場合、あなたのターン中にその呪文を〈解除〉でき、即座にその対象に追加で@Damage[(ceil(@item.rank/2)+1)d6[spirit]]のダメージを与える。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.zdyelSV3S2ZFHsT4]{呪文 効果: ヴィンディケーターズ・マーク}</p><hr /><p><strong>高位化 (+2)</strong> 即時ダメージが2d4増加し、あなたが与える追加ダメージが1増加し、呪文を解除した際に与えるダメージが1d6増加する。</p>",
+      "description": "<p>あなたは獲物に魔法のダーツを放ち、あなただけが探知できる光輪でその対象をマークする。対象に対して呪文攻撃を行う。 命中すると、あなたは2d4の精神ダメージを与え、対象はあなただけが見ることのできる輝くエネルギーの光輪でマークされる。呪文の持続時間中、マークされた対象は、あなたのすべての武器攻撃または素手攻撃から追加で+2のダメージを受ける。 @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視} あなたの<em>ヴィンディケイターズ・マーク</em>によってマークされた対象は、{@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}}ではなく、あなたに対して{@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}}となる。</p>\n<p>あなたの直前のアクションが武器攻撃または素手攻撃で対象にダメージを与えていた場合、あなたのターン中にその呪文を〈解除〉でき、即座にその対象に追加で@Damage[(ceil(@item.rank/2)+1)d6[spirit]]のダメージを与える。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.zdyelSV3S2ZFHsT4]{呪文 効果: ヴィンディケーターズ・マーク}</p><hr /><p><strong>高位化 (+2)</strong> 即時ダメージが2d4増加し、あなたが与える追加ダメージが1増加し、呪文を解除した際に与えるダメージが1d6増加する。</p>",
       "target": "あなたが追っている獲物",
       "range": "60フィート",
       "duration": "1分",
@@ -10211,7 +10211,7 @@
     },
     "Keen Smell": {
       "name": "キーン・スメル/Keen Smell",
-      "description": "<p>あなたの鼻は野生の匂いに対してより敏感になり、採石場を追跡しやすくなる。呪文の持続時間中、あなたは射程30フィートの不明瞭な感覚として「嗅覚」を得る。あなたのハント・プレイがあなたの嗅覚の射程内にいる限り、それはあなたに対して「未検知」状態になることはできない。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.VzokjUa8RMYo5Id6]{呪文 効果: キーン・スメル}</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたの嗅覚の射程は60フィートに増加する。</p>",
+      "description": "<p>あなたの鼻は野生の匂いに対してより敏感になり、採石場を追跡しやすくなる。呪文の持続時間中、あなたは射程30フィートの不明瞭な感覚として「嗅覚」を得る。あなたの獲物があなたの嗅覚の射程内にいる限り、それはあなたに対して「未検知」状態になることはできない。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.VzokjUa8RMYo5Id6]{呪文 効果: キーン・スメル}</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたの嗅覚の射程は60フィートに増加する。</p>",
       "duration": "1分",
       "time": "2"
     },
@@ -10421,7 +10421,7 @@
     },
     "Hunter's Vision": {
       "name": "ハンターズ・ビジョン/Hunter's Vision",
-      "description": "<p>対象はあなたとあなたの指揮に従う者にのみ見える魔法のオーラで光る。対象はあなたとあなたと同じ@UUID[Compendium.pf2e.classfeatures.Item.0nIOGpHQNHsKSFKT]{ハント・プレイ}恩恵を共有する者には可視化される。これは通常は照明や@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}または@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}の状態によって見えない場合でも有効だが、不透明な物体による遮蔽は依然として視界を遮る。あなたは視認困難の状態のために対象に対する平坦な判定を無視する。また対象は暗闇や不可視であるために自動的にあなたから@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}されることはない。</p>",
+      "description": "<p>対象はあなたとあなたの指揮に従う者にのみ見える魔法のオーラで光る。対象はあなたとあなたと同じ@UUID[Compendium.pf2e.classfeatures.Item.0nIOGpHQNHsKSFKT]{〈獲物を狩る〉}の恩恵を共有する者には可視化される。これは通常は照明や@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}または@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}の状態によって見えない場合でも有効だが、不透明な物体による遮蔽は依然として視界を遮る。あなたは視認困難の状態のために対象に対する平坦な判定を無視する。また対象は暗闇や不可視であるために自動的にあなたから@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}されることはない。</p>",
       "target": "1匹の追跡対象",
       "range": "30フィート",
       "duration": "10分",
