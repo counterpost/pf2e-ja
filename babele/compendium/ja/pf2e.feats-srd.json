@@ -1254,7 +1254,7 @@
     },
     "Animal Companion (Ranger)": {
       "name": "アニマル・コンパニオン（レンジャー）/Animal Companion (Ranger)",
-      "description": "<p>あなたは、あなたと共に移動し、簡単な命令に従う若い動物の仲間を得る。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}する時、あなたの動物の仲間はそのアクションの恩恵と、もしあなたが持っていればあなたのハンターの特技恩恵を得る。</p>",
+      "description": "<p>あなたは、あなたと共に移動し、簡単な命令に従う若い動物の仲間を得る。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}を使用する時、あなたの動物の仲間はそのアクションの恩恵と、もしあなたが持っていればあなたのハンターの特技恩恵を得る。</p>",
       "source": "Pathfinder Player Core"
     },
     "Liberating Stride": {
@@ -4962,7 +4962,7 @@
       ]
     },
     "Slippery Prey": {
-      "name": "スリッパリー・プレイ/Slippery Prey",
+      "name": "捕らえにくい獲物/Slippery Prey",
       "description": "<p>あなたは他の者よりも拘束から逃れやすい。@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を行う際に《軽業》または《運動》を使用する場合、繰り返しの試行のためのマルチアタック・ペナルティを–4に、スキルで訓練済みしている場合は–8に減少させる。適切なスキルでマスターなら、このペナルティは–3と–6になる。スキルでレジェンダリーな場合、同じターン内の複数の〔エスケープ〕試行に対するペナルティは受けない。訓練に関係なく、あなたの〔エスケープ〕試行は攻撃トレイトを持ち、他のアクションとの間でマルチアタック・ペナルティが発生する。</p>",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
@@ -9712,8 +9712,8 @@
       "source": "Pathfinder Battlecry!"
     },
     "Shared Prey": {
-      "name": "シェアード・プレイ/Shared Prey",
-      "description": "<p>ハンティングをデュオで行い、あなたとあなたの仲間は共に獲物を絞り込む。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}を使用して一体の獲物だけを選択する場合、あなたはハントプレイ恩恵とハンターズエッジを仲間に与えることができ、同時にそれらをあなた自身にも得る。仲間はこれらの恩恵をあなたが再びハントプレイを使用するまで保持する。</p>",
+      "name": "獲物の共有/Shared Prey",
+      "description": "<p>ハンティングをデュオで行い、あなたとあなたの仲間は共に獲物を絞り込む。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}を使用して一体の獲物だけを選択する場合、あなたはハントプレイ恩恵とハンターズエッジを仲間に与えることができ、同時にそれらをあなた自身にも得る。仲間はこれらの恩恵をあなたが再びハントプレイを使用するまで保持する。</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -10156,7 +10156,7 @@
     },
     "Masterful Companion": {
       "name": "マスターフル・コンパニオン/Masterful Companion",
-      "description": "<p>あなたの動物の仲間は信じられない狩猟スキルを共有しており、それによってあなたが共通の獲物を容易に仕留めることができる。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}、あなたの動物の仲間はあなたのハンターズエッジに関連する@UUID[Compendium.pf2e.classfeatures.Item.RVZC4wVy5B5W2OeS]{マスターフル・ハンター}恩恵を得る。元々のハンターズエッジ恩恵だけでなく。</p>",
+      "description": "<p>あなたの動物の仲間は信じられない狩猟スキルを共有しており、それによってあなたが共通の獲物を容易に仕留めることができる。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}を使用すると、あなたの動物の仲間はあなたのハンターズエッジに関連する@UUID[Compendium.pf2e.classfeatures.Item.RVZC4wVy5B5W2OeS]{マスターフル・ハンター}恩恵を得る。元々のハンターズエッジ恩恵だけでなく。</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -12116,7 +12116,7 @@
     },
     "Silence the Profane": {
       "name": "サイレンス・ザ・プロフェイン/Silence the Profane",
-      "description": "<p><strong>トリガー</strong>あなたが観測可能な、あなたの神格の推奨武器のリーチ内にいるクリーチャーが呪文を発動する。</p>\n<p><strong>必要条件</strong>あなたはあなたの神格の推奨武器を装備している。</p><hr /><p>あなたの訓練には、敵の司祭があなたに対して魔法を使用するのを防ぐ方法の指導が含まれており、それはあなたが習得し適応させた技術である。トリガーとなったクリーチャーに対して、あなたの神格の推奨武器で〈ストライク〉を行う。成功すると、対象はあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になる。クリティカル成功時、あるいは対象があなたのハント・プレイであり、かつその呪文が神聖呪文である場合は成功時にも、トリガーとなった呪文は妨害される。</p><hr /><p><strong>特殊</strong>もしあなたの神格の推奨武器が遠隔武器であるなら、対象がその最初の射程単位内にあり、かつあなたが近接〈ストライク〉の代わりに遠隔〈ストライク〉を行えるならば、このリアクションはトリガーしうる。</p>",
+      "description": "<p><strong>トリガー</strong>あなたが観測可能な、あなたの神格の推奨武器のリーチ内にいるクリーチャーが呪文を発動する。</p>\n<p><strong>必要条件</strong>あなたはあなたの神格の推奨武器を装備している。</p><hr /><p>あなたの訓練には、敵の司祭があなたに対して魔法を使用するのを防ぐ方法の指導が含まれており、それはあなたが習得し適応させた技術である。トリガーとなったクリーチャーに対して、あなたの神格の推奨武器で〈ストライク〉を行う。成功すると、対象はあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になる。クリティカル成功時、あるいは対象があなたの獲物であり、かつその呪文が神聖呪文である場合は成功時にも、トリガーとなった呪文は妨害される。</p><hr /><p><strong>特殊</strong>もしあなたの神格の推奨武器が遠隔武器であるなら、対象がその最初の射程単位内にあり、かつあなたが近接〈ストライク〉の代わりに遠隔〈ストライク〉を行えるならば、このリアクションはトリガーしうる。</p>",
       "source": "Pathfinder War of Immortals",
       "prerequisites": [
         {
@@ -13207,7 +13207,7 @@
     },
     "Game Hunter Dedication": {
       "name": "ゲーム・ハンター・デディケーション/Game Hunter Dedication",
-      "description": "<p>あなたは大物動物や類似のクリーチャーを追跡することに熟練している。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}アクションを得るが、獲物として指定できるのは動物、ビースト、ドラゴンのみである。Hunt Preyの他の恩恵に加え、あなたは狩りの対象である獲物に対する《隠密》判定に+2の状況ボーナスを得る。</p>\n<p>あなたが狩りの対象である獲物に対して〈ストライク〉を成功させ、その獲物が@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態である時、その獲物はあなたのクラスDCに対して頑健セーヴを行わなければならない。失敗すると、その獲物の移動速度はそれぞれ10フィート減少し、その効果は1ラウンド持続する。大失敗すると、この効果の持続時間は1分となる。その後、獲物はこの効果に対して10分の間、一時的な免疫となる。</p>\n<p>もしあなたがすでにHunt Preyを持っているなら、あなたは《生存術》の達人となる。あなたは、獲物が動物、ビースト、またはドラゴンである場合にのみ、《隠密》ボーナスと移動速度減少を適用する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.eTosCwuCMf09fYYH]{効果: Game Hunter (失敗)}</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.lfbDqyKUMssoxUTZ]{効果: Game Hunter (クリティカル失敗)}</p><hr /><p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.8RYKz1WDPMJBmMNt]{Game Hunter}</p>",
+      "description": "<p>あなたは大物動物や類似のクリーチャーを追跡することに熟練している。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}アクションを得るが、獲物として指定できるのは動物、ビースト、ドラゴンのみである。Hunt Preyの他の恩恵に加え、あなたは狩りの対象である獲物に対する《隠密》判定に+2の状況ボーナスを得る。</p>\n<p>あなたが狩りの対象である獲物に対して〈ストライク〉を成功させ、その獲物が@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態である時、その獲物はあなたのクラスDCに対して頑健セーヴを行わなければならない。失敗すると、その獲物の移動速度はそれぞれ10フィート減少し、その効果は1ラウンド持続する。大失敗すると、この効果の持続時間は1分となる。その後、獲物はこの効果に対して10分の間、一時的な免疫となる。</p>\n<p>もしあなたがすでにHunt Preyを持っているなら、あなたは《生存術》の達人となる。あなたは、獲物が動物、ビースト、またはドラゴンである場合にのみ、《隠密》ボーナスと移動速度減少を適用する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.eTosCwuCMf09fYYH]{効果: Game Hunter (失敗)}</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.lfbDqyKUMssoxUTZ]{効果: Game Hunter (クリティカル失敗)}</p><hr /><p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.8RYKz1WDPMJBmMNt]{Game Hunter}</p>",
       "source": "Pathfinder #175: Broken Tusk Moon",
       "prerequisites": [
         {
@@ -14258,7 +14258,7 @@
     },
     "Manifold Edge": {
       "name": "マニフォールド・エッジ/Manifold Edge",
-      "description": "<p>あなたはすべての可能な優位性を利用する方法を学んだ。@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}を使用する際、あなたは1レベルで選択したものの代わりに異なるハンターのエッジ恩恵を得ることができる。もしそうした場合、あなたは@UUID[Compendium.pf2e.classfeatures.Item.RVZC4wVy5B5W2OeS]{マスターフル・ハンター}からの追加の恩恵を得ない。</p>",
+      "description": "<p>あなたはすべての可能な優位性を利用する方法を学んだ。@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}を使用する際、あなたは1レベルで選択したものの代わりに異なるハンターのエッジ恩恵を得ることができる。もしそうした場合、あなたは@UUID[Compendium.pf2e.classfeatures.Item.RVZC4wVy5B5W2OeS]{マスターフル・ハンター}からの追加の恩恵を得ない。</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -16191,7 +16191,7 @@
     },
     "Triple Threat": {
       "name": "トリプル・スレット/Triple Threat",
-      "description": "<p>狩りの際にあなたは三つの方向に注意を分けることができる。@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}を使用する際、あなたは三体のクリーチャーを獲物として指定するか、二体のクリーチャーを獲物として指定し、1人の味方と効果を共有する(共有獲物として)、または一体のクリーチャーを獲物として指定し、2人の味方と効果を共有することができる。</p>",
+      "description": "<p>狩りの際にあなたは三つの方向に注意を分けることができる。@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}を使用する際、あなたは三体のクリーチャーを獲物として指定するか、二体のクリーチャーを獲物として指定し、1人の味方と効果を共有する(共有獲物として)、または一体のクリーチャーを獲物として指定し、2人の味方と効果を共有することができる。</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -20963,7 +20963,7 @@
     },
     "To the Ends of the Earth": {
       "name": "トゥ・ジ・エンズ・オブ・ジ・アース/To the Ends of the Earth",
-      "description": "<p>あなたは獲物を追跡する能力が説明を超え、獲物の動きを追い、それを予測することができる。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}を使用する際、そのクリーチャーが100フィート内にいる場合、そのクリーチャーの動きを追跡でき、その獲物である限り、どれだけ遠くなっても正確な位置を知ることができる。あなたは《自然》において伝説的でなければ、獲物の位置をテレポーテーションまたはプラーナトラベルにわたって追跡することはできない。このフィートは、あなたが《自然》においてレジェンダリーである場合、検出と原初のトレイトを得る。</p>",
+      "description": "<p>あなたは獲物を追跡する能力が説明を超え、獲物の動きを追い、それを予測することができる。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}を使用する際、そのクリーチャーが100フィート内にいる場合、そのクリーチャーの動きを追跡でき、その獲物である限り、どれだけ遠くなっても正確な位置を知ることができる。あなたは《自然》において伝説的でなければ、獲物の位置をテレポーテーションまたはプラーナトラベルにわたって追跡することはできない。このフィートは、あなたが《自然》においてレジェンダリーである場合、検出と原初のトレイトを得る。</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -28880,7 +28880,7 @@
     },
     "Mimic Protections": {
       "name": "ミミック・プロテクションズ/Mimic Protections",
-      "description": "<p>共鳴反射を採用することによって、あなたは他のクリーチャーの能力をコピーすることを学んだ。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}を使用する時、 100フィート内の敵に対して、あなたはその対象が耐性または免疫を持つ全てのダメージタイプに対して耐性10を得る。その敵が100フィートの間、あなたのダメージがこれを維持される。</p>",
+      "description": "<p>共鳴反射を採用することによって、あなたは他のクリーチャーの能力をコピーすることを学んだ。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}を使用する時、 100フィート内の敵に対して、あなたはその対象が耐性または免疫を持つ全てのダメージタイプに対して耐性10を得る。その敵が100フィートの間、あなたのダメージがこれを維持される。</p>",
       "source": "Pathfinder #156: The Apocalypse Prophet"
     },
     "Medic Dedication": {
@@ -29912,7 +29912,7 @@
     },
     "Posse": {
       "name": "ポッセ/Posse",
-      "description": "<p><strong>必要条件</strong>あなたは「ハント・プレイ」で対象を指定した。</p><hr /><p>あなたは、あなたの獲物を狩る手助けをするために、最大で5体の意志あるクリーチャーに指示を出すために1分を費やす。彼らはあなたの獲物を@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}すること、あなたの獲物に@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{〈追跡〉}すること、およびあなたの獲物について@UUID[Compendium.pf2e.actionspf2e.Item.plBGdZhqq5JBl1D8]{〈情報収集〉}することに+1の状況ボーナスを得る。あなたとあなたを助けるクリーチャーは、獲物と戦闘に入るときにイニシアティブロールに+1の状況ボーナスを得る。</p>\n<p>これらの恩恵は、あなたが新しい獲物を指定するか、あなたの獲物が死ぬまで持続する。あなたを助ける個々のクリーチャーは、あなたの指示から恩恵するのに十分長くあなたの存在から離れている場合、この恩恵を失う。これは通常1時間だが、GMによって決定される。</p>",
+      "description": "<p><strong>必要条件</strong>あなたは〈獲物を狩る〉で対象を指定した。</p><hr /><p>あなたは、あなたの獲物を狩る手助けをするために、最大で5体の意志あるクリーチャーに指示を出すために1分を費やす。彼らはあなたの獲物を@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}すること、あなたの獲物に@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{〈追跡〉}すること、およびあなたの獲物について@UUID[Compendium.pf2e.actionspf2e.Item.plBGdZhqq5JBl1D8]{〈情報収集〉}することに+1の状況ボーナスを得る。あなたとあなたを助けるクリーチャーは、獲物と戦闘に入るときにイニシアティブロールに+1の状況ボーナスを得る。</p>\n<p>これらの恩恵は、あなたが新しい獲物を指定するか、あなたの獲物が死ぬまで持続する。あなたを助ける個々のクリーチャーは、あなたの指示から恩恵するのに十分長くあなたの存在から離れている場合、この恩恵を失う。これは通常1時間だが、GMによって決定される。</p>",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
         {
@@ -32214,7 +32214,7 @@
       "source": "Pathfinder Battlecry!"
     },
     "Favored Prey": {
-      "name": "フェイバード・プレイ/Favored Prey",
+      "name": "得意な獲物/Favored Prey",
       "description": "<p>あなたは特定のタイプの野生のクリーチャーを研究しており、それをより簡単に狩ることができる。この特技を得たとき、動物、獣、ドラゴン、またはきのこや植物のいずれかを優先対象として選ぶ。イニシアティブを振り、選んだカテゴリーに属する敵が見えるとき、あなたはフリー・アクションとして対象を狩ることができ、その敵を指定する。</p>\n<p>あなたはまだそのクリーチャーを〔思い出す〕で識別していなくても、このフリー・アクションを使用できる。恩恵は、他のクリーチャーとして偽装された優先敵に対しては適用されず、GMが優先対象として偽装されたクリーチャーに適用されるかどうかを決定する。</p>",
       "source": "Pathfinder Player Core"
     },
@@ -32260,7 +32260,7 @@
     },
     "Warden's Boon": {
       "name": "ウォーデンズ・ブーン/Warden's Boon",
-      "description": "<p>あなたは狩りをしている獲物の脆弱性を指摘し、恩恵を@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}に記載されたものとともに、味方に与える。彼らの次のターンの終わりまで、仲間にハンターズ・エッジを与える。あなたが呼びかけるか、ジェスチャーを使うかに応じて、このアクションは聴覚または視覚のトレイトを得る。</p>",
+      "description": "<p>あなたは狩りをしている獲物の脆弱性を指摘し、恩恵を@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}に記載されたものとともに、味方に与える。彼らの次のターンの終わりまで、仲間にハンターズ・エッジを与える。あなたが呼びかけるか、ジェスチャーを使うかに応じて、このアクションは聴覚または視覚のトレイトを得る。</p>",
       "source": "Pathfinder Player Core"
     },
     "Feral Mending": {
@@ -33599,8 +33599,8 @@
       ]
     },
     "Double Prey": {
-      "name": "ダブル・プレイ/Double Prey",
-      "description": "<p>あなたは2体の敵に同時に集中することができ、両方を狩る。@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}アクションを使用する際、2体のクリーチャーをあなたの獲物として選ぶことができる。</p>",
+      "name": "二体の獲物/Double Prey",
+      "description": "<p>あなたは2体の敵に同時に集中することができ、両方を狩る。@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}アクションを使用する際、2体のクリーチャーをあなたの獲物として選ぶことができる。</p>",
       "source": "Pathfinder Player Core"
     },
     "Cannonball Fall": {
@@ -35368,7 +35368,7 @@
       ]
     },
     "Disrupt Prey": {
-      "name": "ディスラプト・プレイ/Disrupt Prey",
+      "name": "獲物を妨害/Disrupt Prey",
       "description": "<p><strong>トリガー</strong>あなたの狩られている獲物があなたの手の届く範囲内にあり、それが手作業アクションを使用するか、移動アクションを使用するか、移動アクション中に正方形を離れる。</p>\n<hr />\n<p>あなたの獲物に対して近接 〔ストライク〕を行う。攻撃がクリティカルヒットであれば、あなたは発動するアクションを妨害する。</p>",
       "source": "Pathfinder Player Core"
     },
@@ -36712,7 +36712,7 @@
     },
     "Ranger Dedication": {
       "name": "レンジャー・デディケーション/Ranger Dedication",
-      "description": "<p>あなたは訓練済みに《生存術》の場合；既に訓練済みに《生存術》である場合は、あなたが選んだ他のスキルで訓練済みになる。あなたはレンジャークラスのDCに訓練済みになる。もしこのアーキタイプを通じてウォーデンスペルを得た場合、あなたは呪文攻撃と呪文DCにおいて訓練済みになる。あなたの呪文キャスティング能力は知恵である。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}アクションを使用できる。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.CMgYob7Cy4meoQKg]{レンジャー}</p>",
+      "description": "<p>あなたは訓練済みに《生存術》の場合；既に訓練済みに《生存術》である場合は、あなたが選んだ他のスキルで訓練済みになる。あなたはレンジャークラスのDCに訓練済みになる。もしこのアーキタイプを通じてウォーデンスペルを得た場合、あなたは呪文攻撃と呪文DCにおいて訓練済みになる。あなたの呪文キャスティング能力は知恵である。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}アクションを使用できる。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.CMgYob7Cy4meoQKg]{レンジャー}</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -40642,7 +40642,7 @@
     },
     "Bounty Hunter Dedication": {
       "name": "バウンティ・ハンター・デディケーション/Bounty Hunter Dedication",
-      "description": "<p>獲物を見つけることに集中しているとき、あなたは執念深い。あなたは「ハント・プレイ」アクションを得る。あなたは「ハント・プレイ」を使用して、懸賞金掲示板や指名手配ポスターなど、観察したことのある、聞いたことのある、あるいは他の手段で知ったクリーチャーを指定できる。「ハント・プレイ」の他の恩恵に加え、あなたは対象を追跡している最中に獲物として指定するだけでなく、対象について〈情報収集〉を行っている最中にも獲物として指定できる。もしすでにターゲットを特定し、獲物として選択しているなら、その対象について〈情報収集〉を行う際の判定に+2の状況ボーナスを得る。</p>\n<p>もしすでに「ハント・プレイ」を持っているなら、この特技の他の恩恵に加え、「モンスター・ハンター」特技を得る。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.Fea8ZereQhNolDoP]{Bounty Hunter}</p>",
+      "description": "<p>獲物を見つけることに集中しているとき、あなたは執念深い。あなたは〈獲物を狩る〉アクションを得る。あなたは〈獲物を狩る〉を使用して、懸賞金掲示板や指名手配ポスターなど、観察したことのある、聞いたことのある、あるいは他の手段で知ったクリーチャーを指定できる。〈獲物を狩る〉の他の恩恵に加え、あなたは対象を追跡している最中に獲物として指定するだけでなく、対象について〈情報収集〉を行っている最中にも獲物として指定できる。もしすでにターゲットを特定し、獲物として選択しているなら、その対象について〈情報収集〉を行う際の判定に+2の状況ボーナスを得る。</p>\n<p>もしすでに〈獲物を狩る〉を持っているなら、この特技の他の恩恵に加え、「モンスター・ハンター」特技を得る。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.Fea8ZereQhNolDoP]{Bounty Hunter}</p>",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
         {
@@ -47558,7 +47558,7 @@
     },
     "Giant Hunter": {
       "name": "ジャイアント・ハンター/Giant Hunter",
-      "description": "<p>あなたは巨人を研究し、効率よく狩る。あなたがイニシアティブを振り、巨人を見ることができる場合、あなたは@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈ハント・プレイ〉}をフリー・アクションとして指定し、その敵をあなたの獲物にする。</p>\n<p>あなたはこのフリー・アクションを使うことができ、まだ〔思い出す〕で巨人を識別していなくても適用される。恩恵は他のクリーチャーに擬態した巨人には適用されず、GMが擬態したクリーチャーが巨人として適用されるかどうかを判断する。</p>",
+      "description": "<p>あなたは巨人を研究し、効率よく狩る。あなたがイニシアティブを振り、巨人を見ることができる場合、あなたは@UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{〈獲物を狩る〉}をフリー・アクションとして指定し、その敵をあなたの獲物にする。</p>\n<p>あなたはこのフリー・アクションを使うことができ、まだ〔思い出す〕で巨人を識別していなくても適用される。恩恵は他のクリーチャーに擬態した巨人には適用されず、GMが擬態したクリーチャーが巨人として適用されるかどうかを判断する。</p>",
       "source": "Pathfinder Kingmaker"
     },
     "Wheeling Grab": {

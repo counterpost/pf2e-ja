@@ -2734,7 +2734,7 @@
           "description": "<p>ハンティング・スパイダーは、そのウェブに　接触しているクリーチャーの振動を感知するための不正確な振動感知を持っている。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Tremorsense]</p>"
         },
         "4lmj5hd20I5GvQJz": {
-          "name": "スプリング・アポン・プレイ/Spring Upon Prey",
+          "name": "獲物に飛びかかる/Spring Upon Prey",
           "description": "<p><strong>必要条件</strong>イニシアチブがまだロールされていないこと。</p>\n<p><strong>トリガー</strong>ハンティング・スパイダーがウェブ上にいる間に、クリーチャーがそのウェブに　接触した。</p>\n<hr />\n<p><strong>効果</strong>ハンティング・スパイダーはそのクリーチャーに自動的に気づき、イニシアチブをロールする前に、ストライド、クライム、またはウェブ上を降下する。</p>"
         },
         "tHBnPDgoj9trVlBk": {
@@ -5543,7 +5543,7 @@
           "description": "<p>ゴライアス・スパイダーは、そのウェブに　接触　しているクリーチャーの振動を探知するための不正確な振動感知を持つ。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Tremorsense]</p>"
         },
         "aAGnyUk4Vj6iSM7n": {
-          "name": "スプリング・アポン・プレイ",
+          "name": "獲物に飛びかかる",
           "description": "<p><strong>必要条件</strong>イニシアチブがまだロールされていないこと。</p>\n<p><strong>トリガー</strong>ゴライアス・スパイダーがウェブ上にいる間に、クリーチャーがそのウェブに　接触　する。</p>\n<hr />\n<p><strong>効果</strong>ゴライアス・スパイダーはそのクリーチャーに自動的に気づき、イニシアチブをロールする前に、ストライド、クライム、またはウェブを使ってディセンドを行う。</p>"
         },
         "x1hzvAiCUjfrEaZO": {
@@ -6517,7 +6517,7 @@
           "description": "<p>この呪いはヒューマノイドにのみ影響する。</p>\n<hr />\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:18]</p>\n<p>満月のたびに、その呪われたクリーチャーは別の頑健セーヴに成功しなければならない。さもなくば夜明けまで同じ種類のウェアクリーチャーに変身する。</p>\n<p>そのクリーチャーはGMの支配下に入り、夜の半分を暴れ回った後、夜明けまで気絶状態となる。</p>"
         },
         "yvHOZTfOKMN7JNu7": {
-          "name": "ハント・プレイ/Hunt Prey",
+          "name": "獲物を狩る/Hunt Prey",
           "description": "<p>そのウェアベアは、自身が見たり聞いたりできる単一のクリーチャー、あるいは現在追跡中のクリーチャーを獲物として指定する。そのウェアベアは、獲物に対して@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を行う際の《知覚》判定と、獲物に対して@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{〈追跡〉}を行う際の《生存術》判定に+2の状況ボーナスを得る。そのウェアベアがラウンド中に指定した獲物に最初に命中させたとき、追加で1d8の精密ダメージを与える。これらの効果は、そのウェアベアが再度獲物指定を使用するまで持続する。</p>"
         },
         "wfMs8RYiuhFeQMau": {
@@ -7073,7 +7073,7 @@
           "description": "<p><strong>トリガー</strong>フォレスト・トロルが電撃または火炎ダメージを受けた。</p>\n<hr />\n<p><strong>効果</strong>トロルは自身のリーチ内にいるランダムなクリーチャーに対して爪による〈ストライク〉を行う。トロルが持続的な火炎ダメージを受けている場合、彼らはそれを除去するために@Check[flat|dc:15]を行う。</p>"
         },
         "hL2lPp4NV9CDYF29": {
-          "name": "チェイス・プレイ/Chase Prey",
+          "name": "獲物を追いかける/Chase Prey",
           "description": "<p>フォレスト・トロルは四つん這いで前方に突進し、ストライドを行ってから2回の爪のストライクを行う。</p>"
         },
         "scw9HnbCVwAyFzok": {
@@ -7756,7 +7756,7 @@
           "description": "<p><strong>トリガー</strong>ゴギテスのリーチの外側で移動を開始したクリーチャーが、そのリーチ内に移動する。</p>\n<hr />\n<p><strong>効果</strong>そのゴギテスは10フィート移動する。これはリアクションを誘発しない。</p>"
         },
         "drMUmP8Z6LhZyhRI": {
-          "name": "キャリー・オフ・プレイ/Carry Off Prey",
+          "name": "獲物をさらう/Carry Off Prey",
           "description": "<p>ゴギテスは顎でクリーチャーを@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態にしている間も、その掴んでいるクリーチャーを連れて、自身の移動速度で移動できる。</p>"
         },
         "yHE4jDWkyfO5E7mM": {
@@ -11190,7 +11190,7 @@
           "description": "<p>ハンターは注意深く編み込まれた海藻で鉤付きクロスボウ・ボルトを準備する。</p>\n<p>クロスボウによる〈ストライク〉が成功すると、ボルトが突き刺さり、海藻の扇が展開する。対象は自身の水泳移動速度に–10フィートの状況ペナルティを受ける。クリーチャーは〈扱う〉を行って@Check[athletics|dc:18]判定を行うことができ、成功すればボルトを取り除ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.seWuw1GMSm3kzCWV]{効果: Fan Bolt}</p>"
         },
         "eBzYlEBFycddJLAk": {
-          "name": "ハント・プレイ",
+          "name": "獲物を狩る",
           "description": "<p>アサマルハンターは、自身が見聞きできるクリーチャー1体、または自身が追跡しているクリーチャー1体を獲物として指定する。そのハンターは、獲物を@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}ための《知覚》判定と、獲物を@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{〈追跡〉}するための《生存術》判定に+2の状況ボーナスを得る。</p>\n<p>アサマルが1ラウンドの間に指定した獲物に初めて命中させた際、追加で1d8の精密ダメージを与える。これらの効果は、ハンターが再び獲物指定を使用するまで持続する。</p>"
         },
         "VtDOTpa01IbIaeYP": {
@@ -13039,7 +13039,7 @@
           "description": "<p><strong>必要条件</strong>クリーチャー1体がティラノサウルスの顎で@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態である</p>\n<hr />\n<p><strong>効果</strong>ティラノサウルスはそのクリーチャーを口から上方に最大10フィート、距離にして20フィートまで空中に放り投げる。そのクリーチャーは25フィート落下し(ティラノサウルスが可能な限り高く放り投げたと想定する)、それに応じた落下ダメージを受ける。放り投げられたクリーチャーが別のクリーチャーの上に落下した場合、落下先のクリーチャーは同量の殴打ダメージを受ける。落下先のクリーチャーは@Check[reflex|dc:23|basic]セーヴを行える。</p>"
         },
         "9gYASQQf328TmVpW": {
-          "name": "ピン・プレイ/Pin Prey",
+          "name": "獲物を押さえる/Pin Prey",
           "description": "<p><strong>トリガー</strong> ティラノサウルスが足で大型以下の敵にクリティカルヒットを与える</p>\n<hr />\n<p><strong>効果</strong> 足で攻撃されたクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になり、その場に押さえつけられる。ティラノサウルスがその位置から移動しない限り、押さえつけられたクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態となる。</p>\n<p>ティラノサウルスはこの方法で押さえつけたクリーチャーに対する攻撃に+2の状況ボーナスを得るが、そのクリーチャーが顎で掴まれている場合にのみ〈丸呑み〉を行える。</p>"
         },
         "nbClUIeaboa77zlN": {
@@ -14234,7 +14234,7 @@
           "name": "唾吐き"
         },
         "yLPvFv25zZNeeAXs": {
-          "name": "プリザーヴ・プレイ/Preserve Prey",
+          "name": "獲物を生かしておく/Preserve Prey",
           "description": "<p><strong>トリガー</strong> 30フィート以内の生きているクリーチャーが0ヒット・ポイントになる。</p>\n<hr />\n<p><strong>効果</strong>ゼクイは堕落した生命力をトリガーとなったクリーチャーに流し込む。そのクリーチャーは依然として@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態になるが、瀕死状態にはならない。そのクリーチャーが気絶状態である間、残留エネルギーは+15の[[/r 1d20+15 #Counteract]]{+15}打ち消し修正値を用いて、そのクリーチャーを回復させるあらゆる生命力呪文を打ち消ししようと試みる。</p>"
         },
         "xzwBcprcmbh0IRzY": {
@@ -14575,7 +14575,7 @@
           "name": "フェロシティ"
         },
         "G777V3D4iEFRLrXm": {
-          "name": "タングル・プレイ/Tangle Prey",
+          "name": "獲物を絡め取る/Tangle Prey",
           "description": "<p>ドロマールはボーラを引き抜き、20フィート以内の対象にストライクを行う。成功すると、ドロマールは即座に@Check[athletics|defense:fortitude]判定を行い、対象の頑健 DCと対抗して、対象を@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{〈足払い〉}する。</p>"
         }
       },

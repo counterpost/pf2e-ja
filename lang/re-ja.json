@@ -7797,10 +7797,10 @@
       },
       "Ranger": {
         "AnimalCompanion": {
-          "HuntPreyAddendum": "あなたが「獲物の追跡」を行う際、あなたの動物の仲間はそのアクションの恩恵と、あなたが持っているなら「狩人の本領」の恩恵を得る。"
+          "HuntPreyAddendum": "あなたが〈獲物を狩る〉を行う際、あなたの動物の仲間はそのアクションの恩恵と、あなたが持っているなら「狩人の本領」の恩恵を得る。"
         },
         "DoublePrey": {
-          "HuntPreyAddendum": "あなたがthe Hunt Prey actionを行ったとき、pick two creatures as your preyできる。"
+          "HuntPreyAddendum": "あなたが〈獲物を狩る〉アクションを使用する際、2体のクリーチャーをあなたの獲物として選択できる。"
         },
         "FocusSpells": {
           "GravityWeapon": {
@@ -7829,7 +7829,7 @@
           "Prompt": "狩人の本領を選択する。"
         },
         "MasterfulCompanion": {
-          "HuntPreyAddendum": "あなたが「獲物の追跡」を行う際、あなたの動物の仲間は、単にあなたの元の「狩人の本領」の恩恵を得るだけでなく、あなたの「狩人の本領」に関連する「達人の狩人」の恩恵を得る。"
+          "HuntPreyAddendum": "あなたが〈獲物を狩る〉を行う際、あなたの動物の仲間は、単にあなたの元の「狩人の本領」の恩恵を得るだけでなく、あなたの「狩人の本領」に関連する「達人の狩人」の恩恵を得る。"
         },
         "MasterfulHunter": {
           "Flurry": "あなたがmaster proficiency with your weaponを持つ場合、your マルチアタック・ペナルティ for attacks against your hunted prey is –2 (–1 with an agile weapon) on your second attack of the turn, and –4 (–2 with an agile weapon) on your third and subsequent attacks of the turn。",
@@ -7838,14 +7838,14 @@
           "Precision": "1ラウンドの中であなたが追跡中の獲物に2回目に命中させたとき、さらに1d8の急所ダメージを与える。19レベルの時点で、追跡中の獲物に対する1ラウンド中の2回目の命中では2d8の急所ダメージを与え、追跡中の獲物に対する1ラウンド中の3回目の命中では1d8の急所ダメージを与える。"
         },
         "SharedPrey": {
-          "HuntPreyAddendum": "あなたが「獲物の追跡」を使用し、獲物を1体だけ選択したとき、あなたはあなた自身が「獲物の追跡」の恩恵と「狩人の本領」を得ることに加え、味方1体にもそれらを与えることができる。その味方は、あなたが再び「獲物の追跡」を使用するまで、これらの恩恵を保持する。"
+          "HuntPreyAddendum": "あなたが〈獲物を狩る〉を使用し、獲物を1体だけ選択したとき、あなたはあなた自身が〈獲物を狩る〉の恩恵と「狩人の本領」を得ることに加え、味方1体にもそれらを与えることができる。その味方は、あなたが再び〈獲物を狩る〉を使用するまで、これらの恩恵を保持する。"
         },
         "TheHarderTheyFall": {
           "CriticalSuccess": "大成功の場合、対象は@Damage[(ternary(gte(@actor.system.skills.athletics.rank,3),4,2))d8[bludgeoning]]ダメージを受ける。",
           "Success": "成功の場合、対象は@Damage[(ternary(gte(@actor.system.skills.athletics.rank,3),2,1))d8[bludgeoning]]ダメージを受ける。"
         },
         "TripleThreat": {
-          "HuntPreyAddendum": "あなたがHunt Preyを行ったとき、designate three creatures as prey, designate two creatures as prey and share the effect with one ally (as Shared Prey), or designate one creature as prey and share the effect with two alliesできる。"
+          "HuntPreyAddendum": "あなたが〈獲物を狩る〉を使用する際、3体のクリーチャーを獲物として指定するか、2体のクリーチャーを獲物として指定してその効果を1人の味方と共有する(獲物の共有と同様に)か、または1体のクリーチャーを獲物として指定してその効果を2人の味方と共有することができる。"
         },
         "Vindicator": {
           "BenefitsAddendum": "あなたはyour spell attack rolls against your hunted prey, and they take a –1 status penalty to their saving throws against divine spells you castに+1のステータス・ボーナスを得る。",
