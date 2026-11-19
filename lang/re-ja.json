@@ -7797,7 +7797,7 @@
       },
       "Ranger": {
         "AnimalCompanion": {
-          "HuntPreyAddendum": "あなたが〈獲物を狩る〉を行う際、あなたの動物の仲間はそのアクションの恩恵と、あなたが持っているなら「狩人の本領」の恩恵を得る。"
+          "HuntPreyAddendum": "あなたが〈獲物を狩る〉を行う際、あなたの動物の仲間はそのアクションの恩恵と、あなたが持っているならハンターズ・エッジの恩恵を得る。"
         },
         "DoublePrey": {
           "HuntPreyAddendum": "あなたが〈獲物を狩る〉アクションを使用する際、2体のクリーチャーをあなたの獲物として選択できる。"
@@ -7812,9 +7812,9 @@
           "Prompt": "命中の結果を選択する。"
         },
         "HuntersEdge": {
-          "FirstAttack": "このラウンドにおける、追跡中の獲物に対する最初の攻撃",
+          "FirstAttack": "このラウンドにおける、手配の獲物に対する最初の攻撃",
           "Flurry": {
-            "Description": "あなたの追跡中の獲物に対する攻撃のマルチアタック・ペナルティは、そのターンの2回目の攻撃では－5ではなく－3(アジャイル攻撃の場合は－2)になり、そのターンの3回目以降の攻撃では－10ではなく－6(アジャイル攻撃の場合は－4)になる。",
+            "Description": "あなたの手配の獲物に対する攻撃のマルチアタック・ペナルティは、そのターンの2回目の攻撃では－5ではなく－3(アジャイル攻撃の場合は－2)になり、そのターンの3回目以降の攻撃では－10ではなく－6(アジャイル攻撃の場合は－4)になる。",
             "Label": "連撃"
           },
           "Outwit": {
@@ -7822,23 +7822,23 @@
             "Label": "知略"
           },
           "Precision": {
-            "Description": "1ラウンドの中であなたが追跡中の獲物に最初に命中させたとき、さらに1d8の追加急所ダメージを与える。11レベルの時点でこの追加ダメージは2d8急所ダメージに増加し、19レベルの時点でこの追加ダメージは3d8急所ダメージに増加する。",
+            "Description": "1ラウンドの中であなたが手配の獲物に最初に命中させたとき、さらに1d8の追加急所ダメージを与える。11レベルの時点でこの追加ダメージは2d8急所ダメージに増加し、19レベルの時点でこの追加ダメージは3d8急所ダメージに増加する。",
             "Label": "精密",
             "ToggleLabel": "精密 — 手配獲物に対する命中"
           },
-          "Prompt": "狩人の本領を選択する。"
+          "Prompt": "ハンターズ・エッジを選択する。"
         },
         "MasterfulCompanion": {
-          "HuntPreyAddendum": "あなたが〈獲物を狩る〉を行う際、あなたの動物の仲間は、単にあなたの元の「狩人の本領」の恩恵を得るだけでなく、あなたの「狩人の本領」に関連する「達人の狩人」の恩恵を得る。"
+          "HuntPreyAddendum": "あなたが〈獲物を狩る〉を行う際、あなたの動物の仲間は、単にあなたの元のハンターズ・エッジの恩恵を得るだけでなく、あなたのハンターズ・エッジに関連するマスターフル・ハンターの恩恵を得る。"
         },
         "MasterfulHunter": {
           "Flurry": "あなたがmaster proficiency with your weaponを持つ場合、your マルチアタック・ペナルティ for attacks against your hunted prey is –2 (–1 with an agile weapon) on your second attack of the turn, and –4 (–2 with an agile weapon) on your third and subsequent attacks of the turn。",
-          "Label": "達人の狩人",
+          "Label": "マスターフル・ハンター",
           "Outwit": "あなたがmaster proficiency in Deceptionを持つ場合、Intimidation, Stealth, or the skill you use to Recall Knowledge about your prey, increase the circumstance bonus against the prey with that skill from +2 to +4. If you have master proficiency with your armor, increase the circumstance bonus to AC against the prey from +1 to +2。",
-          "Precision": "1ラウンドの中であなたが追跡中の獲物に2回目に命中させたとき、さらに1d8の急所ダメージを与える。19レベルの時点で、追跡中の獲物に対する1ラウンド中の2回目の命中では2d8の急所ダメージを与え、追跡中の獲物に対する1ラウンド中の3回目の命中では1d8の急所ダメージを与える。"
+          "Precision": "1ラウンドの中であなたが手配の獲物に2回目に命中させたとき、さらに1d8の急所ダメージを与える。19レベルの時点で、手配の獲物に対する1ラウンド中の2回目の命中では2d8の急所ダメージを与え、手配の獲物に対する1ラウンド中の3回目の命中では1d8の急所ダメージを与える。"
         },
         "SharedPrey": {
-          "HuntPreyAddendum": "あなたが〈獲物を狩る〉を使用し、獲物を1体だけ選択したとき、あなたはあなた自身が〈獲物を狩る〉の恩恵と「狩人の本領」を得ることに加え、味方1体にもそれらを与えることができる。その味方は、あなたが再び〈獲物を狩る〉を使用するまで、これらの恩恵を保持する。"
+          "HuntPreyAddendum": "あなたが〈獲物を狩る〉を使用し、獲物を1体だけ選択したとき、あなたはあなた自身が〈獲物を狩る〉の恩恵とハンターズ・エッジを得ることに加え、味方1体にもそれらを与えることができる。その味方は、あなたが再び〈獲物を狩る〉を使用するまで、これらの恩恵を保持する。"
         },
         "TheHarderTheyFall": {
           "CriticalSuccess": "大成功の場合、対象は@Damage[(ternary(gte(@actor.system.skills.athletics.rank,3),4,2))d8[bludgeoning]]ダメージを受ける。",
