@@ -316,7 +316,7 @@
         },
         "1hjabmTtR1jzUEh9": {
           "name": "ヘリッシュ・リヴェンジ/Hellish Revenge",
-          "description": "<p><strong>トリガー</strong>グレーター・ヘル・ハウンドが〈ストライク〉によってクリティカル・ヒットを受けた時</p>\n<hr />\n<p><strong>効果</strong>グレーター・ヘル・ハウンドのヘルファイア・ブレスが再充填される。彼らはこのリアクションの一部として、直ちにそれを使用できる。</p>"
+          "description": "<p><strong>トリガー</strong>グレーター・ヘル・ハウンドが〈ストライク〉によってクリティカルヒットを受けた時</p>\n<hr />\n<p><strong>効果</strong>グレーター・ヘル・ハウンドのヘルファイア・ブレスが再充填される。彼らはこのリアクションの一部として、直ちにそれを使用できる。</p>"
         },
         "escewXwusyFQw1t9": {
           "name": "ヘルファイア・ブレス/Hellfire Breath",
@@ -2013,11 +2013,11 @@
         },
         "OpdWoyPywj7o3f4N": {
           "name": "リトラクト・ボディ/Retract Body",
-          "description": "<p><strong>トリガー</strong>そのドラゴンが、そのドラゴンが視認できるクリーチャーによる攻撃でヒットまたはクリティカル・ヒットを受けた時</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは対象となった身体部位を引っ込めるか、身をよじって攻撃を回避し、そのトリガーとなった攻撃に対してACに＋2の状況ボーナスを得る。</p>"
+          "description": "<p><strong>トリガー</strong>そのドラゴンが、そのドラゴンが視認できるクリーチャーによる攻撃でヒットまたはクリティカルヒットを受けた時</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは対象となった身体部位を引っ込めるか、身をよじって攻撃を回避し、そのトリガーとなった攻撃に対してACに＋2の状況ボーナスを得る。</p>"
         },
         "mVB17TASKITmaKOR": {
           "name": "コンジャー・ディスガイズ/Conjure Disguise",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> ドラゴンは、自身が見たことのある、自身と同じサイズかそれ以下の人型のクリーチャーの完璧な肉体のレプリカを作り出し、その中に自身を圧縮する。同時に、その人型生物にふさわしい衣服も生成する。このプロセスには1分かかり、その間、ドラゴンは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。もしドラゴンがこのプロセスを停止したり中断されたりした場合、スーツは破壊される。プロセスが完了すると、ドラゴンはこの変装状態を無期限に維持できる。</p>\n<p>この変身は@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.eQM5hQ1W3d1uen97]{チェンジ・シェイプ}の効果を持つが、この変装は本質的に能動的な魔法ではなく、ディテクト・マジックや類似の効果に対して魔法として感知されることはない。ドラゴンは変身中、リトラクト・ボディを失う。</p>\n<p>もしドラゴンが変装中にクリティカル・ヒットを受けた場合、スーツは破壊され、即座に爆発する。これはデトネート・ディスガイズの効果を持つが、クリーチャーはセーヴの出目よりも1段階良い結果を使用する。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> ドラゴンは、自身が見たことのある、自身と同じサイズかそれ以下の人型のクリーチャーの完璧な肉体のレプリカを作り出し、その中に自身を圧縮する。同時に、その人型生物にふさわしい衣服も生成する。このプロセスには1分かかり、その間、ドラゴンは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。もしドラゴンがこのプロセスを停止したり中断されたりした場合、スーツは破壊される。プロセスが完了すると、ドラゴンはこの変装状態を無期限に維持できる。</p>\n<p>この変身は@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.eQM5hQ1W3d1uen97]{チェンジ・シェイプ}の効果を持つが、この変装は本質的に能動的な魔法ではなく、ディテクト・マジックや類似の効果に対して魔法として感知されることはない。ドラゴンは変身中、リトラクト・ボディを失う。</p>\n<p>もしドラゴンが変装中にクリティカルヒットを受けた場合、スーツは破壊され、即座に爆発する。これはデトネート・ディスガイズの効果を持つが、クリーチャーはセーヴの出目よりも1段階良い結果を使用する。</p>"
         },
         "kK41S41L533fMggZ": {
           "name": "デトネート・ディスガイズ/Detonate Disguise",
@@ -2760,7 +2760,7 @@
         },
         "YFAXnwgejVd3jvv8": {
           "name": "コン・リット・ヴェノム/Con Rit Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:25];</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d10[poison]] (1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d10[poison]]および@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備} (1ラウンド);</p>\n<p><strong>第3段階</strong> 2d10の毒、立ちすくみ、および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1} (1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:25];</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d10[poison]] (1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d10[poison]]および@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備} (1ラウンド);</p>\n<p><strong>第3段階</strong> 2d10の毒、無防備、および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1} (1ラウンド)</p>"
         },
         "uJF1TjO0gDfZr2NX": {
           "name": "スピット・ヴェノム/Spit Venom",
@@ -5155,7 +5155,7 @@
         },
         "uAKDE9WbARcraQJx": {
           "name": "クラバリング・チャージ/Clobbering Charge",
-          "description": "<p>パキケファロサウルスはその移動速度までストライドを行う。もし移動をターゲットの近接リーチ内で終了させたなら、そのターゲットに対して頭蓋骨の〈ストライク〉を行うことができる。もしパキケファロサウルスがこの〈ストライク〉でクリティカル・ヒットしたなら、ヒットしたクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>"
+          "description": "<p>パキケファロサウルスはその移動速度までストライドを行う。もし移動をターゲットの近接リーチ内で終了させたなら、そのターゲットに対して頭蓋骨の〈ストライク〉を行うことができる。もしパキケファロサウルスがこの〈ストライク〉でクリティカルヒットしたなら、ヒットしたクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>"
         },
         "aFiPts0pbbuzRaLf": {
           "name": "サドゥン・シャヴ/Sudden Shove",
@@ -8855,7 +8855,7 @@
         },
         "TzBbRiqiSDZj6VdK": {
           "name": "デス・ストライク/Death Strike",
-          "description": "<p>グリム・リーパーの攻撃のいずれかでクリティカル・ヒットを受けた、あるいはその呪文のいずれかに対してクリティカル失敗したクリーチャーは、@Check[fortitude|dc:47]セーヴに成功しなければ死亡する。</p>"
+          "description": "<p>グリム・リーパーの攻撃のいずれかでクリティカルヒットを受けた、あるいはその呪文のいずれかに対してクリティカル失敗したクリーチャーは、@Check[fortitude|dc:47]セーヴに成功しなければ死亡する。</p>"
         },
         "W3a4Bkc73B2bUZDE": {
           "name": "エナジー・ドレイン/Energy Drain",
@@ -14605,7 +14605,7 @@
         },
         "86jSQWC4Tonfbjye": {
           "name": "ストーク・ザ・ボルケーノ/Stoke the Volcano",
-          "description": "<p>カルデラ・オニがクリティカル・ヒットを受けた時、彼らの内で怒りの炎が燃え上がる。彼らはアッシュ・フォームかダンス・オヴ・バーニング・ウォーのいずれかを選択してリチャージする。</p>"
+          "description": "<p>カルデラ・オニがクリティカルヒットを受けた時、彼らの内で怒りの炎が燃え上がる。彼らはアッシュ・フォームかダンス・オヴ・バーニング・ウォーのいずれかを選択してリチャージする。</p>"
         },
         "J0ri0JZTtI3g3kxN": {
           "name": "チェンジ・シェイプ",
@@ -15096,7 +15096,7 @@
         },
         "i86nIQHO0OYhOwn1": {
           "name": "ヴェンジフル・スパイト/Vengeful Spite",
-          "description": "<p><strong>トリガー</strong>敵がバンシーにクリティカル・ヒットした、あるいはバンシーが敵のダメージを与える効果に対するセーヴにクリティカル失敗した。</p>\n<hr />\n<p><strong>効果</strong>バンシーは苦しめてきた相手に反撃し、@Damage[(4d10+14)[mental]]ダメージを与え(@Check[will|dc:38|basic]セーヴ)、同じ意志セーヴの結果に基づいて恐ろしい　接触の効果を適用する。</p>"
+          "description": "<p><strong>トリガー</strong>敵がバンシーにクリティカルヒットした、あるいはバンシーが敵のダメージを与える効果に対するセーヴにクリティカル失敗した。</p>\n<hr />\n<p><strong>効果</strong>バンシーは苦しめてきた相手に反撃し、@Damage[(4d10+14)[mental]]ダメージを与え(@Check[will|dc:38|basic]セーヴ)、同じ意志セーヴの結果に基づいて恐ろしい　接触の効果を適用する。</p>"
         }
       },
       "name": "バンシー/Banshee",

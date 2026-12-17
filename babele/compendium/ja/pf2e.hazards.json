@@ -141,7 +141,7 @@
           "description": "<p><strong>トリガー</strong> 蜘蛛ではないクリーチャーが蜘蛛の巣の中へ歩いて入る</p>\n<hr />\n<p><strong>効果</strong> 蜘蛛の巣がトリガーとなったクリーチャーの体に巻き付き、その四肢にまとわりつく。トリガーとなったクリーチャーは@Check[reflex|dc:20]セーヴに成功しなければならず、失敗すると、その蜘蛛の巣から@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}するまで、すべての移動速度に–10フィートの状況ペナルティを受ける (DC 20)。大失敗した場合、蜘蛛の巣はそのクリーチャーの顔にもまとわりつき、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となり、その蜘蛛の巣から〈エスケープ〉するまでこの状態を軽減することはできない。</p>"
         }
       },
-      "stealth": "<p>（上級）</p>",
+      "stealth": "<p>（エキスパート）</p>",
       "name": "ハンパリング・ウェブ/Hampering Web",
       "description": "<p>半透明の蜘蛛の巣のシートが入り口に張り巡らされており、小さな虫を捕らえたり、通り抜ける大きなクリーチャーを妨害したりする準備ができている。</p>",
       "disable": "<p>@Check[survival|dc:17|name:Dislodge Web] (訓練済み)を行ってそれを取り外す</p>"
@@ -224,7 +224,7 @@
       "stealth": "または<em>ディテクト・マジック</em>",
       "name": "アルマゲドン・オーブ/Armageddon Orb",
       "description": "<p>神ローヴァググの血の一滴から鍛造された、渦巻く赤い宝珠が、指定された条件が満たされると空から火炎を降らせる。</p>",
-      "disable": "<p>@Check[thievery|dc:48|name:Imbue Thieves' Tools|traits:action:disable-a-device] (伝説)を行い、盗賊道具にアスモデウスとサーレンレイを象徴する側面を吹き込み、それらを使って10分かけてオーブの力を吸い出す。これを行うキャラクターは、オーブの力が尽きるまで毎ラウンド@Damage[5[fire]]のダメージを受ける。</p>"
+      "disable": "<p>@Check[thievery|dc:48|name:Imbue Thieves' Tools|traits:action:disable-a-device] (伝説)を行い、盗賊用具にアスモデウスとサーレンレイを象徴する側面を吹き込み、それらを使って10分かけてオーブの力を吸い出す。これを行うキャラクターは、オーブの力が尽きるまで毎ラウンド@Damage[5[fire]]のダメージを受ける。</p>"
     },
     "Quicksand": {
       "reset": "<p>このハザードは依然として中に入った者を沈めるが、表面は24時間かけて落ち着くまで、再び隠された状態にはならない。</p>",
