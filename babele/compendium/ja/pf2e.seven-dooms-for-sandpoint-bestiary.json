@@ -113,15 +113,15 @@
         },
         "SAZgCyar8SLZFJ6B": {
           "name": "ディスオリエンティング・ショット/Disorienting Shot",
-          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<hr />\n<p><strong>効果</strong> ガールンクは狩りの獲物に対してショートボウで2回の〈ストライク〉を行う。両方が同じクリーチャーにヒットした場合、そのクリーチャーは@Check[will|dc:21]セーヴに成功しなければ、自身の次のターンの開始時まで(大失敗の場合はガールンクの次のターンの開始時まで)@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
+          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<hr />\n<p><strong>効果</strong> ガールンクは手配の獲物に対してショートボウで2回の〈ストライク〉を行う。両方が同じクリーチャーにヒットした場合、そのクリーチャーは@Check[will|dc:21]セーヴに成功しなければ、自身の次のターンの開始時まで(大失敗の場合はガールンクの次のターンの開始時まで)@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
         },
         "jcZnVOWY1j6tfCoM": {
           "name": "獲物を狩る/Hunt Prey",
-          "description": "<p>ガールンクは自身が見るか聞くことができる単一のクリーチャーを指定し、その獲物を@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}および@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{〈追跡〉}するための《知覚》判定に+2の状況ボーナスを得る。彼が同時に指定できるクリーチャーは1体のみであり、新しい狩りの獲物を選んだ場合、前の指定は終了する。</p>"
+          "description": "<p>ガールンクは自身が見るか聞くことができる単一のクリーチャーを指定し、その獲物を@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}および@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{〈追跡〉}するための《知覚》判定に+2の状況ボーナスを得る。彼が同時に指定できるクリーチャーは1体のみであり、新しい手配の獲物を選んだ場合、前の指定は終了する。</p>"
         },
         "YEsJHX7iw3DjQjHH": {
           "name": "ハンターズ・エッジ/Hunter's Edge",
-          "description": "<p>ガールンクは、1ラウンド中に初めて狩りの獲物にヒットを与えたとき、追加で1d8の精密ダメージを与える。</p>"
+          "description": "<p>ガールンクは、1ラウンド中に初めて手配の獲物にヒットを与えたとき、追加で1d8の精密ダメージを与える。</p>"
         },
         "LNrD5BuON3DvjDr3": {
           "name": "口笛の脅威/Whistling Threat",
@@ -1971,11 +1971,11 @@
         },
         "aKXQLekTbiAqj1Id": {
           "name": "トループ・ムーヴメント/Troop Movement",
-          "description": "<p>都市の衛兵隊が〈ストライド〉するときはいつでも、彼らはまずフリー・アクションとして@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.OvqohW9YuahnFaiX]{フォーム・アップ}を行って20フィート×20フィートのエリア(欠けているマスを除く)に凝縮し、その後自身の移動速度まで移動する。</p>\n<p>これは巨大クリーチャーの移動とまったく同じように機能する。例えば、衛兵隊のいずれかのマスが困難地形に入った場合、追加の移動コストはすべての衛兵に適用される。</p>"
+          "description": "<p>都市の衛兵隊が〈ストライド〉するときはいつでも、彼らはまずフリー・アクションとして@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.OvqohW9YuahnFaiX]{フォーム・アップ}を行って20フィート×20フィートのエリア(欠けているマスを除く)に凝縮し、その後自身の移動速度まで移動する。</p>\n<p>これは巨大クリーチャーの移動とまったく同じように機能する。例えば、衛兵隊のいずれかのマスが移動困難地形に入った場合、追加の移動コストはすべての衛兵に適用される。</p>"
         },
         "pePRN91wJ0Dpe7pM": {
           "name": "都市の追跡者/Urban Chasers",
-          "description": "<p>怒れる町の人々は、群衆、あるいは路地裏などの狭いスペースを通る移動によって生じる困難地形(超困難地形は除く)を無視する。</p>"
+          "description": "<p>怒れる町の人々は、群衆、あるいは路地裏などの狭いスペースを通る移動によって生じる移動困難地形(重度の移動困難地形は除く)を無視する。</p>"
         },
         "LK5MP99wRhzbl0Py": {
           "name": "セットルメント・ロア/Settlement Lore"
