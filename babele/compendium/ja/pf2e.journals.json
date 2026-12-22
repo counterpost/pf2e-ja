@@ -259,11 +259,11 @@
           "text": "<p>あなたの呪文スロットから呪文を発動した後に使用する。</p><hr /><p>あなたは魔法の残留エネルギーのオーラであなた自身を包む。あなたの次のターン開始時まで得る耐性は、すべてのダメージに適用され、その値は直前に発動した呪文のランクに等しい。</p><p>@UUID[Compendium.pf2e.other-effects.Item.J3beTsJS9DBkJuVJ]{効果：保護のオーラ}</p>"
         },
         "Rage and Fury": {
-          "name": "レイジと怒り/Rage and Fury",
-          "text": "<p>味方が@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となったとき、またはあなたがクリティカルヒットによってダメージを受けたときに使用する。</p><hr /><p>あなたの次のターンの開始時に、あなたはレイジに入る(近接〈ストライク〉のダメージに+2、ACに-1のペナルティを受け、レイジのトレイトを持たない精神集中のアクションは使用できない。ただし、レイジのクラス特徴を持つ場合は、そのデータを使用する)。そのターンの終了時に、レイジのクラス特徴を持っていなければ、レイジは終了し、あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p><p>@UUID[Compendium.pf2e.other-effects.Item.B09MScCT7fhtBW5S]{効果：レイジと怒り}</p>"
+          "name": "レイジと憤怒/Rage and Fury",
+          "text": "<p>味方が@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となったとき、またはあなたがクリティカルヒットによってダメージを受けたときに使用する。</p><hr /><p>あなたの次のターンの開始時に、あなたはレイジに入る(近接〈ストライク〉のダメージに+2、ACに-1のペナルティを受け、レイジのトレイトを持たない精神集中のアクションは使用できない。ただし、レイジのクラス特徴を持つ場合は、そのデータを使用する)。そのターンの終了時に、レイジのクラス特徴を持っていなければ、レイジは終了し、あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p><p>@UUID[Compendium.pf2e.other-effects.Item.B09MScCT7fhtBW5S]{効果：レイジと憤怒}</p>"
         },
         "I Hope This Works": {
-          "name": "これがうまくいくことを願う/I Hope This Works",
+          "name": "うまくいきますように/I Hope This Works",
           "text": "<p>あなたのターンの開始時に使用する。</p>\n<hr />\n<p>あなたのターン中に1回、通常は呪文を発動できない場合や、その呪文があなたの呪文リストにない場合でも、アイテムの起動を行って@UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{〈呪文の発動〉}を行うことができる。この呪文を発動した後、あなたのターンは終了する。</p>"
         },
         "Endure the Onslaught": {
@@ -283,7 +283,7 @@
           "text": "<p>あなたがダメージを受けたときに使用する。</p>\n<hr />\n<p>あなたの次のターンの開始時まで、あなたのヒット・ポイントを0にするはずのダメージを受けても、ヒット・ポイントは1残り、あなたは@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態となる。すでに破滅状態である場合は、代わりに破滅状態の値が1増加する。通常どおり、破滅状態の値が、あなたを死亡させる瀕死状態の値と等しくなると死亡する(通常は破滅4)。</p>"
         },
         "Shoot Through": {
-          "name": "突き抜ける/Shoot Through",
+          "name": "撃ち通す/Shoot Through",
           "text": "<p>あなたが遠隔〈ストライク〉の攻撃ロールを行う直前に使用する。</p>\n<hr />\n<p>〈ストライク〉の射線が対象に届く前に別のクリーチャーのマスを通る場合、対象はその攻撃に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となり、その別のクリーチャーは遮蔽を与えない。</p>"
         },
         "Reckless Charge": {
@@ -291,7 +291,7 @@
           "text": "<p>〈ストライド〉のアクションを2回連続で行った後に使用する。</p>\n<hr />\n<p>近接の〈ストライク〉を行う。あなたはあなたの次のターン開始時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
         },
         "Roll Back": {
-          "name": "引き戻す/Roll Back",
+          "name": "後ろに転がる/Roll Back",
           "text": "<p>攻撃または効果によって、あなたが@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態または@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となった後に使用する。</p>\n<hr />\n<p>あなたは攻撃から逃れるように後方へ転がり、両足で着地する。攻撃の発生源から離れるように〈ステップ〉する(発生源がある場合)。伏せている状態と掴まれている状態が解除される。</p>"
         },
         "Warding Sign": {
@@ -299,15 +299,15 @@
           "text": "<p>いつでも使用できる。</p>\n<hr />\n<p>視認できるクリーチャーを1体選択する。そのクリーチャーは1ラウンドの間、不運効果に対して免疫となる。そのクリーチャーがすでに不運効果を受けていた場合、その持続時間中はその効果を無視し、その後、効果が再び適用される。</p>"
         },
         "Called Foe": {
-          "name": "呼ばれた敵/Called Foe",
-          "text": "<p>あなたが〈ストライク〉を行う前に使用する。</p><hr /><p>あなたが見ることのできる敵1体を指定する。その敵に対して行う攻撃ロールに+2のステータス・ボーナスを得るが、それ以外のクリーチャーに対して行う攻撃ロールには-4のステータス・ペナルティを受ける。この効果はあなたの次のターン終了時まで、または指定した敵にクリティカルヒットを与えるまでの、いずれか早い方まで持続する。</p><p>@UUID[Compendium.pf2e.other-effects.Item.63ia9YXlCIX7PXyp]{効果：呼ばれた敵}</p>"
+          "name": "名指しの敵/Called Foe",
+          "text": "<p>あなたが〈ストライク〉を行う前に使用する。</p><hr /><p>あなたが見ることのできる敵1体を指定する。その敵に対して行う攻撃ロールに+2のステータス・ボーナスを得るが、それ以外のクリーチャーに対して行う攻撃ロールには-4のステータス・ペナルティを受ける。この効果はあなたの次のターン終了時まで、または指定した敵にクリティカルヒットを与えるまでの、いずれか早い方まで持続する。</p><p>@UUID[Compendium.pf2e.other-effects.Item.63ia9YXlCIX7PXyp]{効果：名指しの敵}</p>"
         },
         "Class Might": {
           "name": "クラスの力/Class Might",
           "text": "<p>あなたのターン中に使用する。</p><hr /><p>あなたの次のターンの開始時まで、+2のステータス・ボーナスを、あなたのクラスのキー能力値に基づく判定に得る。あなたのクラスのキー能力値に選択肢がある場合、そのうち1つを選び、その能力値に基づく判定にボーナスを得る。</p><p>@UUID[Compendium.pf2e.other-effects.Item.EBE2Oid75GC4n5vG]{効果：クラスの力}</p>"
         },
         "Hold the Line": {
-          "name": "ラインを守る/Hold the Line",
+          "name": "戦線を維持する/Hold the Line",
           "text": "<p>あなたのターン中に使用する。</p>\n<hr />\n<p>あなたの次のターン開始時まで、敵が移動アクションの使用中にあなたに隣接するマスから離れようとするたび、その敵はあなたの頑健DCに対する《軽業》または《運動》判定に成功しなければならず、失敗するとその移動アクションは妨害される。</p>"
         },
         "Tumble Through": {
@@ -327,19 +327,19 @@
           "text": "<p>あなたが@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態であるときに使用する。</p><hr /><p>あなたはその状態から回復し、代わりにあなたの次のターン終了時まで、攻撃ロールとスキル判定に+2のステータス・ボーナスを得る。</p><p>@UUID[Compendium.pf2e.other-effects.Item.nwSZL6EgG8KarNOT]{効果：勇気の火花}</p>"
         },
         "Pierce Resistance": {
-          "name": "抵抗を突き破る/Pierce Resistance",
+          "name": "耐性を貫く/Pierce Resistance",
           "text": "<p>敵の耐性について知った後に使用する。</p>\n<hr />\n<p>あなたの次のターンの終了時まで、その敵はあなたが選んだ耐性を1つ失う。あなたは、その敵が攻撃によるダメージを軽減する様子を目にするか、〈思い出す〉の判定に成功することで、その耐性を把握していなければならない。</p>"
         },
         "Press On": {
-          "name": "前に進む/Press On",
-          "text": "<p>あなたのターンの開始時に使用する。</p><hr /><p>あなたのターンの終了時まで、状態による判定とDCへのペナルティを無視する。</p><p>@UUID[Compendium.pf2e.other-effects.Item.5Su0OWWN5VLL3fsw]{効果：前に進む}</p>"
+          "name": "突き進む/Press On",
+          "text": "<p>あなたのターンの開始時に使用する。</p><hr /><p>あなたのターンの終了時まで、状態による判定とDCへのペナルティを無視する。</p><p>@UUID[Compendium.pf2e.other-effects.Item.5Su0OWWN5VLL3fsw]{効果：突き進む}</p>"
         },
         "Impossible Shot": {
-          "name": "不可能なショット/Impossible Shot",
-          "text": "<p>〈ストライク〉または呪文で遠隔攻撃を行うときに使用する。</p><hr /><p>〈ストライク〉を行う場合、武器または素手攻撃の射程単位を2倍にする。呪文を発動する場合、その呪文の射程を元の半分だけ増加させる。</p><p>@UUID[Compendium.pf2e.other-effects.Item.HgWSyf7jULisWIlG]{効果：不可能なショット}</p>"
+          "name": "不可能な一射/Impossible Shot",
+          "text": "<p>〈ストライク〉または呪文で遠隔攻撃を行うときに使用する。</p><hr /><p>〈ストライク〉を行う場合、武器または素手攻撃の射程単位を2倍にする。呪文を発動する場合、その呪文の射程を元の半分だけ増加させる。</p><p>@UUID[Compendium.pf2e.other-effects.Item.HgWSyf7jULisWIlG]{効果：不可能な一射}</p>"
         },
         "Protect the Innocent": {
-          "name": "無実を守る/Protect the Innocent",
+          "name": "罪なき者を守る/Protect the Innocent",
           "text": "<p>視界内にいる行動不能の味方または非戦闘員のNPCが、ダメージを攻撃または効果によって受けたときに使用する。</p>\n<hr />\n<p>ダメージをすべて防ぐ。あなたは、その者が受けるはずだったダメージの半分を受ける(その攻撃や効果によってあなたが通常受けるダメージがある場合、それに加えて受ける)。これを使用して味方へのダメージを防ぐことができるのは、その味方が@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態や@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態などで行動できない場合だけである。</p>"
         },
         "Healing Prayer": {
@@ -351,16 +351,16 @@
           "text": "<p>〈ストライド〉の開始時に使用する。</p>\n<hr />\n<p>この〈ストライド〉では直線上を移動しなければならないが、進路上にいるどのクリーチャーに対しても@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}を行い、進路を妨げない隣接するマスへ移動させることができる。これらの無料の〈押し出す〉には、あなたのマルチアタック・ペナルティは適用されず、これらを行ってもあなたのマルチアタック・ペナルティは増加しない。進路上のクリーチャーをどかすための〈押し出す〉に失敗した場合、あなたの移動は終了する。</p>"
         },
         "Rending Swipe": {
-          "name": "引き裂くスワイプ/Rending Swipe",
+          "name": "引き裂く一撃/Rending Swipe",
           "text": "<p>異なる2つの武器を使い、同じ対象に対する近接〈ストライク〉に2回連続で成功した後に使用する。</p>\n<hr />\n<p>対象は@Damage[1d6[bleed]]を受け、出血が止まるまで@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。あなたが7レベル以上なら、出血を@Damage[2d6[bleed]]に増加させる。あなたが12レベル以上なら、出血を@Damage[3d6[bleed]]に増加させる。</p>"
         },
         "Stay in the Fight": {
-          "name": "戦いに留まる/Stay in the Fight",
+          "name": "戦い続ける/Stay in the Fight",
           "text": "<p>あなたか味方1体が持続中の無力化効果を受けているとき、ターン開始時に使用する。</p>\n<hr />\n<p>そのクリーチャーは自身のターン終了時まで、その無力化効果を無視する。このターンは、その効果の持続時間に数えない。</p>"
         },
         "Strike True": {
-          "name": "ストライク・トゥルー/Strike True",
-          "text": "<p>あなたか味方1体が〈ストライク〉を行う直前に使用する。</p><hr /><p>対象は2回ロールし、高い方の結果を使用する。この〈ストライク〉が命中した場合、攻撃者の現在のヒット・ポイントが最大値の半分未満ならダメージダイスが1個増加し、現在のヒット・ポイントが最大値の4分の1未満なら代わりに2個増加する。これは幸運効果である。</p><p>@UUID[Compendium.pf2e.other-effects.Item.l9bMRAoKnFP8vb3D]{効果：ストライク・トゥルー}</p>"
+          "name": "狙いたがわず打つ/Strike True",
+          "text": "<p>あなたか味方1体が〈ストライク〉を行う直前に使用する。</p><hr /><p>対象は2回ロールし、高い方の結果を使用する。この〈ストライク〉が命中した場合、攻撃者の現在のヒット・ポイントが最大値の半分未満ならダメージダイスが1個増加し、現在のヒット・ポイントが最大値の4分の1未満なら代わりに2個増加する。これは幸運効果である。</p><p>@UUID[Compendium.pf2e.other-effects.Item.l9bMRAoKnFP8vb3D]{効果：狙いたがわず打つ}</p>"
         },
         "Drain Power": {
           "name": "力を奪う/Drain Power",
@@ -371,23 +371,23 @@
           "text": "<p>いつでも使用できる。</p>\n<hr />\n<p>あなたに影響を及ぼしているすべての継続ダメージは、即座に終了する。</p>"
         },
         "Dive Out of Danger": {
-          "name": "危険から飛び出す/Dive Out of Danger",
+          "name": "危険から飛びのく/Dive Out of Danger",
           "text": "<p>反応セーヴを行う前に使用する。</p>\n<hr />\n<p>あなたはロールを行うことなくセーヴィング・スローに成功する。あなたは@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となり、次に一晩しっかりと休息を取るまで持続する。</p>"
         },
         "Push Through the Pain": {
-          "name": "痛みを押し通す/Push Through the Pain",
+          "name": "痛みをこらえて進む/Push Through the Pain",
           "text": "<p>頑健セーヴを行う前に使用する。</p>\n<hr />\n<p>あなたはロールすることなくセーヴィング・スローに成功する。あなたは@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。</p>"
         },
         "Hasty Block": {
-          "name": "急いでブロック/Hasty Block",
+          "name": "とっさの防御/Hasty Block",
           "text": "<p>物理的な攻撃があなたに命中し、手の届く範囲に盾があり、片手が空いているときに使用する。</p>\n<hr />\n<p>あなたは〈扱う〉で盾を取り出して構え、それを使って攻撃に対して〈シールド・ブロック〉を行う。攻撃とブロックの解決後、盾はあなたの手から弾き飛ばされ、隣接するマスに落ちる。</p>"
         },
         "Distract Foe": {
-          "name": "敵をそらす/Distract Foe",
+          "name": "敵の気をそらす/Distract Foe",
           "text": "<p>30フィート以内の敵1体が、他のクリーチャーに対して近接攻撃を行うときに使用する。</p>\n<hr />\n<p>その敵はあなたに@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となり、あなたに対して敵対的なアクションを行うか戦闘が終了するまで、この状態を終了できない。</p>"
         },
         "Last Second Sidestep": {
-          "name": "最後の瞬間の横ステップ/Last Second Sidestep",
+          "name": "間一髪の横避け/Last Second Sidestep",
           "text": "<p>あなたが遠隔〈ストライク〉の対象となったときに使用する。</p>\n<hr />\n<p>その〈ストライク〉は自動的に外れる。</p>"
         },
         "Reverse Strike": {
@@ -395,31 +395,31 @@
           "text": "<p>あなたが攻撃ロールに失敗した後に使用する。</p>\n<hr />\n<p>あなたはその攻撃ロールで、失敗ではなく成功を得る。</p>"
         },
         "Critical Moment": {
-          "name": "クリティカルの瞬間/Critical Moment",
-          "text": "<p>判定のロールを行った後に使用する。</p><hr /><p>判定を2回振り直し、最もよい結果を採用する。これは幸運効果である。それでもこの判定に失敗した場合、あなたは@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態となる。</p><p>@UUID[Compendium.pf2e.other-effects.Item.NyUWMdcABrlVsSBy]{効果：クリティカルの瞬間}</p>"
+          "name": "正念場/Critical Moment",
+          "text": "<p>判定のロールを行った後に使用する。</p><hr /><p>判定を2回振り直し、最もよい結果を採用する。これは幸運効果である。それでもこの判定に失敗した場合、あなたは@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態となる。</p><p>@UUID[Compendium.pf2e.other-effects.Item.NyUWMdcABrlVsSBy]{効果：正念場}</p>"
         },
         "Channel Life Force": {
-          "name": "ライフフォースをチャネルする/Channel Life Force",
+          "name": "生命力を注ぎ込む/Channel Life Force",
           "text": "<p>自分のターン中、フォーカス・ポイントをすべて消費した後に使用する。</p>\n<hr />\n<p>フォーカス・ポイントを1点得る。このポイントは、あなたのターン終了時までに消費しなければ失われる。このフォーカス・ポイントを使用した場合、あなたは@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。</p>"
         },
         "Stoke the Magical Flame": {
-          "name": "魔法の炎を煽る/Stoke the Magical Flame",
+          "name": "魔法の炎をかき立てる/Stoke the Magical Flame",
           "text": "<p>あなたか味方1人が呪文を発動しているときに使用する。</p>\n<hr />\n<p>その呪文を1レベル高位化する。これによって、呪文を、あなたまたはその味方が発動できる呪文の最高ランクを超えて高位化することはできない。</p>"
         },
         "Desperate Swing": {
-          "name": "必死のスイング/Desperate Swing",
-          "text": "<p>あなたのターン中に使用する。</p><hr /><p>マルチアタック・ペナルティを無視して〈ストライク〉を行う。判定の結果がクリティカル成功なら、代わりに通常の成功となる。攻撃が失敗したなら、あなたは武器を手放す。ただし、素手攻撃を使用していた場合や、その他の理由で武器を手放すことができない場合は、代わりに@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p><p>@UUID[Compendium.pf2e.other-effects.Item.Bjwlrq0mF64nZJjK]{効果：必死のスイング}</p>"
+          "name": "必死の一振り/Desperate Swing",
+          "text": "<p>あなたのターン中に使用する。</p><hr /><p>マルチアタック・ペナルティを無視して〈ストライク〉を行う。判定の結果がクリティカル成功なら、代わりに通常の成功となる。攻撃が失敗したなら、あなたは武器を手放す。ただし、素手攻撃を使用していた場合や、その他の理由で武器を手放すことができない場合は、代わりに@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p><p>@UUID[Compendium.pf2e.other-effects.Item.Bjwlrq0mF64nZJjK]{効果：必死の一振り}</p>"
         },
         "Cut Through the Fog": {
           "name": "霧を切り裂く/Cut Through the Fog",
           "text": "<p>意志セーヴを行う前に使用する。</p>\n<hr />\n<p>あなたはロールを行うことなく、セーヴィング・スローに成功する。あなたは@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となり、次に一晩しっかりと休息をとるまで持続する。</p>"
         },
         "Surge of Speed": {
-          "name": "移動速度の急増/Surge of Speed",
+          "name": "急加速/Surge of Speed",
           "text": "<p>クリーチャーのターン開始時に使用する。</p>\n<hr />\n<p>そのクリーチャーは自身のターン中、@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック}状態となり、追加のアクションは移動のトレイトを持つ1アクションを行うためにのみ使用できる。</p>"
         },
         "Opportune Distraction": {
-          "name": "機会の気をそらす/Opportune Distraction",
+          "name": "絶好の陽動/Opportune Distraction",
           "text": "<p>あなたのターン開始時に使用する。</p>\n<hr />\n<p>あなたのターン終了時まで、@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}または@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}のアクションを行った後は重遮蔽の恩恵を得て、開けた場所でも〈隠れる〉や〈忍び歩き〉を行うことができる。〈隠れる〉、〈忍び歩き〉、〈ステップ〉以外のことを行うと、この効果は終了する。</p>"
         },
         "Run and Shoot": {
@@ -427,7 +427,7 @@
           "text": "<p>あなたが〈ストライド〉のアクションを行うときに使用する。</p>\n<hr />\n<p>この移動中の任意の時点で、遠隔〈ストライク〉を行う。</p>"
         },
         "Flash of Insight": {
-          "name": "ひらめきの光/Flash of Insight",
+          "name": "洞察のひらめき/Flash of Insight",
           "text": "<p>あなたのターン開始時に使用する。</p>\n<hr />\n<p>あなたのターンの終了時まで、いずれか1つのスキルについて@UUID[Compendium.pf2e.feats-srd.Item.H3I2X0f7v4EzwxuN]{オートマティック・ナレッジ}を得る。すでにオートマティック・ナレッジを持っている場合、このターン中にその特技を使用して〈思い出す〉の判定を行う際、ロールの結果より成功段階が1段階高い結果を用いる。これを使用してクリーチャーについて調べる場合、その能力について通常の2倍の数の手がかりを得る。</p>"
         },
         "Rampage": {
@@ -435,11 +435,11 @@
           "text": "<p>あなたのターンの開始時に使用する。</p>\n<hr />\n<p>間合い内の敵それぞれに対して〈ストライク〉を行う。マルチアタック・ペナルティは通常通り適用される。これらの攻撃が終わると、あなたのターンは終了し、あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>"
         },
         "Misdirected Attack": {
-          "name": "誤った攻撃/Misdirected Attack",
+          "name": "そらされた攻撃/Misdirected Attack",
           "text": "<p>敵があなたに対する近接〈ストライク〉にクリティカル失敗した後に使用する。</p>\n<hr />\n<p>その敵は、間合い内にいる自分の味方1体を目標として、攻撃を再ロールする。</p>"
         },
         "Grazing Blow": {
-          "name": "グレイジング・ブロー/Grazing Blow",
+          "name": "かすめる一撃/Grazing Blow",
           "text": "<p>敵の〈ストライク〉があなたに命中した後に使用する。</p>\n<hr />\n<p>敵のロールの結果がクリティカル成功なら、代わりに成功となる。敵のロールの結果が成功なら、与えるダメージは、ダメージのロールを行う代わりに最小値となる。</p>"
         },
         "Last Ounce of Strength": {
@@ -447,11 +447,11 @@
           "text": "<p>ターン開始時、あなたが瀕死状態であるときに使用する。</p>\n<hr />\n<p>あなたは意識を取り戻し、自分のターンに通常通り行動できるが、このターン中はヒット・ポイントを回復することも、瀕死状態を解除することもできない。自分のターンの終了時に、あなたは@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となり、瀕死状態の値が1増加する。このターンは回復判定を行わない。</p>"
         },
         "Tuck and Roll": {
-          "name": "抱えて転がる/Tuck and Roll",
+          "name": "身を丸めて転がる/Tuck and Roll",
           "text": "<p>クリーチャーまたはハザードの〈ストライク〉があなたに命中した後に使用する。</p>\n<hr />\n<p>あなたは最小値のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>"
         },
         "Surge of Magic": {
-          "name": "魔法の波動/Surge of Magic",
+          "name": "魔力の奔流/Surge of Magic",
           "text": "<p>あなたのターン中に使用する。</p>\n<hr />\n<p>あなたのターンの終了まで、あなたは今日すでに1回起動した魔法のアイテム1つを起動できる。アイテムの使用制限の上限が1日1回、またはそれより短い時間間隔で定められている場合、この起動はその上限に数えない。そのアイテムがワンドである場合、この方法で起動してもオーバーチャージにはならない。</p>"
         },
         "Daring Attempt": {
