@@ -4176,8 +4176,8 @@
       "AlkenstarAgent": {
         "LooseCannon": {
           "Note": {
-            "CriticalFailure": "その銃器は不発となり、さらに爆発する。それは@UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{破損}状態となり、その銃器を中心とした@Template[burst|distance:20]内のすべてのクリーチャーに、その通常の武器ダメージを@Check[reflex|against:class|basic]で与える。このダメージには、武器の基本ルーンおよび特性ルーンによるダメージも含まれる。",
-            "Failure": "その銃器は不発となるが、その他の大失敗の効果は引き起こさない。"
+            "CriticalFailure": "その火器は不発となり、さらに爆発する。それは@UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{破損}状態となり、その火器を中心とした@Template[burst|distance:20]内のすべてのクリーチャーに、その通常の武器ダメージを@Check[reflex|against:class|basic]で与える。このダメージには、武器の基本ルーンおよび特性ルーンによるダメージも含まれる。",
+            "Failure": "その火器は不発となるが、その他の大失敗の効果は引き起こさない。"
           }
         }
       },
@@ -6317,7 +6317,7 @@
           "club": "クラブの高度な武器",
           "crossbow": "クロスボウの高度な武器",
           "dart": "ダーツの高度な武器",
-          "firearm": "銃器の高度な武器",
+          "firearm": "火器の高度な武器",
           "flail": "フレイルの高度な武器",
           "hammer": "槌の高度な武器",
           "knife": "ナイフの高度な武器",
@@ -6592,8 +6592,8 @@
           "ToggleLabel": "かすり傷 — 〈ストライク〉のダメージを減少させる"
         },
         "SwordAndPistol": {
-          "MeleeNote": "あなたが片手用の近接武器で敵に対して近接〈ストライク〉を成功させたとき、その敵に対して片手用銃器または片手用クロスボウで行う次の遠隔〈ストライク〉は、「反応攻撃」などの、近接攻撃ではトリガーせず遠隔攻撃でトリガーするリアクションをトリガーしない。この恩恵は、あなたの次のターンの終了時までに使用されなければ失われる。",
-          "RangedNote": "あなたがあなたのリーチ内にいる敵に対して片手用銃器または片手用クロスボウで遠隔〈ストライク〉を成功させたとき、その敵は、片手用近接武器によるあなたの次の近接攻撃に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}となる。この恩恵は、あなたの次のターンの終了時までに使用されなければ失われる。",
+          "MeleeNote": "あなたが片手用の近接武器で敵に対して近接〈ストライク〉を成功させたとき、その敵に対して片手用火器または片手用クロスボウで行う次の遠隔〈ストライク〉は、「反応攻撃」などの、近接攻撃ではトリガーせず遠隔攻撃でトリガーするリアクションをトリガーしない。この恩恵は、あなたの次のターンの終了時までに使用されなければ失われる。",
+          "RangedNote": "あなたがあなたのリーチ内にいる敵に対して片手用火器または片手用クロスボウで遠隔〈ストライク〉を成功させたとき、その敵は、片手用近接武器によるあなたの次の近接攻撃に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}となる。この恩恵は、あなたの次のターンの終了時までに使用されなければ失われる。",
           "RollOptionLabel": "剣 & ピストル — 敵がリーチ内にいる"
         },
         "Way": {
@@ -7133,7 +7133,7 @@
         "AdvancedConrasuWeapons": "コンラスの高度な武器",
         "AdvancedDwarfWeapons": "ドワーフの高度な武器",
         "AdvancedElfWeapons": "エルフの高度な武器",
-        "AdvancedFirearmsCrossbows": "銃器とクロスボウの高度な武器",
+        "AdvancedFirearmsCrossbows": "火器とクロスボウの高度な武器",
         "AdvancedGeniekinWeapons": "ジーニーキンの高度な武器",
         "AdvancedGhoranWeapons": "ゴランの高度な武器",
         "AdvancedGnomeWeapons": "ノームの高度な武器",
@@ -7146,7 +7146,7 @@
           "club": "クラブの高度な武器",
           "crossbow": "クロスボウの高度な武器",
           "dart": "ダーツの高度な武器",
-          "firearm": "銃器の高度な武器",
+          "firearm": "火器の高度な武器",
           "flail": "フレイルの高度な武器",
           "hammer": "槌の高度な武器",
           "knife": "ナイフの高度な武器",
@@ -7187,7 +7187,7 @@
         "MarineCombat": "海兵隊の戦闘",
         "MartialAthamaruWeapons": "アサマルの軍用武器",
         "MartialAzarketiWeapons": "アザルケティの軍用武器",
-        "MartialBombsFirearms": "ボムと銃器の軍用武器",
+        "MartialBombsFirearms": "ボムと火器の軍用武器",
         "MartialBowsAndCrossbows": "弓とクロスボウの軍用武器",
         "MartialCatfolkWeapons": "キャットフォークの軍用武器",
         "MartialCentaurWeapons": "ケンタウロスの軍用武器",
@@ -7195,7 +7195,7 @@
         "MartialDuskwalkerWeapons": "ダスクウォーカーの軍用武器",
         "MartialDwarfWeapons": "ドワーフの軍用武器",
         "MartialElfWeapons": "エルフの軍用武器",
-        "MartialFirearmsCrossbows": "銃器とクロスボウの軍用武器",
+        "MartialFirearmsCrossbows": "火器とクロスボウの軍用武器",
         "MartialGeniekinWeapons": "ジーニーキンの軍用武器",
         "MartialGhoranWeapons": "ゴーランの軍用武器",
         "MartialGnomeWeapons": "ノームの軍用武器",
@@ -7208,7 +7208,7 @@
           "club": "クラブの軍用武器",
           "crossbow": "クロスボウの軍用武器",
           "dart": "ダーツの軍用武器",
-          "firearm": "銃器の軍用武器",
+          "firearm": "火器の軍用武器",
           "flail": "フレイルの軍用武器",
           "hammer": "槌の軍用武器",
           "knife": "ナイフの軍用武器",
