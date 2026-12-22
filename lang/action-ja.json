@@ -20,7 +20,7 @@
         "Title": "インフォスフィアへのアクセス"
       },
       "AdministerFirstAid": {
-        "Description": "<p><strong>必要条件</strong>あなたは@UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{治療用具}を着用しているか、手に持っている。</p><hr /><p>あなたは、隣接する@UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{瀕死}または@UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{出血}状態のクリーチャーに、応急手当を施す。クリーチャーが瀕死と出血の両方の状態である場合、ロールを行う前にどちらの症状を治療するかを選択する。あなたはもう一度〈応急手当〉を行って、もう一方の効果の治療を試みることができる。</p><ul><li><strong>容態安定化</strong>ヒット・ポイントが0で、瀕死状態にあるクリーチャーに対して、[[/act administer-first-aid variant=stabilize]]{《医術》}の判定を行う。DCは、5＋そのクリーチャーの回復判定のDC(通常は15＋その瀕死値)に等しい。</li><li><strong>止血</strong>持続出血ダメージを受けているクリーチャーに対して、[[/act administer-first-aid variant=stop-bleeding]]{《医術》}の判定を行う。DCは通常、出血を引き起こした効果のDCである。</li></ul><hr /><p><strong>成功</strong>容態安定化を試みていた場合、対象は瀕死状態を失う(ただし、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}のままである)。止血を試みていた場合、対象は特に適切な援助に対する引き下げられたDCでの手助けされた回復の恩恵を得る。</p>\n<p><strong>クリティカル失敗</strong>容態安定化を試みていた場合、対象の瀕死値は1増加する。止血を試みていた場合、対象は即座に、その持続出血ダメージに等しい量のダメージを受ける。</p>",
+        "Description": "<p><strong>必要条件</strong>あなたは@UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{治療用具}を着用しているか、手に持っている。</p><hr /><p>あなたは、隣接する@UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{瀕死}または@UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{出血}状態のクリーチャーに、応急手当を施す。クリーチャーが瀕死と出血の両方の状態である場合、ロールを行う前にどちらの症状を治療するかを選択する。あなたはもう一度〈応急手当〉を行って、もう一方の効果の治療を試みることができる。</p><ul><li><strong>容態安定化</strong>ヒット・ポイントが0で、瀕死状態にあるクリーチャーに対して、[[/act administer-first-aid variant=stabilize]]{《医術》}の判定を行う。DCは、5＋そのクリーチャーの回復判定のDC(通常は15＋その瀕死値)に等しい。</li><li><strong>止血</strong>継続出血ダメージを受けているクリーチャーに対して、[[/act administer-first-aid variant=stop-bleeding]]{《医術》}の判定を行う。DCは通常、出血を引き起こした効果のDCである。</li></ul><hr /><p><strong>成功</strong>容態安定化を試みていた場合、対象は瀕死状態を失う(ただし、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}のままである)。止血を試みていた場合、対象は特に適切な援助に対する引き下げられたDCでの手助けされた回復の恩恵を得る。</p>\n<p><strong>クリティカル失敗</strong>容態安定化を試みていた場合、対象の瀕死値は1増加する。止血を試みていた場合、対象は即座に、その継続出血ダメージに等しい量のダメージを受ける。</p>",
         "Stabilize": {
           "Description": "<p>ヒット・ポイントが0であり、かつ「瀕死」状態であるクリーチャーを対象として、[[/act administer-first-aid variant=stabilize]]{《医術》}の判定を行う。このDCは、5＋そのクリーチャーの回復判定のDC(通常は15＋そのクリーチャーの瀕死値)に等しい。</p><p><strong>成功</strong>対象は「瀕死」状態を失う(ただし、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態のままである)。<br><strong>クリティカル失敗</strong>対象の瀕死値が1増加する。</p>",
           "DifficultyClass": {
@@ -33,9 +33,9 @@
           "Title": "容態安定化"
         },
         "StopBleeding": {
-          "Description": "<p>持続出血ダメージを受けているクリーチャーに対して、[[/act administer-first-aid variant=stop-bleeding]]{《医術》}の判定を行う。DCは通常、出血を引き起こした効果のDCである。</p><p><strong>成功</strong>対象は特に適切な援助に対する引き下げられたDCでの手助けされた回復の恩恵を得る。<br><strong>クリティカル失敗</strong>対象は即座に、その持続出血ダメージに等しい量のダメージを受ける。</p>",
+          "Description": "<p>継続出血ダメージを受けているクリーチャーに対して、[[/act administer-first-aid variant=stop-bleeding]]{《医術》}の判定を行う。DCは通常、出血を引き起こした効果のDCである。</p><p><strong>成功</strong>対象は特に適切な援助に対する引き下げられたDCでの手助けされた回復の恩恵を得る。<br><strong>クリティカル失敗</strong>対象は即座に、その継続出血ダメージに等しい量のダメージを受ける。</p>",
           "Notes": {
-            "criticalFailure": "<strong>クリティカル失敗</strong>対象は即座に、その持続出血ダメージに等しい量のダメージを受ける。",
+            "criticalFailure": "<strong>クリティカル失敗</strong>対象は即座に、その継続出血ダメージに等しい量のダメージを受ける。",
             "success": "<strong>成功</strong>対象は、特に適切な手助けによって引き下げられたDCでの「手助けを得た回復」の恩恵を得る。"
           },
           "Title": "止血"
@@ -47,7 +47,7 @@
         }
       },
       "AffixATalisman": {
-        "Description": "<p><strong>必要条件</strong>あなたは@UUID[Compendium.pf2e.equipment-srd.Item.vLGDUFrg4yGzpTQX]{〈修理〉用具}を使用しなければならない。</p><hr /><p>あなたは、アイテムを安定した表面に置き、両手で修理用具を使用して、アイテムにタリスマンを取り付けるために10分を費やす。このアクティビティを使用して、タリスマンを取り外すこともできる。1つのアイテムに複数のタリスマンを取り付けると、すべてのタリスマンが機能しなくなる。それらを再び使用できるようにするには、取り外して再度取り付ける必要がある。</p>",
+        "Description": "<p><strong>必要条件</strong>あなたは@UUID[Compendium.pf2e.equipment-srd.Item.vLGDUFrg4yGzpTQX]{修理用具}を使用しなければならない。</p><hr /><p>あなたは、アイテムを安定した表面に置き、両手で修理用具を使用して、アイテムにタリスマンを取り付けるために10分を費やす。このアクティビティを使用して、タリスマンを取り外すこともできる。1つのアイテムに複数のタリスマンを取り付けると、すべてのタリスマンが機能しなくなる。それらを再び使用できるようにするには、取り外して再度取り付ける必要がある。</p>",
         "Title": "〈タリスマンを取り付ける〉"
       },
       "Aid": {
@@ -76,7 +76,7 @@
         "Title": "アーケイン・スラム"
       },
       "AreaFire": {
-        "Description": "あなたは、武器の射程段階に等しい射程(円錐または直線の場合)または指定された爆発の半径(範囲の場合)を持つ指定されたエリア内の各クリーチャーを攻撃する。範囲の場合、最初の射程段階内の任意の場所に中心点を配置できる。エリア内のすべてのクリーチャーは、あなたのクラスDCに武器の追跡値を加えた値に対する基本反応セーヴに成功しなければならない。このダメージはエリア・ダメージである。このセーヴィング・スローに大失敗したクリーチャーは、この武器のクリティカル時のスペシャライゼーション効果を含め、この武器によるクリティカル・ヒット時に発生する効果の対象となる。「エリア射撃」は、武器に記載されている値に等しい「消費」を持つ。",
+        "Description": "あなたは、武器の射程段階に等しい射程(円錐または直線の場合)または指定された爆発の半径(範囲の場合)を持つ指定されたエリア内の各クリーチャーを攻撃する。範囲の場合、最初の射程段階内の任意の場所に中心点を配置できる。エリア内のすべてのクリーチャーは、あなたのクラスDCに武器の追跡値を加えた値に対する基本反応セーヴに成功しなければならない。このダメージはエリア・ダメージである。このセーヴィング・スローにクリティカル失敗したクリーチャーは、この武器のクリティカル時のスペシャライゼーション効果を含め、この武器によるクリティカル・ヒット時に発生する効果の対象となる。「エリア射撃」は、武器に記載されている値に等しい「消費」を持つ。",
         "Title": "エリア射撃"
       },
       "ArrestAFall": {
@@ -87,7 +87,7 @@
         "Title": "〈落下を和らげる〉"
       },
       "AutoFire": {
-        "Description": "あなたは攻撃ロールを行うことなく、その武器の射程段階の半分に等しい射程の円錐の中にいる各クリーチャーを攻撃する。そのエリア内のクリーチャーは、その武器のダメージに等しいダメージ(あなたのクラスDCにその武器のトラッキング値を加えたものに対する基本反応セーヴ)を受ける。このダメージはエリア・ダメージである。このセーヴィング・スローに大失敗したクリーチャーは、この武器のクリティカルスペシャライゼーション効果を含む、この武器でのクリティカル・ヒット時に発生する効果の対象となる。「Automatic Fire」は、エリア内の対象の数×2に等しい「expend」を持つ。",
+        "Description": "あなたは攻撃ロールを行うことなく、その武器の射程段階の半分に等しい射程の円錐の中にいる各クリーチャーを攻撃する。そのエリア内のクリーチャーは、その武器のダメージに等しいダメージ(あなたのクラスDCにその武器のトラッキング値を加えたものに対する基本反応セーヴ)を受ける。このダメージはエリア・ダメージである。このセーヴィング・スローにクリティカル失敗したクリーチャーは、この武器のクリティカルスペシャライゼーション効果を含む、この武器でのクリティカル・ヒット時に発生する効果の対象となる。「Automatic Fire」は、エリア内の対象の数×2に等しい「expend」を持つ。",
         "Title": "Auto-Fire"
       },
       "AvertGaze": {
@@ -95,7 +95,7 @@
         "Title": "〈目をそらす〉"
       },
       "AvoidNotice": {
-        "Description": "<p>あなたは半分の速度で移動している間、気配を消すために[[/act avoid-notice]]{《隠密》}判定を行う。遭遇の開始時にあなたが「気配を消している」場合、あなたは通常、イニシアチブを決定するためと、敵があなたに気づくかどうか(敵の《知覚》のDCに基づき、敵のイニシアチブ判定の結果に関係なく、通常の@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}と同様に判定する)を確認するための両方で、《知覚》判定の代わりに《隠密》判定をロールする。</p>",
+        "Description": "<p>あなたは半分の速度で移動している間、気配を消すために[[/act avoid-notice]]{《隠密》}判定を行う。エンカウントの開始時にあなたが「気配を消している」場合、あなたは通常、イニシアチブを決定するためと、敵があなたに気づくかどうか(敵の《知覚》のDCに基づき、敵のイニシアチブ判定の結果に関係なく、通常の@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}と同様に判定する)を確認するための両方で、《知覚》判定の代わりに《隠密》判定をロールする。</p>",
         "Notes": {
           "criticalSuccess": "<strong>クリティカル成功</strong>あなたは移動中、そのクリーチャーに@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態であり、移動の終了時にもそのクリーチャーに「undetected」のままである。<br/>詳細は@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}のアクションを参照。",
           "success": "<strong>成功</strong>あなたは移動中、そのクリーチャーに@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態であり、移動の終了時にもそのクリーチャーに「undetected」のままである。<br/>詳細は@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}のアクションを参照。"
@@ -121,9 +121,9 @@
       },
       "BonMot": {
         "Notes": {
-          "criticalFailure": "<strong>クリティカル失敗</strong>あなたの皮肉はひどいものである。あなたは、あなたが成功した場合に敵が受けるはずだったものと同じペナルティを受ける。これは1分が経過するか、あなたが別の「Bon Mot」を行って成功すると終了する。@UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{効果: Bon Mot}",
-          "criticalSuccess": "<strong>クリティカル成功</strong>対象は気を取られ、1分の間、《知覚》と意志セーヴィング・スローに－3の状況ペナルティを受ける。対象は、あなたの「Bon Mot」に言い返すことで、この効果を早期に終了させることができる。これは、精神集中トレイトを持つ単一のアクションか、言い返しを表現するための適切なスキルアクションのいずれかで行うことができる。どのアクションが適格であるかはGMが決定するが、それらは少なくとも1アクションを消費しなければならない。通常、言い返しには言語依存の魅力ベースのスキルアクションを使用する必要がある。@UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{効果: Bon Mot}",
-          "success": "<strong>成功</strong>対象は気を取られ、1分の間、《知覚》と意志セーヴィング・スローに－2の状況ペナルティを受ける。対象は、あなたの「Bon Mot」に言い返すことで、この効果を早期に終了させることができる。これは、精神集中トレイトを持つ単一のアクションか、言い返しを表現するための適切なスキルアクションのいずれかで行うことができる。どのアクションが適格であるかはGMが決定するが、それらは少なくとも1アクションを消費しなければならない。通常、言い返しには言語依存の魅力ベースのスキルアクションを使用する必要がある。@UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{効果: Bon Mot}"
+          "criticalFailure": "<strong>クリティカル失敗</strong>あなたの皮肉はひどいものである。あなたは、あなたが成功した場合に敵が受けるはずだったものと同じペナルティを受ける。これは1分が経過するか、あなたが別の「Bon Mot」を行って成功すると終了する。@UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{効果: ボン・モット}",
+          "criticalSuccess": "<strong>クリティカル成功</strong>対象は気を取られ、1分の間、《知覚》と意志セーヴィング・スローに－3のステータス・ペナルティを受ける。対象は、あなたの「Bon Mot」に言い返すことで、この効果を早期に終了させることができる。これは、精神集中トレイトを持つ1アクションか、言い返しを表現するための適切なスキルアクションのいずれかで行うことができる。どのアクションが適格であるかはGMが決定するが、それらは少なくとも1アクションを消費しなければならない。通常、言い返しには言語依存の魅力ベースのスキルアクションを使用する必要がある。@UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{効果: ボン・モット}",
+          "success": "<strong>成功</strong>対象は気を取られ、1分の間、《知覚》と意志セーヴィング・スローに－2のステータス・ペナルティを受ける。対象は、あなたの「Bon Mot」に言い返すことで、この効果を早期に終了させることができる。これは、精神集中トレイトを持つ1アクションか、言い返しを表現するための適切なスキルアクションのいずれかで行うことができる。どのアクションが適格であるかはGMが決定するが、それらは少なくとも1アクションを消費しなければならない。通常、言い返しには言語依存の魅力ベースのスキルアクションを使用する必要がある。@UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{効果: ボン・モット}"
         },
         "Title": "Bon Mot"
       },
@@ -132,7 +132,7 @@
         "Title": "〈穴掘り〉"
       },
       "Climb": {
-        "Description": "<p><strong>必要条件</strong>あなたは両手が空いている。</p><hr /><p>あなたは斜面を上、下、または横切って最大5フィートの距離を移動するために、[[/act climb]]{《運動》}の判定を行う。登攀移動速度を持っていない限り、登攀中、あなたは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になる。GMは斜面の性質と環境の状況に基づいてDCを決定する。登るのが容易な斜面では、自動的に大成功を得られる場合がある。あなたの陸上移動速度が40フィート以上の場合、20フィートを超える移動速度の20フィートごとに、最大距離が5フィート増加する。</p><hr /><p><strong>クリティカル成功</strong>あなたは斜面に沿って移動し、最大距離を5フィート増加させる。</p>\n<p><strong>成功</strong>あなたは斜面に沿って移動する。</p>\n<p><strong>クリティカル失敗</strong>あなたは落下する。安定した地面から登り始めた場合、あなたは落下して@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態で着地する。</p>",
+        "Description": "<p><strong>必要条件</strong>あなたは両手が空いている。</p><hr /><p>あなたは斜面を上、下、または横切って最大5フィートの距離を移動するために、[[/act climb]]{《運動》}の判定を行う。登攀移動速度を持っていない限り、登攀中、あなたは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になる。GMは斜面の性質と環境の状況に基づいてDCを決定する。登るのが容易な斜面では、自動的にクリティカル成功を得られる場合がある。あなたの陸上移動速度が40フィート以上の場合、20フィートを超える移動速度の20フィートごとに、最大距離が5フィート増加する。</p><hr /><p><strong>クリティカル成功</strong>あなたは斜面に沿って移動し、最大距離を5フィート増加させる。</p>\n<p><strong>成功</strong>あなたは斜面に沿って移動する。</p>\n<p><strong>クリティカル失敗</strong>あなたは落下する。安定した地面から登り始めた場合、あなたは落下して@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態で着地する。</p>",
         "Modifier": {
           "ClimbSpeed": "〈登攀〉移動速度"
         },
@@ -156,12 +156,12 @@
           "criticalFailure": "<strong>クリティカル失敗</strong>対象は従うことを拒否し、まだ敵対的でなかった場合は敵対的になり、少なくとも1週間の間、あなたの〈強要する〉に対して一時的な免疫となる。",
           "criticalSuccess": "<strong>クリティカル成功</strong> 対象は、あなたが求める情報を与えるか、対象に害が及ぶ可能性がない限り、あなたの指示に従うことに同意する。対象はGMが決定した時間(ただし1日を超えない)の間、従い続ける。その時間が経過した時点で、対象は（まだ不親切や敵対的でなかった場合）不親切になる。しかし、対象はあなたを恐れるあまり、少なくとも短期的には報復してこない（if it wasn't already unfriendly or hostile）。",
           "failure": "<strong>失敗</strong>対象はあなたの言うことに従わず、まだ不親切や敵対的でなかった場合、不親切になる。",
-          "success": "<strong>成功</strong>大成功と同様だが、対象が「非友好的」になると、あなたに不利になるような行動(例えば、当局にあなたを通報したり、あなたの敵を支援したりするなど)をとることを決める可能性がある。"
+          "success": "<strong>成功</strong>クリティカル成功と同様だが、対象が「非友好的」になると、あなたに不利になるような行動(例えば、当局にあなたを通報したり、あなたの敵を支援したりするなど)をとることを決める可能性がある。"
         },
         "Title": "〈強要する〉"
       },
       "CommandAnAnimal": {
-        "Description": "<p>あなたは動物に命令を下す。動物の意志DCに対して[[/act command-an-animal]]{《自然》}の判定を行う。動物があなたに対して好意的な態度をとっている場合、あなたがその動物が好むような行動を提案した場合、またはおやつを与えた場合、GMはDCを調整することがある。</p>\n<p>動物があなたに対して敵対的または不親切である場合、あなたは自動的に失敗する。動物があなたに対して協力的である場合、あなたの成功の段階を1段階向上させる。あなたは@UUID[Compendium.pf2e.feats-srd.Item.Rq5wkA8DtsmbzoGV]{Ride}のような特技を持つことで、より簡単に〈動物に命令する〉ことができるかもしれない。</p>\n<p>ほとんどの動物は、@UUID[Compendium.pf2e.actionspf2e.Item.HYNhdaPtF1QmQbR3]{〈伏せる〉}、@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{〈跳躍〉}、@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}、@UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{〈立ち上がる〉}、@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{〈ストライド〉}、@UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{〈ストライク〉}の基本アクションを知っている。馬の「駆け足」のように、動物が活動を知っている場合、あなたは動物にその活動を実行するよう命令できるが、その活動のアクション数と同じだけ〈動物に命令する〉にアクションを費やさなければならない。また、複数のアクションを費やして、次のターンにその数の基本アクションを実行するよう動物に命令することもできる。例えば、3アクションを費やして、3回〈ストライド〉するか、2回〈ストライド〉した後に〈ストライク〉を行うよう〈動物に命令する〉ことができる。</p>\n<hr />\n<p>\n<strong>成功</strong>動物は次のターンにあなたの命令通りに行動する。</p>\n<p>\n<strong>失敗</strong>動物はためらうか抵抗し、何もしない。</p>\n<p>\n<strong>クリティカル失敗</strong>動物は行儀悪く振る舞うか誤解し、GMが決定した他の行動をとる。</p>",
+        "Description": "<p>あなたは動物に命令を下す。動物の意志DCに対して[[/act command-an-animal]]{《自然》}の判定を行う。動物があなたに対して好意的な態度をとっている場合、あなたがその動物が好むような行動を提案した場合、またはおやつを与えた場合、GMはDCを調整することがある。</p>\n<p>動物があなたに対して敵対的または不親切である場合、あなたは自動的に失敗する。動物があなたに対して協力的である場合、あなたの成功の段階を1段階向上させる。あなたは@UUID[Compendium.pf2e.feats-srd.Item.Rq5wkA8DtsmbzoGV]{ライド}のような特技を持つことで、より簡単に〈動物に命令する〉ことができるかもしれない。</p>\n<p>ほとんどの動物は、@UUID[Compendium.pf2e.actionspf2e.Item.HYNhdaPtF1QmQbR3]{〈伏せる〉}、@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{〈跳躍〉}、@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}、@UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{〈立ち上がる〉}、@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{〈ストライド〉}、@UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{〈ストライク〉}の基本アクションを知っている。馬の「駆け足」のように、動物が活動を知っている場合、あなたは動物にその活動を実行するよう命令できるが、その活動のアクション数と同じだけ〈動物に命令する〉にアクションを費やさなければならない。また、複数のアクションを費やして、次のターンにその数の基本アクションを実行するよう動物に命令することもできる。例えば、3アクションを費やして、3回〈ストライド〉するか、2回〈ストライド〉した後に〈ストライク〉を行うよう〈動物に命令する〉ことができる。</p>\n<hr />\n<p>\n<strong>成功</strong>動物は次のターンにあなたの命令通りに行動する。</p>\n<p>\n<strong>失敗</strong>動物はためらうか抵抗し、何もしない。</p>\n<p>\n<strong>クリティカル失敗</strong>動物は行儀悪く振る舞うか誤解し、GMが決定した他の行動をとる。</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>動物は行儀悪く振る舞うか誤解し、GMが決定した他のアクションをとる。",
           "failure": "<strong>失敗</strong>動物はためらうか抵抗し、何もしない。",
@@ -178,7 +178,7 @@
         "Title": "〈物品の隠蔽〉"
       },
       "CoverTracks": {
-        "Description": "<p>あなたは自分の痕跡を隠し、@UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.DUOb8QrlC5t0adkL]{移動移動速度}のルールを用いて、自身の移動移動速度の半分まで移動する。あなたは痕跡を隠すために《生存術》の判定を行う必要はないが、あなたを追跡する者は誰でも、あなたの《生存術》のDCが通常のDCよりも高い場合、その《生存術》の判定に成功しなければ、あなたを@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{〈追跡〉}することができない。</p>\n<p>場合によっては、遭遇中に〈痕跡を隠す〉を行うこともある。この場合、〈痕跡を隠す〉は単一のアクションとなり、探索系統は持たない。</p>",
+        "Description": "<p>あなたは自分の痕跡を隠し、@UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.DUOb8QrlC5t0adkL]{移動移動速度}のルールを用いて、自身の移動移動速度の半分まで移動する。あなたは痕跡を隠すために《生存術》の判定を行う必要はないが、あなたを追跡する者は誰でも、あなたの《生存術》のDCが通常のDCよりも高い場合、その《生存術》の判定に成功しなければ、あなたを@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{〈追跡〉}することができない。</p>\n<p>場合によっては、エンカウント中に〈痕跡を隠す〉を行うこともある。この場合、〈痕跡を隠す〉は1アクションとなり、探索系統は持たない。</p>",
         "Title": "〈痕跡を隠す〉"
       },
       "Craft": {
@@ -223,7 +223,7 @@
         }
       },
       "Crawl": {
-        "Description": "<p><strong>必要条件</strong>あなたは伏せ状態であり、あなたの移動速度は少なくとも10フィートある。</p>\n<hr />\n<p>あなたは這うことで5フィート移動し、引き続き@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態を維持する。</p>",
+        "Description": "<p><strong>必要条件</strong>あなたは伏せている状態であり、あなたの移動速度は少なくとも10フィートある。</p>\n<hr />\n<p>あなたは這うことで5フィート移動し、引き続き@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態を維持する。</p>",
         "Title": "〈這い進む〉"
       },
       "CreateADiversion": {
@@ -284,7 +284,7 @@
         }
       },
       "Delay": {
-        "Description": "<p><strong>トリガー</strong>あなたのターンが開始する。</p>\n<hr />\n<p>あなたは行動するための適切な瞬間を待つ。あなたのターンの残りの部分はまだ発生しない。代わりに、あなたはイニシアチブ順から除外される。あなたは他の任意のクリーチャーのターンの終了をトリガーとするフリー・アクションとして、イニシアチブ順に戻ることができる。これにより、あなたのイニシアチブは永続的に新しい位置に変更される。イニシアチブ順に戻るまで、あなたは反応アクションを使用できない。イニシアチブ順に戻ることなく丸1ラウンドの間〈待機する〉を行った場合、待機したターンからのアクションは失われ、イニシアチブは変更されず、あなたの次のターンはイニシアチブ順の元の位置で発生する。</p>\n<p>あなたが〈待機する〉を行う際、通常はあなたのターンの開始時または終了時に発生する任意の@UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{持続ダメージ}やその他の負のエネルギー効果は、あなたが〈待機する〉アクションを使用した直後に発生する。あなたのターン中のいずれかの時点で終了するはずの有益な効果も終了する。GMは、あなたが〈待機する〉を行ったときに他の効果も終了すると判断する場合がある。本質的に、あなたは自分のターンに発生するはずの負のエネルギーな結果を回避するため、または自分のターンに終了するはずの有益な効果を延長するために〈待機する〉を行うことはできない。</p>",
+        "Description": "<p><strong>トリガー</strong>あなたのターンが開始する。</p>\n<hr />\n<p>あなたは行動するための適切な瞬間を待つ。あなたのターンの残りの部分はまだ発生しない。代わりに、あなたはイニシアチブ順から除外される。あなたは他の任意のクリーチャーのターンの終了をトリガーとするフリー・アクションとして、イニシアチブ順に戻ることができる。これにより、あなたのイニシアチブは永続的に新しい位置に変更される。イニシアチブ順に戻るまで、あなたは反応アクションを使用できない。イニシアチブ順に戻ることなく丸1ラウンドの間〈待機する〉を行った場合、待機したターンからのアクションは失われ、イニシアチブは変更されず、あなたの次のターンはイニシアチブ順の元の位置で発生する。</p>\n<p>あなたが〈待機する〉を行う際、通常はあなたのターンの開始時または終了時に発生する任意の@UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{継続ダメージ}やその他の負のエネルギー効果は、あなたが〈待機する〉アクションを使用した直後に発生する。あなたのターン中のいずれかの時点で終了するはずの有益な効果も終了する。GMは、あなたが〈待機する〉を行ったときに他の効果も終了すると判断する場合がある。本質的に、あなたは自分のターンに発生するはずの負のエネルギーな結果を回避するため、または自分のターンに終了するはずの有益な効果を延長するために〈待機する〉を行うことはできない。</p>",
         "Title": "〈待機する〉"
       },
       "Demoralize": {
@@ -297,7 +297,7 @@
         "Unintelligible": "理解不能"
       },
       "DisableDevice": {
-        "Description": "<p>このアクションにより、あなたは罠やその他の複雑な装置を無力化できる。多くの場合、装置はその構造や複雑さに応じて、無力化されるまでに何度も成功する必要がある。GMの判断によって、〈装置無力化〉を行うには@UUID[Compendium.pf2e.equipment-srd.Item.zvLyCVD8g2PdHJAc]{盗賊道具}が役立ち、時には必須となることもあり、また装置を無力化するために《盗賊術》のより高い熟練ランクを要求されることもある。</p>\n<p>あなたの[[/act disable-device]]{《盗賊術》}の判定結果によって、あなたの進捗が決定される。</p>\n<hr>\n<p><strong>クリティカル成功</strong>あなたは装置を無力化するか、複数回の成功を必要とする装置の無力化に対して2回分の成功を達成する。あなたは工作の痕跡を一切残さず、そのタイプの装置が再起動可能であれば、後で装置を再起動することができる。</p>\n<p><strong>成功</strong>あなたは装置を無力化するか、複数回の成功を必要とする装置の無力化に対して1回分の成功を達成する。</p>\n<p><strong>クリティカル失敗</strong>あなたは装置を作動させてしまう。</p>",
+        "Description": "<p>このアクションにより、あなたは罠やその他の複雑な装置を無力化できる。多くの場合、装置はその構造や複雑さに応じて、無力化されるまでに何度も成功する必要がある。GMの判断によって、〈装置無力化〉を行うには@UUID[Compendium.pf2e.equipment-srd.Item.zvLyCVD8g2PdHJAc]{盗賊用具}が役立ち、時には必須となることもあり、また装置を無力化するために《盗賊術》のより高い習熟ランクを要求されることもある。</p>\n<p>あなたの[[/act disable-device]]{《盗賊術》}の判定結果によって、あなたの進捗が決定される。</p>\n<hr>\n<p><strong>クリティカル成功</strong>あなたは装置を無力化するか、複数回の成功を必要とする装置の無力化に対して2回分の成功を達成する。あなたは工作の痕跡を一切残さず、そのタイプの装置が再起動可能であれば、後で装置を再起動することができる。</p>\n<p><strong>成功</strong>あなたは装置を無力化するか、複数回の成功を必要とする装置の無力化に対して1回分の成功を達成する。</p>\n<p><strong>クリティカル失敗</strong>あなたは装置を作動させてしまう。</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたは装置を作動させてしまう。",
           "criticalSuccess": "<strong>クリティカル成功</strong>あなたは装置を無力化するか、複数回の成功を必要とする装置の無力化に対して2回分の成功を達成する。あなたは工作の痕跡を一切残さず、そのタイプの装置が再起動可能であれば、後で装置を再起動することができる。",
@@ -319,9 +319,9 @@
         "Title": "〈解除〉"
       },
       "Drive": {
-        "Description": "<p><strong>必要条件</strong>あなたが乗り物を操縦していること。</p>\n<p>あなたは乗り物を操縦して移動させる。「運転する」を開始する前に、何アクションを費やすかを決定すること。効果は費やしたアクションの数によって異なる。たとえ味方であっても、クリーチャーが占有しているスペースを通って「運転する」ことはできない。</p>\n<p><span class=\"action-glyph\">1</span>操縦の判定を行う。成功すると、乗り物は自身の移動速度まで移動し、通常通りに方向転換できる。失敗すると、乗り物は自身の移動速度だけ直線的に移動する。大失敗すると、乗り物は自身の移動速度だけ直線的に移動し、制御不能となる。</p>\n<p><span class=\"action-glyph\">2</span> (無謀)乗り物は、現在の進行方向に向かって直線的に、自身の移動速度の2倍まで移動する。</p>\n<p><span class=\"action-glyph\">3</span> (無謀)あなたは乗り物の制御を維持するための操縦の判定に–5のペナルティを受ける。乗り物は、現在の進行方向に向かって直線的に、自身の移動速度の3倍まで移動する。</p>",
+        "Description": "<p><strong>必要条件</strong>あなたが乗り物を操縦していること。</p>\n<p>あなたは乗り物を操縦して移動させる。「運転する」を開始する前に、何アクションを費やすかを決定すること。効果は費やしたアクションの数によって異なる。たとえ味方であっても、クリーチャーが占有しているスペースを通って「運転する」ことはできない。</p>\n<p><span class=\"action-glyph\">1</span>操縦の判定を行う。成功すると、乗り物は自身の移動速度まで移動し、通常通りに方向転換できる。失敗すると、乗り物は自身の移動速度だけ直線的に移動する。クリティカル失敗すると、乗り物は自身の移動速度だけ直線的に移動し、制御不能となる。</p>\n<p><span class=\"action-glyph\">2</span> (無謀)乗り物は、現在の進行方向に向かって直線的に、自身の移動速度の2倍まで移動する。</p>\n<p><span class=\"action-glyph\">3</span> (無謀)あなたは乗り物の制御を維持するための操縦の判定に–5のペナルティを受ける。乗り物は、現在の進行方向に向かって直線的に、自身の移動速度の3倍まで移動する。</p>",
         "Drive1": {
-          "Description": "<p>操縦の判定を行う。成功すると、乗り物はその移動速度まで移動し、通常通りに曲がることができる。失敗すると、乗り物はその移動速度だけ直線的に移動する。大失敗すると、乗り物はその移動速度だけ直線的に移動し、制御不能になる。</p>",
+          "Description": "<p>操縦の判定を行う。成功すると、乗り物はその移動速度まで移動し、通常通りに曲がることができる。失敗すると、乗り物はその移動速度だけ直線的に移動する。クリティカル失敗すると、乗り物はその移動速度だけ直線的に移動し、制御不能になる。</p>",
           "Notes": {
             "criticalFailure": "<strong>クリティカル失敗</strong>乗り物はその移動速度だけ直線的に移動し、制御不能となる。",
             "failure": "<strong>失敗</strong>乗り物はその移動速度だけ直線的に移動する。",
@@ -410,10 +410,10 @@
         "Title": "遮蔽の終了"
       },
       "Escape": {
-        "Description": "<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}、または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態からの脱出を行う。あなたにこれらの状態のいずれかを課しているクリーチャー、物体、呪文効果、危険、またはその他の障害を1つ選択する。その効果のDCに対して、あなたの[[/act escape statistic=unarmed]]{素手攻撃修正値}を使用して判定を行う。これは通常、あなたを掴んでいるクリーチャーの《運動》DC、あなたを縛り上げたクリーチャーの《盗賊術》DC、呪文効果の呪文DC、あるいは物体、危険、その他の障害のデータに記載された〈エスケープ〉DCである。あなたが望むなら、攻撃修正値を使用する代わりに、[[/act escape statistic=acrobatics]]{《軽業》}または[[/act escape statistic=athletics]]{《運動》}の判定を行うこともできる(ただし、このアクションは依然として攻撃系統トレイトを持つ)。</p><hr /><p><strong>クリティカル成功</strong>あなたは脱出し、選択した対象によって課されていた掴まれ、移動不可、拘束状態を取り除く。その後、あなたは最大5フィートまで〈ストライド〉できる。</p>\n<p><strong>成功</strong>あなたは脱出し、選択した対象によって課されていた掴まれ、移動不可、拘束状態を取り除く。</p>\n<p><strong>クリティカル失敗</strong>あなたは脱出できず、あなたの次のターンまで再び〈エスケープ〉を行うことはできない。</p>",
+        "Description": "<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}、または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態からの脱出を行う。あなたにこれらの状態のいずれかを課しているクリーチャー、物体、呪文効果、危険、またはその他の障害を1つ選択する。その効果のDCに対して、あなたの[[/act escape statistic=unarmed]]{素手攻撃修正値}を使用して判定を行う。これは通常、あなたを掴んでいるクリーチャーの《運動》DC、あなたを縛り上げたクリーチャーの《盗賊術》DC、呪文効果の呪文DC、あるいは物体、危険、その他の障害のデータに記載された〈エスケープ〉DCである。あなたが望むなら、攻撃修正値を使用する代わりに、[[/act escape statistic=acrobatics]]{《軽業》}または[[/act escape statistic=athletics]]{《運動》}の判定を行うこともできる(ただし、このアクションは依然として攻撃系統トレイトを持つ)。</p><hr /><p><strong>クリティカル成功</strong>あなたは脱出し、選択した対象によって課されていた掴まれ、移動不可、拘束されている状態を取り除く。その後、あなたは最大5フィートまで〈ストライド〉できる。</p>\n<p><strong>成功</strong>あなたは脱出し、選択した対象によって課されていた掴まれ、移動不可、拘束されている状態を取り除く。</p>\n<p><strong>クリティカル失敗</strong>あなたは脱出できず、あなたの次のターンまで再び〈エスケープ〉を行うことはできない。</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたは脱出できず、あなたの次のターンまで再び〈エスケープ〉を行うことはできない。",
-          "criticalSuccess": "<strong>クリティカル成功</strong>あなたは脱出し、選択した目標によって課された掴まれ状態、不動状態、拘束状態を取り除く。その後、あなたは最大5フィートまで〈ストライド〉できる。",
+          "criticalSuccess": "<strong>クリティカル成功</strong>あなたは脱出し、選択した目標によって課された掴まれ状態、移動不能状態、拘束されている状態を取り除く。その後、あなたは最大5フィートまで〈ストライド〉できる。",
           "success": "<strong>成功</strong>あなたは脱出し、選択した対象によって与えられた「掴まれ」、「不動」、「拘束」の状態を解除する。"
         },
         "Title": "〈エスケープ〉"
@@ -437,7 +437,7 @@
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong> あなたの試みによってドア、窓、容器、または門が詰まって閉まってしまい、今後の〈こじ開ける〉試みに－2の状況ペナルティが課される。",
           "criticalSuccess": "<strong>クリティカル成功</strong>あなたはドア、窓、容器、または門を開け、その過程でそれを傷つけるのを避けることができる。",
-          "success": "<strong>成功</strong>あなたはドア、窓、容器、または門をこじ開け、それは@UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{破損}状態となる。それが特に頑丈な場合、GMはそれにダメージを与えるだけで、壊れた状態にはしないかもしれない。"
+          "success": "<strong>成功</strong>あなたはドア、窓、容器、または門をこじ開け、それは@UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{破損}状態となる。それが特に頑丈な場合、GMはそれにダメージを与えるだけで、破損状態にはしないかもしれない。"
         },
         "SampleTasks": {
           "Untrained": "布、薄いガラス",
@@ -510,7 +510,7 @@
         "Title": "〈ハイジャンプ〉"
       },
       "IdentifyAlchemy": {
-        "Description": "<p><strong>必要条件</strong>あなたは@UUID[Compendium.pf2e.equipment-srd.Item.4ftXXUCBHcf4b0MH]{アルケミスト's Toolkit}を手に持っているか、着用している。</p>\n<hr />\n<p>あなたは錬金術用具を使用した10分の検査により、錬金術アイテムの性質を特定できる。あなたの試みが何らかの方法で中断された場合、最初からやり直さなければならない。</p>\n<hr />\n<p><strong>成功</strong>あなたはそのアイテムと、それを起動する方法を特定する。</p>\n<p><strong>失敗</strong>あなたはそのアイテムの特定に失敗するが、再試行できる。</p>\n<p><strong>クリティカル失敗</strong>あなたはそのアイテムを、GMが選択した別のアイテムとして誤って特定する。</p>",
+        "Description": "<p><strong>必要条件</strong>あなたは@UUID[Compendium.pf2e.equipment-srd.Item.4ftXXUCBHcf4b0MH]{錬金術師用具}を手に持っているか、着用している。</p>\n<hr />\n<p>あなたは錬金術用具を使用した10分の検査により、錬金術アイテムの性質を特定できる。あなたの試みが何らかの方法で中断された場合、最初からやり直さなければならない。</p>\n<hr />\n<p><strong>成功</strong>あなたはそのアイテムと、それを起動する方法を特定する。</p>\n<p><strong>失敗</strong>あなたはそのアイテムの特定に失敗するが、再試行できる。</p>\n<p><strong>クリティカル失敗</strong>あなたはそのアイテムを、GMが選択した別のアイテムとして誤って特定する。</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたはそのアイテムを、GMが選択した別のアイテムとして誤認する。",
           "failure": "<strong>失敗</strong>あなたはアイテムの識別に失敗するが、再試行できる。",
@@ -519,12 +519,12 @@
         "Title": "〈錬金術の識別〉"
       },
       "IdentifyMagic": {
-        "Description": "<p>アイテム、場所、または持続中の効果が魔法的であると発見したら、あなたは10分を費やして、その魔法の詳細を特定しようと試みることができる。あなたの試みが中断された場合、最初からやり直さなければならない。GMはあなたの判定のDCを設定する。呪われた魔法や秘儀的な対象は、通常はより高いDCを持つか、このアクティビティ単独では特定できないことさえある。呪文を高階位化しても、それを特定するためのDCは増加しない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>あなたはその魔法のすべての属性を学ぶ。これには、その名前(効果の場合)、それが何を行うか、それを起動する方法(アイテムや場所の場合)、およびそれが呪われているかどうかが含まれる。</p>\n<p><strong>成功</strong>アイテムや場所の場合、あなたはそれが何を行うかの感覚を得て、それを起動する方法を学ぶ。持続中の効果(持続時間のある呪文など)の場合、あなたはその効果の名前とそれが何を行うかを学ぶ。大成功を期待して再試行することはできない。</p>\n<p><strong>失敗</strong>あなたはその魔法を特定することに失敗し、1日の間は再試行できない。</p>\n<p><strong>クリティカル失敗</strong>あなたはその魔法を、GMが選択した別の何かとして誤認する。</p>",
+        "Description": "<p>アイテム、場所、または持続中の効果が魔法的であると発見したら、あなたは10分を費やして、その魔法の詳細を特定しようと試みることができる。あなたの試みが中断された場合、最初からやり直さなければならない。GMはあなたの判定のDCを設定する。呪われた魔法や秘儀的な対象は、通常はより高いDCを持つか、このアクティビティ単独では特定できないことさえある。呪文を高階位化しても、それを特定するためのDCは増加しない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>あなたはその魔法のすべての属性を学ぶ。これには、その名前(効果の場合)、それが何を行うか、それを起動する方法(アイテムや場所の場合)、およびそれが呪われているかどうかが含まれる。</p>\n<p><strong>成功</strong>アイテムや場所の場合、あなたはそれが何を行うかの感覚を得て、それを起動する方法を学ぶ。持続中の効果(持続時間のある呪文など)の場合、あなたはその効果の名前とそれが何を行うかを学ぶ。クリティカル成功を期待して再試行することはできない。</p>\n<p><strong>失敗</strong>あなたはその魔法を特定することに失敗し、1日の間は再試行できない。</p>\n<p><strong>クリティカル失敗</strong>あなたはその魔法を、GMが選択した別の何かとして誤認する。</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたはその魔法を、GMが選択した別の何かとして誤認する。",
           "criticalSuccess": "<strong>クリティカル成功</strong>あなたはその魔法のすべての属性を学習する。これには、その名前(効果の場合)、それが何を行うか、その起動方法(アイテムや場所の場合)、およびそれが呪われているかどうかが含まれる。",
           "failure": "<strong>失敗</strong>あなたは魔法の識別に失敗し、1日の間は再試行できない。",
-          "success": "<strong>成功</strong>アイテムや場所の場合、あなたはそれが何を行うかの感覚を得て、それを起動する方法を学ぶ。持続中の効果(持続時間のある呪文など)の場合、あなたはその効果の名前とそれが何を行うかを学ぶ。大成功を期待して再試行することはできない。"
+          "success": "<strong>成功</strong>アイテムや場所の場合、あなたはそれが何を行うかの感覚を得て、それを起動する方法を学ぶ。持続中の効果(持続時間のある呪文など)の場合、あなたはその効果の名前とそれが何を行うかを学ぶ。クリティカル成功を期待して再試行することはできない。"
         },
         "Title": "〈魔法の識別〉",
         "Warning": {
@@ -532,7 +532,7 @@
         }
       },
       "Impersonate": {
-        "Description": "<p>あなたはあなた自身を、実際とは異なる誰か、あるいは何かに見せかけるための変装を作り出す。説得力のある変装を整えるには10分かかり、@UUID[Compendium.pf2e.equipment-srd.Item.Jvp0x2Sc82WVpExT]{変装道具}が必要となるが、特定の個人を模倣しようとしているのでなければ、GMの裁量により、より単純で素早い変装で用が足りることもある。</p>\n<p>ほとんどの場合、クリーチャーがあなたの欺瞞を見破る機会を得るのは、そのクリーチャーが@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}アクションを使用して、あなたの《欺瞞》のDCに対して《知覚》判定を試みる場合のみである。変装した状態で誰かと直接やり取りを試みる場合、代わりにGMがそのクリーチャーの《知覚》のDCに対して、あなたのために[[/act impersonate]]{《欺瞞》}のシークレット判定をロールする。</p>\n<p>あなたが特定の個人に変装している場合、GMはあなたがやり取りするクリーチャーに対して、あなたが模倣している人物をそのクリーチャーがどれだけよく知っているかに基づいた状況ボーナスを与えることがあり、また、あなたが他の誰かと直接やり取りをしていない場合であっても、GMは《欺瞞》のシークレット判定をロールすることがある。</p><hr /><p><strong>成功</strong>あなたは対象のクリーチャーを騙し、あなたが変装している人物であると思い込ませる。あなたの行動が変化した場合、新たな判定を試みなければならない場合がある。</p>\n<p><strong>失敗</strong>そのクリーチャーは、あなたが自称している人物ではないことを見抜く。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは、あなたが自称している人物ではないことを見抜き、さらに変装していないあなたを知っているならば、それがあなたであると認識する。</p>",
+        "Description": "<p>あなたはあなた自身を、実際とは異なる誰か、あるいは何かに見せかけるための変装を作り出す。説得力のある変装を整えるには10分かかり、@UUID[Compendium.pf2e.equipment-srd.Item.Jvp0x2Sc82WVpExT]{変装用具}が必要となるが、特定の個人を模倣しようとしているのでなければ、GMの裁量により、より単純で素早い変装で用が足りることもある。</p>\n<p>ほとんどの場合、クリーチャーがあなたの欺瞞を見破る機会を得るのは、そのクリーチャーが@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}アクションを使用して、あなたの《欺瞞》のDCに対して《知覚》判定を試みる場合のみである。変装した状態で誰かと直接やり取りを試みる場合、代わりにGMがそのクリーチャーの《知覚》のDCに対して、あなたのために[[/act impersonate]]{《欺瞞》}のシークレット判定をロールする。</p>\n<p>あなたが特定の個人に変装している場合、GMはあなたがやり取りするクリーチャーに対して、あなたが模倣している人物をそのクリーチャーがどれだけよく知っているかに基づいた状況ボーナスを与えることがあり、また、あなたが他の誰かと直接やり取りをしていない場合であっても、GMは《欺瞞》のシークレット判定をロールすることがある。</p><hr /><p><strong>成功</strong>あなたは対象のクリーチャーを騙し、あなたが変装している人物であると思い込ませる。あなたの行動が変化した場合、新たな判定を試みなければならない場合がある。</p>\n<p><strong>失敗</strong>そのクリーチャーは、あなたが自称している人物ではないことを見抜く。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは、あなたが自称している人物ではないことを見抜き、さらに変装していないあなたを知っているならば、それがあなたであると認識する。</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>そのクリーチャーは、あなたが自称している人物ではないことを見抜き、さらに変装していないあなたを知っているならば、それがあなたであると認識する。",
           "failure": "<strong>失敗</strong>そのクリーチャーは、あなたが自称している人物ではないことを見破ることができる。",
@@ -615,11 +615,11 @@
         },
         "Title": "〈呪文の修得〉",
         "Warning": {
-          "NoSkill": "〈呪文の修得〉アクションは異なるスキルで使用できるが、スキルが指定されていなかった。それぞれの魔法の系統には対応するスキルがある：秘術の系統には《秘術》、精霊の系統には《自然》、神秘の系統には《オカルト学》、信仰の系統には《宗教》である。"
+          "NoSkill": "〈呪文の修得〉アクションは異なるスキルで使用できるが、スキルが指定されていなかった。それぞれの魔法の系統には対応するスキルがある：アーケイン系統には《秘術》、精霊の系統には《自然》、神秘の系統には《オカルト学》、ディバイン系統には《宗教》である。"
         }
       },
       "Lie": {
-        "Description": "|||<p>You try to fool someone with an untruth. Doing so takes at least 1 round, or longer if the lie is elaborate. You roll a single [[/act lie]]{Deception} check and compare it against the Perception DC of every creature you are trying to fool. The GM might give them a circumstance bonus based on the situation and the nature of the lie you are trying to tell. Elaborate or highly unbelievable lies are much harder to get a creature to believe than simpler and more believable lies, and some lies are so big that it's impossible to get anyone to believe them.</p>\n<p>At the GM's discretion, if a creature initially believes your lie, it might attempt a Perception check later to @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{Sense Motive} against your Deception DC to realize it's a lie. This usually happens if the creature discovers enough evidence to counter your statements.</p><hr /><p><strong>Success</strong> The target believes your lie.</p>\n<p><strong>Failure</strong> The target doesn't believe your lie and gains a +4 circumstance bonus against your attempts to Lie for the duration of your conversation. The target is also more likely to be suspicious of you in the future.</p>|||",
+        "Description": "|||<p>You try to fool someone with an untruth. Doing so takes at least 1 round, or longer if the lie is elaborate. You roll a single [[/act lie]]{Deception} check and compare it against the Perception DC of every creature you are trying to fool. The GM might give them a circumstance bonus based on the situation and the nature of the lie you are trying to tell. Elaborate or highly unbelievable lies are much harder to get a creature to believe than simpler and more believable lies, and some lies are so big that it's impossible to get anyone to believe them.</p>\n<p>At the GM's discretion, if a creature initially believes your lie, it might attempt a Perception check later to @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{真意看破} against your Deception DC to realize it's a lie. This usually happens if the creature discovers enough evidence to counter your statements.</p><hr /><p><strong>Success</strong> The target believes your lie.</p>\n<p><strong>Failure</strong> The target doesn't believe your lie and gains a +4 circumstance bonus against your attempts to Lie for the duration of your conversation. The target is also more likely to be suspicious of you in the future.</p>|||",
         "Notes": {
           "failure": "<strong>失敗</strong>対象はあなたの嘘を信じず、会話の間、あなたが〈嘘をつく〉試みに対して＋4の状況ボーナスを得る。また、対象は将来あなたに対して疑念を抱きやすくなる。",
           "success": "<strong>成功</strong>対象はあなたの嘘を信じる。"
@@ -627,7 +627,7 @@
         "Title": "〈嘘をつく〉"
       },
       "LongJump": {
-        "Description": "|||<p>You Stride, then attempt a DC 15 [[/act long-jump]]{Athletics} check to make a long jump in the direction you were Striding. If you didn't Stride at least 10 feet, you automatically fail your check. The GM might increase or decrease this DC depending on the situation.</p><hr /><p><strong>Success</strong> You @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Leap} up to a distance equal to your check result rounded down to the nearest 5 feet. You can't jump farther than your land Speed.</p>\n<p><strong>Failure</strong> You make a normal horizontal Leap.</p>\n<p><strong>Critical Failure</strong> You make a normal horizontal Leap, then fall and land @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p>|||",
+        "Description": "|||<p>You Stride, then attempt a DC 15 [[/act long-jump]]{Athletics} check to make a long jump in the direction you were Striding. If you didn't Stride at least 10 feet, you automatically fail your check. The GM might increase or decrease this DC depending on the situation.</p><hr /><p><strong>Success</strong> You @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳躍} up to a distance equal to your check result rounded down to the nearest 5 feet. You can't jump farther than your land Speed.</p>\n<p><strong>Failure</strong> You make a normal horizontal Leap.</p>\n<p><strong>Critical Failure</strong> You make a normal horizontal Leap, then fall and land @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}.</p>|||",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたは通常の水平な@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{〈跳躍〉}を行い、その後落下して@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態で着地する。",
           "failure": "<strong>失敗</strong>あなたは通常の水平方向の@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{〈跳躍〉}を行う。",
@@ -687,7 +687,7 @@
         "Title": "デバイス操作"
       },
       "PalmAnObject": {
-        "Description": "<p>あなたは小さく、誰も保持していない物体を拾い上げ、気づかれないようにする。現在あなたを観察しているすべてのクリーチャーの《知覚》DCに対して、1回の[[/act palm-an-object]]{《盗賊術》}の判定を行う。通常、あなたが手の中に隠せるのは、無視できるバルクのアイテムだけであるが、状況に応じてGMが異なる判断を下すこともある。</p><hr /><p><strong>成功</strong> そのクリーチャーは、あなたがアイテムを手の中に隠したことに気づかない。</p>\n<p><strong>失敗</strong> そのクリーチャーは、あなたがアイテムを手の中に隠したことに気づく。</p>",
+        "Description": "<p>あなたは小さく、誰も保持していない物体を拾い上げ、気づかれないようにする。現在あなたを観察しているすべてのクリーチャーの《知覚》DCに対して、1回の[[/act palm-an-object]]{《盗賊術》}の判定を行う。通常、あなたが手の中に隠せるのは、バルクなしのアイテムだけであるが、状況に応じてGMが異なる判断を下すこともある。</p><hr /><p><strong>成功</strong> そのクリーチャーは、あなたがアイテムを手の中に隠したことに気づかない。</p>\n<p><strong>失敗</strong> そのクリーチャーは、あなたがアイテムを手の中に隠したことに気づく。</p>",
         "Notes": {
           "failure": "<strong>失敗</strong>そのクリーチャーはあなたが「物品の隠匿」を行っていることに気づき、GMがそのクリーチャーの反応を決定する。",
           "success": "<strong>成功</strong>そのクリーチャーは、あなたが「物品の隠匿」を行っていることに気づかない。"
@@ -747,7 +747,7 @@
         }
       },
       "PickALock": {
-        "Description": "|||<p><strong>Requirements</strong> You're holding or wearing a @UUID[Compendium.pf2e.equipment-srd.Item.zvLyCVD8g2PdHJAc]{Thieves' Toolkit}.</p><hr /><p>Opening a lock without a key is very similar to @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Disabling a Device}, but the DC of the check is determined by the complexity and construction of the lock you are attempting to pick. Locks of higher quality might require multiple successes to unlock. If you lack the proper tools, the GM might let you use improvised picks, which are treated as a shoddy toolkit.</p><hr /><p><strong>Critical Success</strong> You unlock the lock, or you achieve two successes toward opening a lock that requires more than one success. You leave no trace of your tampering.</p>\n<p><strong>Success</strong> You open the lock, or you achieve one success toward opening a lock that requires more than one success. You leave behind damage that indicates the lock was picked on close scrutiny.</p>\n<p><strong>Critical Failure</strong> You break your toolkit and leave behind obvious damage. Fixing a broken toolkit requires using Crafting to @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Repair} it or else swapping in @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{replacement picks} (costing 3 sp, or 3 gp for an @UUID[Compendium.pf2e.equipment-srd.Item.BznmPaRjI4Orb0IH]{infiltrator thieves' toolkit}).</p>|||",
+        "Description": "|||<p><strong>Requirements</strong> You're holding or wearing a @UUID[Compendium.pf2e.equipment-srd.Item.zvLyCVD8g2PdHJAc]{盗賊用具}.</p><hr /><p>Opening a lock without a key is very similar to @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Disabling a Device}, but the DC of the check is determined by the complexity and construction of the lock you are attempting to pick. Locks of higher quality might require multiple successes to unlock. If you lack the proper tools, the GM might let you use improvised picks, which are treated as a shoddy toolkit.</p><hr /><p><strong>Critical Success</strong> You unlock the lock, or you achieve two successes toward opening a lock that requires more than one success. You leave no trace of your tampering.</p>\n<p><strong>Success</strong> You open the lock, or you achieve one success toward opening a lock that requires more than one success. You leave behind damage that indicates the lock was picked on close scrutiny.</p>\n<p><strong>Critical Failure</strong> You break your toolkit and leave behind obvious damage. Fixing a broken toolkit requires using Crafting to @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{修理} it or else swapping in @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{replacement picks} (costing 3 sp, or 3 gp for an @UUID[Compendium.pf2e.equipment-srd.Item.BznmPaRjI4Orb0IH]{infiltrator thieves' toolkit}).</p>|||",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたは道具一式を破損させ、明らかな傷跡を残す。破損した道具一式を直すには、《製作》を使用してそれを@UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{〈修理〉}するか、あるいは@UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{交換用ピック}を補充しなければならない。",
           "criticalSuccess": "<strong>クリティカル成功</strong>あなたは錠前を開けるか、複数回の成功が必要な錠前の開錠に向けて2回分の成功を達成する。あなたは改ざんの痕跡を一切残さない。",
@@ -756,7 +756,7 @@
         "Title": "〈解錠〉"
       },
       "PlotCourse": {
-        "Description": "<p>あなたは星々へのより長い旅の準備をする。おそらく宇宙船のドリフト・エンジン(または同様の超光速移動装置)を使用することになる。操縦の判定を行い、最終目的地への適切な航路を計画できるかを決定する。GMはこの活動にかかる時間とDCを決定する。</p><p><strong>クリティカル成功</strong>あなたは予定された時間の半分(最低1日)で目的地に到着できる。<br><strong>成功</strong>あなたは使用可能な航海計画を作成し、予定通りに目的地に到着する。<br><strong>失敗</strong>あなたの計画にはいくつかの問題があり、最終的に目的地への到着が遅れる。<br><strong>クリティカル失敗</strong>あなたは見知らぬ星系に到着してしまい、目的地への新しい航路を計画し直す必要がある(見知らぬ出発点であるため、おそらく増加したDCで行う)。</p>",
+        "Description": "<p>あなたは星々へのより長い旅の準備をする。おそらく宇宙船のドリフト・エンジン(または同様の超光速移動装置)を使用することになる。操縦の判定を行い、最終目的地への適切な航路を計画できるかを決定する。GMはこのアクティビティにかかる時間とDCを決定する。</p><p><strong>クリティカル成功</strong>あなたは予定された時間の半分(最低1日)で目的地に到着できる。<br><strong>成功</strong>あなたは使用可能な航海計画を作成し、予定通りに目的地に到着する。<br><strong>失敗</strong>あなたの計画にはいくつかの問題があり、最終的に目的地への到着が遅れる。<br><strong>クリティカル失敗</strong>あなたは見知らぬ星系に到着してしまい、目的地への新しい航路を計画し直す必要がある(見知らぬ出発点であるため、おそらく増加したDCで行う)。</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたは見知らぬ星系に到着してしまい、目的地への新しい航路を計画し直す必要がある(見知らぬ出発点であるため、おそらく増加したDCで行う)。",
           "criticalSuccess": "<strong>クリティカル成功</strong>あなたは予定された時間の半分(最低1日)で目的地に到着できる。",
@@ -782,7 +782,7 @@
         "Title": "〈盾を構える〉"
       },
       "Ready": {
-        "Description": "<p>あなたは自分のターン外に発生するアクションを使用する準備をする。あなたが使用できる単一のアクションまたはフリー・アクションを1つ選択し、トリガーを指定する。その後、あなたのターンは終了する。指定したトリガーがあなたの次のターンの開始前に発生した場合、あなたは選択したアクションをリアクションとして使用できる(ただし、それを使用するための要件を依然として満たしている場合に限る)。すでにトリガーを持っているフリー・アクションを〈準備する〉ことはできない。</p>\n<p>あなたにマルチアタック・ペナルティがあり、準備したアクションが攻撃アクションである場合、準備した攻撃はあなたが〈準備する〉を使用した時点で持っていたマルチアタック・ペナルティを適用する。これは、自分のターンではないときにマルチアタック・ペナルティが適用される数少ない機会の1つである。</p>",
+        "Description": "<p>あなたは自分のターン外に発生するアクションを使用する準備をする。あなたが使用できる1アクションまたはフリー・アクションを1つ選択し、トリガーを指定する。その後、あなたのターンは終了する。指定したトリガーがあなたの次のターンの開始前に発生した場合、あなたは選択したアクションをリアクションとして使用できる(ただし、それを使用するための要件を依然として満たしている場合に限る)。すでにトリガーを持っているフリー・アクションを〈準備する〉ことはできない。</p>\n<p>あなたにマルチアタック・ペナルティがあり、準備したアクションが攻撃アクションである場合、準備した攻撃はあなたが〈準備する〉を使用した時点で持っていたマルチアタック・ペナルティを適用する。これは、自分のターンではないときにマルチアタック・ペナルティが適用される数少ない機会の1つである。</p>",
         "Title": "〈準備する〉"
       },
       "RecallKnowledge": {
@@ -806,7 +806,7 @@
         }
       },
       "Release": {
-        "Description": "<p>あなたは片手または両手で持っている何かを手放す。これには、アイテムを落とす、武器をもう一方の手で保持し続けたまま片手を武器から離す、シャンデリアを吊るしているロープを離す、あるいは同様のアクションを行うことが含まれる。ほとんどの手作業アクションとは異なり、〈手放す〉は、手作業トレイトを持つアクションによって誘発されるリアクション(リアクティヴ〈ストライク〉など)を誘発しない。</p>\n<p>自分のターン外に何かを〈手放す〉準備をしたい場合は、@UUID[Compendium.pf2e.actionspf2e.Item.dLgAMt3TbkmLkUqE]{〈準備する〉}活動を使用する。</p>",
+        "Description": "<p>あなたは片手または両手で持っている何かを手放す。これには、アイテムを落とす、武器をもう一方の手で保持し続けたまま片手を武器から離す、シャンデリアを吊るしているロープを離す、あるいは同様のアクションを行うことが含まれる。ほとんどの手作業アクションとは異なり、〈手放す〉は、手作業トレイトを持つアクションによって誘発されるリアクション(リアクティヴ〈ストライク〉など)を誘発しない。</p>\n<p>自分のターン外に何かを〈手放す〉準備をしたい場合は、@UUID[Compendium.pf2e.actionspf2e.Item.dLgAMt3TbkmLkUqE]{〈準備する〉}アクティビティを使用する。</p>",
         "Drop": {
           "Description": "{actor}は{weapon}を地面に落とした。",
           "Title": "落とす"
@@ -835,8 +835,8 @@
         },
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたはアイテムに2d6ダメージを与える。このダメージにはアイテムの硬度を適用する。",
-          "criticalSuccess": "<strong>クリティカル成功</strong>あなたはアイテムのヒット・ポイントを10回復し、さらに《製作》の熟練ランクごとに10のヒット・ポイントを追加で回復する(あなたが訓練済みなら合計20のHP、エキスパートなら30のHP、マスターなら40のHP、伝説的なら50のHP)。",
-          "success": "<strong>成功</strong>あなたはアイテムのヒット・ポイントを5回復し、さらに《製作》の熟練ランクごとに5を追加で回復する(あなたが訓練済みなら合計10のHP、エキスパートなら15のHP、マスターなら20のHP、伝説的なら25のHP)。"
+          "criticalSuccess": "<strong>クリティカル成功</strong>あなたはアイテムのヒット・ポイントを10回復し、さらに《製作》の習熟ランクごとに10のヒット・ポイントを追加で回復する(あなたが訓練済みなら合計20のHP、エキスパートなら30のHP、マスターなら40のHP、伝説的なら50のHP)。",
+          "success": "<strong>成功</strong>あなたはアイテムのヒット・ポイントを5回復し、さらに《製作》の習熟ランクごとに5を追加で回復する(あなたが訓練済みなら合計10のHP、エキスパートなら15のHP、マスターなら20のHP、伝説的なら25のHP)。"
         },
         "SelectItemDialog": {
           "CancelButtonLabel": "キャンセル",
@@ -873,18 +873,18 @@
         "Notes": {
           "failure": "<strong>失敗</strong>乗り物は直前の進行方向に沿って直進してその移動速度だけ移動し、GMの裁量で最大45度まで流れ、制御不能となる。"
         },
-        "Title": "轢き倒し"
+        "Title": "ラン・オーバー"
       },
       "Seek": {
-        "Description": "<p>あなたは、隠し扉や危険を含む可能性のある、クリーチャーや物体の痕跡がないかエリアを走査する。走査するエリアを選択する。GMは、あなたが1回の〈見回す〉アクションで走査できるエリアを決定する。これはほぼ常に、どの次元でも30フィート以下である。あなたが自分から遠く離れた場所を捜索する場合、GMはペナルティを課すことがあり、特に散らかったエリアを〈見回す〉のに必要なアクション数を調整することがある。</p>\n<p>GMはあなたのために[[/act seek]]{《知覚》}のシークレット判定を1回行い、その結果を、エリア内のすべての@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}または@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}クリーチャーの《隠密》DC、またはエリア内の各物体を感知するためのDC(GMの判断によって、または誰かが@UUID[Compendium.pf2e.actionspf2e.Item.qVNVSmsgpKFGk9hV]{物体を覆い隠している}ことによる)と比較する。あなたが感知したクリーチャーは、あなたが不明瞭な感覚を使用している場合や、効果(@UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{不可視化}など)によって対象が観測されるのを防いでいる場合、@UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{視認されている}になるのではなく、隠れた状態のままになることがある。</p><hr /><p><strong>クリティカル成功</strong> あなたが大成功した相手である、未感知または隠れたクリーチャーは、あなたによって観測された状態になる。あなたは、あなたが大成功した相手であるエリア内の物体の位置を知る。</p>\n<p><strong>成功</strong> あなたが成功した相手である未感知のクリーチャーは、未感知ではなく、あなたから隠れた状態になり、あなたが成功した相手である隠れたクリーチャーは、あなたによって観測された状態になる。あなたは物体の位置を知るか、あるいはGMの判断によって、そのありかに関する手がかりを得る。</p>",
+        "Description": "<p>あなたは、隠し扉や危険を含む可能性のある、クリーチャーや物体の痕跡がないかエリアを走査する。走査するエリアを選択する。GMは、あなたが1回の〈見回す〉アクションで走査できるエリアを決定する。これはほぼ常に、どの次元でも30フィート以下である。あなたが自分から遠く離れた場所を捜索する場合、GMはペナルティを課すことがあり、特に散らかったエリアを〈見回す〉のに必要なアクション数を調整することがある。</p>\n<p>GMはあなたのために[[/act seek]]{《知覚》}のシークレット判定を1回行い、その結果を、エリア内のすべての@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}または@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}クリーチャーの《隠密》DC、またはエリア内の各物体を感知するためのDC(GMの判断によって、または誰かが@UUID[Compendium.pf2e.actionspf2e.Item.qVNVSmsgpKFGk9hV]{物体を覆い隠している}ことによる)と比較する。あなたが感知したクリーチャーは、あなたが不明瞭な感覚を使用している場合や、効果(@UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{インビジビリティ}など)によって対象が観測されるのを防いでいる場合、@UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{視認されている}になるのではなく、隠れている状態のままになることがある。</p><hr /><p><strong>クリティカル成功</strong> あなたがクリティカル成功した相手である、未感知または隠れたクリーチャーは、あなたによって観測された状態になる。あなたは、あなたがクリティカル成功した相手であるエリア内の物体の位置を知る。</p>\n<p><strong>成功</strong> あなたが成功した相手である未感知のクリーチャーは、未感知ではなく、あなたから隠れている状態になり、あなたが成功した相手である隠れたクリーチャーは、あなたによって観測された状態になる。あなたは物体の位置を知るか、あるいはGMの判断によって、そのありかに関する手がかりを得る。</p>",
         "Notes": {
-          "criticalSuccess": "<strong>クリティカル成功</strong>あなたが大成功した相手である、すべての@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}または@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}クリーチャーは、あなたによって@UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{視認されている}状態になる。あなたは、あなたが大成功した相手であるエリア内の物体の位置を知る。",
+          "criticalSuccess": "<strong>クリティカル成功</strong>あなたがクリティカル成功した相手である、すべての@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}または@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}クリーチャーは、あなたによって@UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{視認されている}状態になる。あなたは、あなたがクリティカル成功した相手であるエリア内の物体の位置を知る。",
           "success": "<strong>成功</strong>あなたが成功した相手であるすべての@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}クリーチャーは、未感知ではなく、あなたから@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態になり、あなたが成功した相手であるすべての隠れたクリーチャーは、あなたによって@UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{視認されている}状態になる。あなたは物体の位置を知るか、あるいはGMの判断によって、そのありかに関する手がかりを得る。"
         },
         "Title": "〈見回す〉"
       },
       "SenseDirection": {
-        "Description": "|||<p>Using the stars, the position of the sun, traits of the geography or flora, or the behavior of fauna, you can stay oriented in the wild. Typically, you attempt a [[/act sense-direction]]{Survival} check only once per day, but some environments or changes might necessitate rolling more often. The GM determines the DC and how long this activity takes (usually just a minute or so). More unusual locales or those you're unfamiliar with might require you to have a minimum proficiency rank to Sense Direction. Without a @UUID[Compendium.pf2e.equipment-srd.Item.wob6DB1FFdWs0mbp]{Compass}, you take a –2 item penalty to checks to Sense Direction.</p><hr /><p><strong>Critical Success</strong> You get an excellent sense of where you are. If you are in an environment with cardinal directions, you know them exactly.</p>\n<p><strong>Success</strong> You gain enough orientation to avoid becoming hopelessly lost. If you are in an environment with cardinal directions, you have a sense of those directions.</p>|||",
+        "Description": "|||<p>Using the stars, the position of the sun, traits of the geography or flora, or the behavior of fauna, you can stay oriented in the wild. Typically, you attempt a [[/act sense-direction]]{Survival} check only once per day, but some environments or changes might necessitate rolling more often. The GM determines the DC and how long this activity takes (usually just a minute or so). More unusual locales or those you're unfamiliar with might require you to have a minimum proficiency rank to Sense Direction. Without a @UUID[Compendium.pf2e.equipment-srd.Item.wob6DB1FFdWs0mbp]{コンパス}, you take a –2 item penalty to checks to Sense Direction.</p><hr /><p><strong>Critical Success</strong> You get an excellent sense of where you are. If you are in an environment with cardinal directions, you know them exactly.</p>\n<p><strong>Success</strong> You gain enough orientation to avoid becoming hopelessly lost. If you are in an environment with cardinal directions, you have a sense of those directions.</p>|||",
         "Modifier": {
           "NoCompass": "羅針盤なし"
         },
@@ -924,18 +924,18 @@
         "Title": "〈押し出す〉"
       },
       "Sneak": {
-        "Description": "<p>あなたは「感知されていない」状態になる、またはその状態を維持しながら、別の場所に移動することを試みる。あなたの移動速度の半分まで〈ストライド〉する。(対応する移動タイプを持っている場合、〈ストライド〉の代わりに、穴掘り、登攀、飛行、水泳中に〈忍び歩き〉を使用できる。その場合、その移動速度の半分で移動しなければならない。)</p>\n<p>移動の終了時に、GMはあなたの[[/act sneak]]判定をシークレットでロールし、その結果を、移動の開始時においてあなたが@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態または@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態であった各クリーチャーの《知覚》DCと比較する。〈ストライド〉の間中、そのクリーチャーに対してあなたが遮蔽または大遮蔽を得ていた場合、あなたの《隠密》判定に遮蔽による＋2の状況ボーナス(または大遮蔽による＋4)を得る。あなたが移動しているため、「身を隠す」ことによるボーナスの増加は適用されない。移動の終了時に、あなたがそのクリーチャーから@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態でもなく、それに対する遮蔽も大遮蔽も得ていない場合、そのクリーチャーに対して判定を行うことはできない。あなたは自動的にそのようなクリーチャーから「視認されている」状態になる。</p>\n<hr />\n<p><strong>成功</strong>あなたは移動中、そのクリーチャーから感知されておらず、移動の終了時にもそのクリーチャーから感知されていない状態を維持する。</p>\n<p>あなたが〈隠れる〉、〈忍び歩き〉、または〈ステップ〉以外の行動を行うと、すぐに視認されている状態になる。あなたがクリーチャーに対して〈ストライク〉を行う場合、そのクリーチャーはその攻撃に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のままであり、その後あなたは視認されている状態になる。それ以外の行動を行う場合、GMが別段の決定をしない限り、あなたは行動する直前に視認されている状態になる。GMは、目立たない特定の行動を気づかれずに行うことを許可する場合があり、その際には別の《隠密》判定を要求することがある。あなたが話すか、意図的に大きな音を立てた場合、感知されていない状態ではなく潜伏状態になる。</p>\n<p>クリーチャーが@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を使用し、その結果あなたがそのクリーチャーに対して潜伏状態になった場合、再びそのクリーチャーから感知されていない状態になりたいのであれば、あなたは〈忍び歩き〉を行わなければならない。</p>\n<p><strong>失敗</strong>特徴的な音やその他の兆候によってあなたの位置が露見するが、姿は見えないままである。あなたは移動中、そのクリーチャーから潜伏状態であり、その状態を維持する。</p>\n<p><strong>クリティカル失敗</strong>あなたは見つかってしまった！あなたは移動中、そのクリーチャーに目撃され、その状態を維持する。あなたが@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}であり、そのクリーチャーからhiddenであった場合、目撃される代わりに、あなたは移動中hiddenであり、その状態を維持する。</p>",
+        "Description": "<p>あなたは未探知状態になる、またはその状態を維持しながら、別の場所に移動することを試みる。あなたの移動速度の半分まで〈ストライド〉する。(対応する移動タイプを持っている場合、〈ストライド〉の代わりに、穴掘り、登攀、飛行、水泳中に〈忍び歩き〉を使用できる。その場合、その移動速度の半分で移動しなければならない。)</p>\n<p>移動の終了時に、GMはあなたの[[/act sneak]]判定をシークレットでロールし、その結果を、移動の開始時においてあなたが@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態または@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態であった各クリーチャーの《知覚》DCと比較する。〈ストライド〉の間中、そのクリーチャーに対してあなたが遮蔽または大遮蔽を得ていた場合、あなたの《隠密》判定に遮蔽による＋2の状況ボーナス(または大遮蔽による＋4)を得る。あなたが移動しているため、「身を隠す」ことによるボーナスの増加は適用されない。移動の終了時に、あなたがそのクリーチャーから@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態でもなく、それに対する遮蔽も大遮蔽も得ていない場合、そのクリーチャーに対して判定を行うことはできない。あなたは自動的にそのようなクリーチャーから「視認されている」状態になる。</p>\n<hr />\n<p><strong>成功</strong>あなたは移動中、そのクリーチャーから感知されておらず、移動の終了時にもそのクリーチャーから未探知状態を維持する。</p>\n<p>あなたが〈隠れる〉、〈忍び歩き〉、または〈ステップ〉以外の行動を行うと、すぐに視認されている状態になる。あなたがクリーチャーに対して〈ストライク〉を行う場合、そのクリーチャーはその攻撃に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のままであり、その後あなたは視認されている状態になる。それ以外の行動を行う場合、GMが別段の決定をしない限り、あなたは行動する直前に視認されている状態になる。GMは、目立たない特定の行動を気づかれずに行うことを許可する場合があり、その際には別の《隠密》判定を要求することがある。あなたが話すか、意図的に大きな音を立てた場合、未探知状態ではなく潜伏状態になる。</p>\n<p>クリーチャーが@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を使用し、その結果あなたがそのクリーチャーに対して潜伏状態になった場合、再びそのクリーチャーから未探知状態になりたいのであれば、あなたは〈忍び歩き〉を行わなければならない。</p>\n<p><strong>失敗</strong>特徴的な音やその他の兆候によってあなたの位置が露見するが、姿は見えないままである。あなたは移動中、そのクリーチャーから潜伏状態であり、その状態を維持する。</p>\n<p><strong>クリティカル失敗</strong>あなたは見つかってしまった！あなたは移動中、そのクリーチャーに目撃され、その状態を維持する。あなたが@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}であり、そのクリーチャーからhiddenであった場合、目撃される代わりに、あなたは移動中hiddenであり、その状態を維持する。</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたは見つかってしまった！あなたは移動中、そのクリーチャーに目撃され、その状態を維持する。あなたが不可視であり、そのクリーチャーからhiddenであった場合、目撃される代わりに、あなたは移動中hiddenであり、その状態を維持する。",
           "failure": "<strong>失敗</strong>特徴的な音やその他の兆候によってあなたの位置が露見するが、姿は見えないままである。あなたは移動中、そのクリーチャーから潜伏状態であり、その状態を維持する。",
-          "success": "<strong>成功</strong>あなたは移動中、そのクリーチャーから感知されておらず、移動の終了時にもそのクリーチャーから感知されていない状態を維持する。"
+          "success": "<strong>成功</strong>あなたは移動中、そのクリーチャーから感知されておらず、移動の終了時にもそのクリーチャーから未探知状態を維持する。"
         },
         "Title": "〈忍び歩き〉"
       },
       "Squeeze": {
-        "Description": "<p>あなたは㚛あなた自身㚛をねじ曲げ、通り抜けるのがやっとの狭い隙間を[[/act squeeze]]{無理矢理入り込み}ながら進む。このアクションは例外的に狭いスペースのためのものである。多くの狭いスペースは困難な地形であり、そこは判定なしでより素早く移動できる。</p><hr /><p><strong>クリティカル成功</strong>あなたは無理矢理入り込む移動10フィートにつき1分で、その狭いスペースを通り抜ける。</p>\n<p><strong>成功</strong>あなたは5フィートにつき1分で通り抜ける。</p>\n<p><strong>クリティカル失敗</strong>あなたはその狭いスペースで身動きが取れなくなる。身動きが取れない間、あなたは1分を費やして、同じDCで別の《軽業》判定を行うことができる。その判定で大失敗以外の結果が出れば、身動きが取れるようになる。</p>",
+        "Description": "<p>あなたは㚛あなた自身㚛をねじ曲げ、通り抜けるのがやっとの狭い隙間を[[/act squeeze]]{無理矢理入り込み}ながら進む。このアクションは例外的に狭いスペースのためのものである。多くの狭いスペースは困難な地形であり、そこは判定なしでより素早く移動できる。</p><hr /><p><strong>クリティカル成功</strong>あなたは無理矢理入り込む移動10フィートにつき1分で、その狭いスペースを通り抜ける。</p>\n<p><strong>成功</strong>あなたは5フィートにつき1分で通り抜ける。</p>\n<p><strong>クリティカル失敗</strong>あなたはその狭いスペースで身動きが取れなくなる。身動きが取れない間、あなたは1分を費やして、同じDCで別の《軽業》判定を行うことができる。その判定でクリティカル失敗以外の結果が出れば、身動きが取れるようになる。</p>",
         "Notes": {
-          "criticalFailure": "<strong>クリティカル失敗</strong>あなたはその狭いスペースで身動きが取れなくなる。身動きが取れない間、あなたは1分を費やして、同じDCで別の《軽業》判定を行うことができる。その判定で大失敗以外の結果が出れば、身動きが取れるようになる。",
+          "criticalFailure": "<strong>クリティカル失敗</strong>あなたはその狭いスペースで身動きが取れなくなる。身動きが取れない間、あなたは1分を費やして、同じDCで別の《軽業》判定を行うことができる。その判定でクリティカル失敗以外の結果が出れば、身動きが取れるようになる。",
           "criticalSuccess": "<strong>クリティカル成功</strong>あなたは、通り抜ける距離10フィートにつき1分で、その狭いスペースを通り抜ける。",
           "success": "<strong>成功</strong>あなたは5フィートにつき1分で通り抜ける。"
         },
@@ -967,7 +967,7 @@
         "Title": "解決するを奮い立たせる"
       },
       "Step": {
-        "Description": "<p><strong>必要条件</strong>あなたの移動速度が少なくとも10フィートあること。</p>\n<hr />\n<p>あなたは慎重に5フィート移動する。大半の移動の種類とは異なり、〈ステップ〉は、移動アクションによって、あるいはスクエアから離れるか入ることで誘発される、@UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT]{反応的〈ストライク〉}などの反応アクションを誘発しない。</p>\n<p>あなたは悪路に向けて〈ステップ〉することはできず、陸上移動速度以外の移動速度を使用して〈ステップ〉することはできない。</p>",
+        "Description": "<p><strong>必要条件</strong>あなたの移動速度が少なくとも10フィートあること。</p>\n<hr />\n<p>あなたは慎重に5フィート移動する。大半の移動の種類とは異なり、〈ステップ〉は、移動アクションによって、あるいはスクエアから離れるか入ることで誘発される、@UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT]{リアクティブ・ストライク}などの反応アクションを誘発しない。</p>\n<p>あなたは悪路に向けて〈ステップ〉することはできず、陸上移動速度以外の移動速度を使用して〈ステップ〉することはできない。</p>",
         "Title": "〈ステップ〉"
       },
       "Stop": {
@@ -995,11 +995,11 @@
         },
         "BarrelRoll": {
           "Notes": {
-            "success": "<strong>成功</strong>移動速度の半分移動し、ACに+2の状況ボーナスを得る。"
+            "success": "<strong>成功</strong>移動速度の半分移動し、ACに+2のステータス・ボーナスを得る。"
           },
           "Title": "横転"
         },
-        "Description": "<p>あなたは乗り物を〈運転〉しながらスタントを行い、制御を失う危険を冒して一時的にその有効な能力を向上させる。乗り物を〈運転〉し、スタントを1つ選択する。スタントの一部として試みられるすべての「操縦」判定は、無謀なアクションを行うために行われる「操縦」判定を含め、記載されたペナルティを受ける。〈運転〉アクションとスタントの両方が無謀である場合、乗り物の制御を維持するための「操縦」⟦GLOSS_8:判定⟧を2回行わなければならない。</p>\n<table class=\"pf2e\"><caption>スタント</caption><thead><tr><th>スタント</th><th>ペナルティ</th><th>利益</th></tr></thead><tbody><tr><td>後退</td><td>–1</td><td>後方に⟦GLOSS_1:移動速度⟧の半分だけ移動する。</td></tr><tr><td>回避</td><td>–1</td><td>⟦GLOSS_2:移動速度⟧の半分だけ移動し、⟦GLOSS_9:AC⟧に＋1の状況ボーナスを得る。</td></tr><tr><td>急反転</td><td>–1</td><td>⟦GLOSS_3:移動速度⟧の半分だけ移動し、その後任意の方向を向く。</td></tr><tr><td>横転</td><td>–2</td><td>⟦GLOSS_4:移動速度⟧の半分だけ移動し、⟦GLOSS_10:AC⟧に＋2の状況ボーナスを得る。</td></tr><tr><td>低空飛行</td><td>–2</td><td>敵のスクエアを通り抜けて⟦GLOSS_5:移動速度⟧の半分だけ移動する。</td></tr><tr><td>横滑り</td><td>–2</td><td>向きを変えずに横方向に⟦GLOSS_6:移動速度⟧の半分だけ移動する。</td></tr><tr><td>超信地旋回</td><td>–2</td><td>向きを変え、その後⟦GLOSS_7:移動速度⟧全体分移動する。</td></tr></tbody></table>",
+        "Description": "<p>あなたは乗り物を〈運転〉しながらスタントを行い、制御を失う危険を冒して一時的にその有効な能力を向上させる。乗り物を〈運転〉し、スタントを1つ選択する。スタントの一部として試みられるすべての「操縦」判定は、無謀なアクションを行うために行われる「操縦」判定を含め、記載されたペナルティを受ける。〈運転〉アクションとスタントの両方が無謀である場合、乗り物の制御を維持するための「操縦」⟦GLOSS_8:判定⟧を2回行わなければならない。</p>\n<table class=\"pf2e\"><caption>スタント</caption><thead><tr><th>スタント</th><th>ペナルティ</th><th>利益</th></tr></thead><tbody><tr><td>後退</td><td>–1</td><td>後方に⟦GLOSS_1:移動速度⟧の半分だけ移動する。</td></tr><tr><td>回避</td><td>–1</td><td>⟦GLOSS_2:移動速度⟧の半分だけ移動し、⟦GLOSS_9:AC⟧に＋1のステータス・ボーナスを得る。</td></tr><tr><td>急反転</td><td>–1</td><td>⟦GLOSS_3:移動速度⟧の半分だけ移動し、その後任意の方向を向く。</td></tr><tr><td>横転</td><td>–2</td><td>⟦GLOSS_4:移動速度⟧の半分だけ移動し、⟦GLOSS_10:AC⟧に＋2のステータス・ボーナスを得る。</td></tr><tr><td>低空飛行</td><td>–2</td><td>敵のスクエアを通り抜けて⟦GLOSS_5:移動速度⟧の半分だけ移動する。</td></tr><tr><td>横滑り</td><td>–2</td><td>向きを変えずに横方向に⟦GLOSS_6:移動速度⟧の半分だけ移動する。</td></tr><tr><td>超信地旋回</td><td>–2</td><td>向きを変え、その後⟦GLOSS_7:移動速度⟧全体分移動する。</td></tr></tbody></table>",
         "Drift": {
           "Notes": {
             "success": "<strong>成功</strong>向きを変えずに、横方向に移動速度の半分移動する。"
@@ -1008,7 +1008,7 @@
         },
         "Evade": {
           "Notes": {
-            "success": "<strong>成功</strong>移動速度の半分だけ移動し、ACに＋1の状況ボーナスを得る。"
+            "success": "<strong>成功</strong>移動速度の半分だけ移動し、ACに＋1のステータス・ボーナスを得る。"
           },
           "Title": "回避"
         },
@@ -1064,7 +1064,7 @@
         "Title": "〈維持〉"
       },
       "Swim": {
-        "Description": "<p>あなたは水中を最大10フィート移動するために、[[/act swim]]{《運動》}の判定を行う。GMは水の激しさや危険性に基づいてDCを決定する。穏やかな水のほとんどの状況では、自動的に大成功となる。あなたの陸上移動速度が40フィート以上である場合、20フィートを超える移動速度の20フィートごとに、移動可能な最大距離を5フィート増加させる。</p>\n<p>あなたが水中でターンを終了し、そのターン中に〈水泳〉アクションに成功していない場合、あなたは10フィート沈むか、あるいはGMの判断によって、水流によって移動させられる。あなたのターンの最後のアクションが水に入ることであった場合、これは適用されない。</p><hr /><p><strong>クリティカル成功</strong>あなたは水中を移動し、最大距離を5フィート増加させる。</p>\n<p><strong>成功</strong>あなたは水中を移動する。</p>\n<p><strong>クリティカル失敗</strong>あなたは進むことができない。息を止めている場合、あなたは1ラウンド分の空気を失う。</p>",
+        "Description": "<p>あなたは水中を最大10フィート移動するために、[[/act swim]]{《運動》}の判定を行う。GMは水の激しさや危険性に基づいてDCを決定する。穏やかな水のほとんどの状況では、自動的にクリティカル成功となる。あなたの陸上移動速度が40フィート以上である場合、20フィートを超える移動速度の20フィートごとに、移動可能な最大距離を5フィート増加させる。</p>\n<p>あなたが水中でターンを終了し、そのターン中に〈水泳〉アクションに成功していない場合、あなたは10フィート沈むか、あるいはGMの判断によって、水流によって移動させられる。あなたのターンの最後のアクションが水に入ることであった場合、これは適用されない。</p><hr /><p><strong>クリティカル成功</strong>あなたは水中を移動し、最大距離を5フィート増加させる。</p>\n<p><strong>成功</strong>あなたは水中を移動する。</p>\n<p><strong>クリティカル失敗</strong>あなたは進むことができない。息を止めている場合、あなたは1ラウンド分の空気を失う。</p>",
         "Modifier": {
           "SwimSpeed": "〈水泳〉移動速度"
         },
@@ -1087,7 +1087,7 @@
         "Notes": {
           "success": "<strong>成功</strong>あなたは乗り物の操縦士になるか、乗り物が制御不能状態であったならその制御を取り戻す。"
         },
-        "Title": "制御奪取"
+        "Title": "テイク・コントロール"
       },
       "TakeCover": {
         "Description": "<p><strong>必要条件</strong>あなたは遮蔽から利益を得ているか、あなたが遮蔽を取るを行うことができる特徴物の近くにいるか、または@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}である。</p>\n<hr />\n<p>あなたは壁にあなた自身を押しつけるか、障害物の陰に身をかがめることで、遮蔽をより効果的に利用する。あなたが通常遮蔽を得られる状況であれば、代わりに大遮蔽を得る。これにより、AC、範囲効果に対する反応セーヴ、および@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}、@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}、またはその他の方法で探知を避けるための《隠密》判定に+4の状況ボーナスが提供される。そうでない場合、あなたは通常遮蔽の恩恵(代わりに+2の状況ボーナス)を得る。これは、あなたが現在のマスから移動するか、攻撃アクションを使用するか、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}になるか、またはこの効果をフリー・アクションとして終了させるまで持続する。</p>",
@@ -1101,12 +1101,12 @@
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたの細工は劇的に裏目に出て、あなた自身の道具や道具から小さな爆発を引き起こす。あなたは[[/r (@actor.level)[fire] #Tamper Backfire]]{あなたのレベルに等しい火炎ダメージ}を被る。",
           "criticalSuccess": "<strong>クリティカル成功</strong>あなたの細工は信じられないほど効果的である。あなたが武器に細工をした場合、敵はその武器での攻撃ロールとダメージ・ロールに-2の状況ペナルティを被る。あなたが鎧に細工をした場合、その鎧は敵の移動を妨げ、敵をオフ・ガードにし、その速度に-10フィートのペナルティを課す。この効果は、あなたがどちらを使用したかに関わらず、敵がそれを取り除くために「相互作用」するまで持続する。@UUID[Compendium.pf2e.feat-effects.Item.rzcpTJU9MvW1x1gz]{効果：細工された鎧(クリティカル成功)} @UUID[Compendium.pf2e.feat-effects.Item.o7qm13OmaYOMwgib]{効果：細工された武器(クリティカル成功)}",
-          "success": "<strong>成功</strong>あなたの細工は一時的に効果を発揮する。大成功と同様だが、敵がそれを終了させるために〈扱う〉を行わなくても、効果はあなたの次のターンの開始時に終了する。@UUID[Compendium.pf2e.feat-effects.Item.IfRkgjyh0JzGalIy]{効果：細工された鎧(成功)} @UUID[Compendium.pf2e.feat-effects.Item.4QWayYR3JSL9bk2T]{効果：細工された武器(成功)}"
+          "success": "<strong>成功</strong>あなたの細工は一時的に効果を発揮する。クリティカル成功と同様だが、敵がそれを終了させるために〈扱う〉を行わなくても、効果はあなたの次のターンの開始時に終了する。@UUID[Compendium.pf2e.feat-effects.Item.IfRkgjyh0JzGalIy]{効果：細工された鎧(成功)} @UUID[Compendium.pf2e.feat-effects.Item.4QWayYR3JSL9bk2T]{効果：細工された武器(成功)}"
         },
         "Title": "細工"
       },
       "Track": {
-        "Description": "<p>あなたは足跡を追い、移動移動速度のルールの@UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.DUOb8QrlC5t0adkL]{旅程速度}を使用して、自身の旅程移動速度の半分までの速度で移動する。〈追跡〉を行うための判定に成功した後、あなたは追加の判定を行うことなく、最大1時間の間、自身の移動速度の半分で足跡を追い続けることができる。</p>\n<p>場合によっては、遭遇の中で〈追跡〉を行うこともある。この場合、〈追跡〉は単一アクションであり、探索の系統は持たないが、緊迫した状況にあるため、より頻繁にロールを行う必要があるかもしれない。GMは、あなたがこの判定をどの程度の頻度で行わなければならないかを決定する。</p>\n<p>あなたは追跡を開始するとき、追跡を継続する1時間ごと、および痕跡に重大な変化が生じたときはいつでも、あなたの[[/act track]]{《生存術》}の判定を行う。GMは、痕跡の新しさ、天候、地面の種類に応じて、これらの判定の難易度を決定する。</p<hr /><p><strong>成功</strong>あなたは痕跡を見つけるか、すでに追っている痕跡を追い続ける。</p>\n<p><strong>失敗</strong>あなたは痕跡を見失うが、1時間待機した後に再試行できる。</p>\n<p><strong>クリティカル失敗</strong>あなたは痕跡を見失い、24時間の間は再試行できない。</p>",
+        "Description": "<p>あなたは足跡を追い、移動移動速度のルールの@UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.DUOb8QrlC5t0adkL]{旅程速度}を使用して、自身の旅程移動速度の半分までの速度で移動する。〈追跡〉を行うための判定に成功した後、あなたは追加の判定を行うことなく、最大1時間の間、自身の移動速度の半分で足跡を追い続けることができる。</p>\n<p>場合によっては、遭遇の中で〈追跡〉を行うこともある。この場合、〈追跡〉は1アクションであり、探索の系統は持たないが、緊迫した状況にあるため、より頻繁にロールを行う必要があるかもしれない。GMは、あなたがこの判定をどの程度の頻度で行わなければならないかを決定する。</p>\n<p>あなたは追跡を開始するとき、追跡を継続する1時間ごと、および痕跡に重大な変化が生じたときはいつでも、あなたの[[/act track]]{《生存術》}の判定を行う。GMは、痕跡の新しさ、天候、地面の種類に応じて、これらの判定の難易度を決定する。</p<hr /><p><strong>成功</strong>あなたは痕跡を見つけるか、すでに追っている痕跡を追い続ける。</p>\n<p><strong>失敗</strong>あなたは痕跡を見失うが、1時間待機した後に再試行できる。</p>\n<p><strong>クリティカル失敗</strong>あなたは痕跡を見失い、24時間の間は再試行できない。</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたは痕跡を見失い、24時間の間は再試行できない。",
           "failure": "<strong>失敗</strong>あなたは痕跡を見失うが、1時間待機した後に再試行できる。",
@@ -1122,7 +1122,7 @@
         "Title": "〈追跡〉"
       },
       "TreatDisease": {
-        "Description": "<p><strong>必要条件</strong>あなたは@UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{ヒーラーズ・ツールキット}</p>を着用しているか、手に持っている。<hr /><p>あなたは病気に罹ったクリーチャーの世話に少なくとも8時間を費やす。その病気のDCに対して[[/act treat-disease]]{《医術》}の判定を行う。あるクリーチャーに対して病気の治療を試みた後、そのクリーチャーがその病気に対して次のセーヴを行うまでは、再試行することはできない。</p><hr /><p><strong>クリティカル成功</strong>あなたはそのクリーチャーに、その病気に対する次のセーヴィング・スローへの+4の状況ボーナスを与える。</p>\n<p><strong>成功</strong>あなたはそのクリーチャーに、その病気に対する次のセーヴィング・スローへの+2の状況ボーナスを与える。</p>\n<p><strong>クリティカル失敗</strong>あなたの努力により、そのクリーチャーは病気に対する次のセーヴに−2の状況ペナルティを被る。</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{効果: 〈病気の手当て〉}</p>",
+        "Description": "<p><strong>必要条件</strong>あなたは@UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{治療用具}</p>を着用しているか、手に持っている。<hr /><p>あなたは病気に罹ったクリーチャーの世話に少なくとも8時間を費やす。その病気のDCに対して[[/act treat-disease]]{《医術》}の判定を行う。あるクリーチャーに対して病気の治療を試みた後、そのクリーチャーがその病気に対して次のセーヴを行うまでは、再試行することはできない。</p><hr /><p><strong>クリティカル成功</strong>あなたはそのクリーチャーに、その病気に対する次のセーヴィング・スローへの+4の状況ボーナスを与える。</p>\n<p><strong>成功</strong>あなたはそのクリーチャーに、その病気に対する次のセーヴィング・スローへの+2の状況ボーナスを与える。</p>\n<p><strong>クリティカル失敗</strong>あなたの努力により、そのクリーチャーは病気に対する次のセーヴに−2の状況ペナルティを被る。</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{効果: 〈病気の手当て〉}</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたの努力は裏目に出、そのクリーチャーはその病気に対する次のセーヴィング・スローに−2の状況ペナルティを受ける。<br/>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{効果: 〈病気の手当て〉}",
           "criticalSuccess": "<strong>クリティカル成功</strong>あなたはそのクリーチャーに、その病気に対する次のセーヴィング・スローへの＋4の状況ボーナスを与える。<br/>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{効果: 〈病気の手当て〉}",
@@ -1131,7 +1131,7 @@
         "Title": "〈病気の手当て〉"
       },
       "TreatPoison": {
-        "Description": "<p><strong>必要条件</strong> あなたは「ヒーラーズ・ツールキット」を着用しているか、手に持っている。@UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Healer's Toolkit}</p><hr /><p>あなたは毒の拡散を防ぐために患者を手当てする。その毒のDCに対して《医術》の判定を行う。あるクリーチャーに対して〈毒の手当て〉を試みた後、そのクリーチャーがその毒に対するセーヴィング・スローを次に試みるまで、あなたは再試行できない。[[/act treat-poison]]{《医術》}</p><hr /><p><strong>クリティカル成功</strong> あなたはそのクリーチャーに、その毒に対する次のセーヴィング・スローへの＋4の状況ボーナスを与える。</p>\n<p><strong>成功</strong> あなたはそのクリーチャーに、その毒に対する次のセーヴィング・スローへの＋2の状況ボーナスを与える。</p>\n<p><strong>クリティカル失敗</strong> あなたの努力は裏目に出、そのクリーチャーはその毒に対する次のセーヴィング・スローに−2の状況ペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{効果: 〈毒の手当て〉}</p>",
+        "Description": "<p><strong>必要条件</strong> あなたは「ヒーラーズ・ツールキット」を着用しているか、手に持っている。@UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{治療用具}</p><hr /><p>あなたは毒の拡散を防ぐために患者を手当てする。その毒のDCに対して《医術》の判定を行う。あるクリーチャーに対して〈毒の手当て〉を試みた後、そのクリーチャーがその毒に対するセーヴィング・スローを次に試みるまで、あなたは再試行できない。[[/act treat-poison]]{《医術》}</p><hr /><p><strong>クリティカル成功</strong> あなたはそのクリーチャーに、その毒に対する次のセーヴィング・スローへの＋4の状況ボーナスを与える。</p>\n<p><strong>成功</strong> あなたはそのクリーチャーに、その毒に対する次のセーヴィング・スローへの＋2の状況ボーナスを与える。</p>\n<p><strong>クリティカル失敗</strong> あなたの努力は裏目に出、そのクリーチャーはその毒に対する次のセーヴィング・スローに−2の状況ペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{効果: 〈毒の手当て〉}</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたの試みは、そのクリーチャーがその毒に対する次のセーヴに－2 of状況ペナルティを受ける原因となる。<br/>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{効果: 〈毒の手当て〉}",
           "criticalSuccess": "<strong>クリティカル成功</strong>あなたはそのクリーチャーに、その毒に対する次のセーヴィング・スローへの＋4の状況ボーナスを与える。<br/>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{効果: 〈毒の手当て〉}",
@@ -1162,7 +1162,7 @@
         "SkillSelect": "〈傷の手当て〉スキル"
       },
       "Trip": {
-        "Description": "<p><strong>必要条件</strong> あなたは少なくとも片手を空けている。あなたの対象は、あなたより1段階より大きくあってはならない。</p><hr /><p>あなたはクリーチャーを地面に突き倒そうとする。対象の反応 DCに対して《運動》の判定を行う。[[/act trip]]{《運動》}</p><hr /><p><strong>クリティカル成功</strong> 対象は転倒して@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になり、@Damage[1d6[bludgeoning]]ダメージを受ける。</p>\n<p><strong>成功</strong> 対象は転倒して伏せ状態になる。</p>\n<p><strong>クリティカル失敗</strong> あなたはバランスを崩して転倒し、伏せ状態になる。</p>",
+        "Description": "<p><strong>必要条件</strong> あなたは少なくとも片手を空けている。あなたの対象は、あなたより1段階より大きくあってはならない。</p><hr /><p>あなたはクリーチャーを地面に突き倒そうとする。対象の反応 DCに対して《運動》の判定を行う。[[/act trip]]{《運動》}</p><hr /><p><strong>クリティカル成功</strong> 対象は転倒して@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になり、@Damage[1d6[bludgeoning]]ダメージを受ける。</p>\n<p><strong>成功</strong> 対象は転倒して伏せている状態になる。</p>\n<p><strong>クリティカル失敗</strong> あなたはバランスを崩して転倒し、伏せている状態になる。</p>",
         "Notes": {
           "criticalFailure": "<strong>クリティカル失敗</strong>あなたはバランスを崩して転倒し、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になる。",
           "criticalSuccess": "<strong>クリティカル成功</strong>対象は転倒して@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になり、@Damage[1d6[bludgeoning]]ダメージを受ける。",

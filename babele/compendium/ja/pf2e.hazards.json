@@ -11,7 +11,7 @@
       "stealth": "<p>@Check[stealth|dc:23]</p>",
       "name": "ウェブ・ラーカー・デッドフォール/Web Lurker Deadfall",
       "description": "<p>ウェブ・トリップワイヤーが岩塊の束を解き放ち、10フィートの広場内にいるすべての対象の上に落下する。</p>",
-      "disable": "<p>《生存術》（訓練済み）または《盗賊術》（熟練）でDC 20の判定を行って蜘蛛の巣を整理する。</p>"
+      "disable": "<p>《生存術》（訓練済み）または《盗賊術》（エキスパート）でDC 20の判定を行って蜘蛛の巣を整理する。</p>"
     },
     "Sportlebore": {
       "items": {
@@ -24,16 +24,16 @@
           "description": "<p><strong>セーヴ</strong> @Check[fortitude|dc:22|basic]</p>\n<p><strong>第1段階</strong> 無症状のキャリア（1日）</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}（1時間）</p>\n<p><strong>第3段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}（1時間）</p>\n<p><strong>第4段階</strong> @Damage[4d6[bludgeoning]]ダメージ（@Check[fortitude|dc:25|basic]セーヴ）。宿主は苦痛と共にスポートルボア・スウォーム/Sportlebore swarmを吐き出し、第1段階に戻る。</p>"
         }
       },
-      "stealth": "<p>（熟練）</p>",
+      "stealth": "<p>（エキスパート）</p>",
       "name": "スポートルボア/Sportlebore",
       "description": "<p>スポートルボアは、皿の上の食料の中、または山道の携帯食のパックの中に隠れている。</p>",
       "disable": "<p>スポルトルボアに気づいたクリーチャーは、それが隠されている食料から、〈扱う〉アクションとして自動的にそれを取り除くことができる。</p>"
     },
     "Fireball Rune": {
-      "stealth": "<p>（熟練）</p>",
+      "stealth": "<p>（エキスパート）</p>",
       "name": "ファイアーボール・ルーン/Fireball Rune",
       "description": "<p>不可視のルーンが、半径20フィートの不可視の球形の魔法センサーを作り出す。</p>",
-      "disable": "<p>@Check[thievery|dc:22|name:Erase the Rune] (expert)を行ってセンサーを作動させずにルーンを消去する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (3レベル; 打ち消し DC 20)を行ってそのルーンを打ち消しする。</p>"
+      "disable": "<p>@Check[thievery|dc:22|name:Erase the Rune] (expert)を行ってセンサーを作動させずにルーンを消去する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (3レベル; 打ち消し DC 20)を行ってそのルーンを打ち消す。</p>"
     },
     "Electric Latch Rune": {
       "items": {
@@ -45,7 +45,7 @@
       "stealth": "<p>(訓練済み)</p>",
       "name": "エレクトリック・ラッチ・ルーン/Electric Latch Rune",
       "description": "<p>ドアのラッチに刻まれた不可視のルーンが、強力な電撃を放つ。</p>",
-      "disable": "<p>@Check[thievery|dc:20|name:Scratch Out the Rune|traits:action:disable-a-device] (expert)を行って電撃を流さずにルーンを削り取る。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (2レベル; 打ち消し DC 18)を行ってそのルーンを打ち消しする。</p>"
+      "disable": "<p>@Check[thievery|dc:20|name:Scratch Out the Rune|traits:action:disable-a-device] (expert)を行って電撃を流さずにルーンを削り取る。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (2レベル; 打ち消し DC 18)を行ってそのルーンを打ち消す。</p>"
     },
     "Malevolent Mannequins": {
       "reset": "<p>このハーントは、対象となるクリーチャーがいなくなると非活性化し、通常1ラウンドかけてリセットされる。その間、マネキンは元の位置へと移動する。マネキンが元の位置から150フィート以上離れている場合、マネキンはラウンドごとに150フィートずつ戻るため、ハーントのリセットにはより長い時間がかかる。</p>",
@@ -87,7 +87,7 @@
         },
         "eauYGISAGprcOwH4": {
           "name": "デヴァウアー/Devour",
-          "description": "<p>対象はハエトリグサの顎に捕らえられ、それが[[/act escape dc=21]]{脱出}するまで@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴み状態}となる。さらに、対象は葉の内側に並ぶ何百もの小さな毛からタイタニック・フライトラップ毒にさらされる。もしハエトリグサの顎による〈ストライク〉がクリティカル成功だった場合、対象はこの毒に対するセーヴィング・スローに－2の状況ペナルティを受ける。捕らえられたままである各ターンの終了時、対象は@Damage[3d6[acid]]ダメージを受ける。</p>"
+          "description": "<p>対象はハエトリグサの顎に捕らえられ、それが[[/act escape dc=21]]{脱出}するまで@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている状態}となる。さらに、対象は葉の内側に並ぶ何百もの小さな毛からタイタニック・フライトラップ毒にさらされる。もしハエトリグサの顎による〈ストライク〉がクリティカル成功だった場合、対象はこの毒に対するセーヴィング・スローに－2の状況ペナルティを受ける。捕らえられたままである各ターンの終了時、対象は@Damage[3d6[acid]]ダメージを受ける。</p>"
         },
         "qBQpsAk64L9c0sJ2": {
           "name": "タイタニック・フライトラップ・トキシン/Titanic Flytrap Toxin",
@@ -117,7 +117,7 @@
       "disable": "<p>@Check[thievery|dc:21|name:Disable a Blade] (訓練済み)を行って各刃を無効化する</p>"
     },
     "Second Chance": {
-      "stealth": "<p>(伝説級)</p>",
+      "stealth": "<p>(レジェンダリー)</p>",
       "name": "セカンド・チャンス/Second Chance",
       "description": "<p>物体や場所に結びつけられた強力な防御魔法が、クリーチャーとその味方の年齢を退行させようとする。</p>",
       "disable": "<p>@Check[thievery|dc:46|name:Dismantle Spell|traits:action:disable-a-device] (legendary)を行って、目を閉じた状態で、最も古い記憶から順に鮮明な人生の記憶をすべて思い出しながら、呪文を一度に小さな断片ずつ分解する</p>"
@@ -126,19 +126,19 @@
       "items": {
         "SoObyOgEreU0KLDs": {
           "name": "アドリフト・イン・タイム/Adrift in Time",
-          "description": "<p><strong>トリガー</strong> クリーチャーが防御された物体または領域に触れる。</p>\n<hr />\n<p><strong>効果</strong> トリガーとなったクリーチャーと30フィート以内にいるすべてのクリーチャーは乱れた時間の流れに閉じ込められる（@Check[fortitude|dc:38]に成功すれば無効化される）。クリーチャーの精神は非常に速く動くため、各ラウンドが1世紀にも感じられる一方で、肉体と魔力は極めてゆっくりとしか動かず、〈リコール・ナレッジ〉以外のいかなるアクションも行えない。影響を受けたクリーチャーは直ちに、そして凍りついた瞬間に閉じ込められている間、現実時間が1分経過するごとに@Check[will|dc:36]セーヴを行い、<em>ワープ・マインド</em>呪文に対して判定を行わなければならない。この効果の持続時間は無制限だが、打ち消すことができる。</p>"
+          "description": "<p><strong>トリガー</strong> クリーチャーが防御された物体または領域に触れる。</p>\n<hr />\n<p><strong>効果</strong> トリガーとなったクリーチャーと30フィート以内にいるすべてのクリーチャーは乱れた時間の流れに閉じ込められる（@Check[fortitude|dc:38]に成功すれば打ち消される）。クリーチャーの精神は非常に速く動くため、各ラウンドが1世紀にも感じられる一方で、肉体と魔力は極めてゆっくりとしか動かず、〈リコール・ナレッジ〉以外のいかなるアクションも行えない。影響を受けたクリーチャーは直ちに、そして凍りついた瞬間に閉じ込められている間、現実時間が1分経過するごとに@Check[will|dc:36]セーヴを行い、<em>ワープ・マインド</em>呪文に対して判定を行わなければならない。この効果の持続時間は無制限だが、打ち消すことができる。</p>"
         }
       },
-      "stealth": "<p>（達人）</p>",
+      "stealth": "<p>（マスター）</p>",
       "name": "フローズン・モーメント/Frozen Moment",
       "description": "<p>防御魔法が、侵入者や泥棒になろうとする者を乱れた時間の流れの中に閉じ込めようとする。</p>",
-      "disable": "<p>@Check[thievery|dc:38|name:Disassemble Spell Components|traits:action:disable-a-device] (legendary)を行って、瞬きする間に呪文の無数の構成要素を急速に分解する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (9レベル; 打ち消し DC 36)を行って、罠が作動する前にそれを打ち消しするか、罠が作動した後に1体のクリーチャーに対する効果を打ち消しする。</p>"
+      "disable": "<p>@Check[thievery|dc:38|name:Disassemble Spell Components|traits:action:disable-a-device] (legendary)を行って、瞬きする間に呪文の無数の構成要素を急速に分解する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (9レベル; 打ち消し DC 36)を行って、罠が作動する前にそれを打ち消すか、罠が作動した後に1体のクリーチャーに対する効果を打ち消す。</p>"
     },
     "Hampering Web": {
       "items": {
         "CHZ0RRKgpq6eI2AS": {
           "name": "エンスネア/Ensnare",
-          "description": "<p><strong>トリガー</strong> 蜘蛛ではないクリーチャーが蜘蛛の巣の中へ歩いて入る</p>\n<hr />\n<p><strong>効果</strong> 蜘蛛の巣がトリガーとなったクリーチャーの体に巻き付き、その四肢にまとわりつく。トリガーとなったクリーチャーは@Check[reflex|dc:20]セーヴに成功しなければならず、失敗すると、その蜘蛛の巣から@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}するまで、すべての移動速度に–10フィートの状況ペナルティを受ける (DC 20)。大失敗した場合、蜘蛛の巣はそのクリーチャーの顔にもまとわりつき、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となり、その蜘蛛の巣から〈エスケープ〉するまでこの状態を軽減することはできない。</p>"
+          "description": "<p><strong>トリガー</strong> 蜘蛛ではないクリーチャーが蜘蛛の巣の中へ歩いて入る</p>\n<hr />\n<p><strong>効果</strong> 蜘蛛の巣がトリガーとなったクリーチャーの体に巻き付き、その四肢にまとわりつく。トリガーとなったクリーチャーは@Check[reflex|dc:20]セーヴに成功しなければならず、失敗すると、その蜘蛛の巣から@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}するまで、すべての移動速度に–10フィートの状況ペナルティを受ける (DC 20)。クリティカル失敗した場合、蜘蛛の巣はそのクリーチャーの顔にもまとわりつき、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となり、その蜘蛛の巣から〈エスケープ〉するまでこの状態を軽減することはできない。</p>"
         }
       },
       "stealth": "<p>（エキスパート）</p>",
@@ -175,10 +175,10 @@
         }
       },
       "routine": "<p>(9アクション)各装飾は毎ターン、この罠のアクションのうち3つを使用する。また、この罠は無力化された装飾1つにつき、毎ターン3アクションを失う。装飾は1つ目のアクションを使用して自身の物体雲を最大200フィート移動させ、2つ目のアクションを使用してその物体で〈ストライク〉を行い、3つ目のアクションを使用して雲にさらに物体を追加し、ダメージを1d12増加させる(最大で4d12+10まで)。装飾の雲がすでに最大ダメージに達している場合、その装飾は3つ目のアクションで何もしない。</p>\n<p>装飾の雲が破壊されていた場合、その装飾は代わりに1つ目のアクションを消費して部屋の中に新しい物体雲を作成し(開始時のダメージ値を使用する)、その後2つ目と3つ目のアクションを使用してその雲を移動させ、攻撃させる。</p>",
-      "stealth": "<p>(熟練)</p>",
+      "stealth": "<p>(エキスパート)</p>",
       "name": "テレキネティック・スウォーム・トラップ/Telekinetic Swarm Trap",
       "description": "<p>念動術の魔力を宿した無害に見える飾りが三つ、部屋の物や部屋そのものの破片を引き寄せて回転する破片の雲にし、部屋のすべての生物を攻撃する。</p>",
-      "disable": "<p>@Check[thievery|dc:27|name:Take Apart Cloud|traits:action:disable-a-device] (達人)でテレキネティック・クラウドを分解する、@Check[thievery|dc:32|name:Disable Telekinetic Decoration|traits:action:disable-a-device] (大家)で念動力の装飾品をそれぞれ無効化する、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (6ランク; 打ち消し DC 30)で念動力の装飾品をそれぞれ打ち消す</p>"
+      "disable": "<p>@Check[thievery|dc:27|name:Take Apart Cloud|traits:action:disable-a-device] (マスター)でテレキネティック・クラウドを分解する、@Check[thievery|dc:32|name:Disable Telekinetic Decoration|traits:action:disable-a-device] (マスター)で念動力の装飾品をそれぞれ無効化する、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (6ランク; 打ち消し DC 30)で念動力の装飾品をそれぞれ打ち消す</p>"
     },
     "Poisonous Mold": {
       "reset": "<p>完全に根絶(通常は酸または火炎を使用する)しない限り、そのカビは2週間かけて再生する。</p>",
@@ -202,7 +202,7 @@
       "disable": "<p>@Check[survival|dc:18] (訓練済み)を行い、そのカビを安全に除去する</p>"
     },
     "Hidden Pit": {
-      "reset": "<p>クリーチャーは依然として罠に落ちる可能性があるが、罠が再び隠れた状態に戻るには、落とし戸を手動でリセットする必要がある。</p>",
+      "reset": "<p>クリーチャーは依然として罠に落ちる可能性があるが、罠が再び隠れている状態に戻るには、落とし戸を手動でリセットする必要がある。</p>",
       "items": {
         "lY83oUjx0DLxDByK": {
           "name": "ピット・フォール/Pitfall",
@@ -224,17 +224,17 @@
       "stealth": "または<em>ディテクト・マジック</em>",
       "name": "アルマゲドン・オーブ/Armageddon Orb",
       "description": "<p>神ローヴァググの血の一滴から鍛造された、渦巻く赤い宝珠が、指定された条件が満たされると空から火炎を降らせる。</p>",
-      "disable": "<p>@Check[thievery|dc:48|name:Imbue Thieves' Tools|traits:action:disable-a-device] (伝説)を行い、盗賊用具にアスモデウスとサーレンレイを象徴する側面を吹き込み、それらを使って10分かけてオーブの力を吸い出す。これを行うキャラクターは、オーブの力が尽きるまで毎ラウンド@Damage[5[fire]]のダメージを受ける。</p>"
+      "disable": "<p>@Check[thievery|dc:48|name:Imbue Thieves' Tools|traits:action:disable-a-device] (レジェンダリー)を行い、盗賊用具にアスモデウスとサーレンレイを象徴する側面を吹き込み、それらを使って10分かけてオーブの力を吸い出す。これを行うキャラクターは、オーブの力が尽きるまで毎ラウンド@Damage[5[fire]]のダメージを受ける。</p>"
     },
     "Quicksand": {
-      "reset": "<p>このハザードは依然として中に入った者を沈めるが、表面は24時間かけて落ち着くまで、再び隠された状態にはならない。</p>",
+      "reset": "<p>このハザードは依然として中に入った者を沈めるが、表面は24時間かけて落ち着くまで、再び隠れている状態にはならない。</p>",
       "items": {
         "Ey8CknllSG5csxdG": {
           "name": "サブマージ/Submerge",
           "description": "<p><strong>トリガー</strong> 超大型以下のクリーチャーが流砂の上を歩く</p>\n<hr />\n<p><strong>効果</strong> トリガーしたクリーチャーは腰まで流砂に沈む。流砂がまだイニシアチブをロールしていない場合、イニシアチブをロールする。</p>"
         }
       },
-      "routine": "<p>(1アクション) イニシアチブにおいて、流砂はその中にいる各クリーチャーを引きずり込む。腰まで沈んでいたクリーチャーは首まで沈み、首まで沈んでいたクリーチャーは完全に引きずり込まれ、窒息を避けるために息を止めていなければならなくなる。流砂の中にいるクリーチャーは @Check[athletics|dc:20|traits:action:swim] 判定 を 〈水泳〉 に対して行い、首まで沈んでいるかそれ以上の状態なら自分を1段階浮上させるか、腰までしか沈んでいないなら 5フィート 移動することができる。大失敗すると、そのクリーチャーは1段階引きずり込まれる。流砂から 〈水泳〉 で脱出したクリーチャーはハザードから脱出し、流砂の場所の隣接するマスで @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている} 状態となる。他のクリーチャーは、通常はロープや同様の補助具を使用するか、自身の @Check[athletics|dc:20|name:Aid Another Creature in Quicksand] 判定 を行ってそのクリーチャーを引き抜こうと試みることで、そのクリーチャーに対して 〈援護〉 を行うことができる。この結果は、そのクリーチャー自身が 判定 を行った場合と同じである。</p>",
+      "routine": "<p>(1アクション) イニシアチブにおいて、流砂はその中にいる各クリーチャーを引きずり込む。腰まで沈んでいたクリーチャーは首まで沈み、首まで沈んでいたクリーチャーは完全に引きずり込まれ、窒息を避けるために息を止めていなければならなくなる。流砂の中にいるクリーチャーは @Check[athletics|dc:20|traits:action:swim] 判定 を 〈水泳〉 に対して行い、首まで沈んでいるかそれ以上の状態なら自分を1段階浮上させるか、腰までしか沈んでいないなら 5フィート 移動することができる。クリティカル失敗すると、そのクリーチャーは1段階引きずり込まれる。流砂から 〈水泳〉 で脱出したクリーチャーはハザードから脱出し、流砂の場所の隣接するマスで @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている} 状態となる。他のクリーチャーは、通常はロープや同様の補助具を使用するか、自身の @Check[athletics|dc:20|name:Aid Another Creature in Quicksand] 判定 を行ってそのクリーチャーを引き抜こうと試みることで、そのクリーチャーに対して 〈援護〉 を行うことができる。この結果は、そのクリーチャー自身が 判定 を行った場合と同じである。</p>",
       "stealth": "<p>(訓練済み) (もし表面が乱されているなら-10かつ習熟度の最低値なし)</p>",
       "name": "クイックサンド/Quicksand",
       "description": "<p>幅15フィートの水と砂の区画が、その上に足を踏み入れたクリーチャーを沈めようとする。</p>",
@@ -244,10 +244,10 @@
       "items": {
         "oZGdTS4jvoAj1myH": {
           "name": "プロフェイン・チャント/Profane Chant",
-          "description": "<p><strong>トリガー</strong> クリーチャーが聖歌隊が出現する床の区画から10フィート以内に移動する。</p>\n<hr />\n<p><strong>効果</strong> 聖歌隊が立ち上がり、その歌は魂の霊的な姿から30フィート以内にいる生きているクリーチャーに@Damage[(4d8+18)[mental]]ダメージを与える。影響を受けた各クリーチャーは@Check[will|dc:24|traits:damaging-effect]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong> クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong> クリーチャーは半分のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{怖がっている1}状態となる。</p>\n<p><strong>失敗</strong> クリーチャーは全てのダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{怖がっている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong> クリーチャーは2倍のダメージを受ける。さらに、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{怖がっている3}状態と@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態になり、1ラウンド続く。</p>"
+          "description": "<p><strong>トリガー</strong> クリーチャーが聖歌隊が出現する床の区画から10フィート以内に移動する。</p>\n<hr />\n<p><strong>効果</strong> 聖歌隊が立ち上がり、その歌は魂の霊的な姿から30フィート以内にいる生きているクリーチャーに@Damage[(4d8+18)[mental]]ダメージを与える。影響を受けた各クリーチャーは@Check[will|dc:24|traits:damaging-effect]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong> クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong> クリーチャーは半分のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong> クリーチャーは全てのダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong> クリーチャーは2倍のダメージを受ける。さらに、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態と@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態になり、1ラウンド続く。</p>"
         }
       },
-      "stealth": "<p>(熟練)</p>",
+      "stealth": "<p>(エキスパート)</p>",
       "name": "ゴーストリー・クワイア/Ghostly Choir",
       "description": "<p>失われた魂の聖歌隊が床から立ち上がり、聞く者を恐怖させ、音の壁でその肉体を打ち据える不気味な詠唱を歌う。</p>",
       "disable": "<p>@Check[performance|dc:28|name:Sing a Different Tune|traits:haunt] (訓練済み)を行い、別の旋律で歌の共鳴を妨害する、あるいは@Check[religion|dc:28|name:Ritually Silence the Haunt|traits:haunt] (訓練済み)を行い、儀式的に霊を沈黙させる</p>"
@@ -264,14 +264,14 @@
       "stealth": "<p>(エキスパート)</p>",
       "name": "フレンシング・ブレイド/Flensing Blades",
       "description": "<p>幽霊の力で推進されるガラスと鋼の渦が、触れたものをすべて細長いリボンのように切り裂く。</p>",
-      "disable": "<p>@Check[thievery|dc:35|name:Adjust Blades|traits:action:disable-a-device] (名人)を行い、刃が互いを破壊するように精密に調整する、あるいは@Check[religion|dc:38|name:Weaken the Haunt] (熟練)を行い、ハーントを弱体化させる。無力化するには4回の成功が必要である</p>"
+      "disable": "<p>@Check[thievery|dc:35|name:Adjust Blades|traits:action:disable-a-device] (名人)を行い、刃が互いを破壊するように精密に調整する、あるいは@Check[religion|dc:38|name:Weaken the Haunt] (エキスパート)を行い、ハーントを弱体化させる。無力化するには4回の成功が必要である</p>"
     },
     "Plummeting Doom": {
       "reset": "<p>1時間</p>",
       "items": {
         "i9qsvHuq9IdeRohO": {
           "name": "コール・オブ・ザ・グラウンド/Call of the Ground",
-          "description": "<p><strong>トリガー</strong>クリーチャーが崖の縁から15フィート以内に近づく。</p>\n<hr />\n<p><strong>効果</strong>各スピリットは、崖の縁から60フィート以内にいるクリーチャーを崖から投げ落とそうと試みる。これには、対象の頑健 DCに対して+26の修正値で判定を行う。このハーントが成功した場合、対象は崖の縁から投げ落とされ、その後地面まで120フィート落下する。このハーントが打ち負かされるまで、崖の縁から60フィート以内にいる各クリーチャーは、〈落下を和らげる〉、〈飛行〉、〈縁にしがみつく〉、あるいはその他の方法で落下を回避するためにアクションやリアクションを消費しようとするたびに、@Check[will|dc:40]セーヴを行わなければならない。セーヴに失敗した場合、そのアクションは妨害される。このハーントは、落下を遅くしたり、落下の影響を軽減したりする呪文(<em>フェザー・フォール</em>など)を、+32の打ち消し修正値で自動的に打ち消ししようと試みる。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーが崖の縁から15フィート以内に近づく。</p>\n<hr />\n<p><strong>効果</strong>各スピリットは、崖の縁から60フィート以内にいるクリーチャーを崖から投げ落とそうと試みる。これには、対象の頑健 DCに対して+26の修正値で判定を行う。このハーントが成功した場合、対象は崖の縁から投げ落とされ、その後地面まで120フィート落下する。このハーントが打ち負かされるまで、崖の縁から60フィート以内にいる各クリーチャーは、〈落下を和らげる〉、〈飛行〉、〈縁にしがみつく〉、あるいはその他の方法で落下を回避するためにアクションやリアクションを消費しようとするたびに、@Check[will|dc:40]セーヴを行わなければならない。セーヴに失敗した場合、そのアクションは妨害される。このハーントは、落下を遅くしたり、落下の影響を軽減したりする呪文(<em>フェザー・フォール</em>など)を、+32の打ち消し修正値で自動的に打ち消そうと試みる。</p>"
         }
       },
       "stealth": "<p>(名人)を行い、遠くの物体が地面に激突する残響を聞く</p>",
@@ -283,7 +283,7 @@
       "items": {
         "DE7tTstJaGz9oAi4": {
           "name": "ロックスライド/Rockslide",
-          "description": "<p><strong>トリガー</strong>クリーチャーが不安定な地面に足を踏み入れる。</p>\n<hr />\n<p><strong>効果</strong>岩が足元で崩れ、滑り落ちる。作動させたクリーチャーは、岩にぶつかりながら転がり落ちる際に@Check[reflex|dc:21|traits:damaging-effect]セーヴを行わなければならない。岩は@Damage[(2d10+13)[bludgeoning]]ダメージを与える。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーはダメージを受けない。</p>\n<p><strong>成功</strong>クリーチャーは半分のダメージを受けるし、自身のスペースで伏せ状態になる。</p>\n<p><strong>失敗</strong>クリーチャーは全てのダメージを受けるし、自身のスペースで伏せ状態になり、斜面の底まで転がり落ちる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、ダメージは2倍になる。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーが不安定な地面に足を踏み入れる。</p>\n<hr />\n<p><strong>効果</strong>岩が足元で崩れ、滑り落ちる。作動させたクリーチャーは、岩にぶつかりながら転がり落ちる際に@Check[reflex|dc:21|traits:damaging-effect]セーヴを行わなければならない。岩は@Damage[(2d10+13)[bludgeoning]]ダメージを与える。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーはダメージを受けない。</p>\n<p><strong>成功</strong>クリーチャーは半分のダメージを受けるし、自身のスペースで伏せている状態になる。</p>\n<p><strong>失敗</strong>クリーチャーは全てのダメージを受けるし、自身のスペースで伏せている状態になり、斜面の底まで転がり落ちる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、ダメージは2倍になる。</p>"
         }
       },
       "stealth": "<p>(訓練済み)</p>",
@@ -300,16 +300,16 @@
         }
       },
       "routine": "<p>(2アクション)イニシアチブにおいて、この罠は1つ目のアクションを使用して回転し、その後停止する。車輪の回転が止まったときにどのセグメントが一番上になるかを決定するために1d6をロールする。車輪は2つ目のアクションを使用して、そのセグメントに記載された呪文(3レベル、DC 24、呪文攻撃修正+14)を再現する。この呪文の対象は、エリア内で最も近いクリーチャーを中心とするか、あるいはそのクリーチャーを含むものとする。必要であれば、この呪文の射程は100フィートに増加する。この罠によって発動される呪文はすべて秘術である。</p>\n<p><strong>1</strong> @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{スリープ}</p>\n<p><strong>2</strong> @UUID[Compendium.pf2e.spells-srd.Item.DCQHaLrYXMI37dvW]{パラライズ}</p>\n<p><strong>3</strong> @UUID[Compendium.pf2e.spells-srd.Item.9AAkVUCwF6WVNNY2]{ライトニング・ボルト}（100フィート直線）</p>\n<p><strong>4</strong> @UUID[Compendium.pf2e.spells-srd.Item.VosLNn2M8S7JH67D]{ブラインドネス}</p>\n<p><strong>5</strong> @UUID[Compendium.pf2e.spells-srd.Item.thAHF1zxNplLCJPO]{コースティック・ブラスト}</p>\n<p><strong>6</strong> @UUID[Compendium.pf2e.spells-srd.Item.J7Y7tl0bbdz7TcCc]{エンフィーブル}</p>",
-      "stealth": "<p>(熟練)で魔法のセンサーを感知する；（魔法のセンサーの）判定難易度（DC）が0であることに気づく</p>",
+      "stealth": "<p>(エキスパート)で魔法のセンサーを感知する；（魔法のセンサーの）判定難易度（DC）が0であることに気づく</p>",
       "name": "ホイール・オブ・ミザリー/Wheel Of Misery",
       "description": "<p>壁にはめ込まれた華やかな車輪(6つのセグメントに分かれており、それぞれに色付きのルーンが刻まれている)は、その正面100フィート以内にいるクリーチャーを検知する魔法のセンサーによって制御されている。</p>",
-      "disable": "<p>@Check[thievery|dc:26|name:Stop Wheel from Spinning|traits:action:disable-a-device] (熟練)を車輪に対して行い、回転を止める、@Check[thievery|dc:22|name:Erase Rune|traits:action:disable-a-device] (達人)を各ルーンに対して行い、消去する、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (4レベル；打ち消し DC 22)を各ルーンに対して行い、打ち消す</p>"
+      "disable": "<p>@Check[thievery|dc:26|name:Stop Wheel from Spinning|traits:action:disable-a-device] (エキスパート)を車輪に対して行い、回転を止める、@Check[thievery|dc:22|name:Erase Rune|traits:action:disable-a-device] (マスター)を各ルーンに対して行い、消去する、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (4レベル；打ち消し DC 22)を各ルーンに対して行い、打ち消す</p>"
     },
     "Polymorph Trap": {
       "stealth": "<p>(訓練済み)</p>",
       "name": "ポリモーフ・トラップ/Polymorph Trap",
       "description": "<p>ドルイドのグリフが、侵入者を動物に変えようとする。</p>",
-      "disable": "<p>@Check[thievery|dc:32|name:Drain Glyph's Power|traits:action:disable-a-device] (達人)をグリフに対して行い、その魔力を無害化して吸い出す、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (6レベル；打ち消し DC 30)をグリフに対して行い、打ち消す</p>"
+      "disable": "<p>@Check[thievery|dc:32|name:Drain Glyph's Power|traits:action:disable-a-device] (マスター)をグリフに対して行い、その魔力を無害化して吸い出す、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (6レベル；打ち消し DC 30)をグリフに対して行い、打ち消す</p>"
     },
     "Spinning Blade Pillar": {
       "hpDetails": "パネル硬度: 5、パネルHP: 20 (BT 10)",
@@ -328,10 +328,10 @@
         }
       },
       "routine": "<p>(3アクション)この罠は1つ目のアクションを使用して隣接する各クリーチャーに対して回転刃による〈ストライク〉を行い、2つ目のアクションを使用してランダムな方向に直進し(方向を決定するために[[/gmr 1d4 #Direction]]をロールする)、3つ目のアクションを使用して隣接する各クリーチャーに対して回転刃による〈ストライク〉を行う。この罠はマルチアタック・ペナルティを受けない。</p>",
-      "stealth": "<p>(訓練済み)または@Check[perception|dc:26|traits:action:seek](熟練)でコントロールパネルに気づく</p>",
+      "stealth": "<p>(訓練済み)または@Check[perception|dc:26|traits:action:seek](エキスパート)でコントロールパネルに気づく</p>",
       "name": "スピニング・ブレイド・ピラー/Spinning Blade Pillar",
       "description": "<p>3枚の剃刀のように鋭い回転刃を備えた金属製のポールが床に隠されており、最大8枚の床タイルにあるトリガープレートと、30フィート以内にある隠されたコントロールパネルに接続されている。</p>",
-      "disable": "<p>@Check[thievery|dc:21|name:Disable Pillar|traits:action:disable-a-device](訓練済み)を柱に対して2回行うか、@Check[thievery|dc:19|name:Disable Trap (Control Panel)|traits:action:disable-a-device](熟練)をコントロールパネルに対して1回行うと、罠全体が無効化される。コントロールパネルを破壊すると、コントロールパネルを使用して罠を無効化することができなくなり、罠が自動的に無効化されることもなくなる。</p>"
+      "disable": "<p>@Check[thievery|dc:21|name:Disable Pillar|traits:action:disable-a-device](訓練済み)を柱に対して2回行うか、@Check[thievery|dc:19|name:Disable Trap (Control Panel)|traits:action:disable-a-device](エキスパート)をコントロールパネルに対して1回行うと、罠全体が無効化される。コントロールパネルを破壊すると、コントロールパネルを使用して罠を無効化することができなくなり、罠が自動的に無効化されることもなくなる。</p>"
     },
     "Jealous Abjurer": {
       "reset": "<p>1時間</p>",
@@ -341,7 +341,7 @@
           "description": "<p><strong>トリガー</strong> 有益な呪文の影響を現在受けているクリーチャーが、そのアブジュラーから30フィート以内に近づく。</p>\n<hr />\n<p><strong>効果</strong> 他者の名声と魔法の腕前を妬むその嫉妬深いアブジュラーは、対象が現在受けている最もレベルの高い有益な呪文に壊滅的な失敗を引き起こそうと画策する。それは+26の修正で打ち消し判定を行う。もしその打ち消し判定が成功すれば、呪文は打ち消され、呪文が影響を及ぼしていたクリーチャーは、呪文が激しく崩壊することで@Damage[(4d12+30)[force]]のダメージを受ける（@Check[reflex|dc:32|basic] セーヴ）。</p>"
         }
       },
-      "stealth": "<p>(達人)</p>",
+      "stealth": "<p>(マスター)</p>",
       "name": "ジェラス・アブジュラー/Jealous Abjurer",
       "description": "<p>ローブをまとったスピリットが床から現れ、非難するように指をさす。</p>",
       "disable": "<p>@Check[arcana|dc:36|name:Convince the Spirit]、@Check[nature|dc:36|name:Convince the Spirit]、@Check[occultism|dc:36|name:Convince the Spirit]、または@Check[religion|dc:36|name:Convince the Spirit] (master)で、対象の魔法に関する知識は侮るにはあまりに深いと霊を説得する</p>"
@@ -366,7 +366,7 @@
       "stealth": "<p>(expert)</p>",
       "name": "ヴォーパル・エクセキューショナー/Vorpal Executioner",
       "description": "<p>凶悪に鋭いノコギリの刃が降りてきて、部屋全体に張り巡らされた溝に沿って複雑な経路で移動し、室内にいる全員の首を切り落とそうとする。</p>",
-      "disable": "<p>@Check[thievery|dc:41|name:Jam Saw Blade|traits:action:disable-a-device](熟練)を4つの異なるジャンクションで行い、回転刃のすべての移動経路を塞ぎ、部屋の中を移動できないようにする</p>"
+      "disable": "<p>@Check[thievery|dc:41|name:Jam Saw Blade|traits:action:disable-a-device](エキスパート)を4つの異なるジャンクションで行い、回転刃のすべての移動経路を塞ぎ、部屋の中を移動できないようにする</p>"
     },
     "Perilous Flash Flood": {
       "items": {
@@ -379,8 +379,8 @@
           "description": "<p>フィルス・フィーバーによる不調および@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態は、その病気が治癒するまで自然には回復しない。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:20]</p>\n<p><strong>第1段階</strong> 保菌者(無症状)([[/gmr 1d4 #hours]]{1d4時間})</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1} (1日)</p>\n<p><strong>第3段階</strong> 不調1 かつ、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1} (1日)</p>\n<p><strong>第4段階</strong> 気絶 (1日)</p>\n<p><strong>第5段階</strong> 死亡</p>"
         }
       },
-      "routine": "<p>(1アクション)洪水は前方へ60フィート進み、その範囲内のすべてのクリーチャーに衝突する。洪水がクリーチャーを打ちのめし、下流へと引きずり込むため、各クリーチャーは@Check[fortitude|dc:30]セーヴを行わなければならない。与えるダメージの量と種類は洪水の性質に基づき、特定の種類の洪水は追加の効果を課す。荒れ狂う水のため、洪水の範囲内にいるクリーチャーは移動するために〈水泳〉の@Check[athletics|dc:20|name:Swim|traits:action:swim]判定を行わなければならず、各ラウンドに〈水泳〉の判定に成功しなかった者は溺れる可能性がある。</p>\n<hr>\n<p><strong>クリティカル成功</strong>：そのクリーチャーはダメージを受けない。</p>\n<p><strong>成功</strong>：そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>：そのクリーチャーは全てのダメージを受けるとともに、水と共に10フィート移動させられる。</p>\n<p><strong>クリティカル失敗</strong>：そのクリーチャーは2倍のダメージを受けるとともに、水と共に20フィート移動させられる。</p>\n<hr>\n<ul>\n<li><strong>酸性の流出物</strong>：この腐食性の洪水は移動しながら肉を溶かし、@Damage[1d12[bludgeoning],(1d12+8)[acid]]{1d12 殴打ダメージおよび1d12+8 酸ダメージ}を与える。さらに、頑健セーヴでクリティカルに失敗したクリーチャーには@Damage[2d6[persistent,acid]]ダメージを与える。</li>\n<li><strong>打ち寄せる波</strong>：この押し寄せる水の洪水は@Damage[(2d12+10)[bludgeoning]]ダメージを与える。</li>\n<li><strong>不快な廃棄物</strong>：この洪水は下水の流出物や腐った食べ物のような汚染された、あるいは病気を媒介する物体を巻き込んでいる。これは@Damage[(2d12+8)[bludgeoning]]ダメージを与える。洪水にさらされた各クリーチャーは@Check[fortitude|dc:29]セーヴを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{気分が悪い1}状態となり、クリティカル失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{気分が悪い2}状態となる。さらに、洪水の水に接触したクリーチャーは汚物熱(@Check[fortitude|dc:20])にさらされる。</li>\n<li><strong>鋭利な瓦礫</strong>：水は様々な物体を巻き込んでおり、その中には特に鋭利なものもある。この洪水は@Damage[1d12[bludgeoning]]ダメージと@Damage[(1d12+12)[piercing]]ダメージを与える。</li>\n<li><strong>粘着性のグー</strong>：この物質は特に粘着性が高い。これは@Damage[(2d12+6)[bludgeoning]]ダメージを与える。さらに、洪水の中にいる各クリーチャーは、各ラウンドの自身のターンの開始時に@Check[reflex|dc:29]セーヴを行わなければならない。セーヴに失敗すると、1ラウンドの間、すべての移動速度に–10フィートの状況ペナルティを受ける。クリティカル失敗すると、代わりに@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態になり、1ラウンドの間続く。</li>\n</ul>",
-      "stealth": "<p>(熟練)</p>",
+      "routine": "<p>(1アクション)洪水は前方へ60フィート進み、その範囲内のすべてのクリーチャーに衝突する。洪水がクリーチャーを打ちのめし、下流へと引きずり込むため、各クリーチャーは@Check[fortitude|dc:30]セーヴを行わなければならない。与えるダメージの量と種類は洪水の性質に基づき、特定の種類の洪水は追加の効果を課す。荒れ狂う水のため、洪水の範囲内にいるクリーチャーは移動するために〈水泳〉の@Check[athletics|dc:20|name:Swim|traits:action:swim]判定を行わなければならず、各ラウンドに〈水泳〉の判定に成功しなかった者は溺れる可能性がある。</p>\n<hr>\n<p><strong>クリティカル成功</strong>：そのクリーチャーはダメージを受けない。</p>\n<p><strong>成功</strong>：そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>：そのクリーチャーは全てのダメージを受けるとともに、水と共に10フィート移動させられる。</p>\n<p><strong>クリティカル失敗</strong>：そのクリーチャーは2倍のダメージを受けるとともに、水と共に20フィート移動させられる。</p>\n<hr>\n<ul>\n<li><strong>酸性の流出物</strong>：この腐食性の洪水は移動しながら肉を溶かし、@Damage[1d12[bludgeoning],(1d12+8)[acid]]{1d12 殴打ダメージおよび1d12+8 酸ダメージ}を与える。さらに、頑健セーヴでクリティカルに失敗したクリーチャーには@Damage[2d6[persistent,acid]]ダメージを与える。</li>\n<li><strong>打ち寄せる波</strong>：この押し寄せる水の洪水は@Damage[(2d12+10)[bludgeoning]]ダメージを与える。</li>\n<li><strong>不快な廃棄物</strong>：この洪水は下水の流出物や腐った食べ物のような汚染された、あるいは病気を媒介する物体を巻き込んでいる。これは@Damage[(2d12+8)[bludgeoning]]ダメージを与える。洪水にさらされた各クリーチャーは@Check[fortitude|dc:29]セーヴを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となり、クリティカル失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。さらに、洪水の水に接触したクリーチャーは汚物熱(@Check[fortitude|dc:20])にさらされる。</li>\n<li><strong>鋭利な瓦礫</strong>：水は様々な物体を巻き込んでおり、その中には特に鋭利なものもある。この洪水は@Damage[1d12[bludgeoning]]ダメージと@Damage[(1d12+12)[piercing]]ダメージを与える。</li>\n<li><strong>粘着性のグー</strong>：この物質は特に粘着性が高い。これは@Damage[(2d12+6)[bludgeoning]]ダメージを与える。さらに、洪水の中にいる各クリーチャーは、各ラウンドの自身のターンの開始時に@Check[reflex|dc:29]セーヴを行わなければならない。セーヴに失敗すると、1ラウンドの間、すべての移動速度に–10フィートの状況ペナルティを受ける。クリティカル失敗すると、代わりに@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態になり、1ラウンドの間続く。</li>\n</ul>",
+      "stealth": "<p>(エキスパート)</p>",
       "name": "ペリラス・フラッシュ・フラッド/Perilous Flash Flood",
       "description": "<p>通りを駆け抜け、途中で危険な瓦礫を巻き上げる水であれ、容器から勢いよく飛び出した人工的な物質であれ、この容赦ない洪水は進路上のすべてのものを打ちのめす。</p>",
       "disable": "<p>洪水から身を守る避難所を作るのに十分な強度のバリケードを移動または構築するための3回の@Check[athletics|dc:35|name:Move Barricade]、@Check[crafting|dc:35|name:Construct Barricade]、または@Check[survival|dc:35|name:Construct Barricade]判定。これが安全な立ち位置を作り出す一方で、バリケードの外側にいるクリーチャーは洪水の性質や発生源によっては依然として危険にさらされる可能性がある。</p>"
@@ -390,13 +390,13 @@
       "items": {
         "aNYeaG5N3o5PQ9IB": {
           "name": "ディゾルヴィング・アンブッシュ/Dissolving Ambush",
-          "description": "<p><strong>トリガー</strong>クリーチャーがスライムの下を歩く。</p>\n<hr />\n<p><strong>効果</strong>緑色のスライムがクリーチャーの上に落下し、栄養のある泥状に溶かそうとする。対象は@Check[reflex|dc:28]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は跳び退き、影響を受けない。</p>\n<p><strong>成功</strong>少量のスライムが対象に飛び散る。対象はドレイン1となる。</p>\n<p><strong>失敗</strong>スライムが対象の上に落下する。対象はドレイン1となり、スライムが取り除かれるまで、各ラウンドの終了時にこの状態の値が1増加する。対象がドレイン4に達した場合、次にドレイン値が増加する際、対象は死亡し、栄養の泥へと崩れ落ちる。対象を覆っているスライムは、もはや《生存術》判定によって取り除くことはできず、スライムに与えられたダメージは対象にも与えられる(緑色のスライムの完全耐性、弱点、および耐性ではなく、対象のものを適用する)。</p>\n<p><strong>クリティカル失敗</strong>スライムが対象を完全に覆う。これは失敗と同じ効果を持つが、対象は即座にドレイン2となり、1ラウンド後にドレイン4となり、2ラウンド後に死亡する。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーがスライムの下を歩く。</p>\n<hr />\n<p><strong>効果</strong>緑色のスライムがクリーチャーの上に落下し、栄養のある泥状に溶かそうとする。対象は@Check[reflex|dc:28]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は跳び退き、影響を受けない。</p>\n<p><strong>成功</strong>少量のスライムが対象に飛び散る。対象は消耗1状態となる。</p>\n<p><strong>失敗</strong>スライムが対象の上に落下する。対象は消耗1状態となり、スライムが取り除かれるまで、各ラウンドの終了時にこの状態の値が1増加する。対象が消耗4状態に達した場合、次にドレイン値が増加する際、対象は死亡し、栄養の泥へと崩れ落ちる。対象を覆っているスライムは、もはや《生存術》判定によって取り除くことはできず、スライムに与えられたダメージは対象にも与えられる(緑色のスライムの完全耐性、弱点、および耐性ではなく、対象のものを適用する)。</p>\n<p><strong>クリティカル失敗</strong>スライムが対象を完全に覆う。これは失敗と同じ効果を持つが、対象は即座に消耗2状態となり、1ラウンド後に消耗4状態となり、2ラウンド後に死亡する。</p>"
         }
       },
-      "stealth": "<p>(熟練)</p>",
+      "stealth": "<p>(エキスパート)</p>",
       "name": "グリーン・スライム/Green Slime",
       "description": "<p>腐食性の緑色の膜が頭上の天井に張り付いており、獲物がその下を通り過ぎるのを待ち構えている。</p>",
-      "disable": "<p>@Check[survival|dc:33|name:Peel the Slime Off the Ceiling](熟練)を行い、接触せずに注意深く天井からスライムを剥がす</p>"
+      "disable": "<p>@Check[survival|dc:33|name:Peel the Slime Off the Ceiling](エキスパート)を行い、接触せずに注意深く天井からスライムを剥がす</p>"
     },
     "Poisoned Dart Gallery": {
       "hpDetails": "コントロールパネルを破壊して罠を無効化する。",
@@ -420,17 +420,17 @@
         }
       },
       "routine": "<p>(1アクション) この罠はギャラリー内のすべてのクリーチャーそれぞれに対してダーツを1本発射する。継続的にダーツを発射するため、コンティニュアス・バラージのフリー・アクション（下記参照）を使用して、各クリーチャーのターン中にそのクリーチャーへダーツを発射することもできる。</p>",
-      "stealth": "<p>@Check[perception|dc:31|traits:action:seek]（熟練）または（達人）で、コントロールパネルに気づく</p>",
+      "stealth": "<p>@Check[perception|dc:31|traits:action:seek]（エキスパート）または（マスター）で、コントロールパネルに気づく</p>",
       "name": "ポイズンド・ダート・ギャラリー/Poisoned Dart Gallery",
       "description": "<p>毒矢を発射するための無数の穴が長い廊下に並んでおり、その突き当たりには隠された操作パネルがある。</p>",
-      "disable": "<p>@Check[thievery|dc:21|name:Disable Trap (Control Panel)|traits:action:disable-a-device](熟練)をコントロールパネルに対して行い、罠を無効化する。</p>"
+      "disable": "<p>@Check[thievery|dc:21|name:Disable Trap (Control Panel)|traits:action:disable-a-device](エキスパート)をコントロールパネルに対して行い、罠を無効化する。</p>"
     },
     "Pharaoh's Ward": {
       "reset": "<p>扉が閉まると罠はリセットされる。</p>",
-      "stealth": "<p>(専門家)</p>",
+      "stealth": "<p>(エキスパート)</p>",
       "name": "ファラオズ・ウォード/Pharaoh's Ward",
       "description": "<p>入口の敷居に呪いが吹き込まれている。</p>",
-      "disable": "<p>@Check[thievery|dc:27|name:Remove the Lintel](達人)を行い、魔法を誘発させずに注意深くまぐさを取り除くか、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4ランク；打ち消し DC 25)でルーンを打ち消す</p>"
+      "disable": "<p>@Check[thievery|dc:27|name:Remove the Lintel](マスター)を行い、魔法を誘発させずに注意深くまぐさを取り除くか、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4ランク；打ち消し DC 25)でルーンを打ち消す</p>"
     },
     "Banshee's Symphony": {
       "reset": "<p>罠がクリーチャーを叫ばせることができなくなると(通常は前のターンにセーヴに失敗したクリーチャーがいなかったか、すべてのクリーチャーが過去にクリティカル成功したため)、罠は終了する。その後、ミイラ化した喉頭の中で新たな叫びが蓄積され、24時間かけてリセットされる。</p>",
@@ -440,11 +440,11 @@
           "description": "<p><strong>トリガー</strong> 3体以上の生きたクリーチャーが、6秒間以上、トラップの100フィート以内にとどまる。</p>\n<hr />\n<p><strong>効果</strong>トラップは、40フィートの代わりに100フィートの半径エマナシオンを持つ、秘術の<em>バンシーの叫び</em> (DC 40)を放ち、範囲内のすべての生きたクリーチャーを対象とし、イニシアチブをロールする。</p>"
         }
       },
-      "routine": "<p>(1アクション)この罠はそのアクションを使用して、前のターンに<em>バンシーの叫び</em>に対するセーヴに失敗したランダムなクリーチャー1体を、元のものと同じ統計を持つ<em>バンシーの叫び</em>を放つよう強制する。そのクリーチャーは、たとえ死亡していても、あるいは話すことができなくても、罠からどれだけ離れていようと叫ぶ。呪文の詠唱とは異なり、この罠の<em>バンシーの叫び</em>呪文によるドレイン状態は、対象のドレイン状態の値を増加させる。いずれかのセーヴにクリティカル成功したクリーチャーは、将来のラウンドで罠の影響を受ける可能性はあるが、罠によって叫ぶことを強制されることはない。</p>",
-      "stealth": "<p>(伝説)</p>",
+      "routine": "<p>(1アクション)この罠はそのアクションを使用して、前のターンに<em>バンシーの叫び</em>に対するセーヴに失敗したランダムなクリーチャー1体を、元のものと同じ統計を持つ<em>バンシーの叫び</em>を放つよう強制する。そのクリーチャーは、たとえ死亡していても、あるいは話すことができなくても、罠からどれだけ離れていようと叫ぶ。呪文の詠唱とは異なり、この罠の<em>バンシーの叫び</em>呪文による消耗状態は、対象の消耗状態の値を増加させる。いずれかのセーヴにクリティカル成功したクリーチャーは、将来のラウンドで罠の影響を受ける可能性はあるが、罠によって叫ぶことを強制されることはない。</p>",
+      "stealth": "<p>(レジェンダリー)</p>",
       "name": "バンシー・シンフォニー/Banshee's Symphony",
       "description": "<p>魔法的に伝染する<em>バンシーの嘆き</em>呪文が、不可視でミイラ化したエルフの喉頭に閉じ込められている。</p>",
-      "disable": "<p>@Check[thievery|dc:42|name:Pierce Larynx|traits:action:disable-a-device] (達人)で不可視の喉頭を正確に貫き、罠が作動する前に魔法を少量ずつ解放する。あるいは@Check[thievery|dc:44|name:Deconstruct Larynx|traits:action:disable-a-device] (伝説的)を3回行い、罠が作動している間に喉頭を分解して呪文を引き裂く。もしくは呪文 DC 38 (9レベル)で罠が作動する前に<em>バンシーの嘆き</em>を打ち消す。</p>"
+      "disable": "<p>@Check[thievery|dc:42|name:Pierce Larynx|traits:action:disable-a-device] (マスター)で不可視の喉頭を正確に貫き、罠が作動する前に魔法を少量ずつ解放する。あるいは@Check[thievery|dc:44|name:Deconstruct Larynx|traits:action:disable-a-device] (レジェンダリー)を3回行い、罠が作動している間に喉頭を分解して呪文を引き裂く。もしくは呪文 DC 38 (9レベル)で罠が作動する前に<em>バンシーの嘆き</em>を打ち消す。</p>"
     },
     "Insistent Privacy Fence": {
       "reset": "<p>この罠は1分後に無効化されリセットされる。</p>",
@@ -454,10 +454,10 @@
           "description": "<p><strong>トリガー</strong>クリーチャーが接触する(直接、または道具や武器を介して)</p>\n<hr />\n<p><strong>効果</strong>フェンスはトリガーとなったクリーチャーに@Damage[7d12[electricity]]ダメージを与える(@Check[reflex|dc:26|basic|traits:electricity,mechanical,trap,hazard]セーヴ)。</p>"
         }
       },
-      "stealth": "<p>(熟練)</p>",
+      "stealth": "<p>(エキスパート)</p>",
       "name": "インシステント・プライバシー・フェンス/Insistent Privacy Fence",
       "description": "<p>隠されたスタシアン・コイルがフェンスの一部に通電している。</p>",
-      "disable": "<p>@Check[thievery|dc:28|name:Disconnect the coil from the fence|traits:electricity,hazard,trap,mechanical] (熟練)でフェンスからコイルを慎重に取り外すか、@Check[crafting|dc:30|name:Jury-rig a grounding device|traits:electricity,hazard,trap,mechanical] (達人)で接地装置を即席で作って電撃を無効化する。</p>"
+      "disable": "<p>@Check[thievery|dc:28|name:Disconnect the coil from the fence|traits:electricity,hazard,trap,mechanical] (エキスパート)でフェンスからコイルを慎重に取り外すか、@Check[crafting|dc:30|name:Jury-rig a grounding device|traits:electricity,hazard,trap,mechanical] (マスター)で接地装置を即席で作って電撃を無効化する。</p>"
     },
     "Summoning Rune": {
       "reset": "<p>罠は毎日夜明けにリセットされる。</p>",
@@ -481,7 +481,7 @@
         }
       },
       "routine": "<p>(1アクション)ファントムの炎が怨念の宿る区域全体に猛威を振るい、区域内の各生きているクリーチャーに@Damage[4d6[fire]]ダメージを与える (@Check[will|dc:23|basic]セーヴ)。区域内のアンデッドのクリーチャーは、次のラウンドの間、炎を吹き込まれる。それらは火炎のトレイトと火炎に対する完全耐性を獲得し、すべての攻撃が追加で@Damage[1d6[fire]]ダメージを与える。区域内の物体は影響を受けない。</p>",
-      "stealth": "<p>(熟練)</p>",
+      "stealth": "<p>(エキスパート)</p>",
       "name": "エターナル・フレイム/Eternal Flame",
       "description": "<p>荒れ狂う幽霊の業火が何もない空間から発生し、その範囲内にいるすべてのアンデッド・クリーチャーを強化する。このハーントは多くの場合、恐ろしい事故であれ意図的な処刑であれ、焼死した3人のグループの焦げた遺骸から発生し、彼らの復讐を果たされていない魂が怒りで燃え盛っている。</p>",
       "disable": "<p>@Check[diplomacy|dc:27|name:Calm the Spirit's Rage] (達人)で3体の霊のうち1体の怒りを一時的に鎮めるか、@Check[religion|dc:30|name:Exorcise Spirit] (訓練済み)で霊のうち1体を祓う。怨念を無力化するには合計3回の成功が必要である。</p>"
@@ -492,11 +492,11 @@
       "items": {
         "iji2yCS44gpqc5p3": {
           "name": "ピット・フォール/Pitfall",
-          "description": "<p><strong>トリガー</strong> クリーチャーが落とし戸の上を歩く</p>\n<hr />\n<p><strong>効果</strong> トリガーとなったクリーチャーは落下し、落下によるダメージを受ける。水の中に落下するため、このダメージは5フィート分軽減される(通常は@Damage[12[bludgeoning]|options:fall-damage]ダメージ)。クリーチャーは落下を避けるために@UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{〈縁つかみ〉}ことができる。その後、落とし戸はバタンと閉まり、ハザードがイニシアチブをロールする。</p>"
+          "description": "<p><strong>トリガー</strong> クリーチャーが落とし戸の上を歩く</p>\n<hr />\n<p><strong>効果</strong> トリガーとなったクリーチャーは落下し、落下によるダメージを受ける。水の中に落下するため、このダメージは5フィート分軽減される(通常は@Damage[12[bludgeoning]|options:fall-damage]ダメージ)。クリーチャーは落下を避けるために@UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{〈縁にしがみつく〉}ことができる。その後、落とし戸はバタンと閉まり、ハザードがイニシアチブをロールする。</p>"
         }
       },
       "routine": "<p>(4アクション)この罠は、無力化された噴水口1つにつき、毎ターン1アクションを失う。この罠がアクションを行うたびに、噴水口から水が噴き出し、水位が5フィート上昇する。穴が水で満たされると、この穴はアクションの使用を停止するが、穴の中にいるクリーチャーは溺れ始める。</p>",
-      "stealth": "<p>(trained); @Check[perception|dc:22|traits:action:seek] (熟練者)で穴が開いた際に噴水口に気づく。</p>",
+      "stealth": "<p>(trained); @Check[perception|dc:22|traits:action:seek] (エキスパート)で穴が開いた際に噴水口に気づく。</p>",
       "name": "ドラウニングピット/Drowning Pit",
       "description": "<p>落とし戸が、深さ30フィートで底に5フィートの水がある10フィート四方の穴を覆っている。壁にある4つの噴水口は、隠された水槽につながっている。各噴水口は、穴の上部から6インチの場所で、それぞれ異なる壁から突き出ている。</p>",
       "disable": "<p>@Check[thievery|dc:18] (訓練済み)で各噴水口を封印するか、@Check[thievery|dc:22] (訓練済み)で落とし戸を開けるか、あるいは@Check[athletics|dc:22]で落とし戸を@UUID[Compendium.pf2e.action-macros.Macro.yMTKMnaYSGtDz4wk]{〈こじ開ける〉: 《運動》}する。</p>"
@@ -535,7 +535,7 @@
       "items": {
         "SvqJNCRH2eI1jZk1": {
           "name": "スチーム・ブラスト/Steam Blast",
-          "description": "<p><strong>トリガー</strong>：仕掛け糸が引っ張られるか切断される。これは通常、クリーチャーが仕掛け糸のあるマスを通り抜けたことによって起こる</p>\n<hr />\n<p><strong>効果</strong>：パイプから蒸気が噴出し、15フィート以内にいるすべてのクリーチャーに@Damage[3d6[bludgeoning],3d6[fire]]{3d6 殴打ダメージおよび3d6 火炎ダメージ}(@Check[reflex|dc:24|basic|name:Avoid the erupting steam|traits:mechanical,trap,hazard])を与える。セーヴにクリティカル失敗したクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏臥状態}となる。</p>"
+          "description": "<p><strong>トリガー</strong>：仕掛け糸が引っ張られるか切断される。これは通常、クリーチャーが仕掛け糸のあるマスを通り抜けたことによって起こる</p>\n<hr />\n<p><strong>効果</strong>：パイプから蒸気が噴出し、15フィート以内にいるすべてのクリーチャーに@Damage[3d6[bludgeoning],3d6[fire]]{3d6 殴打ダメージおよび3d6 火炎ダメージ}(@Check[reflex|dc:24|basic|name:Avoid the erupting steam|traits:mechanical,trap,hazard])を与える。セーヴにクリティカル失敗したクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}となる。</p>"
         }
       },
       "stealth": "<p>(訓練済み)</p>",
@@ -565,7 +565,7 @@
       "items": {
         "QrgnumULVnz8pWfK": {
           "name": "アンマスク/Unmask",
-          "description": "<p><strong>トリガー</strong> 2体以上のクリーチャーがそのハーントのエリアに侵入する。</p>\n<hr />\n<p><strong>効果</strong>各クリーチャーは、近くのクリーチャーの姿が歪んで変化し、血に飢えた悪魔的または異形の存在に変身するように見える。エリア内の各クリーチャーは@Check[will|dc:30]意志セーヴを行わなければならない。その後、ハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは幻影を完全に見抜き、1分間、そのハーントのルーチンに対して一時的な免疫を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは奇妙なイメージの影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは幻影が真実であると信じ込む。もしハーントのルーチンによって@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態になった場合、ダメージを受けても混乱状態を終了させるためのフラット・チェックを行うことはできない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーは他者に対する疑念を抱き続け、24時間の間、〈援護〉リアクションから恩恵を得ることができない。</p>"
+          "description": "<p><strong>トリガー</strong> 2体以上のクリーチャーがそのハーントのエリアに侵入する。</p>\n<hr />\n<p><strong>効果</strong>各クリーチャーは、近くのクリーチャーの姿が歪んで変化し、血に飢えた悪魔的または異形の存在に変身するように見える。エリア内の各クリーチャーは@Check[will|dc:30]意志セーヴを行わなければならない。その後、ハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは幻影を完全に見抜き、1分間、そのハーントのルーチンに対して一時的な免疫を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは奇妙なイメージの影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは幻影が真実であると信じ込む。もしハーントのルーチンによって@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態になった場合、ダメージを受けても混乱状態を終了させるためのフラットチェックを行うことはできない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーは他者に対する疑念を抱き続け、24時間の間、〈援護〉リアクションから恩恵を得ることができない。</p>"
         }
       },
       "routine": "<p>(1アクション; 幻術、無力化、秘術)このハーントは犠牲者の感覚を混乱させ続け、互いに暴力を振るうよう仕向ける。ハーントのエリア内にいる各クリーチャーは、@Check[will|dc:26]セーヴを行わなければならない。</p>\n<hr>\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けず、1分間、そのハーントのルーチンに対して一時的な免疫を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは1分間、混乱状態となる。</p>",
@@ -621,7 +621,7 @@
       "items": {
         "NjmHPcx6IEA14Yul": {
           "name": "パウダー・爆発/Powder Burst",
-          "description": "<p><strong>トリガー</strong> ラッチが開けられるか、チューブが壊される。</p>\n<hr />\n<p><strong>効果</strong> チューブが爆発し、@Template[cone|distance:30]の範囲に幻覚性の粉末を撒き散らす。コーン内のクリーチャーは@Check[will|dc:24]のセーヴに成功しなければならず、失敗すると1ラウンドの間混乱状態となり、[[/gmr 1d4 #hours]]{1d4時間}の間、《知覚》判定と精神効果に対するセーヴに-2の状況ペナルティを受ける。クリティカル失敗の場合、ペナルティは代わりに-4となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.6OpwHz0f55wPawHI]{効果: 粉末の爆発}</p>"
+          "description": "<p><strong>トリガー</strong> ラッチが開けられるか、チューブが壊される。</p>\n<hr />\n<p><strong>効果</strong> チューブが爆発し、@Template[cone|distance:30]の範囲に幻覚性の粉末を撒き散らす。コーン内のクリーチャーは@Check[will|dc:24]のセーヴに成功しなければならず、失敗すると1ラウンドの間混乱状態となり、[[/gmr 1d4 #hours]]{1d4時間}の間、《知覚》判定と精神効果に対するセーヴに-2のステータス・ペナルティを受ける。クリティカル失敗の場合、ペナルティは代わりに-4となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.6OpwHz0f55wPawHI]{効果: 粉末の爆発}</p>"
         }
       },
       "stealth": "<p>(エキスパート)</p>",
@@ -641,7 +641,7 @@
         },
         "17gJOHIRtWXfYMKa": {
           "name": "サップ・バイタリティ/Sap Vitality",
-          "description": "<p>リフレクションの影の棘によってヒットされたクリーチャーは、ハーントがその生命の本質の一部を鏡の中に引き込もうとするため、@Check[fortitude|dc:22]セーヴを行わなければならない。対象はセーヴィング・スローに失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となり、大失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となる。</p>"
+          "description": "<p>リフレクションの影の棘によってヒットされたクリーチャーは、ハーントがその生命の本質の一部を鏡の中に引き込もうとするため、@Check[fortitude|dc:22]セーヴを行わなければならない。対象はセーヴィング・スローに失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となり、クリティカル失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となる。</p>"
         },
         "V7tWWuB9NSEsMEae": {
           "name": "スペシャル/Special",
@@ -704,7 +704,7 @@
       "items": {
         "sBSa8YzXeDYM0ODl": {
           "name": "シュリーク/Shriek",
-          "description": "<p><strong>トリガー</strong> クリーチャーまたは光源がシュリーカーから10フィート以内に近づくか、シュリーカーがダメージを受ける。</p>\n<hr />\n<p><strong>効果</strong> シュリーカーは耳をつんざく甲高い叫び声を発し、@Template[emanation|distance:30]{30フィート}以内のクリーチャーに@Damage[1d6[sonic]]ダメージを与える(@Check[fortitude|dc:16|basic|traits:auditory]セーヴ；このセーヴに大失敗したクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚障害}状態となる、持続時間1分)。</p>"
+          "description": "<p><strong>トリガー</strong> クリーチャーまたは光源がシュリーカーから10フィート以内に近づくか、シュリーカーがダメージを受ける。</p>\n<hr />\n<p><strong>効果</strong> シュリーカーは耳をつんざく甲高い叫び声を発し、@Template[emanation|distance:30]{30フィート}以内のクリーチャーに@Damage[1d6[sonic]]ダメージを与える(@Check[fortitude|dc:16|basic|traits:auditory]セーヴ；このセーヴにクリティカル失敗したクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる、持続時間1分)。</p>"
         }
       },
       "name": "シュリーカー/Shrieker",
@@ -715,16 +715,16 @@
       "items": {
         "8yNeU3TLczTIlFjP": {
           "name": "ランジング・デッド/Lunging Dead",
-          "description": "<p><strong>トリガー</strong> 生きているクリーチャーがトンネルの中間地点を横切る。</p>\n<hr />\n<p><strong>効果</strong> 死者たちが壁や天井から手を伸ばし、うめき声を上げながら、のたうち回るウジ虫を吐き出す。部屋にいるクリーチャーは@Check[will|dc:21]セーヴを行わなければならない。その後、この罠はイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐怖}状態となる。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐怖2}状態となる。対象は罠のエリア内にいる間、自身の恐怖の値を1未満に減らすことはできない。</p>\n<p><strong>クリティカル失敗</strong> 失敗時と同様の効果に加え、対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となり、1ラウンドの間持続する。</p>"
+          "description": "<p><strong>トリガー</strong> 生きているクリーチャーがトンネルの中間地点を横切る。</p>\n<hr />\n<p><strong>効果</strong> 死者たちが壁や天井から手を伸ばし、うめき声を上げながら、のたうち回るウジ虫を吐き出す。部屋にいるクリーチャーは@Check[will|dc:21]セーヴを行わなければならない。その後、この罠はイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態となる。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。対象は罠のエリア内にいる間、自身の恐怖の値を1未満に減らすことはできない。</p>\n<p><strong>クリティカル失敗</strong> 失敗時と同様の効果に加え、対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となり、1ラウンドの間持続する。</p>"
         }
       },
       "routine": "<p>(1アクション)アンデッドの拳が広間内のすべてのクリーチャーを襲い、@Damage[4d6[bludgeoning]]ダメージを与える。広間内のクリーチャーは@Check[reflex|dc:21]を行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は半分のダメージを受ける。</p>\n<p><strong>失敗</strong>対象は全てのダメージを受ける。さらに、対象の移動速度は1ラウンドの間、10フィート減少する(最低でも5フィート)。</p>\n<p><strong>クリティカル失敗</strong>対象は2倍のダメージを受けるし、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。</p>",
       "name": "グレイヴホール・トラップ/Gravehall Trap",
       "description": "<p>生きているクリーチャーが罠の仕掛けられたトンネルの中間地点を横切ると、死霊術の魔法が壁や天井に埋められた死体を部分的に動かす。</p>",
-      "disable": "<p>@Check[thievery|dc:24|name:Disrupt Magical Trigger|traits:action:disable-a-device](熟練)を行ってハザードがイニシアチブをロールする前に魔法のトリガーを妨害する。あるいは、@Check[religion|dc:18|name:Overwhelm the Area with Vitality Energy](訓練済み)を行ってそのエリアを生命エネルギーで圧倒し、ハザードが1ラウンドの間ルーチンを使用するのを防ぐ。3回目の《宗教》判定に成功すると、死霊術的なエネルギーは妨害され、ハザードは破壊される。</p>"
+      "disable": "<p>@Check[thievery|dc:24|name:Disrupt Magical Trigger|traits:action:disable-a-device](エキスパート)を行ってハザードがイニシアチブをロールする前に魔法のトリガーを妨害する。あるいは、@Check[religion|dc:18|name:Overwhelm the Area with Vitality Energy](訓練済み)を行ってそのエリアを生命エネルギーで圧倒し、ハザードが1ラウンドの間ルーチンを使用するのを防ぐ。3回目の《宗教》判定に成功すると、死霊術的なエネルギーは妨害され、ハザードは破壊される。</p>"
     },
     "Bottomless Pit": {
-      "reset": "<p>この罠は依然として、クリーチャーが落ちれば永遠に落下させるが、罠が再び隠れた状態になるためには、落とし戸を手動でリセットしなければならない。</p>",
+      "reset": "<p>この罠は依然として、クリーチャーが落ちれば永遠に落下させるが、罠が再び隠れている状態になるためには、落とし戸を手動でリセットしなければならない。</p>",
       "items": {
         "WJtDPJzNrJO19H6k": {
           "name": "インフィニットピットフォール/Infinite Pitfall",
@@ -746,7 +746,7 @@
       "stealth": "<p>(訓練済み)/Planar Rift</p>",
       "name": "プレイナー・リフト/Planar Rift",
       "description": "<p>裂け目はクリーチャーを別の次元界へ引きずり込もうとする(特定の次元界はGMが選択する)。/Planar Rift</p>",
-      "disable": "<p>@Check[thievery|dc:33|name:Assemble a Rift Seal|traits:action:disable-a-device](達人)を行って、あなたの次元界に強く結びついた物体を使用して裂け目の封印を組み立てる。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第7ランク、打ち消し DC 31)を行って裂け目を打ち消す。/Planar Rift</p>"
+      "disable": "<p>@Check[thievery|dc:33|name:Assemble a Rift Seal|traits:action:disable-a-device](マスター)を行って、あなたの次元界に強く結びついた物体を使用して裂け目の封印を組み立てる。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第7ランク、打ち消し DC 31)を行って裂け目を打ち消す。/Planar Rift</p>"
     },
     "Dance Of Death": {
       "reset": "<p>不気味なオーケストラは1時間を費やしてその幻影の楽器を再調律し、その後、再びルーチンを開始する準備が整う。/Dance Of Death</p>",
@@ -756,11 +756,11 @@
           "description": "<p><strong>トリガー</strong>クリーチャーがオーケストラから30フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>オーケストラは、それを聞くことができるすべてのクリーチャーに踊り始めるよう強制する。各クリーチャーは以下の効果を伴う@Check[will|dc:41]セーヴを行わなければならない。その後、ハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となり、リアクションを使用できなくなる。さらに、各ラウンドに1アクションを踊ることに費やさなければならない。踊ることは、クリーチャーが自身の移動速度の半分まで〈ストライド〉することを可能にする移動アクションである。</p>\n<p><strong>失敗</strong>成功と同様だが、クリーチャーは各ラウンドに2アクションを踊ることに費やさなければならない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、クリーチャーは各ラウンドに3アクションを踊ることに費やさなければならない。</p>"
         }
       },
-      "routine": "<p>(1アクション; 聴覚、無力化、精神、オカルト)オーケストラは騒々しい曲を演奏し、それを聞くことができるすべてのクリーチャーにダンスにアクションを費やすよう強いる。各ラウンド、クリーチャーは@Check[will|dc:37]セーヴを行わなければならない。このセーヴの結果は、そのクリーチャーが各ラウンドにダンスに費やさなければならないアクションの数を修正する。もしこれが原因で、そのクリーチャーが自分のターンに使用できる以上のアクションをダンスに費やすことになった場合、そのクリーチャーは体が耐えられるよりも速く動いたことによる@Damage[10d6]ダメージ(大失敗した場合はその2倍)を受ける。</p>\n<hr>\n<p><strong>クリティカル成功</strong>クリーチャーはダンスに費やさなければならないアクションの数を1減らす。</p>\n<p><strong>成功</strong>効果なし。</p>\n<p><strong>失敗</strong>クリーチャーはダンスに費やさなければならないアクションの数を1増やす。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーはダンスに費やさなければならないアクションの数を2増やす。</p>",
-      "stealth": "<p>(達人)</p>",
+      "routine": "<p>(1アクション; 聴覚、無力化、精神、オカルト)オーケストラは騒々しい曲を演奏し、それを聞くことができるすべてのクリーチャーにダンスにアクションを費やすよう強いる。各ラウンド、クリーチャーは@Check[will|dc:37]セーヴを行わなければならない。このセーヴの結果は、そのクリーチャーが各ラウンドにダンスに費やさなければならないアクションの数を修正する。もしこれが原因で、そのクリーチャーが自分のターンに使用できる以上のアクションをダンスに費やすことになった場合、そのクリーチャーは体が耐えられるよりも速く動いたことによる@Damage[10d6]ダメージ(クリティカル失敗した場合はその2倍)を受ける。</p>\n<hr>\n<p><strong>クリティカル成功</strong>クリーチャーはダンスに費やさなければならないアクションの数を1減らす。</p>\n<p><strong>成功</strong>効果なし。</p>\n<p><strong>失敗</strong>クリーチャーはダンスに費やさなければならないアクションの数を1増やす。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーはダンスに費やさなければならないアクションの数を2増やす。</p>",
+      "stealth": "<p>(マスター)</p>",
       "name": "ダンス・オブ・デス/Dance Of Death",
       "description": "<p>不気味なオーケストラは、それを聞いたすべての者に、疲労で倒れるまで踊るよう強制する。</p>",
-      "disable": "<p>@Check[intimidation|dc:42|name:Frighten the Orchestra|traits:action:demoralize] (熟練)を3回行って、ダンサーと幽霊の音楽家の両方が致命的な踊りに参加しないよう怯ませる。あるいは、@Check[performance|dc:40|name:Disrupt Compulsion] (達人)を2回行って、強制を妨げるのに十分な不協和音の曲を奏でる。あるいは、@Check[religion|dc:42|name:Banish Spirits] (達人)を3回行って、祈りで霊を追放する。</p>"
+      "disable": "<p>@Check[intimidation|dc:42|name:Frighten the Orchestra|traits:action:demoralize] (エキスパート)を3回行って、ダンサーと幽霊の音楽家の両方が致命的な踊りに参加しないよう怯ませる。あるいは、@Check[performance|dc:40|name:Disrupt Compulsion] (マスター)を2回行って、強制を妨げるのに十分な不協和音の曲を奏でる。あるいは、@Check[religion|dc:42|name:Banish Spirits] (マスター)を3回行って、祈りで霊を追放する。</p>"
     }
   },
   "mapping": {

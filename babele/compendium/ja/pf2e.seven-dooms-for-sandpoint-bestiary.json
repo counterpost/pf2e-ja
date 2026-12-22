@@ -24,7 +24,7 @@
         },
         "9KHwXUjSzKnP6AIN": {
           "name": "唸る翼/Droning Wings",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>コロクスは、きらめく薄い絹のような羽を羽ばたかせ、音を和らげるブーンという羽音とともに、魅惑的な色彩のディスプレイを作り出す。コロクスが@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態である場合、その効果は終了し、コロクスは視認できるようになる。@Template[emanation|distance:30]内のすべてのクリーチャーは、@Check[will|dc:29]セーヴに成功しなければ、コロクスの次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}(大失敗時は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2})となる。この羽音を立てる羽が持続している限り、コロクスは完全耐性(音波ダメージ)を得る。コロクスは羽音を立てる羽を最大1分の間〈維持〉できる。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>コロクスは、きらめく薄い絹のような羽を羽ばたかせ、音を和らげるブーンという羽音とともに、魅惑的な色彩のディスプレイを作り出す。コロクスが@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態である場合、その効果は終了し、コロクスは視認できるようになる。@Template[emanation|distance:30]内のすべてのクリーチャーは、@Check[will|dc:29]セーヴに成功しなければ、コロクスの次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}(クリティカル失敗時は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2})となる。この羽音を立てる羽が持続している限り、コロクスは完全耐性(音波ダメージ)を得る。コロクスは羽音を立てる羽を最大1分の間〈維持〉できる。</p>"
         },
         "5VeD2S9TsGfOspa9": {
           "name": "吸い上げ/Siphon",
@@ -65,7 +65,7 @@
         },
         "uATa8vPXhj7r8fDr": {
           "name": "ノー・ブレス/No Breath",
-          "description": "<p>グリオスは話すとき以外は呼吸をせず、呼吸を必要とする効果(吸入毒など)に対して免疫である。</p>"
+          "description": "<p>グリオスは話すとき以外は呼吸をせず、呼吸を必要とする効果(吸入型の毒など)に対して免疫である。</p>"
         },
         "YHkXKmipljWLHYIU": {
           "name": "アザトースの過酷な呪い/Grim Curse of Azathoth",
@@ -88,11 +88,11 @@
       "items": {
         "GcNYP2C6NZEMOdrr": {
           "name": "ウェブ/Web",
-          "description": "<p><strong>ウェブ硬度</strong> 5</p>\n<p><strong>ウェブ HP</strong> 20</p>\n<p><strong>免疫</strong>殴打ダメージ、致命打、オブジェクトの完全耐性、刺突ダメージ、精密ダメージ</p>"
+          "description": "<p><strong>ウェブ硬度</strong> 5</p>\n<p><strong>ウェブ HP</strong> 20</p>\n<p><strong>完全耐性</strong>殴打ダメージ、致命打、オブジェクトの完全耐性、刺突ダメージ、精密ダメージ</p>"
         },
         "f33ibm0weYFRsbLf": {
           "name": "噴霧ウェブ/Spray Webbing",
-          "description": "<p><strong>トリガー</strong>クリーチャーがスティッキー・グリーターに隣接する圧力板を踏む。</p>\n<hr />\n<p><strong>効果</strong>スティッキー・グリーターは腹部を前方に急激に突き出して開き、トリガーとなったクリーチャーに厚い錬金術の蜘蛛の巣のシートを吹き付けながら、前方に傾く。同時に、スティッキー・グリーターは甲高い口笛のような音を出す。そのクリーチャーは@Check[reflex|dc:26]セーヴを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態になってその場に留め置かれ、大失敗すると@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態になる。この効果は、そのクリーチャーが[[/act escape dc=22]]{脱出}するか、自身を縛っている蜘蛛の巣が破壊されるまで持続する。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーがスティッキー・グリーターに隣接する圧力板を踏む。</p>\n<hr />\n<p><strong>効果</strong>スティッキー・グリーターは腹部を前方に急激に突き出して開き、トリガーとなったクリーチャーに厚い錬金術の蜘蛛の巣のシートを吹き付けながら、前方に傾く。同時に、スティッキー・グリーターは甲高い口笛のような音を出す。そのクリーチャーは@Check[reflex|dc:26]セーヴを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態になってその場に留め置かれ、クリティカル失敗すると@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態になる。この効果は、そのクリーチャーが[[/act escape dc=22]]{脱出}するか、自身を縛っている蜘蛛の巣が破壊されるまで持続する。</p>"
         }
       },
       "name": "スティッキー・グリーター/Sticky Greeter",
@@ -113,7 +113,7 @@
         },
         "SAZgCyar8SLZFJ6B": {
           "name": "ディスオリエンティング・ショット/Disorienting Shot",
-          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<hr />\n<p><strong>効果</strong> ガールンクは手配の獲物に対してショートボウで2回の〈ストライク〉を行う。両方が同じクリーチャーにヒットした場合、そのクリーチャーは@Check[will|dc:21]セーヴに成功しなければ、自身の次のターンの開始時まで(大失敗の場合はガールンクの次のターンの開始時まで)@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
+          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<hr />\n<p><strong>効果</strong> ガールンクは手配の獲物に対してショートボウで2回の〈ストライク〉を行う。両方が同じクリーチャーにヒットした場合、そのクリーチャーは@Check[will|dc:21]セーヴに成功しなければ、自身の次のターンの開始時まで(クリティカル失敗の場合はガールンクの次のターンの開始時まで)@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
         },
         "jcZnVOWY1j6tfCoM": {
           "name": "獲物を狩る/Hunt Prey",
@@ -245,7 +245,7 @@
         },
         "YqWqB6EYv3yk0LPh": {
           "name": "フライトフル・モーン/Frightful Moan",
-          "description": "<p>ゴーストは自らの運命を嘆き悲しみ、@Template[emanation|distance:30]{30フィート}以内にいる各生きているクリーチャーに@Check[will|dc:29|options:area-effect,inflicts:frightened]セーヴを行わせる。失敗すると、クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(大失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})となる。成功すると、クリーチャーは1分の間、このゴーストの恐るべき嘆きに対して一時的な免疫となる。</p>"
+          "description": "<p>ゴーストは自らの運命を嘆き悲しみ、@Template[emanation|distance:30]{30フィート}以内にいる各生きているクリーチャーに@Check[will|dc:29|options:area-effect,inflicts:frightened]セーヴを行わせる。失敗すると、クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})となる。成功すると、クリーチャーは1分の間、このゴーストの恐るべき嘆きに対して一時的な免疫となる。</p>"
         },
         "M7mGcRgzVr9C3wsW": {
           "name": "テレキネティック・アサルト/Telekinetic Assault",
@@ -265,7 +265,7 @@
         },
         "dALR9L0wlW2puqiD": {
           "name": "ステンチ/Stench",
-          "description": "<p>10フィート。このオーラに入るか、このオーラの中で自身のターンを開始したクリーチャーは、@Check[fortitude|dc:19|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}(大失敗の場合は、病気状態である限りさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1})となる。</p>\n<p>このオーラの中にいる間、クリーチャーは病気に対するセーヴと、病気状態から回復するための判定に-2の状況ペナルティを受ける。セーヴに成功したクリーチャーは、1分の間一時的な免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果: 悪臭}</p>"
+          "description": "<p>10フィート。このオーラに入るか、このオーラの中で自身のターンを開始したクリーチャーは、@Check[fortitude|dc:19|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}(クリティカル失敗の場合は、病気状態である限りさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1})となる。</p>\n<p>このオーラの中にいる間、クリーチャーは病気に対するセーヴと、病気状態から回復するための判定に-2の状況ペナルティを受ける。セーヴに成功したクリーチャーは、1分の間一時的な免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果: 悪臭}</p>"
         },
         "Qb7bNn98jqqwe6S8": {
           "name": "ヴォイド・ヒーリング"
@@ -304,7 +304,7 @@
         }
       },
       "routine": "<p>(2アクション)部屋の中の害虫の雲が空気を満たし、壁や天井から降り注ぎ、下の床から群がって湧き上がる。部屋の中のすべてのクリーチャーは、ハザードの最初のアクションで群れなす噛みつきの対象となる。2番目のアクションでは、群れなす害虫が特に密集し、エリア<strong>J3c</strong>内のランダムに決定された1体のクリーチャーに対して熱心に襲いかかる。そのクリーチャーがガスト熱に罹患しており、かつ段階4以下である場合、そのクリーチャーは直ちに@Check[fortitude|dc:30]セーヴを行わなければならない。失敗すると、そのガスト熱の段階が1ステップ進行する。</p>",
-      "stealth": "<p>(達人)</p>",
+      "stealth": "<p>(マスター)</p>",
       "name": "プロミス・オブ・プレイグズ/Promise of Plagues",
       "description": "<p>羽音を立てるハエの雲と這い回る虫の絨毯が、腐敗しかけた切り落とされた体の一部や悪臭を放つ肉塊が散乱する部屋を満たしている。</p>",
       "disable": "<p>害虫に静かにするよう命じるか、あるいは不潔物や腐敗物を洗い流してハザードを無害にするための3回の@Check[arcana|dc:33]または@Check[nature|dc:33]判定、カブリーリへの神聖なつながりを断ち切るための祈りを捧げる@Check[religion|dc:36]判定、あるいはハザードを10分の間不活性化させるための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第6階位、打ち消しDC29)</p>"
@@ -327,7 +327,7 @@
         },
         "o8cbkspx01eskehx": {
           "name": "恐るべき笑い/Terrifying Laugh",
-          "description": "<p><strong>使用制限</strong> 1分に1回</p>\n<hr />\n<p><strong>効果</strong>ガイストは@Template[emanation|distance:20]の中に魂を刺突切り裂くような笑い声を放ち、これはガイストの次のターンの開始時まで持続する。このエリアの中にいる、またはエリアに入るすべてのクリーチャーは、@Check[will|dc:26]セーヴに成功しなければならず、失敗するとパニックに陥った笑いに圧倒され、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(大失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})となる。クリーチャーは恐るべき哄笑1回につき1回しかセーヴを行わず、セーヴィング・スローに成功したクリーチャーは24時間の間、一時的な免疫となる。</p>"
+          "description": "<p><strong>使用制限</strong> 1分に1回</p>\n<hr />\n<p><strong>効果</strong>ガイストは@Template[emanation|distance:20]の中に魂を刺突切り裂くような笑い声を放ち、これはガイストの次のターンの開始時まで持続する。このエリアの中にいる、またはエリアに入るすべてのクリーチャーは、@Check[will|dc:26]セーヴに成功しなければならず、失敗するとパニックに陥った笑いに圧倒され、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})となる。クリーチャーは恐るべき哄笑1回につき1回しかセーヴを行わず、セーヴィング・スローに成功したクリーチャーは24時間の間、一時的な免疫となる。</p>"
         },
         "58ox9o6ljire079b": {
           "name": "ハーントの憤怒/Wrath of the Haunt",
@@ -355,10 +355,10 @@
           "description": "<p>このクリーチャーのストライクは、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のクリーチャーに対して追加で1d6の精密ダメージを与える。</p>"
         },
         "9PgsgSs2FeaigRls": {
-          "name": "サンドポイント・デヴィル・ロア/Sandpoint Devil Lore"
+          "name": "サンドポイント・デビル・ロア/Sandpoint Devil Lore"
         }
       },
-      "blurb": "サンドポイント・デヴィルの人間の信徒",
+      "blurb": "サンドポイント・デビルの人間の信徒",
       "name": "アセンデッド・ディサイプル/Ascended Disciple"
     },
     "The Watching Lords": {
@@ -372,7 +372,7 @@
       "stealth": "<p>(訓練済み)</p>",
       "name": "ザ・ウォッチング・ラーズ/The Watching Lords",
       "description": "<p>壁の凹みにある半神の彫像が動き、侵入者が通り過ぎるのを見守るように頭を巡らせているように見える。</p>",
-      "disable": "<p>@Check[thievery|dc:31](彫像に監視能力を与えている隠されたルーンを削り取る)、@Check[religion|dc:28](アビスの君主たちの注目から保護されるよう祈る)、または罠を打ち消しするための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消しDC26)</p>"
+      "disable": "<p>@Check[thievery|dc:31](彫像に監視能力を与えている隠されたルーンを削り取る)、@Check[religion|dc:28](アビスの君主たちの注目から保護されるよう祈る)、または罠を打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消しDC26)</p>"
     },
     "Serpentfolk Cultist": {
       "items": {
@@ -399,7 +399,7 @@
         },
         "VRDZl6y3aAge5VyP": {
           "name": "サーペント召喚/Raise Serpent",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ボーン・プロフェットは、@Template[emanation|distance:30]以内に存在する蛇、サーペントフォーク、または同様の蛇のようなクリーチャーの死体をアニメイトする。死体にある肉はすべて剥がれ落ち、それらはスケルトンとして立ち上がる。ボーン・プロフェットは、1体の大型クリーチャーを@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.sEgjgitJmwYYa4mV]{スケルタル・ジャイアント}として、または最大3体の中型クリーチャーを@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.FH58AcRBZIfrHKvv]{スケルタル・チャンピオン}として蘇らせることができる。死体が所持していたものによって、装備品や攻撃が異なる場合がある。</p>\n<p>これらのスケルトンはミニオン特徴を持ち、ボーン・プロフェットの制御下にある。ボーン・プロフェットは、精神集中特徴を持つ単一のアクションによって、これらすべてのミニオンに同じ命令を与えることができる。10分経過してもまだ残っているスケルトンのミニオンは、崩れて塵になる。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ボーン・プロフェットは、@Template[emanation|distance:30]以内に存在する蛇、サーペントフォーク、または同様の蛇のようなクリーチャーの死体をアニメイトする。死体にある肉はすべて剥がれ落ち、それらはスケルトンとして立ち上がる。ボーン・プロフェットは、1体の大型クリーチャーを@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.sEgjgitJmwYYa4mV]{スケルタル・ジャイアント}として、または最大3体の中型クリーチャーを@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.FH58AcRBZIfrHKvv]{スケルタル・チャンピオン}として蘇らせることができる。死体が所持していたものによって、装備品や攻撃が異なる場合がある。</p>\n<p>これらのスケルトンはミニオン特徴を持ち、ボーン・プロフェットの制御下にある。ボーン・プロフェットは、精神集中特徴を持つ1アクションによって、これらすべてのミニオンに同じ命令を与えることができる。10分経過してもまだ残っているスケルトンのミニオンは、崩れて塵になる。</p>"
         },
         "pkqZFkDwe6SFvUXX": {
           "name": "サーペントフォーク・ヴェノム/Serpentfolk Venom",
@@ -421,17 +421,17 @@
       "items": {
         "c3gUtrnAh1QoPfD4": {
           "name": "恐るべき叫び/Fearful Cry",
-          "description": "<p><strong>トリガー</strong>クリーチャーが頭蓋骨の視界に入り、頭蓋骨に発見される。</p>\n<hr />\n<p><strong>効果</strong> 6つすべての頭蓋骨の上にあるろうそくが燃え上がり、頭蓋骨は恐ろしく精神を麻痺させるような遠吠えを上げる。エリア<strong>F6</strong>、階段、または東の桶にいるすべてのクリーチャーは、@Check[will|dc:25]セーヴを行わなければならない。その後、この罠はイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となり、恐れ状態である限り@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、クリーチャーが恐れ状態ではなくなると、過去1分間の記憶が消去される。これにより、エリア<strong>E7a</strong>の階段の最上部にある隠し扉の知識がおそらく失われる。残るのは、そのエリアに戻ることに対する奇妙で長引く恐怖だけである。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーが頭蓋骨の視界に入り、頭蓋骨に発見される。</p>\n<hr />\n<p><strong>効果</strong> 6つすべての頭蓋骨の上にあるろうそくが燃え上がり、頭蓋骨は恐ろしく精神を麻痺させるような遠吠えを上げる。エリア<strong>F6</strong>、階段、または東の桶にいるすべてのクリーチャーは、@Check[will|dc:25]セーヴを行わなければならない。その後、この罠はイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となり、恐れている状態である限り@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、クリーチャーが恐れている状態ではなくなると、過去1分間の記憶が消去される。これにより、エリア<strong>E7a</strong>の階段の最上部にある隠し扉の知識がおそらく失われる。残るのは、そのエリアに戻ることに対する奇妙で長引く恐怖だけである。</p>"
         },
         "W9IiKDTv9Q49e7Hh": {
           "name": "ファイアー・ビーム/Fire Beam"
         }
       },
       "routine": "<p>(6アクション)イニシアチブの時点で、この罠は最初のアクションを使用して、対象を視認できない髑髏を丸々360度回転させ、その髑髏が対象を発見した時点で停止する。このアクションを6つすべての髑髏が対象を見るまで繰り返し、残りのアクションを使用してそれらの眼から火炎の光線を放つ。この罠はクリーチャー1体を1ラウンドにつき1回しか対象にできないため、対象の数がアクション数より少ない場合、罠が持つ追加のアクションは失われる。髑髏が1つ破壊されるたびに、この罠は1アクションを失う。</p>",
-      "stealth": "<p>(専門家)(髑髏の上の火のついていない蝋燭から、小さな煙が立ち上り始めるのに気づく)</p>",
+      "stealth": "<p>(エキスパート)(髑髏の上の火のついていない蝋燭から、小さな煙が立ち上り始めるのに気づく)</p>",
       "name": "スカルズ・オブ・フィアー・アンド・フレイム/Skulls of Fear and Flame",
       "description": "<p>黒いろうそくで飾られた頭蓋骨の列が床に置かれており、侵入者を発見するために暗視を使用する。地図上の赤い矢印は、頭蓋骨が向いている方向を示している。</p>",
-      "disable": "<p>髑髏に見つからずに部屋を移動するための@Check[stealth|dc:27](これは罠を無効化しないが、起動を防ぐことはできる)、眼窩の内側から隠されたルーンを巧みに削り取って隣接する髑髏を「盲目」にするための3回の@Check[thievery|dc:27]、または罠を打ち消しするための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消しDC25)</p>"
+      "disable": "<p>髑髏に見つからずに部屋を移動するための@Check[stealth|dc:27](これは罠を無効化しないが、起動を防ぐことはできる)、眼窩の内側から隠されたルーンを巧みに削り取って隣接する髑髏を「盲目」にするための3回の@Check[thievery|dc:27]、または罠を打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消しDC25)</p>"
     },
     "Divine Warden Of Haagenti": {
       "items": {
@@ -476,28 +476,28 @@
       "items": {
         "dyzYm3GYzX3zWWr0": {
           "name": "硫黄の雲/Brimstone Cloud",
-          "description": "<p><strong>トリガー</strong> 生きているクリーチャーが穴の縁から10フィート以内に近づく。</p>\n<hr />\n<p><strong>効果</strong> 穴からサンドポイント・デヴィルの煙を帯びて燃え盛る幻影が立ち上るように現れ、硫黄の臭いがする煙の柱が部屋に立ち込める。エリア<strong>H6</strong>にいるすべてのクリーチャーは@Check[fortitude|dc:28]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態（大失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態）となる。その後、この怪異はイニシアチブをロールする。</p>"
+          "description": "<p><strong>トリガー</strong> 生きているクリーチャーが穴の縁から10フィート以内に近づく。</p>\n<hr />\n<p><strong>効果</strong> 穴からサンドポイント・デビルの煙を帯びて燃え盛る幻影が立ち上るように現れ、硫黄の臭いがする煙の柱が部屋に立ち込める。エリア<strong>H6</strong>にいるすべてのクリーチャーは@Check[fortitude|dc:28]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態）となる。その後、この怪異はイニシアチブをロールする。</p>"
         }
       },
-      "routine": "<p>(1アクション；力術、火炎、オカルト)サンドポイント・デヴィルの煙を上げる幻視が穴の上に浮かび、火炎の翼を羽ばたかせ、頭を下げて部屋の中に火炎の@Template[cone|distance:30]を吐き出し、できるだけ多くのクリーチャーを標的にする。ガイストもこの火炎の爆発の標的になり得るが、その耐性が火炎に適用されることを忘れないこと。エリア内のすべてのクリーチャーは@Damage[7d6[fire]]ダメージを受ける(@Check[reflex|dc:28|basic|traits:fire,occult]セーヴ)。このセーヴィング・スローに大失敗したクリーチャーは、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態にもなる。この効果は感情、恐怖、精神のトレイトを持つ。</p>",
-      "stealth": "<p>(熟練)</p>",
-      "name": "フィアー・オブ・ザ・デヴィル/Fear of the Devil",
-      "description": "<p>サンドポイント・デヴィルの煙と火炎の幻影が、悪臭を放つ煙の突風とともに穴から出現する。</p>",
-      "disable": "<p>@Check[diplomacy|dc:30](達人)で、殺害された冒険者たちが残した不穏な恐怖をなだめて落ち着かせるか、あるいは@Check[religion|dc:30](達人)で、守護の祈りによってこのハザードを妨害する(どちらかのスキルで2回成功すると、このハザードは無効化される)</p>"
+      "routine": "<p>(1アクション；力術、火炎、オカルト)サンドポイント・デビルの煙を上げる幻視が穴の上に浮かび、火炎の翼を羽ばたかせ、頭を下げて部屋の中に火炎の@Template[cone|distance:30]を吐き出し、できるだけ多くのクリーチャーを標的にする。ガイストもこの火炎の爆発の標的になり得るが、その耐性が火炎に適用されることを忘れないこと。エリア内のすべてのクリーチャーは@Damage[7d6[fire]]ダメージを受ける(@Check[reflex|dc:28|basic|traits:fire,occult]セーヴ)。このセーヴィング・スローにクリティカル失敗したクリーチャーは、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態にもなる。この効果は感情、恐怖、精神のトレイトを持つ。</p>",
+      "stealth": "<p>(エキスパート)</p>",
+      "name": "フィアー・オブ・ザ・デビル/Fear of the Devil",
+      "description": "<p>サンドポイント・デビルの煙と火炎の幻影が、悪臭を放つ煙の突風とともに穴から出現する。</p>",
+      "disable": "<p>@Check[diplomacy|dc:30](マスター)で、殺害された冒険者たちが残した不穏な恐怖をなだめて落ち着かせるか、あるいは@Check[religion|dc:30](マスター)で、守護の祈りによってこのハザードを妨害する(どちらかのスキルで2回成功すると、このハザードは無効化される)</p>"
     },
     "Flesh for the Hollow Star": {
       "reset": "<p>アザトースの信者がその前で祈りを捧げて1時間を過ごすと、この罠は作動を停止し、再充填される。</p>",
       "items": {
         "XBiFbokC9xNtRiK5": {
           "name": "開眼/Open Eyes",
-          "description": "<p><strong>トリガー</strong>アザトースの信者ではない者が5フィート以内に近づくか、アザトースの信者ではない者がこの部屋にいるジラディニを攻撃する</p>\n<hr />\n<p><strong>効果</strong>球体の上に1ダースの目がまばたきながら開き、トリガーとなったクリーチャーを睨みつける。対象は@Check[will|dc:22]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}(大失敗なら@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2})となる。その後、この罠はイニシアチブをロールする。</p>"
+          "description": "<p><strong>トリガー</strong>アザトースの信者ではない者が5フィート以内に近づくか、アザトースの信者ではない者がこの部屋にいるジラディニを攻撃する</p>\n<hr />\n<p><strong>効果</strong>球体の上に1ダースの目がまばたきながら開き、トリガーとなったクリーチャーを睨みつける。対象は@Check[will|dc:22]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}(クリティカル失敗なら@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2})となる。その後、この罠はイニシアチブをロールする。</p>"
         }
       },
       "routine": "<p>(2アクション；死霊術、オカルト)目が口のように開き、鞭打つように絡み合う繊維を押し出し、エリア<strong>F19</strong>内、または部屋への入り口から10フィート以内にいる標的1体を攻撃する。この繊維は、単一の標的に対して1ラウンドにつき1回。を超えて攻撃することはできない。繊維の標的となったクリーチャーは、@Check[fortitude|traits:necromancy,occult|dc:22]セーヴを行わなければならない。このハザードによる毒ダメージで死亡したクリーチャーの体は溶けて山となり、その後裂けて開き、ギバリング・ムーサーが滑り出てくる。このクリーチャーは目に入ったアザトースの信者以外の者を攻撃するか、さもなければエリア<strong>F20</strong>へと滑り去り、湖の水の中で水しぶきを上げて旋回する。</p>\n<hr>\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[2d6[poison]]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[(2d6+7)[poison]]ダメージを受け、肉体と筋肉が弛緩してたるむため、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@Damage[(4d6+14)[poison]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。</p>",
       "stealth": "<p>(訓練済み)</p>",
       "name": "フレッシュ・フォー・ザ・ホロウ・スター/Flesh for the Hollow Star",
       "description": "<p>アザトースの肉と革の彫刻は、その表面全体に目が開く前に、うねり、かき混ぜられているように見える。その目はやがて口へと開き、ざらざらした繊維の長い鞭のような触手を伸ばして、歪んだ肉で祝福を授ける。</p>",
-      "disable": "<p>@Check[thievery|dc:23]を2回行うことで、彫刻の2つの主要な固定点の1つを引き剥がし、革と骨を床に無害に崩れ落ちさせる。または、秩序か善の信仰の信者が@Check[religion|dc:26]を行うことで、ハザードからアザトースの影響を追放する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第3階位、打ち消し DC20)でハザードを打ち消しする。</p>"
+      "disable": "<p>@Check[thievery|dc:23]を2回行うことで、彫刻の2つの主要な固定点の1つを引き剥がし、革と骨を床に無害に崩れ落ちさせる。または、秩序か善の信仰の信者が@Check[religion|dc:26]を行うことで、ハザードからアザトースの影響を追放する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第3階位、打ち消し DC20)でハザードを打ち消す。</p>"
     },
     "Mnoghoth": {
       "items": {
@@ -521,11 +521,11 @@
         },
         "VkmU3zCSF1tm61N6": {
           "name": "コマンド・コンフュージョン/Command Confusion",
-          "description": "<p><strong>トリガー</strong>クリーチャーがムノゴス(Mnoghoth)のマインドフォッグ(精神の霧)オーラに対するセーヴに失敗する</p>\n<hr />\n<p><strong>効果</strong> @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態のクリーチャーがそのラウンドに誰を攻撃するかを、GMがランダムに決定する代わりに、ムノゴスが決定する。選択された対象が混乱状態のクリーチャーの味方である場合、そのクリーチャーは即座に@Check[will|dc:25]セーヴを行うことができる。成功すると、その対象は混乱の通常ルール通りランダムに決定され、大成功すると、対象はもはや混乱状態ではなくなる。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーがムノゴス(Mnoghoth)のマインドフォッグ(精神の霧)オーラに対するセーヴに失敗する</p>\n<hr />\n<p><strong>効果</strong> @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態のクリーチャーがそのラウンドに誰を攻撃するかを、GMがランダムに決定する代わりに、ムノゴスが決定する。選択された対象が混乱状態のクリーチャーの味方である場合、そのクリーチャーは即座に@Check[will|dc:25]セーヴを行うことができる。成功すると、その対象は混乱の通常ルール通りランダムに決定され、クリティカル成功すると、対象はもはや混乱状態ではなくなる。</p>"
         },
         "7tCu8SPq0TpF1lJX": {
           "name": "マインドフォッグ・オーラ/Mindfog Aura",
-          "description": "<p>20フィート。このオーラの中でターンを開始したクリーチャーは、@Check[will|dc:25|options:area-effect,inflicts:confused]セーヴに成功しなければならず、失敗すると1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。成功した場合、そのクリーチャーは1分の間一時的な免疫となる。ムノゴスは、精神集中(concentrate)のトレイトを持つ単一のアクションとして、このオーラを抑制または起動できる。</p>"
+          "description": "<p>20フィート。このオーラの中でターンを開始したクリーチャーは、@Check[will|dc:25|options:area-effect,inflicts:confused]セーヴに成功しなければならず、失敗すると1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。成功した場合、そのクリーチャーは1分の間一時的な免疫となる。ムノゴスは、精神集中(concentrate)のトレイトを持つ1アクションとして、このオーラを抑制または起動できる。</p>"
         },
         "tNfhf1JnOxOHfY86": {
           "name": "エンベノム・ウェポン/Envenom Weapon",
@@ -559,10 +559,10 @@
     },
     "Lightlock": {
       "reset": "<p>ライトロックがエネルギーを回復するまでに1分かかり、その後は再び誘発させることができる。</p>",
-      "stealth": "<p>(熟練)</p>",
+      "stealth": "<p>(エキスパート)</p>",
       "name": "ライトロック/Lightlock",
       "description": "<p>壁の上の奇妙な霧の層が渦を巻いて激しく揺れ、突然、暗い霧の光線を部屋の中に数本発射する。</p>",
-      "disable": "<p>@Check[thievery|dc:27](達人)で、罠のエネルギーを集中させている隠されたルーンの一部を乱すか、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消し DC25)またはライトトレイトを持つ呪文で罠を打ち消しする。</p>"
+      "disable": "<p>@Check[thievery|dc:27](マスター)で、罠のエネルギーを集中させている隠されたルーンの一部を乱すか、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消し DC25)またはライトトレイトを持つ呪文で罠を打ち消す。</p>"
     },
     "Minargul": {
       "items": {
@@ -717,7 +717,7 @@
         },
         "q9qnT4OPhxU6cbs9": {
           "name": "デビルズ・カースト・ブレス/Devil's Cursed Breath",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ジョルダスは自身の舌を噛み切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。エリア内の各クリーチャーは@Check[reflex|dc:26|options:area-effect,damaging-effect]セーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[7d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[10d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって病気1となり、呪われる。犠牲者の火傷が完全に消えることはなく、呪われたクリーチャーは絶え間ない痛みからすべての攻撃に－2のステータス・ペナルティを受ける。治癒によって火傷の外見が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで解消される。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.khL2A1slsnufpJp4]{効果：デヴィルズ・カースド・ブレス}</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ジョルダスは自身の舌を噛み切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。エリア内の各クリーチャーは@Check[reflex|dc:26|options:area-effect,damaging-effect]セーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[7d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[10d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって不調1状態となり、呪われる。犠牲者の火傷が完全に消えることはなく、呪われたクリーチャーは絶え間ない痛みからすべての攻撃に－2のステータス・ペナルティを受ける。治癒によって火傷の外見が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで解消される。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.khL2A1slsnufpJp4]{効果：デビルズ・カースド・ブレス}</p>"
         }
       },
       "blurb": "男性のヒューマンのバード",
@@ -733,7 +733,7 @@
       },
       "name": "コープスライト・ミスト/Corpselight Mist",
       "description": "<p>緑色に光る霧の激しく渦巻く蒸気が、深さ30フィートの裂け目を満たしている。</p>",
-      "disable": "<p>@Check[religion|dc:28]を行って、悪ではない任意の神格に祈りを捧げて霧を霧散させることで、ここにおけるカブリーリの影響を打ち消しする。または、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第3階位；打ち消し DC23)で、霧を24時間の間打ち消しする。</p>"
+      "disable": "<p>@Check[religion|dc:28]を行って、悪ではない任意の神格に祈りを捧げて霧を霧散させることで、ここにおけるカブリーリの影響を打ち消す。または、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第3階位；打ち消し DC23)で、霧を24時間の間打ち消す。</p>"
     },
     "Stickfoot": {
       "skillSpecialAthletics": [
@@ -751,7 +751,7 @@
         },
         "VMzhTqEkTw0QRQvq": {
           "name": "アンキャニー・クライマー/Uncanny Climber",
-          "description": "<p>ジャイアント・ゲッコーの足は、どんなに滑りやすかったり切り立っていたりしても、事実上あらゆる表面を登ることを可能にする。ジャイアント・ゲッコーが@UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{〈登攀〉}するために《運動》の判定を行って大失敗した場合、代わりに失敗となる。</p>"
+          "description": "<p>ジャイアント・ゲッコーの足は、どんなに滑りやすかったり切り立っていたりしても、事実上あらゆる表面を登ることを可能にする。ジャイアント・ゲッコーが@UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{〈登攀〉}するために《運動》の判定を行ってクリティカル失敗した場合、代わりに失敗となる。</p>"
         }
       },
       "name": "スティックフット/Stickfoot",
@@ -831,7 +831,7 @@
         }
       },
       "routine": "<p>(2アクション)泡は、このハザードの最初の1アクション目で激しく音を立てて弾け、空気を有毒な蒸気で満たす。これにより、エリア<strong>J3b</strong>内のすべてのクリーチャーに@Damage[6d6[poison]]ダメージ(@Check[fortitude|dc:30|basic]セーヴ)を与える。息を止めているクリーチャーは、このセーヴに+4の状況ボーナスを得る。このハザードの2アクション目に、泡はエリア<strong>J3b</strong>内のランダムな対象に毒素放出を行う。</p>",
-      "stealth": "<p>(達人)</p>",
+      "stealth": "<p>(マスター)</p>",
       "name": "ブレス・オブ・ブラッド/Breath of Blood",
       "description": "<p>激しく渦巻く血の池が泡立ち沸き立っており、定期的に有害な蒸気を空気中に放出している。</p>",
       "disable": "<p>血液からその魔力を引き出し、凝固させて不活性化させるための3回の@Check[nature|dc:33]または@Check[occultism|dc:33]判定、カブリーリへの神聖なつながりを断ち切るための祈りを捧げる@Check[religion|dc:36]判定、あるいはこのハザードを10分の間不活性化させるための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第6ランク、打ち消し DC29)</p>"
@@ -880,7 +880,7 @@
         },
         "49xv61tdfV6J6P29": {
           "name": "ディスコーポレート/Discorporate",
-          "description": "<p>ワーム・ザット・ウォークスが0 HPに減少したとき、それは肉体を解体し、その体を構成する虫たちが四方八方に散り散りになる。もし一匹の虫でも逃げ延びたなら、ワーム・ザット・ウォークスは通常[[/gmr 1d10 #Re-Form]]{1d10日}かかるプロセスを経て、最終的に再形成される。</p>\n<p>正確な状況や周囲の環境によって、ワーム・ザット・ウォークスの敵が逃げる虫たちを逃げ切る前に仕留めるためにどれだけの時間があるかが決まるが、通常、敵にはわずか1ラウンドしか与えられない。一般的に、これにはワーム・ザット・ウォークスが倒れたスペースに対して、1ラウンド以内に範囲効果またはスプラッシュ武器を適用する必要がある。そのスペースに任意の量の範囲ダメージまたはスプラッシュ・ダメージが与えられた後、ダメージを与えたキャラクターは@Check[flat|dc:15]判定を行わなければならない。そのエリアに対して行われるその後の範囲ダメージまたはスプラッシュ・ダメージ効果ごとに、この難易度判定の DCは2減少し、最低で DC 5になる。これらの判定のいずれかに成功した場合、虫は一匹も逃げられず、ワーム・ザット・ウォークスは永久に破壊される。</p>\n<p>GMの裁量により、虫を罠にかけるなどの賢い手段によって、ワーム・ザット・ウォークスにとどめを刺すための猶予時間が延長される場合がある。</p>"
+          "description": "<p>ワーム・ザット・ウォークスが0 HPに減少したとき、それは肉体を解体し、その体を構成する虫たちが四方八方に散り散りになる。もし一匹の虫でも逃げ延びたなら、ワーム・ザット・ウォークスは通常[[/gmr 1d10 #Re-Form]]{1d10日}かかるプロセスを経て、最終的に再形成される。</p>\n<p>正確な状況や周囲の環境によって、ワーム・ザット・ウォークスの敵が逃げる虫たちを逃げ切る前に仕留めるためにどれだけの時間があるかが決まるが、通常、敵にはわずか1ラウンドしか与えられない。一般的に、これにはワーム・ザット・ウォークスが倒れたスペースに対して、1ラウンド以内に範囲効果またはスプラッシュ武器を適用する必要がある。そのスペースに任意の量の範囲ダメージまたは飛散ダメージが与えられた後、ダメージを与えたキャラクターは@Check[flat|dc:15]判定を行わなければならない。そのエリアに対して行われるその後の範囲ダメージまたは飛散ダメージ効果ごとに、この難易度判定の DCは2減少し、最低で DC 5になる。これらの判定のいずれかに成功した場合、虫は一匹も逃げられず、ワーム・ザット・ウォークスは永久に破壊される。</p>\n<p>GMの裁量により、虫を罠にかけるなどの賢い手段によって、ワーム・ザット・ウォークスにとどめを刺すための猶予時間が延長される場合がある。</p>"
         },
         "ssgjITHPLsYfGEn3": {
           "name": "クイックンド・キャスティング/Quickened Casting",
@@ -925,7 +925,7 @@
         },
         "sCv6nwuflODCdMaO": {
           "name": "前兆の眼差し/Portentous Gaze",
-          "description": "<p>30フィート。クリーチャーがこのオーラの中でターンを終了したとき、それは@Check[will|dc:31]セーヴを行わなければならない。失敗したクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}(大失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2})となる。</p>\n<p>モスマンは、精神集中トレイトを持つ単一のアクションで、このオーラを起動または停止できる。</p>"
+          "description": "<p>30フィート。クリーチャーがこのオーラの中でターンを終了したとき、それは@Check[will|dc:31]セーヴを行わなければならない。失敗したクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2})となる。</p>\n<p>モスマンは、精神集中トレイトを持つ1アクションで、このオーラを起動または停止できる。</p>"
         },
         "OhL4iYLf0PKLjM4R": {
           "name": "チェンジ・シェイプ",
@@ -937,7 +937,7 @@
         },
         "Wm8dymSLkG00xtyc": {
           "name": "恐怖を抽出する/Extract Fear",
-          "description": "<p>レッド・ビショップは30フィート以内にいる視認できる@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態のクリーチャーに片手を伸ばし、そのクリーチャーの恐怖を引き抜いて喰らうために掴み取るような動作をする。レッド・ビショップは自身のヒット・ポイントを@Damage[(7d8+8)[healing]]回復し、対象のクリーチャーは怯え状態を失うが、他の感情も心から引き出されて無駄に消え去るため、精神的トラウマと心自体に奇妙な麻痺が生じ、@Check[will|dc:34]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@Damage[3d6[mental]]ダメージを受ける。</p>\n<p><strong>失敗</strong>対象は@Damage[6d6[mental]]ダメージを受け、自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@Damage[12d6[mental]]ダメージを受け、レストレーションなどの効果によって状態が取り除かれるまで愚鈍1となる。</p>"
+          "description": "<p>レッド・ビショップは30フィート以内にいる視認できる@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態のクリーチャーに片手を伸ばし、そのクリーチャーの恐怖を引き抜いて喰らうために掴み取るような動作をする。レッド・ビショップは自身のヒット・ポイントを@Damage[(7d8+8)[healing]]回復し、対象のクリーチャーは恐れている状態を失うが、他の感情も心から引き出されて無駄に消え去るため、精神的トラウマと心自体に奇妙な麻痺が生じ、@Check[will|dc:34]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@Damage[3d6[mental]]ダメージを受ける。</p>\n<p><strong>失敗</strong>対象は@Damage[6d6[mental]]ダメージを受け、自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@Damage[12d6[mental]]ダメージを受け、レストレーションなどの効果によって状態が取り除かれるまで混濁1状態となる。</p>"
         },
         "iommO8SU4yNamwC1": {
           "name": "フォーカス・ゲイズ/Focus Gaze",
@@ -974,7 +974,7 @@
         },
         "UIgdlwmkkFjjq6Kl": {
           "name": "不安のオーラ/Unsettled Aura",
-          "description": "<p>30フィート。ゴスレグは、思考するクリーチャーの心を不安にさせる不協和エネルギーのフィールドを投影する。ゴスレグから30フィート以内にいるマインドレスではないクリーチャーは、意志セーヴに-1の状況ペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.aOpSI5tApXF5xHCM]{効果：不穏なオーラ}</p>"
+          "description": "<p>30フィート。ゴスレグは、思考するクリーチャーの心を不安にさせる不協和エネルギーのフィールドを投影する。ゴスレグから30フィート以内にいるマインドレスではないクリーチャーは、意志セーヴに-1のステータス・ペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.aOpSI5tApXF5xHCM]{効果：不穏なオーラ}</p>"
         },
         "Fp4obYTKAlnrpeFi": {
           "name": "チェンジ・シェイプ",
@@ -982,7 +982,7 @@
         },
         "pTowxMM6c9JCvVGF": {
           "name": "マインド・ボルト/Mind Bolt",
-          "description": "<p>ゴスレグは不協和な精神エネルギーのフィールドを集中させ、60フィート以内にいる敵の精神に投影する。対象は@Damage[6d6[mental]]ダメージを受ける(@Check[will|dc:30|basic]セーヴ)。大失敗の場合、そのクリーチャーはさらに[[/gmr 1d4 #rounds]]{1d4ラウンド}の間@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態になる。</p>"
+          "description": "<p>ゴスレグは不協和な精神エネルギーのフィールドを集中させ、60フィート以内にいる敵の精神に投影する。対象は@Damage[6d6[mental]]ダメージを受ける(@Check[will|dc:30|basic]セーヴ)。クリティカル失敗の場合、そのクリーチャーはさらに[[/gmr 1d4 #rounds]]{1d4ラウンド}の間@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態になる。</p>"
         }
       },
       "blurb": "ゴスレグの異能個体",
@@ -1018,7 +1018,7 @@
         },
         "voG8n2irt09cUOF7": {
           "name": "サクリファイス・ポーン/Sacrifice Pawn",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ヴィズミヴールは味方に対してダガーによる〈ストライク〉を行い、この〈ストライク〉の結果を1段階高い成功度に変更する。この〈ストライク〉によってその味方が死亡した場合、犠牲になった味方の生命力が傷口から赤い炎のように流れ出してヴィズミヴールの体に流れ込み、彼女のヒット・ポイントを@Damage[10d6[healing]]回復させ、1分の間彼女を@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック}状態にする。彼女はこの追加のアクションを〈ストライク〉または〈ストライド〉に使用できる。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ヴィズミヴールは味方に対してダガーによる〈ストライク〉を行い、この〈ストライク〉の結果を1段階高い成功段階に変更する。この〈ストライク〉によってその味方が死亡した場合、犠牲になった味方の生命力が傷口から赤い炎のように流れ出してヴィズミヴールの体に流れ込み、彼女のヒット・ポイントを@Damage[10d6[healing]]回復させ、1分の間彼女を@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック}状態にする。彼女はこの追加のアクションを〈ストライク〉または〈ストライド〉に使用できる。</p>"
         },
         "pkqZFkDwe6SFvUXX": {
           "name": "サーペントフォーク・ヴェノム",
@@ -1046,7 +1046,7 @@
         },
         "dALR9L0wlW2puqiD": {
           "name": "ステンチ",
-          "description": "<p>10フィート。このオーラに入るか、オーラ内でターンを開始したクリーチャーは、@Check[fortitude|dc:22|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態(大失敗の場合はさらに、病気状態である限り@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態)になる。</p>\n<p>このオーラの中にいる間、クリーチャーは病気状態から回復するためのセーヴおよび病気に対するセーヴに-2の環境ペナルティを受ける。セーヴに成功したクリーチャーは、1分の間一時的な免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果：悪臭}</p>"
+          "description": "<p>10フィート。このオーラに入るか、オーラ内でターンを開始したクリーチャーは、@Check[fortitude|dc:22|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態(クリティカル失敗の場合はさらに、病気状態である限り@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態)になる。</p>\n<p>このオーラの中にいる間、クリーチャーは病気状態から回復するためのセーヴおよび病気に対するセーヴに-2の環境ペナルティを受ける。セーヴに成功したクリーチャーは、1分の間一時的な免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果：悪臭}</p>"
         },
         "Qb7bNn98jqqwe6S8": {
           "name": "ヴォイド・ヒーリング"
@@ -1127,17 +1127,17 @@
           "description": "<p><strong>トリガー</strong>クリーチャーが扉を開けようとするか、〈ストライク〉や呪文で扉にダメージを与える</p>\n<hr />\n<p><strong>効果</strong>扉はトリガーとなったクリーチャーの耳元で囁き、次の3つの言語のいずれかで話しかける：ショアンティ語、サーシロン語、またはヴァリシア語。対象のクリーチャーがこれらの言語のいずれかを話す場合、最も話し慣れている言語で囁きを聞く。対象がこれらの言語を話さない場合、罠の囁きは効果を持たない。対象が囁きを理解した場合、罠は対象にサジェスチョンをキャストし(@Check[will|dc:25]セーヴ)、女主人であるリララルーが到着するまで、「扉の前で衛兵として立ち、その先にある部屋に入ろうと通り抜けようとする者と戦う」よう提案する。かつては、この囁きはリララルーにも警告を送っていたが、彼女はとうの昔に去っているため、PC達は強力なルーンロードの弟子の到来を恐れる必要はない。</p>"
         }
       },
-      "stealth": "<p>(熟練)</p>",
+      "stealth": "<p>(エキスパート)</p>",
       "name": "ウィスパーズ・フロム・ロング・アゴー/Whispers from Long Ago",
       "description": "<p>扉が開けられると、不穏な囁きが外に向かって広がり、侵入を企てた者の精神に入り込む。</p>",
-      "disable": "<p>扉の周囲に巧妙に隠されたトリガーのルーンを削り取るための@Check[thievery|dc:27](マスター)、または罠を打ち消しするための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4ランク、打ち消し DC23)</p>"
+      "disable": "<p>扉の周囲に巧妙に隠されたトリガーのルーンを削り取るための@Check[thievery|dc:27](マスター)、または罠を打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4ランク、打ち消し DC23)</p>"
     },
     "Devil's Breath": {
       "reset": "<p>デビルズ・ブレスは1時間後に自動的に再装填される。</p>",
       "items": {
         "DoFn41kj4boZ6xAp": {
           "name": "煙の吐息/Exhale Smoke",
-          "description": "<p><strong>トリガー</strong>ゴブリン以外のクリーチャーが、剥製のサンドポイント・デヴィルから10フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>剥製のサンドポイント・デヴィルが前方に突進し、顎を開け、血も凍るような遠吠えと悪臭を放つ灰色の煙を吐き出す。罠の南側(ピットへと通じる扉まで届く範囲)に向けられた@Template[cone|distance:30]の中にいるすべてのクリーチャーは、@Check[fortitude|dc:22|options:area-effect,inflicts:enfeebled]セーヴを行わなければならず、失敗すると1時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となり(大失敗の場合は8時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる)。</p>"
+          "description": "<p><strong>トリガー</strong>ゴブリン以外のクリーチャーが、剥製のサンドポイント・デビルから10フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>剥製のサンドポイント・デビルが前方に突進し、顎を開け、血も凍るような遠吠えと悪臭を放つ灰色の煙を吐き出す。罠の南側(ピットへと通じる扉まで届く範囲)に向けられた@Template[cone|distance:30]の中にいるすべてのクリーチャーは、@Check[fortitude|dc:22|options:area-effect,inflicts:enfeebled]セーヴを行わなければならず、失敗すると1時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となり(クリティカル失敗の場合は8時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる)。</p>"
         }
       },
       "name": "デビルズ・ブレス",
@@ -1263,11 +1263,11 @@
         },
         "0Fov7JFb1MdJaHxP": {
           "name": "イベージョン/Evasion",
-          "description": "<p>カンカーが反応セーヴで成功をロールしたとき、彼は代わりに大成功を得る。</p>"
+          "description": "<p>カンカーが反応セーヴで成功をロールしたとき、彼は代わりにクリティカル成功を得る。</p>"
         },
         "DU4FmtvzdaEohExI": {
           "name": "ステンチ",
-          "description": "<p>10フィート。このオーラに入るか、オーラ内でターンを開始したクリーチャーは、@Check[fortitude|dc:29|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴィング・スローに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(大失敗した場合は、sickened状態である限りさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる)。</p>\n<p>このオーラの中にいる間、クリーチャーは病気に対するセーヴィング・スローと、sickened状態から回復するための判定に-2の状況ペナルティを受ける。セーヴィング・スローに成功したクリーチャーは、1分の間一時的な免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果:悪臭}</p>"
+          "description": "<p>10フィート。このオーラに入るか、オーラ内でターンを開始したクリーチャーは、@Check[fortitude|dc:29|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴィング・スローに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗した場合は、sickened状態である限りさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる)。</p>\n<p>このオーラの中にいる間、クリーチャーは病気に対するセーヴィング・スローと、sickened状態から回復するための判定に-2の状況ペナルティを受ける。セーヴィング・スローに成功したクリーチャーは、1分の間一時的な免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果:悪臭}</p>"
         },
         "gfMJhKC18BGS96q4": {
           "name": "ヴォイド・ヒーリング"
@@ -1379,7 +1379,7 @@
         },
         "WVChw6DFgtcfsrAf": {
           "name": "嘴と鉤爪/Beaks and Talons",
-          "description": "<p>この悪魔的な群れの怒れるつつきと引っかきは、スウォームのスペースにいる各敵に@Damage[2d6[piercing],2d6[slashing]]ダメージを与える(@Check[reflex|dc:25|basic]セーヴ)。セーヴに大失敗したクリーチャーは、鳥たちが対象の顔に攻撃を集中させるため、[[/gmr 1d4 #rounds]]{1d4ラウンド}の間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>"
+          "description": "<p>この悪魔的な群れの怒れるつつきと引っかきは、スウォームのスペースにいる各敵に@Damage[2d6[piercing],2d6[slashing]]ダメージを与える(@Check[reflex|dc:25|basic]セーヴ)。セーヴにクリティカル失敗したクリーチャーは、鳥たちが対象の顔に攻撃を集中させるため、[[/gmr 1d4 #rounds]]{1d4ラウンド}の間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>"
         }
       },
       "blurb": "レイヴン・スウォームの異能個体",
@@ -1410,22 +1410,22 @@
         },
         "abGmJgduMKED2VeX": {
           "name": "吸血/Chupar",
-          "description": "<p><strong>必要条件</strong>チュパカブラがクリーチャーを@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態にしている。</p>\n<hr />\n<p><strong>効果</strong>チュパカブラは掴んでいるクリーチャーから血を吸う。チュパカブラは1分の間@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック}状態となり、その追加のアクションは〈ストライク〉および〈ストライド〉アクションにのみ使用できる。チュパカブラはこの方法で加速状態になっている間は、再び吸血を使用できない。</p>\n<p>チュパカブラによって血を吸い取られたクリーチャーは、回復(種類や量を問わない)を受けるまで@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。</p>"
+          "description": "<p><strong>必要条件</strong>チュパカブラがクリーチャーを@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態にしている。</p>\n<hr />\n<p><strong>効果</strong>チュパカブラは掴んでいるクリーチャーから血を吸う。チュパカブラは1分の間@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック}状態となり、その追加のアクションは〈ストライク〉および〈ストライド〉アクションにのみ使用できる。チュパカブラはこの方法でクイック状態になっている間は、再び吸血を使用できない。</p>\n<p>チュパカブラによって血を吸い取られたクリーチャーは、回復(種類や量を問わない)を受けるまで@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。</p>"
         },
         "UmF9ATrgifYyt9He": {
           "name": "パウンス/Pounce",
-          "description": "<p>チュパカブラは〈ストライド〉を行い、その移動の終了時に〈ストライク〉を1回行う。チュパカブラがこのアクションを@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態で開始した場合、この能力の〈ストライク〉が終了するまで隠れた状態を維持する。</p>"
+          "description": "<p>チュパカブラは〈ストライド〉を行い、その移動の終了時に〈ストライク〉を1回行う。チュパカブラがこのアクションを@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態で開始した場合、この能力の〈ストライク〉が終了するまで隠れている状態を維持する。</p>"
         },
         "cqrFa6Vv4ysyzmgT": {
           "name": "翼の乱舞/Wing Flurry",
-          "description": "<p>この偽のデヴィルの棘だらけの翼は、典型的な近接の選択肢を提供しないが、飛びながら敵を引っかいたり切り裂いたりするために使用できる。この翼のあるチュパカブラは、敵のスペースを@UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{〈すり抜ける〉}ことを試みる。そうする際、翼を猛烈に羽ばたかせ、その《軽業》判定に+2の状況ボーナスを得る。成功した場合、すり抜けたクリーチャーに@Damage[4d6[slashing]]ダメージを与える(大成功の場合は@Damage[8d6[slashing]]ダメージ)。</p>"
+          "description": "<p>この偽のデビルの棘だらけの翼は、典型的な近接の選択肢を提供しないが、飛びながら敵を引っかいたり切り裂いたりするために使用できる。この翼のあるチュパカブラは、敵のスペースを@UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{〈すり抜ける〉}ことを試みる。そうする際、翼を猛烈に羽ばたかせ、その《軽業》判定に+2の状況ボーナスを得る。成功した場合、すり抜けたクリーチャーに@Damage[4d6[slashing]]ダメージを与える(クリティカル成功の場合は@Damage[8d6[slashing]]ダメージ)。</p>"
         },
         "hegoW9J1eMFWn0I6": {
           "name": "掴み"
         }
       },
       "blurb": "チュパカブラの異能個体",
-      "name": "フォルス・デヴィル/False Devil",
+      "name": "フォルス・デビル/False Devil",
       "publicNotes": "<p>These notorious predators have an undeniable thirst for blood. Chupacabras prefer to prey upon the weak and slow, often hiding in wait and watching potential prey for long periods before attacking. Spry and stealthy, they most often make their homes in areas of high grass and protective rock, their slightly reflective scales allowing them to blend in well with such surroundings.</p>\n<p>Chupacabras prefer to eat lone travelers and farm animals (particularly goats), and leave little evidence of their presence apart from the grisly, blood-drained husks of their meals. Their tendency to stay out of sight combined with their naturally nocturnal activity often leads superstitious locals to conclude the worst, imagining that a particularly reckless vampire lives in the area.</p>\n<p>A typical chupacabra measures nearly 5-1/2 feet from its muzzle to the tip of its spiny tail, and it stands just under 4 feet tall. With their slight build and lightweight bones, most weigh close to 100 pounds. They mate rarely and only during the hottest months, with the females each producing a single egg that hatches into a tiny, dehydrated creature. The mother typically leaves helpless prey in her cave so the hatchling can immediately feed.</p>\n<p>Although chupacabras are typically solitary creatures, they have been known to form small gangs in bountiful areas. Members of these groups work well together, growing bold enough to attack larger animals, small herds, and otherwise more dangerous prey. Stories of chupacabras attacking travelers or laying siege to farmhouses typically stem from the hunting practices of such gangs. Regions where chupacabra activity like this is more common often have complex and colorful myths and tall tales about chupacabra capabilities or motive-and a few of the claims, such as that some chupacabras can fly, are all too true.</p>"
     },
     "Glorkus": {
@@ -1478,37 +1478,37 @@
         },
         "oKuYToU9Nv9ALIIv": {
           "name": "リジュヴェネーション",
-          "description": "<p>グレイヴナイトが破壊されたとき、その鎧は[[/gmr 1d10 #days]]{1d10日}かけてその肉体を再構築する。生きた宿主が鎧を着用している場合は、より早く再構築される。それ以前に肉体が破壊された場合、このプロセスは再スタートする。</p>\n<p>グレイヴナイトを完全に破壊するには、鎧を消滅させる(@UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{ディスインテグレート}など)、鎧をクリエイションのフォージに運ぶ、あるいは火山の中心部に投げ込むしかない。</p>"
+          "description": "<p>グレイブナイトが破壊されたとき、その鎧は[[/gmr 1d10 #days]]{1d10日}かけてその肉体を再構築する。生きた宿主が鎧を着用している場合は、より早く再構築される。それ以前に肉体が破壊された場合、このプロセスは再スタートする。</p>\n<p>グレイブナイトを完全に破壊するには、鎧を消滅させる(@UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{ディスインテグレート}など)、鎧をクリエイションのフォージに運ぶ、あるいは火山の中心部に投げ込むしかない。</p>"
         },
         "xH6NrBw4bYEHU7e3": {
           "name": "サクリリジャス・オーラ/Sacrilegious Aura",
-          "description": "<p>30フィート。このオーラの中にいるクリーチャーが生命力呪文や能力を使用したとき、グレイヴナイトは自動的にそれを打ち消ししようと試みる。この時の打ち消し修正値は[[/r 1d20+13 #Counteract]]{+13}である。</p>"
+          "description": "<p>30フィート。このオーラの中にいるクリーチャーが生命力呪文や能力を使用したとき、グレイブナイトは自動的にそれを打ち消そうと試みる。この時の打ち消し修正値は[[/r 1d20+13 #Counteract]]{+13}である。</p>"
         },
         "8R3jmOcyIfgNNdKr": {
           "name": "ヴォイド・ヒーリング"
         },
         "1UmNfowZ4HWxS9rx": {
           "name": "デバステーティング・ブラスト/Devastating Blast",
-          "description": "<p>グレイヴナイトはエネルギーの@Template[cone|distance:30]を放出する。エリア内のクリーチャーは@Damage[4d12[fire]|options:area-damage]ダメージを受ける(@Check[reflex|dc:24|basic|options:area-effect]セーヴ)。</p>\n<p>グレイヴナイトはこの能力を[[/gmr 1d4 #Recharge Devastating Blast]]{1d4ラウンド}に1回使用できる。</p>"
+          "description": "<p>グレイブナイトはエネルギーの@Template[cone|distance:30]を放出する。エリア内のクリーチャーは@Damage[4d12[fire]|options:area-damage]ダメージを受ける(@Check[reflex|dc:24|basic|options:area-effect]セーヴ)。</p>\n<p>グレイブナイトはこの能力を[[/gmr 1d4 #Recharge Devastating Blast]]{1d4ラウンド}に1回使用できる。</p>"
         },
         "oVn3oZARiqT7Hf3P": {
           "name": "ドッグスライサーの残虐/Dogslicer Cruelty",
-          "description": "<p>ドッグスライサーによるクリティカルヒット時、リプナゲットは刃を引き抜く際に犠牲者の肉体をむしり取る。標的はその痛みから@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態になり、病気状態である限り@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になる。</p>"
+          "description": "<p>ドッグスライサーによるクリティカルヒット時、リプナゲットは刃を引き抜く際に犠牲者の肉体をむしり取る。標的はその痛みから@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態になり、不調状態である限り@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になる。</p>"
         },
         "snOrUVs5f8v8gtuP": {
           "name": "グレイブナイツ・カース/Graveknight's Curse",
-          "description": "<p>この呪いは、グレイヴナイトの鎧を少なくとも1時間着用した者に影響を与える。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[will|dc:24]セーヴ</p>\n<hr />\n<p><strong>潜伏期</strong> 1時間</p>\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}、かつ鎧を外せない(1日)</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅2}、クリーチャーの移動速度が10減少し、かつ鎧を外せない(1日)</p>\n<p><strong>第3段階</strong>死亡し、鎧のグレイヴナイトへと変化する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.6rnB7nK6J6zF4vea]{効果: グレイヴナイトの呪い}</p>"
+          "description": "<p>この呪いは、グレイブナイトの鎧を少なくとも1時間着用した者に影響を与える。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[will|dc:24]セーヴ</p>\n<hr />\n<p><strong>潜伏期</strong> 1時間</p>\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}、かつ鎧を外せない(1日)</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅2}、クリーチャーの移動速度が10減少し、かつ鎧を外せない(1日)</p>\n<p><strong>第3段階</strong>死亡し、鎧のグレイブナイトへと変化する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.6rnB7nK6J6zF4vea]{効果: グレイブナイトの呪い}</p>"
         },
         "cYzNZC3Tju4useHD": {
           "name": "ファントム・マウント/Phantom Mount",
-          "description": "<p>リプナゲットの騎乗獣は、スティックフットという名のジャイアント・ゲッコー(HP 37、AC 19、頑健+11、反応+8、意志+7)である。</p>\n<hr />\n<p>グレイヴナイトは@UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{マーベラス・マウント}に準じて超自然的な騎乗獣を召喚する。この呪文の効果はグレイヴナイトのレベルの半分に等しいレベルまで上昇したものとして扱う。</p>\n<p><em>ファントム・スティード</em>とは異なり、その騎乗獣のACとセーヴィング・スロー・ボーナスはすべてグレイヴナイトよりも4低く、騎乗獣のヒット・ポイントはグレイヴナイトの3分の1(端数切り捨て)となる。</p>\n<p>騎乗獣が破壊された場合、グレイヴナイトはこの能力を再度使用するまでに1時間待たなければならない。</p>"
+          "description": "<p>リプナゲットの騎乗獣は、スティックフットという名のジャイアント・ゲッコー(HP 37、AC 19、頑健+11、反応+8、意志+7)である。</p>\n<hr />\n<p>グレイブナイトは@UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{マーベラス・マウント}に準じて超自然的な騎乗獣を召喚する。この呪文の効果はグレイブナイトのレベルの半分に等しいレベルまで上昇したものとして扱う。</p>\n<p><em>ファントム・スティード</em>とは異なり、その騎乗獣のACとセーヴィング・スロー・ボーナスはすべてグレイブナイトよりも4低く、騎乗獣のヒット・ポイントはグレイブナイトの3分の1(端数切り捨て)となる。</p>\n<p>騎乗獣が破壊された場合、グレイブナイトはこの能力を再度使用するまでに1時間待たなければならない。</p>"
         },
         "t6KHJCiZXdNJnqxB": {
           "name": "ウェポン・マスター/Weapon Master",
-          "description": "<p>グレイヴナイトは、自身が使用するあらゆる武器のクリティカル・スペシャライゼーション効果を適用できる。</p>"
+          "description": "<p>グレイブナイトは、自身が使用するあらゆる武器のクリティカル・スペシャライゼーション効果を適用できる。</p>"
         }
       },
-      "blurb": "男性、ゴブリン、グレイヴナイト",
+      "blurb": "男性、ゴブリン、グレイブナイト",
       "name": "リプナゲット/Ripnugget",
       "publicNotes": "<p>Graveknights are undead warriors granted unlife by a cursed suit of armor.</p>"
     },
@@ -1529,7 +1529,7 @@
         },
         "6ua72XUFQZVIkpXd": {
           "name": "カリキュレイテッド・スプラッシュ/Calculated Splash",
-          "description": "<p>タンチがスプラッシュトレイトを持つ爆弾を投げるとき、自身の知力修正値に等しいスプラッシュ・ダメージを与える。</p>"
+          "description": "<p>タンチが飛散トレイトを持つ爆弾を投げるとき、自身の知力修正値に等しい飛散ダメージを与える。</p>"
         },
         "JRw4yyJi23UZoHax": {
           "name": "注意を逸らす口笛/Distracting Whistle",
@@ -1549,7 +1549,7 @@
       "items": {
         "aTL1rhGZBmPfUbXX": {
           "name": "吐き気を催す波動/Nauseating Pulse",
-          "description": "<p><strong>トリガー</strong>生きているクリーチャーが緑色の結晶から20フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>結晶が吐き気を催すような光で明滅する。エリア<strong>E14</strong>内、またはこのエリアから出る2つの通路のいずれかの最初の10フィート以内にいる全てのクリーチャーは、@Check[fortitude|dc:25]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(大失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調3})。</p>"
+          "description": "<p><strong>トリガー</strong>生きているクリーチャーが緑色の結晶から20フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>結晶が吐き気を催すような光で明滅する。エリア<strong>E14</strong>内、またはこのエリアから出る2つの通路のいずれかの最初の10フィート以内にいる全てのクリーチャーは、@Check[fortitude|dc:25]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調3})。</p>"
         }
       },
       "routine": "<p>(1アクション)(光、毒)各ラウンドの自身のアクション時、有毒な結晶は鋭いハミング音を発し、緑色の光で明るく点滅する。エリア<strong>E14</strong>内、またはこのエリアから外に通じるいずれかの通路の最初の10フィート以内にいるすべてのクリーチャーは、@Check[fortitude|traits:light,poison|dc:25]セーヴを行わなければならない。</p>\n<hr>\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[2d8[poison]]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[4d8[poison]]ダメージを受け、1分の間@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[4d8[poison]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となり、1分の間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>",
@@ -1573,7 +1573,7 @@
         },
         "wg7JDTgWdHrE6TrJ": {
           "name": "圧倒的な掴み/Overwhelming Clutches",
-          "description": "<p>ズーグのスウォームは、自身のスペースにいる中型以下のクリーチャーに対して@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉}を試みる。スウォームがそのクリーチャーを掴みまたは拘束状態にした場合、ズーグのスウォームはその後2回〈ストライド〉し、移動しながら@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態のクリーチャーを引きずることができる。</p>"
+          "description": "<p>ズーグのスウォームは、自身のスペースにいる中型以下のクリーチャーに対して@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉}を試みる。スウォームがそのクリーチャーを掴みまたは拘束されている状態にした場合、ズーグのスウォームはその後2回〈ストライド〉し、移動しながら@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態のクリーチャーを引きずることができる。</p>"
         }
       },
       "name": "ズーグ・スウォーム/Zoog Swarm",
@@ -1627,7 +1627,7 @@
         },
         "OCQJPv0SiHaB7c4b": {
           "name": "敵投げ/Fling Foe",
-          "description": "<p><strong>必要条件</strong> ゴーラックの直前の活動は、中型以下のクリーチャーに対して「フック埋め込み」を行うことであった。</p>\n<hr />\n<p><strong>効果</strong> ゴーラックは、フックに埋め込まれたクリーチャーの頑健のDCに対して@Check[athletics|defense:fortitude]判定を行うことで、そのクリーチャーを空気中に放り投げようと試みる。</p>\n<hr />\n<p><strong>クリティカル成功</strong> フックが引きちぎれる際に、クリーチャーは@Damage[(2d10+9)[piercing]]のダメージを受け(@Check[fortitude|dc:25|basic]セーヴ)、15フィート遠くへ投げ飛ばされ、ゴーラックが選んだスペースで@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になる。</p>\n<p><strong>成功</strong> フックが引きちぎれる際に、クリーチャーは@Damage[(1d10+9)[piercing]]のダメージを受け(@Check[fortitude|dc:25|basic]セーヴ)、5フィート遠くへ投げ飛ばされ、伏せ状態になる。</p>\n<p><strong>失敗</strong> フックが引きちぎれる際に、クリーチャーは@Damage[1d10[piercing]]のダメージを受け(@Check[fortitude|dc:25|basic]セーヴ)、ゴーラックに隣接するスペースに立ったまま残される。</p>\n<p><strong>クリティカル失敗</strong> フックが引きちぎれる際、クリーチャーはダメージを受けない。ゴーラックに隣接するスペースに立ったまま残され、ゴーラックは自身の失敗にひどく不満を感じるため、次のターンの最初の活動を、呪い、叫び、空中で拳を振るうことに費やさなければならない。</p>"
+          "description": "<p><strong>必要条件</strong> ゴーラックの直前の活動は、中型以下のクリーチャーに対して「フック埋め込み」を行うことであった。</p>\n<hr />\n<p><strong>効果</strong> ゴーラックは、フックに埋め込まれたクリーチャーの頑健のDCに対して@Check[athletics|defense:fortitude]判定を行うことで、そのクリーチャーを空気中に放り投げようと試みる。</p>\n<hr />\n<p><strong>クリティカル成功</strong> フックが引きちぎれる際に、クリーチャーは@Damage[(2d10+9)[piercing]]のダメージを受け(@Check[fortitude|dc:25|basic]セーヴ)、15フィート遠くへ投げ飛ばされ、ゴーラックが選んだスペースで@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になる。</p>\n<p><strong>成功</strong> フックが引きちぎれる際に、クリーチャーは@Damage[(1d10+9)[piercing]]のダメージを受け(@Check[fortitude|dc:25|basic]セーヴ)、5フィート遠くへ投げ飛ばされ、伏せている状態になる。</p>\n<p><strong>失敗</strong> フックが引きちぎれる際に、クリーチャーは@Damage[1d10[piercing]]のダメージを受け(@Check[fortitude|dc:25|basic]セーヴ)、ゴーラックに隣接するスペースに立ったまま残される。</p>\n<p><strong>クリティカル失敗</strong> フックが引きちぎれる際、クリーチャーはダメージを受けない。ゴーラックに隣接するスペースに立ったまま残され、ゴーラックは自身の失敗にひどく不満を感じるため、次のターンの最初の活動を、呪い、叫び、空中で拳を振るうことに費やさなければならない。</p>"
         }
       },
       "blurb": "オーガの衛兵",
@@ -1693,11 +1693,11 @@
         },
         "p3wALK5n6w2qlNFL": {
           "name": "マレヴォレント・ポゼッション/Malevolent Possession",
-          "description": "<p>このゴーストは、自身の身の回りのどこかに@UUID[Compendium.pf2e.equipment-srd.Item.mnEj7ll9WffO8WLu]{クロックワーク・ソングバードズ}の頭部を携帯している、隣接する実体を持つクリーチャーに憑依することを試みる。これは@UUID[Compendium.pf2e.spells-srd.Item.wU6hNzK8Yfqdmc8m]{ポゼッション}の呪文と同様の効果を持つが、ゴーストは肉体を持たないため、その呪文の制限による影響を受けない。</p>"
+          "description": "<p>このゴーストは、自身の身の回りのどこかに@UUID[Compendium.pf2e.equipment-srd.Item.mnEj7ll9WffO8WLu]{クロックワーク・ソングバード}の頭部を携帯している、隣接する実体を持つクリーチャーに憑依することを試みる。これは@UUID[Compendium.pf2e.spells-srd.Item.wU6hNzK8Yfqdmc8m]{ポゼッション}の呪文と同様の効果を持つが、ゴーストは肉体を持たないため、その呪文の制限による影響を受けない。</p>"
         },
         "Lgen1ZJ8QQ9zjGgc": {
           "name": "血の涙/Tears of Blood",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ジャーヴィス・ストゥートは指でむしり取るような動作をする。彼が30フィート以内に感知できるクリーチャー1体は、自身の両眼をむしり取られる苦痛を味わい、その痛みから@Damage[12d6[mental]]ダメージを受ける(@Check[fortitude|dc:30|basic]セーヴ、さらに大失敗した場合は1分の間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる)。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ジャーヴィス・ストゥートは指でむしり取るような動作をする。彼が30フィート以内に感知できるクリーチャー1体は、自身の両眼をむしり取られる苦痛を味わい、その痛みから@Damage[12d6[mental]]ダメージを受ける(@Check[fortitude|dc:30|basic]セーヴ、さらにクリティカル失敗した場合は1分の間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる)。</p>"
         },
         "RTuXiZNrznILlhxU": {
           "name": "サンドポイント・ロア/Sandpoint Lore"
@@ -1737,7 +1737,7 @@
         }
       },
       "routine": "<p>(1アクション)床でのたうち回る影が、煙と闇からなるインクのような触手の嵐を突き出し、部屋中で鞭打ち、のたうち回り、苦悶の叫びや悲鳴という不穏な音で空気を満たす。エリア<strong>J3a</strong>内のすべてのクリーチャーは@Damage[8d6[void]]ダメージを受ける(@Check[fortitude|dc:30|basic]セーヴ)。</p>",
-      "stealth": "<p>(達人)</p>",
+      "stealth": "<p>(マスター)</p>",
       "name": "シャドウズ・オブ・エヴァーグラット/Shadows of Everglut",
       "description": "<p>意思を持つインクの溜まりのように振る舞う渦巻く影が、この部屋の奥へと足を踏み入れすぎた者の手足に飛び散り、這い上がる。</p>",
       "disable": "<p>負のエネルギーエネルギーをそれ自体へと逆流させて危険の動力源を乱すための3回の@Check[arcana|dc:33]または@Check[occultism|dc:33]判定、カブリーリへの神聖な繋がりを断ち切る祈りを捧げるための@Check[religion|dc:36]判定、あるいは危険を10分不活性化するための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第6階位、打ち消しDC29)</p>"
@@ -1766,11 +1766,11 @@
         },
         "mP5Cg1iQrikWq4cw": {
           "name": "病弱/Sickly",
-          "description": "<p>クランチャーはゴブリンたちから虐待を受けていたため、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態になっている。さらに、彼の目は目やにで覆われて目脂がこびりついており、視覚に基づく《知覚》判定に–4の状況ペナルティを受け、さらに5フィートの射程を超えると@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態になる。もし彼が野生に逃げ出した場合、数日間の休息と十分な食事の後に回復する。あるいは、PCは@Check[medicine|dc:20]の判定を行うことで彼の回復を早めることができる。結果は以下に詳述する。これを行うには10分かかり、そのためクランチャーは無力状態であるか、手当てを受けることに同意していなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クランチャーの視界がクリアになり、弱体化状態を失う。</p>\n<p><strong>成功</strong>クランチャーの視界がクリアになり、8時間の休息の後に弱体化状態を失う。</p>\n<p><strong>失敗</strong>この試みは何の助けにもならない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、クランチャーはさらに@Damage[2d6]ポイントのダメージも受け、それによってPC達への信頼を失い、攻撃してくる可能性がある。</p>"
+          "description": "<p>クランチャーはゴブリンたちから虐待を受けていたため、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態になっている。さらに、彼の目は目やにで覆われて目脂がこびりついており、視覚に基づく《知覚》判定に–4の状況ペナルティを受け、さらに5フィートの射程を超えると@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態になる。もし彼が野生に逃げ出した場合、数日間の休息と十分な食事の後に回復する。あるいは、PCは@Check[medicine|dc:20]の判定を行うことで彼の回復を早めることができる。結果は以下に詳述する。これを行うには10分かかり、そのためクランチャーは無力状態であるか、手当てを受けることに同意していなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クランチャーの視界がクリアになり、衰弱状態を失う。</p>\n<p><strong>成功</strong>クランチャーの視界がクリアになり、8時間の休息の後に衰弱状態を失う。</p>\n<p><strong>失敗</strong>この試みは何の助けにもならない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、クランチャーはさらに@Damage[2d6]ポイントのダメージも受け、それによってPC達への信頼を失い、攻撃してくる可能性がある。</p>"
         },
         "x3sRV0Fub8ixWfBV": {
           "name": "放り投げ/Toss",
-          "description": "<p>ホダグは歩行し、その後リーチ内の対象に対して〈ストライク〉を1回行う。少なくとも20フィート移動し、かつその〈ストライク〉に成功した場合、ホダグは通常通りダメージを与えるし、その後、敵を空中に放り投げるために、そのクリーチャーの頑健のDCに対して@Check[athletics|defense:fortitude]の判定を行う。</p>\n<p>成功すると、放り投げられたクリーチャーはホダグが選んだ方向の直線上に10フィート投げ飛ばされ、その後@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態で着地する。そのクリーチャーが固い物体にぶつかった場合、伏せ状態で着地する前に@Damage[1d6[bludgeoning]]のダメージも受ける。ホダグは代わりに、クリーチャーを真上に放り投げることもできる。そのクリーチャーは開始したのと同じマスに着地し、@Damage[1d6[bludgeoning]]のダメージを受け、伏せ状態で着地する。</p>"
+          "description": "<p>ホダグは歩行し、その後リーチ内の対象に対して〈ストライク〉を1回行う。少なくとも20フィート移動し、かつその〈ストライク〉に成功した場合、ホダグは通常通りダメージを与えるし、その後、敵を空中に放り投げるために、そのクリーチャーの頑健のDCに対して@Check[athletics|defense:fortitude]の判定を行う。</p>\n<p>成功すると、放り投げられたクリーチャーはホダグが選んだ方向の直線上に10フィート投げ飛ばされ、その後@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態で着地する。そのクリーチャーが固い物体にぶつかった場合、伏せている状態で着地する前に@Damage[1d6[bludgeoning]]のダメージも受ける。ホダグは代わりに、クリーチャーを真上に放り投げることもできる。そのクリーチャーは開始したのと同じマスに着地し、@Damage[1d6[bludgeoning]]のダメージを受け、伏せている状態で着地する。</p>"
         },
         "CwNuoWOgc2U8qCLd": {
           "name": "ノックダウン"
@@ -1804,7 +1804,7 @@
         },
         "o0zcolRXYCvgYOGA": {
           "name": "有害な噴霧",
-          "description": "<p>ジャイアント・ロングレッグスは、隣接する単一の対象に有害な化学物質を吹き付ける。対象は@Check[fortitude|dc:20]のセーヴィング・スローを行わなければならない。ジャイアント・ロングレッグスは1分、有害な霧吹きを使用できない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けず、1分、有害な霧吹きに対して一時的な免疫となる。</p>\n<p><strong>成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、病気状態である限り@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
+          "description": "<p>ジャイアント・ロングレッグスは、隣接する単一の対象に有害な化学物質を吹き付ける。対象は@Check[fortitude|dc:20]のセーヴィング・スローを行わなければならない。ジャイアント・ロングレッグスは1分、有害な霧吹きを使用できない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けず、1分、有害な霧吹きに対して一時的な免疫となる。</p>\n<p><strong>成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、不調状態である限り@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
         }
       },
       "name": "ジャイアント・ロングレッグス/Giant Longlegs",
@@ -1845,14 +1845,14 @@
         },
         "uxi7mZBlBZgzITyC": {
           "name": "デビルズ・カースト・ブレス",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>アスメレリは自分の舌を噛み切り(@Damage[1[slashing]]のダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。エリア内の各クリーチャーは@Check[reflex|dc:24|options:area-effect,damaging-effect]のセーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d8[fire]|options:area-damage]のダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[6d8[fire]|options:area-damage]のダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[6d8[fire]|options:area-damage]のダメージを受け、火傷の激しい痛みによって病気1状態となり、さらに呪われる。犠牲者の火傷が完全に消えることはなく、呪われたクリーチャーは絶え間ない痛みによってすべての攻撃に–2の状況ペナルティを受ける。治癒によって火傷の見た目が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで回復する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.khL2A1slsnufpJp4]{効果:悪魔の呪いの息}</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>アスメレリは自分の舌を噛み切り(@Damage[1[slashing]]のダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。エリア内の各クリーチャーは@Check[reflex|dc:24|options:area-effect,damaging-effect]のセーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d8[fire]|options:area-damage]のダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[6d8[fire]|options:area-damage]のダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[6d8[fire]|options:area-damage]のダメージを受け、火傷の激しい痛みによって不調1状態となり、さらに呪われる。犠牲者の火傷が完全に消えることはなく、呪われたクリーチャーは絶え間ない痛みによってすべての攻撃に–2のステータス・ペナルティを受ける。治癒によって火傷の見た目が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで回復する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.khL2A1slsnufpJp4]{効果:悪魔の呪いの息}</p>"
         },
         "zrZA50r5Dh8VELO4": {
           "name": "リーチ・スペル/Reach Spell",
           "description": "<p>アスメレリが次に行うアクションが、射程を持つ〈呪文の発動〉である場合、その呪文の射程を30フィート増加させる。</p>"
         },
         "fvcPV8pRjXHnp40l": {
-          "name": "サンドポイント・デヴィル・ロア/Sandpoint Devil Lore"
+          "name": "サンドポイント・デビル・ロア/Sandpoint Devil Lore"
         }
       },
       "blurb": "女性のハーフリングのソーサラー",
@@ -1898,14 +1898,14 @@
         },
         "dyNhPooeY6ACzEdg": {
           "name": "デビルズ・ブレス",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>デヴィルズ・ディサイプルは手に持っている斬撃武器で自身の舌を切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:18|options:area-effect,damaging-effect]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[1d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[2d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[4d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによってsickened 1状態となり、さらに1分の間、煙によって@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>デビルズ・ディサイプルは手に持っている斬撃武器で自身の舌を切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:18|options:area-effect,damaging-effect]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[1d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[2d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[4d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによってsickened 1状態となり、さらに1分の間、煙によって@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
         },
         "wLSyDiWVFxcv4ShC": {
-          "name": "サンドポイント・デヴィル・ロア/Sandpoint Devil Lore"
+          "name": "サンドポイント・デビル・ロア/Sandpoint Devil Lore"
         }
       },
       "blurb": "人間とハーフエルフの信者たち",
-      "name": "デヴィルズ・ディサイプル/Devil's Disciple"
+      "name": "デビルズ・ディサイプル/Devil's Disciple"
     },
     "Clockwork Serpent": {
       "items": {
@@ -1938,7 +1938,7 @@
         },
         "J7cCWQ1eDSYDRFmV": {
           "name": "威圧のフード/Intimidating Hood",
-          "description": "<p><strong>必要条件</strong> クロックワーク・サーペントがコブラ・モード(コブラ形態)であること</p>\n<hr />\n<p><strong>効果</strong> クロックワーク・サーペントはコブラのフードを広げる。@Template[emanation|distance:15]内のすべてのクリーチャーは@Check[will|dc:26]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態（大失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態）となる。</p>"
+          "description": "<p><strong>必要条件</strong> クロックワーク・サーペントがコブラ・モード(コブラ形態)であること</p>\n<hr />\n<p><strong>効果</strong> クロックワーク・サーペントはコブラのフードを広げる。@Template[emanation|distance:15]内のすべてのクリーチャーは@Check[will|dc:26]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態）となる。</p>"
         },
         "TnRX0VH540FcF5oy": {
           "name": "粉砕のガラガラ/Shattering Rattle",
