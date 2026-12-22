@@ -7190,7 +7190,7 @@
     },
     "Vindicator's Mark": {
       "name": "ヴィンディケーターズ・マーク/Vindicator's Mark",
-      "description": "<p>あなたは獲物に魔法のダーツを放ち、あなただけが探知できる光輪でその対象をマークする。対象に対して呪文攻撃を行う。 命中すると、あなたは2d4の精神ダメージを与え、対象はあなただけが見ることのできる輝くエネルギーの光輪でマークされる。呪文の持続時間中、マークされた対象は、あなたのすべての武器攻撃または素手攻撃から追加で+2のダメージを受ける。 @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視} あなたの<em>ヴィンディケイターズ・マーク</em>によってマークされた対象は、{@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}}ではなく、あなたに対して{@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}}となる。</p>\n<p>あなたの直前のアクションが武器攻撃または素手攻撃で対象にダメージを与えていた場合、あなたのターン中にその呪文を〈解除〉でき、即座にその対象に追加で@Damage[(ceil(@item.rank/2)+1)d6[spirit]]のダメージを与える。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.zdyelSV3S2ZFHsT4]{呪文 効果: ヴィンディケーターズ・マーク}</p><hr /><p><strong>高位化 (+2)</strong> 即時ダメージが2d4増加し、あなたが与える追加ダメージが1増加し、呪文を解除した際に与えるダメージが1d6増加する。</p>",
+      "description": "<p>あなたは獲物に魔法のダーツを放ち、あなただけが探知できる光輪でその対象をマークする。対象に対して呪文攻撃を行う。 命中すると、あなたは2d4の精神ダメージを与え、対象はあなただけが見ることのできる輝くエネルギーの光輪でマークされる。呪文の持続時間中、マークされた対象は、あなたのすべての武器攻撃または素手攻撃から追加で+2のダメージを受ける。 @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視} あなたの<em>ヴィンディケーターズ・マーク</em>によってマークされた対象は、{@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}}ではなく、あなたに対して{@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}}となる。</p>\n<p>あなたの直前のアクションが武器攻撃または素手攻撃で対象にダメージを与えていた場合、あなたのターン中にその呪文を〈解除〉でき、即座にその対象に追加で@Damage[(ceil(@item.rank/2)+1)d6[spirit]]のダメージを与える。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.zdyelSV3S2ZFHsT4]{呪文 効果: ヴィンディケーターズ・マーク}</p><hr /><p><strong>高位化 (+2)</strong> 即時ダメージが2d4増加し、あなたが与える追加ダメージが1増加し、呪文を解除した際に与えるダメージが1d6増加する。</p>",
       "target": "あなたが追っている獲物",
       "range": "60フィート",
       "duration": "1分",
