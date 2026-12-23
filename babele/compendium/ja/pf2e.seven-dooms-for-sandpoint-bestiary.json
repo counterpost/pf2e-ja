@@ -245,7 +245,7 @@
         },
         "YqWqB6EYv3yk0LPh": {
           "name": "フライトフル・モーン/Frightful Moan",
-          "description": "<p>ゴーストは自らの運命を嘆き悲しみ、@Template[emanation|distance:30]{30フィート}以内にいる各生きているクリーチャーに@Check[will|dc:29|options:area-effect,inflicts:frightened]セーヴを行わせる。失敗すると、クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})となる。成功すると、クリーチャーは1分の間、このゴーストの恐るべき嘆きに対して一時的な免疫となる。</p>"
+          "description": "<p>ゴーストは自らの運命を嘆き悲しみ、@Template[emanation|distance:30]{30フィート}以内にいる各生きているクリーチャーに@Check[will|dc:29|options:area-effect,inflicts:frightened]セーヴを行わせる。失敗すると、クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})となる。成功すると、クリーチャーは1分の間、このゴーストの恐るべき嘆きに対する一時的な完全耐性を得る。</p>"
         },
         "M7mGcRgzVr9C3wsW": {
           "name": "テレキネティック・アサルト/Telekinetic Assault",
@@ -265,7 +265,7 @@
         },
         "dALR9L0wlW2puqiD": {
           "name": "ステンチ/Stench",
-          "description": "<p>10フィート。このオーラに入るか、このオーラの中で自身のターンを開始したクリーチャーは、@Check[fortitude|dc:19|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}(クリティカル失敗の場合は、病気状態である限りさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1})となる。</p>\n<p>このオーラの中にいる間、クリーチャーは病気に対するセーヴと、病気状態から回復するための判定に-2の状況ペナルティを受ける。セーヴに成功したクリーチャーは、1分の間一時的な免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果: 悪臭}</p>"
+          "description": "<p>10フィート。このオーラに入るか、このオーラの中で自身のターンを開始したクリーチャーは、@Check[fortitude|dc:19|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}(クリティカル失敗の場合は、病気状態である限りさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1})となる。</p>\n<p>このオーラの中にいる間、クリーチャーは病気に対するセーヴと、病気状態から回復するための判定に-2の状況ペナルティを受ける。セーヴに成功したクリーチャーは、1分の間一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果: 悪臭}</p>"
         },
         "Qb7bNn98jqqwe6S8": {
           "name": "ヴォイド・ヒーリング"
@@ -327,7 +327,7 @@
         },
         "o8cbkspx01eskehx": {
           "name": "恐るべき笑い/Terrifying Laugh",
-          "description": "<p><strong>使用制限</strong> 1分に1回</p>\n<hr />\n<p><strong>効果</strong>ガイストは@Template[emanation|distance:20]の中に魂を刺突切り裂くような笑い声を放ち、これはガイストの次のターンの開始時まで持続する。このエリアの中にいる、またはエリアに入るすべてのクリーチャーは、@Check[will|dc:26]セーヴに成功しなければならず、失敗するとパニックに陥った笑いに圧倒され、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})となる。クリーチャーは恐るべき哄笑1回につき1回しかセーヴを行わず、セーヴィング・スローに成功したクリーチャーは24時間の間、一時的な免疫となる。</p>"
+          "description": "<p><strong>使用制限</strong> 1分に1回</p>\n<hr />\n<p><strong>効果</strong>ガイストは@Template[emanation|distance:20]の中に魂を刺突切り裂くような笑い声を放ち、これはガイストの次のターンの開始時まで持続する。このエリアの中にいる、またはエリアに入るすべてのクリーチャーは、@Check[will|dc:26]セーヴに成功しなければならず、失敗するとパニックに陥った笑いに圧倒され、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})となる。クリーチャーは恐るべき哄笑1回につき1回しかセーヴを行わず、セーヴィング・スローに成功したクリーチャーは24時間の間、一時的な完全耐性を得る。</p>"
         },
         "58ox9o6ljire079b": {
           "name": "ハーントの憤怒/Wrath of the Haunt",
@@ -525,7 +525,7 @@
         },
         "7tCu8SPq0TpF1lJX": {
           "name": "マインドフォッグ・オーラ/Mindfog Aura",
-          "description": "<p>20フィート。このオーラの中でターンを開始したクリーチャーは、@Check[will|dc:25|options:area-effect,inflicts:confused]セーヴに成功しなければならず、失敗すると1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。成功した場合、そのクリーチャーは1分の間一時的な免疫となる。ムノゴスは、精神集中(concentrate)のトレイトを持つ1アクションとして、このオーラを抑制または起動できる。</p>"
+          "description": "<p>20フィート。このオーラの中でターンを開始したクリーチャーは、@Check[will|dc:25|options:area-effect,inflicts:confused]セーヴに成功しなければならず、失敗すると1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。成功した場合、そのクリーチャーは1分の間一時的な完全耐性を得る。ムノゴスは、精神集中(concentrate)のトレイトを持つ1アクションとして、このオーラを抑制または起動できる。</p>"
         },
         "tNfhf1JnOxOHfY86": {
           "name": "エンベノム・ウェポン/Envenom Weapon",
@@ -647,7 +647,7 @@
         },
         "o0zcolRXYCvgYOGA": {
           "name": "有害な噴霧/Noxious Spray",
-          "description": "<p>シックルファング・ロングレッグスは隣接する単一の対象に有害な化学物質を吹きかけ、対象は@Check[fortitude|dc:24]セーヴィング・スローを行わなければならない。シックルファング・ロングレッグスは1分の間、有害な霧吹きを使用できない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けず、1分の間、有害な霧吹きに対して一時的な免疫となる。</p>\n<p><strong>成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、その病気が持続する限り@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
+          "description": "<p>シックルファング・ロングレッグスは隣接する単一の対象に有害な化学物質を吹きかけ、対象は@Check[fortitude|dc:24]セーヴィング・スローを行わなければならない。シックルファング・ロングレッグスは1分の間、有害な霧吹きを使用できない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けず、1分の間、有害な霧吹きに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、その病気が持続する限り@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
         }
       },
       "name": "シックルファング・ロングレッグス/Sicklefang Longlegs",
@@ -941,7 +941,7 @@
         },
         "iommO8SU4yNamwC1": {
           "name": "フォーカス・ゲイズ/Focus Gaze",
-          "description": "<p>モスマンは、自分が30フィート以内に視認できるクリーチャー1体に視線を固定する。対象は直ちに、モスマンの不吉な凝視に対して意志セーヴを行わなければならない。</p>\n<p>このセーヴを行う時点で、そのクリーチャーがすでに@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態である場合、セーヴに失敗すると、恐怖効果に加えて24時間の間@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態になる。</p>\n<p>セーヴを行った後、そのクリーチャーは1分の間一時的な免疫となる。</p>"
+          "description": "<p>モスマンは、自分が30フィート以内に視認できるクリーチャー1体に視線を固定する。対象は直ちに、モスマンの不吉な凝視に対して意志セーヴを行わなければならない。</p>\n<p>このセーヴを行う時点で、そのクリーチャーがすでに@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態である場合、セーヴに失敗すると、恐怖効果に加えて24時間の間@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態になる。</p>\n<p>セーヴを行った後、そのクリーチャーは1分の間一時的な完全耐性を得る。</p>"
         },
         "2k3vYCrNQk60rNaP": {
           "name": "エンジニアリング・ロア/Engineering Lore"
@@ -1046,7 +1046,7 @@
         },
         "dALR9L0wlW2puqiD": {
           "name": "ステンチ",
-          "description": "<p>10フィート。このオーラに入るか、オーラ内でターンを開始したクリーチャーは、@Check[fortitude|dc:22|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態(クリティカル失敗の場合はさらに、病気状態である限り@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態)になる。</p>\n<p>このオーラの中にいる間、クリーチャーは病気状態から回復するためのセーヴおよび病気に対するセーヴに-2の環境ペナルティを受ける。セーヴに成功したクリーチャーは、1分の間一時的な免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果：悪臭}</p>"
+          "description": "<p>10フィート。このオーラに入るか、オーラ内でターンを開始したクリーチャーは、@Check[fortitude|dc:22|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態(クリティカル失敗の場合はさらに、病気状態である限り@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態)になる。</p>\n<p>このオーラの中にいる間、クリーチャーは病気状態から回復するためのセーヴおよび病気に対するセーヴに-2の環境ペナルティを受ける。セーヴに成功したクリーチャーは、1分の間一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果：悪臭}</p>"
         },
         "Qb7bNn98jqqwe6S8": {
           "name": "ヴォイド・ヒーリング"
@@ -1267,7 +1267,7 @@
         },
         "DU4FmtvzdaEohExI": {
           "name": "ステンチ",
-          "description": "<p>10フィート。このオーラに入るか、オーラ内でターンを開始したクリーチャーは、@Check[fortitude|dc:29|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴィング・スローに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗した場合は、sickened状態である限りさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる)。</p>\n<p>このオーラの中にいる間、クリーチャーは病気に対するセーヴィング・スローと、sickened状態から回復するための判定に-2の状況ペナルティを受ける。セーヴィング・スローに成功したクリーチャーは、1分の間一時的な免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果:悪臭}</p>"
+          "description": "<p>10フィート。このオーラに入るか、オーラ内でターンを開始したクリーチャーは、@Check[fortitude|dc:29|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴィング・スローに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗した場合は、sickened状態である限りさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる)。</p>\n<p>このオーラの中にいる間、クリーチャーは病気に対するセーヴィング・スローと、sickened状態から回復するための判定に-2の状況ペナルティを受ける。セーヴィング・スローに成功したクリーチャーは、1分の間一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果:悪臭}</p>"
         },
         "gfMJhKC18BGS96q4": {
           "name": "ヴォイド・ヒーリング"
@@ -1533,7 +1533,7 @@
         },
         "JRw4yyJi23UZoHax": {
           "name": "注意を逸らす口笛/Distracting Whistle",
-          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<hr />\n<p><strong>効果</strong>タンチは口笛を吹き、その音を別の場所に発生させることで、敵の気をそらす。タンチが視認できる30フィート以内の対象1体は、@Check[will|dc:22]セーヴを行わなければならない。失敗すると、背後から聞こえる気が散る口笛の音によって、タンチの次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になる。その後、対象は1時間の間、注意を逸らす口笛に対して一時的な免疫となる。</p>"
+          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<hr />\n<p><strong>効果</strong>タンチは口笛を吹き、その音を別の場所に発生させることで、敵の気をそらす。タンチが視認できる30フィート以内の対象1体は、@Check[will|dc:22]セーヴを行わなければならない。失敗すると、背後から聞こえる気が散る口笛の音によって、タンチの次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になる。その後、対象は1時間の間、注意を逸らす口笛に対する一時的な完全耐性を得る。</p>"
         },
         "PhDx2NxQaVTrJgx5": {
           "name": "クイック・ボマー",
@@ -1804,7 +1804,7 @@
         },
         "o0zcolRXYCvgYOGA": {
           "name": "有害な噴霧",
-          "description": "<p>ジャイアント・ロングレッグスは、隣接する単一の対象に有害な化学物質を吹き付ける。対象は@Check[fortitude|dc:20]のセーヴィング・スローを行わなければならない。ジャイアント・ロングレッグスは1分、有害な霧吹きを使用できない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けず、1分、有害な霧吹きに対して一時的な免疫となる。</p>\n<p><strong>成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、不調状態である限り@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
+          "description": "<p>ジャイアント・ロングレッグスは、隣接する単一の対象に有害な化学物質を吹き付ける。対象は@Check[fortitude|dc:20]のセーヴィング・スローを行わなければならない。ジャイアント・ロングレッグスは1分、有害な霧吹きを使用できない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けず、1分、有害な霧吹きに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、不調状態である限り@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
         }
       },
       "name": "ジャイアント・ロングレッグス/Giant Longlegs",

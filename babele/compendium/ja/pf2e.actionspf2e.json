@@ -48,7 +48,7 @@
     },
     "Treat Wounds": {
       "name": "傷の手当て/Treat Wounds",
-      "description": "<p><strong>必要条件</strong>あなたが@UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{治療用具}を着用しているか、持っている。</p>\n<hr />\n<p>あなたは10分を費やして、負傷した生きているクリーチャー1体の手当てを行う(あなたが望むなら、あなた自身を対象にしてもよい)。その後、対象は1時間の間、〈傷の手当て〉アクションに対して一時的に@UUID[Compendium.pf2e.feat-effects.Item.Lb4q2bBAgxamtix5]{免疫}となるが、この期間には手当に費やした時間も含まれる(したがって、患者は70分に1回ではなく、1時間に1回手当てを受けることができる)。</p>\n<p>《医術》判定のDCは通常15だが、GMは嵐の中で屋外の患者を手当てする場合や、魔法の呪いを受けた傷を手当てする場合など、状況に応じてこの値を調整してもよい。あなたが《医術》のエキスパートなら、あなたは代わりにDC20の判定を行い、回復するヒット・ポイントを10増加させることができる。あなたが《医術》のマスターなら、あなたは代わりにDC30の判定を行い、回復するヒット・ポイントを30増加させることができる。また、あなたがレジェンダリーなら、あなたは代わりにDC40の判定を行い、回復するヒット・ポイントを50増加させることができる。クリティカル失敗時に与えるダメージは変わらない。</p>\n<p>あなたが判定に成功したなら、あなたは対象の手当てを続け、追加の治癒を与えることができる。あなたが合計1時間にわたって対象を手当てしたなら、対象が〈傷の手当て〉によって回復するヒット・ポイントを2倍にする。</p>\n<p>あなたの《医術》判定の結果によって、対象が回復するヒット・ポイントの量が決まる。</p>\n<p>@UUID[Compendium.pf2e.pf2e-macros.Macro.6duZj0Ygiqv712rq]{〈傷の手当て〉}</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は[[/r 4d8[healing] #Treat Wounds]]のヒット・ポイントを回復し、@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}状態でなくなる。</p>\n<p><strong>成功</strong>対象は[[/r 2d8[healing] #Treat Wounds]]のヒット・ポイントを回復し、負傷状態でなくなる。</p>\n<p><strong>クリティカル失敗</strong>対象は[[/r 1d8[damage] #Treat Wounds (Critical Failure)]]のダメージを受ける。</p>",
+      "description": "<p><strong>必要条件</strong>あなたが@UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{治療用具}を着用しているか、持っている。</p>\n<hr />\n<p>あなたは10分を費やして、負傷した生きているクリーチャー1体の手当てを行う(あなたが望むなら、あなた自身を対象にしてもよい)。その後、対象は1時間の間、〈傷の手当て〉アクションに対して一時的に@UUID[Compendium.pf2e.feat-effects.Item.Lb4q2bBAgxamtix5]{完全耐性}を得るが、この期間には手当に費やした時間も含まれる(したがって、患者は70分に1回ではなく、1時間に1回手当てを受けることができる)。</p>\n<p>《医術》判定のDCは通常15だが、GMは嵐の中で屋外の患者を手当てする場合や、魔法の呪いを受けた傷を手当てする場合など、状況に応じてこの値を調整してもよい。あなたが《医術》のエキスパートなら、あなたは代わりにDC20の判定を行い、回復するヒット・ポイントを10増加させることができる。あなたが《医術》のマスターなら、あなたは代わりにDC30の判定を行い、回復するヒット・ポイントを30増加させることができる。また、あなたがレジェンダリーなら、あなたは代わりにDC40の判定を行い、回復するヒット・ポイントを50増加させることができる。クリティカル失敗時に与えるダメージは変わらない。</p>\n<p>あなたが判定に成功したなら、あなたは対象の手当てを続け、追加の治癒を与えることができる。あなたが合計1時間にわたって対象を手当てしたなら、対象が〈傷の手当て〉によって回復するヒット・ポイントを2倍にする。</p>\n<p>あなたの《医術》判定の結果によって、対象が回復するヒット・ポイントの量が決まる。</p>\n<p>@UUID[Compendium.pf2e.pf2e-macros.Macro.6duZj0Ygiqv712rq]{〈傷の手当て〉}</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は[[/r 4d8[healing] #Treat Wounds]]のヒット・ポイントを回復し、@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}状態でなくなる。</p>\n<p><strong>成功</strong>対象は[[/r 2d8[healing] #Treat Wounds]]のヒット・ポイントを回復し、負傷状態でなくなる。</p>\n<p><strong>クリティカル失敗</strong>対象は[[/r 1d8[damage] #Treat Wounds (Critical Failure)]]のダメージを受ける。</p>",
       "source": "Pathfinder Player Core"
     },
     "Deceptive Sidestep": {
@@ -123,7 +123,7 @@
     },
     "Demoralize": {
       "name": "怯ませる/Demoralize",
-      "description": "<p>突然の叫び、的確な挑発、あるいは切り返しの一言で、敵の決意を揺らすことができる。あなたが認識している範囲内であなたから30フィート以内にいるクリーチャーを選ぶ。その対象に対して[[/act demoralize]]{Intimidation}判定を、その対象の意志 DCに対して行う。対象があなたの話す言語を理解していないか、あなたが言語を話していない場合、判定に対して–4の状況罰を受ける。結果にかかわらず、対象は10分の間、あなたがそれを〔怯ませる〕試みに対して一時的な免疫となる。</p><hr /><p><strong>クリティカル成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態になる。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態になる。</p>",
+      "description": "<p>突然の叫び、的確な挑発、あるいは切り返しの一言で、敵の決意を揺らすことができる。あなたが認識している範囲内であなたから30フィート以内にいるクリーチャーを選ぶ。その対象に対して[[/act demoralize]]{Intimidation}判定を、その対象の意志 DCに対して行う。対象があなたの話す言語を理解していないか、あなたが言語を話していない場合、判定に対して–4の状況罰を受ける。結果にかかわらず、対象は10分の間、あなたがそれを〔怯ませる〕試みに対する一時的な完全耐性を得る。</p><hr /><p><strong>クリティカル成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態になる。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態になる。</p>",
       "source": "Pathfinder Player Core"
     },
     "Crescent Spray": {
@@ -220,7 +220,7 @@
     },
     "Tenacious Stance": {
       "name": "テネーシャス・スタンス/Tenacious Stance",
-      "description": "<p><strong>必要条件</strong>あなたは鎧を着用していること。</p>\n<hr />\n<p><strong>効果</strong>あなたは石のように頑強で不変なものとして、あなた自身を安定させる。あなたはレベルの半分(最低1)に等しい一時的ヒット・ポイントを得て、突き飛ばしや足払いに対するDCに+2の状況ボーナスを得る。ただし、この構えの間は、高い筋力によって鎧の判定ペナルティや移動速度ペナルティを打ち消すことはできなくなる。Tenacious構えを終了した後、あなたはその構えによる残りの一時的ヒット・ポイントをすべて失い、1分の間、Tenacious構えから一時的ヒット・ポイントを得ることに対して一時的な免疫となる。</p>",
+      "description": "<p><strong>必要条件</strong>あなたは鎧を着用していること。</p>\n<hr />\n<p><strong>効果</strong>あなたは石のように頑強で不変なものとして、あなた自身を安定させる。あなたはレベルの半分(最低1)に等しい一時的ヒット・ポイントを得て、突き飛ばしや足払いに対するDCに+2の状況ボーナスを得る。ただし、この構えの間は、高い筋力によって鎧の判定ペナルティや移動速度ペナルティを打ち消すことはできなくなる。Tenacious構えを終了した後、あなたはその構えによる残りの一時的ヒット・ポイントをすべて失い、1分の間、Tenacious構えから一時的ヒット・ポイントを得ることに対する一時的な完全耐性を得る。</p>",
       "selfEffect": "構え: 粘り強き構え",
       "source": "Pathfinder Lost Omens Highhelm"
     },
@@ -252,7 +252,7 @@
     },
     "Brandish the Gorgon's Gaze": {
       "name": "ブランディッシュ・ザ・ゴーゴンズ・ゲイズ/Brandish the Gorgon's Gaze",
-      "description": "<p>あなたは自分の@UUID[Compendium.pf2e.classfeatures.Item.lJAQPRT2t8IABR4v]{ミラー・イージス}を掲げるが、それは通常の光沢を失い石の鈍い光沢を帯びているように見える。次の自分のターン開始前に鏡状の楯で近接攻撃を@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{シールド・ブロック}すると、そこにあるゴルゴンの目が誘発したクリーチャーに閃き、そのクリーチャーはあなたのクラスDCに対する@Check[fortitude|against:exemplar|options:inflicts:slowed]セーヴを行わなければならない。失敗すると、その者は体が部分的に石化しているため@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態になり、1分間続く。結果にかかわらず、そのクリーチャーは24時間の間、この効果に対して一時的な免疫となる。</p>",
+      "description": "<p>あなたは自分の@UUID[Compendium.pf2e.classfeatures.Item.lJAQPRT2t8IABR4v]{ミラー・イージス}を掲げるが、それは通常の光沢を失い石の鈍い光沢を帯びているように見える。次の自分のターン開始前に鏡状の楯で近接攻撃を@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{シールド・ブロック}すると、そこにあるゴルゴンの目が誘発したクリーチャーに閃き、そのクリーチャーはあなたのクラスDCに対する@Check[fortitude|against:exemplar|options:inflicts:slowed]セーヴを行わなければならない。失敗すると、その者は体が部分的に石化しているため@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態になり、1分間続く。結果にかかわらず、そのクリーチャーは24時間の間、この効果に対する一時的な完全耐性を得る。</p>",
       "source": "Pathfinder #217: Death Sails a Wine-Dark Sea"
     },
     "Winged Leap": {
@@ -689,7 +689,7 @@
     },
     "Tangle in Riddle": {
       "name": "タングル・イン・リドル/Tangle in Riddle",
-      "description": "<p>あなたは言葉を超越した奇妙な公案を唱え、30フィート以内のただ一体の生物だけがそれを理解する。対象はあなたのクラス DC に対する @Check[will|against:exemplar] セーヴを行わなければならない。その後、対象は1時間の間、この能力に対して免疫となる。</p><hr /><p><strong>クリティカル成功</strong> 対象には影響がない。</p>\n<p><strong>成功</strong> 対象は @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1} 状態になり、1 の ラウンド を受ける。</p>\n<p><strong>失敗</strong> 対象はスタペファイド 1 になり、[[/gmr 1d4 #rounds]]{1d4 rounds} の間続く。</p>\n<p><strong>クリティカル失敗</strong> 対象はスタペファイド 1 かつ @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱} になり、[[/gmr 1d4 #rounds]]{1d4 rounds} の間続く。</p>",
+      "description": "<p>あなたは言葉を超越した奇妙な公案を唱え、30フィート以内のただ一体の生物だけがそれを理解する。対象はあなたのクラス DC に対する @Check[will|against:exemplar] セーヴを行わなければならない。その後、対象は1時間の間、この能力に対する完全耐性を得る。</p><hr /><p><strong>クリティカル成功</strong> 対象には影響がない。</p>\n<p><strong>成功</strong> 対象は @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1} 状態になり、1 の ラウンド を受ける。</p>\n<p><strong>失敗</strong> 対象はスタペファイド 1 になり、[[/gmr 1d4 #rounds]]{1d4 rounds} の間続く。</p>\n<p><strong>クリティカル失敗</strong> 対象はスタペファイド 1 かつ @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱} になり、[[/gmr 1d4 #rounds]]{1d4 rounds} の間続く。</p>",
       "source": "Pathfinder #217: Death Sails a Wine-Dark Sea"
     },
     "Practical Research": {
@@ -851,7 +851,7 @@
     },
     "Encouraging Words": {
       "name": "エンカレッジング・ワーズ/Encouraging Words",
-      "description": "<p><strong>前提条件</strong> 《交渉》に訓練済みであること</p>\n<p><strong>必要条件</strong>対象の味方が直近のラウンドの間にスタミナ・ポイントを失った</p>\n<hr />\n<p>あなたは30フィート以内の味方に短い励ましの言葉をかけ、回復を助ける。《交渉》判定を行う。DCは通常15だが、GMは状況に応じて調整してもよい。あなたが《交渉》にエキスパート習熟度を持っているなら、代わりにDC 20の判定を行って回復するスタミナ・ポイントを5増加させることができる。マスター習熟度を持っているなら、DC 30の判定を行ってスタミナ・ポイントを15増加させることができる。習熟度が伝説(レジェンダリー)なら、DC 40の判定を行ってスタミナ・ポイントを25増加させることができる。結果がどうであれ、その味方は、@UUID[Compendium.pf2e.actionspf2e.Item.qc0VsZ0UesnurUUB]{〈テイク・ア・ブリーザー〉}を行うか、その日一日の休息をとるまで、「励ましの言葉」に対して一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>その味方は[[/r {2d8} #Stamina Points]]{2d8 Stamina Points}を回復する。</p>\n<p><strong>成功</strong>その味方は[[/r {1d8} #Stamina Points]]{1d8 Stamina Points}を回復する。</p>\n<p><strong>クリティカル失敗</strong>その味方は@Damage[1d8[mental]]ダメージを受けるが、これはスタミナ・ポイントのみを減少させることができ、決してヒット・ポイントを減少させることはできない。</p>",
+      "description": "<p><strong>前提条件</strong> 《交渉》に訓練済みであること</p>\n<p><strong>必要条件</strong>対象の味方が直近のラウンドの間にスタミナ・ポイントを失った</p>\n<hr />\n<p>あなたは30フィート以内の味方に短い励ましの言葉をかけ、回復を助ける。《交渉》判定を行う。DCは通常15だが、GMは状況に応じて調整してもよい。あなたが《交渉》にエキスパート習熟度を持っているなら、代わりにDC 20の判定を行って回復するスタミナ・ポイントを5増加させることができる。マスター習熟度を持っているなら、DC 30の判定を行ってスタミナ・ポイントを15増加させることができる。習熟度が伝説(レジェンダリー)なら、DC 40の判定を行ってスタミナ・ポイントを25増加させることができる。結果がどうであれ、その味方は、@UUID[Compendium.pf2e.actionspf2e.Item.qc0VsZ0UesnurUUB]{〈テイク・ア・ブリーザー〉}を行うか、その日一日の休息をとるまで、「励ましの言葉」に対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>その味方は[[/r {2d8} #Stamina Points]]{2d8 Stamina Points}を回復する。</p>\n<p><strong>成功</strong>その味方は[[/r {1d8} #Stamina Points]]{1d8 Stamina Points}を回復する。</p>\n<p><strong>クリティカル失敗</strong>その味方は@Damage[1d8[mental]]ダメージを受けるが、これはスタミナ・ポイントのみを減少させることができ、決してヒット・ポイントを減少させることはできない。</p>",
       "source": "Pathfinder Gamemastery Guide"
     },
     "Swarm Forth": {
@@ -1152,7 +1152,7 @@
     },
     "Jinx": {
       "name": "ジンクス/Jinx",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> あなたは別のクリーチャーに不器用さの呪いをかけることができる。この呪いの射程は30フィートで、対象を視認できなければならない。対象はあなたのクラスDCまたは呪文DCのうち高い方に対して、@Check[will|against:class-spell]のセーヴを得る。</p>\n<hr />\n<p><strong>成功</strong> 対象は影響を受けず、24時間の間、一時的な免疫となる。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となり、1分続く。</p>\n<p><strong>クリティカル失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態となり、1分続く。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> あなたは別のクリーチャーに不器用さの呪いをかけることができる。この呪いの射程は30フィートで、対象を視認できなければならない。対象はあなたのクラスDCまたは呪文DCのうち高い方に対して、@Check[will|against:class-spell]のセーヴを得る。</p>\n<hr />\n<p><strong>成功</strong> 対象は影響を受けず、24時間の間、一時的な完全耐性を得る。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となり、1分続く。</p>\n<p><strong>クリティカル失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態となり、1分続く。</p>",
       "source": "Pathfinder Player Core"
     },
     "Influence Rumor": {
@@ -1243,7 +1243,7 @@
     },
     "Visions of Sin": {
       "name": "ビジョンズ・オブ・シン/Visions of Sin",
-      "description": "<p><strong>使用制限</strong> 10分に1回10分</p>\n<p>あなたのアイドロンは、30フィート以内の対象クリーチャーの精神にその罪のイメージを召喚し、対象を苦しめ混乱させる。対象は、以下の効果を伴うあなたの呪文のDCに対して、意志セーヴを行わなければならない。この効果はあなたの次のターン終了時まで持続するが、あなたのアイドロンは集中トレイトを持つ1アクションを使用して、効果を(呪文を維持するのと同様に)あなたの次のターン終了時まで延長することができる。最大持続時間は1分である。</p>\n<p>対象が悪である場合、そのセーヴに－2の状況ペナルティを受ける。成功したかどうかにかかわらず、対象は1日の間、一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象はリアクションを使用できない。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となり、リアクションを使用できない。</p>\n<p><strong>クリティカル失敗</strong> 失敗と同様の効果に加え、対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。混乱状態は延長できないが、その他の効果は延長できる。</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回10分</p>\n<p>あなたのアイドロンは、30フィート以内の対象クリーチャーの精神にその罪のイメージを召喚し、対象を苦しめ混乱させる。対象は、以下の効果を伴うあなたの呪文のDCに対して、意志セーヴを行わなければならない。この効果はあなたの次のターン終了時まで持続するが、あなたのアイドロンは集中トレイトを持つ1アクションを使用して、効果を(呪文を維持するのと同様に)あなたの次のターン終了時まで延長することができる。最大持続時間は1分である。</p>\n<p>対象が悪である場合、そのセーヴに－2の状況ペナルティを受ける。成功したかどうかにかかわらず、対象は1日の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象はリアクションを使用できない。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となり、リアクションを使用できない。</p>\n<p><strong>クリティカル失敗</strong> 失敗と同様の効果に加え、対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。混乱状態は延長できないが、その他の効果は延長できる。</p>",
       "source": "Pathfinder Secrets of Magic"
     },
     "Palm an Object": {
@@ -1417,7 +1417,7 @@
     },
     "Cry Havoc!": {
       "name": "クライ・ハヴォック！/Cry Havoc!",
-      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたの部隊は、他のすべての戦場の音をかき消すような響き渡る轟音とともに結集する。あなたが観測している敵を1体選び、あなたのコマンダーのバナーのオーラ内にいるすべての部隊員に合図を送る。すべての部隊員はリアクションとして、叫びながら踏みつけ、目標に向かって直接、自身の移動速度の最大2倍まで〈ストライド〉できる。部隊員がいずれかの敵に隣接するマスに入ったとき、その敵はあなたのクラスDCに対して@Check[fortitude|against:commander|basic]セーヴを行わなければならない。失敗した場合、その敵は@Damage[2d6[bludgeoning],2d6[sonic]|options:inflicts:deafened]{2d6の殴打ダメージと2d6の音波ダメージ}のダメージを受ける。さらに、「Cry Havoc!」に参加している部隊員1人につき、追加で2d6の殴打ダメージと2d6の音波ダメージを受ける(クリティカル失敗した敵は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態になる)。結果にかかわらず、その敵はその後24時間の間、「Cry Havoc!」による追加ダメージに対して一時的な免疫となる。</p>\n<p>部隊員は、対応する移動タイプを持っている場合、〈ストライド〉の代わりに、穴掘り、登攀、飛行、または水泳を行いながら「Cry Havoc!」を使用できる。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたの部隊は、他のすべての戦場の音をかき消すような響き渡る轟音とともに結集する。あなたが観測している敵を1体選び、あなたのコマンダーのバナーのオーラ内にいるすべての部隊員に合図を送る。すべての部隊員はリアクションとして、叫びながら踏みつけ、目標に向かって直接、自身の移動速度の最大2倍まで〈ストライド〉できる。部隊員がいずれかの敵に隣接するマスに入ったとき、その敵はあなたのクラスDCに対して@Check[fortitude|against:commander|basic]セーヴを行わなければならない。失敗した場合、その敵は@Damage[2d6[bludgeoning],2d6[sonic]|options:inflicts:deafened]{2d6の殴打ダメージと2d6の音波ダメージ}のダメージを受ける。さらに、「Cry Havoc!」に参加している部隊員1人につき、追加で2d6の殴打ダメージと2d6の音波ダメージを受ける(クリティカル失敗した敵は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態になる)。結果にかかわらず、その敵はその後24時間の間、「Cry Havoc!」による追加ダメージに対する一時的な完全耐性を得る。</p>\n<p>部隊員は、対応する移動タイプを持っている場合、〈ストライド〉の代わりに、穴掘り、登攀、飛行、または水泳を行いながら「Cry Havoc!」を使用できる。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Stonestrike Stance": {
@@ -1971,7 +1971,7 @@
     },
     "Overawe Crowd": {
       "name": "オーバーオー・クラウド/Overawe Crowd",
-      "description": "<p><strong>必要条件</strong> あなたはスウォームと同じ空間を共有しているか、トループに隣接している。</p><hr /><p><strong>効果</strong> 1 ミシック・ポイントを費やし、対象となるスウォームまたはトループの意志DCに対して、ミシック習熟度で《威圧》判定を行う。失敗時、対象はあなたが選択した方向にストライドし、あなたもそれに伴って移動する。成功時、対象はあなたが選択した方向に2回ストライドし、あなたはその移動に伴うかどうかを決定できる。結果に関わらず、対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となり、24時間の間、あなたの群衆威圧に対して一時的な免疫となる。</p>",
+      "description": "<p><strong>必要条件</strong> あなたはスウォームと同じ空間を共有しているか、トループに隣接している。</p><hr /><p><strong>効果</strong> 1 ミシック・ポイントを費やし、対象となるスウォームまたはトループの意志DCに対して、ミシック習熟度で《威圧》判定を行う。失敗時、対象はあなたが選択した方向にストライドし、あなたもそれに伴って移動する。成功時、対象はあなたが選択した方向に2回ストライドし、あなたはその移動に伴うかどうかを決定できる。結果に関わらず、対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となり、24時間の間、あなたの群衆威圧に対する一時的な完全耐性を得る。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Quick Tincture": {
@@ -2046,7 +2046,7 @@
     },
     "Grim Swagger": {
       "name": "グリム・スワガー/Grim Swagger",
-      "description": "<p><strong>必要条件</strong>あなたは片手用火器または片手用クロスボウを、目に見える形で着用しているか、手に持っている。</p><hr /><p>あなたは、自分の言うことを聞かない者には悲惨な運命が待っていると素早く約束することで、部屋を一掃しようと試みる。味方を除く、30フィート以内にいる各クリーチャーの意志DCに対して、@Check[deception]または@Check[intimidation]判定を行う。成功したか失敗したかに関わらず、各対象は10分の間、あなたの「Grim Swagger」に対して一時的な免疫となる。</p>\n<p>例えば、あなたが《欺瞞》判定を行う場合、あなたは自分の腕前や、自分を支援するために向かっている大勢の友人について嘘をつき、自慢する。もしあなたが《威圧》判定を行う場合、あなたは部屋にいる全員に対し、自分が彼らの最期に見るものになると約束する。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。そのクリーチャーのレベルがあなたより低い場合、さらに1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>",
+      "description": "<p><strong>必要条件</strong>あなたは片手用火器または片手用クロスボウを、目に見える形で着用しているか、手に持っている。</p><hr /><p>あなたは、自分の言うことを聞かない者には悲惨な運命が待っていると素早く約束することで、部屋を一掃しようと試みる。味方を除く、30フィート以内にいる各クリーチャーの意志DCに対して、@Check[deception]または@Check[intimidation]判定を行う。成功したか失敗したかに関わらず、各対象は10分の間、あなたの「Grim Swagger」に対する一時的な完全耐性を得る。</p>\n<p>例えば、あなたが《欺瞞》判定を行う場合、あなたは自分の腕前や、自分を支援するために向かっている大勢の友人について嘘をつき、自慢する。もしあなたが《威圧》判定を行う場合、あなたは部屋にいる全員に対し、自分が彼らの最期に見るものになると約束する。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。そのクリーチャーのレベルがあなたより低い場合、さらに1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Pitch-Perfect Projection": {
@@ -2061,12 +2061,12 @@
     },
     "Nudging Whisper": {
       "name": "ナッジング・ウィスパー/Nudging Whisper",
-      "description": "<p>あなたは自身の言葉に祖先の魔法の残響を織り交ぜる。もしあなたの次のアクションが@UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{〈要請する〉}であるなら、あなたは@UUID[Compendium.pf2e.feats-srd.Item.KIK2Eza9TK47MEb2]{シェイムレス・リクエスト}の特技の効果を得る。また、もしあなたの次のアクションが@UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{〈嘘をつく〉}であるなら、あなたは@UUID[Compendium.pf2e.feats-srd.Item.6Z4e3B9vePYpibcy]{コンファビュレーター}の特技の効果を得る。いずれかの判定でクリティカル失敗した場合、対象およびあなたが失敗するのを目撃した者は、1日の間、あなたのNudging Whisperに対して免疫となる。ただし、これは彼らがあなたが彼らをチャームしようとしたことを知ることを必ずしも意味しない。</p>",
+      "description": "<p>あなたは自身の言葉に祖先の魔法の残響を織り交ぜる。もしあなたの次のアクションが@UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{〈要請する〉}であるなら、あなたは@UUID[Compendium.pf2e.feats-srd.Item.KIK2Eza9TK47MEb2]{シェイムレス・リクエスト}の特技の効果を得る。また、もしあなたの次のアクションが@UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{〈嘘をつく〉}であるなら、あなたは@UUID[Compendium.pf2e.feats-srd.Item.6Z4e3B9vePYpibcy]{コンファビュレーター}の特技の効果を得る。いずれかの判定でクリティカル失敗した場合、対象およびあなたが失敗するのを目撃した者は、1日の間、あなたのNudging Whisperに対する完全耐性を得る。ただし、これは彼らがあなたが彼らをチャームしようとしたことを知ることを必ずしも意味しない。</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide"
     },
     "Master Strike": {
       "name": "マスター・ストライク/Master Strike",
-      "description": "<p><strong>トリガー</strong>あなたの〈ストライク〉が@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のクリーチャーに命中し、ダメージを与えるを与えた。</p>\n<hr />\n<p>対象はあなたのクラスDCに対して@Check[fortitude|against:rogue]セーヴィング・スローを行う。その後、対象はあなたのマスター〈ストライク〉に対して1日の間、一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。あなたの次のターン終了時まで。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる(期間は4ラウンド)。</p>\n<p><strong>クリティカル失敗</strong>対象は麻痺状態となる(期間は4ラウンド)、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる(期間は2時間)、あるいは死亡する(あなたの選択)。</p>",
+      "description": "<p><strong>トリガー</strong>あなたの〈ストライク〉が@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のクリーチャーに命中し、ダメージを与えるを与えた。</p>\n<hr />\n<p>対象はあなたのクラスDCに対して@Check[fortitude|against:rogue]セーヴィング・スローを行う。その後、対象はあなたのマスター〈ストライク〉に対して1日の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。あなたの次のターン終了時まで。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる(期間は4ラウンド)。</p>\n<p><strong>クリティカル失敗</strong>対象は麻痺状態となる(期間は4ラウンド)、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる(期間は2時間)、あるいは死亡する(あなたの選択)。</p>",
       "source": "Pathfinder Player Core"
     },
     "Craft": {
@@ -2173,7 +2173,7 @@
     },
     "Royal Grace": {
       "name": "ロイヤル・グレイス/Royal Grace",
-      "description": "<p>あなたはdoomed状態であるあなたの騎士の1人と協議するために10分を費やす。彼らと将来の王国の計画について話し合い、あなたの統治の恩恵を説明することで、彼らの精神をなだめることを試みることができる。その騎士のレベルのハードなDCに対して《交渉》または《社会》判定を行う。結果にかかわらず、その騎士は〈再フォーカス〉アクティビティの恩恵を得る(フォーカス・プールを持っている場合)。ただし、その騎士は24時間の間、Royal Graceに対して一時的な免疫となる。</p>\n<p><strong>クリティカル成功</strong>その騎士のdoomed状態は2減少する(最小0)。</p>\n<p><strong>成功</strong>その騎士のdoomed状態は1減少する(最小0)。</p>\n<p><strong>失敗</strong>その騎士のdoomed状態は減少しない。</p>",
+      "description": "<p>あなたはdoomed状態であるあなたの騎士の1人と協議するために10分を費やす。彼らと将来の王国の計画について話し合い、あなたの統治の恩恵を説明することで、彼らの精神をなだめることを試みることができる。その騎士のレベルのハードなDCに対して《交渉》または《社会》判定を行う。結果にかかわらず、その騎士は〈再フォーカス〉アクティビティの恩恵を得る(フォーカス・プールを持っている場合)。ただし、その騎士は24時間の間、Royal Graceに対する一時的な完全耐性を得る。</p>\n<p><strong>クリティカル成功</strong>その騎士のdoomed状態は2減少する(最小0)。</p>\n<p><strong>成功</strong>その騎士のdoomed状態は1減少する(最小0)。</p>\n<p><strong>失敗</strong>その騎士のdoomed状態は減少しない。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Spirit's Mercy": {
@@ -2214,7 +2214,7 @@
     },
     "Coerce": {
       "name": "強要する/Coerce",
-      "description": "<p>あなたは、遠回しな脅しや露骨な脅迫によって、クリーチャーを威圧し、あなたの望みどおりに行動させようとする。あなたは少なくとも1分にわたり、そのクリーチャーと会話を行わなければならない。会話の終わりに、あなたは[[/act coerce]]{《威圧》}判定を、対象の意志DCを難易度として行う。この難易度には、GMが判断した状況による修正を適用する。(以下の効果で言及する態度については、末尾の態度の変化の項に要約がある)</p><hr /><p><strong>クリティカル成功</strong>対象は、あなたが求める情報を伝えるか、あなたの指示が対象に何らかの害を及ぼすおそれがない限り、その指示に従うことに同意する。対象はGMが決定した時間にわたって従い続けるが、その時間は1日を超えない。その時間が経過すると、対象は非友好的状態となる(すでに非友好的状態または敵対的状態であった場合を除く)。ただし、対象はあなたを恐れるあまり、少なくとも短期的には報復できない。</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、対象は非友好的状態となった後、あなたを当局に通報したり、あなたの敵に協力したりするなど、あなたに敵対する行動を取ると決めることがある。</p>\n<p><strong>失敗</strong>対象はあなたの言うとおりには行動せず、すでに非友好的状態または敵対的状態でなければ、非友好的状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は従うことを拒み、まだそうでなければ敵対的状態となる。また、あなたの強要に対して一時的な免疫を得る。この効果は少なくとも1週間続く。</p><hr /><h2>態度の変化</h2><p>あなたがNPCに及ぼす影響は、そのNPCがあなたのキャラクターをどう見ているかを表す、一連の態度によって測られる。これらはクリーチャーの気持ちを簡潔にまとめたものにすぎない。GMは、あなたが交流しているキャラクターの来歴や信念に基づき、さらに細かなニュアンスを加える。そのキャラクターの態度は、物語に応じて変化することがある。各態度の詳細は状態の付録に記載されており、ここではその概要を示す。</p><ul><li><strong>協力的状態:</strong>あなたを進んで助け、あなたの依頼に好意的に応じる。</li><li><strong>友好的状態:</strong>あなたに好意を抱いているが、あなたを助けるために必ずしも危険を冒すわけではない。</li><li><strong>無関心状態:</strong>あなたに対して、好意も反感も抱いていない。(ほとんどのNPCは、最初は無関心状態である。)</li><li><strong>非友好的状態:</strong>あなたを嫌っており、あなたを助けたくないと思っている。</li><li><strong>敵対的状態:</strong>あなたに積極的に敵対する。あなたが嫌いだという理由だけで、あなたを攻撃することもある。</li></ul><p>誰も、これらのスキルによってプレイヤー・キャラクターの態度を変えることは決してできない。あなたはプレイヤー・キャラクターとのやり取りをロールプレイできる。また、あるキャラクターにどれほど説得力や魅力があるかをルール上の数値で把握したいとプレイヤーが望むなら、あなたは《交渉》の結果を使うこともできる。ただし、自分のキャラクターがどのように反応するかを最終的に決定するのは、そのプレイヤーだ。</p>",
+      "description": "<p>あなたは、遠回しな脅しや露骨な脅迫によって、クリーチャーを威圧し、あなたの望みどおりに行動させようとする。あなたは少なくとも1分にわたり、そのクリーチャーと会話を行わなければならない。会話の終わりに、あなたは[[/act coerce]]{《威圧》}判定を、対象の意志DCを難易度として行う。この難易度には、GMが判断した状況による修正を適用する。(以下の効果で言及する態度については、末尾の態度の変化の項に要約がある)</p><hr /><p><strong>クリティカル成功</strong>対象は、あなたが求める情報を伝えるか、あなたの指示が対象に何らかの害を及ぼすおそれがない限り、その指示に従うことに同意する。対象はGMが決定した時間にわたって従い続けるが、その時間は1日を超えない。その時間が経過すると、対象は非友好的状態となる(すでに非友好的状態または敵対的状態であった場合を除く)。ただし、対象はあなたを恐れるあまり、少なくとも短期的には報復できない。</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、対象は非友好的状態となった後、あなたを当局に通報したり、あなたの敵に協力したりするなど、あなたに敵対する行動を取ると決めることがある。</p>\n<p><strong>失敗</strong>対象はあなたの言うとおりには行動せず、すでに非友好的状態または敵対的状態でなければ、非友好的状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は従うことを拒み、まだそうでなければ敵対的状態となる。また、あなたの強要に対する一時的な完全耐性を得る。この効果は少なくとも1週間続く。</p><hr /><h2>態度の変化</h2><p>あなたがNPCに及ぼす影響は、そのNPCがあなたのキャラクターをどう見ているかを表す、一連の態度によって測られる。これらはクリーチャーの気持ちを簡潔にまとめたものにすぎない。GMは、あなたが交流しているキャラクターの来歴や信念に基づき、さらに細かなニュアンスを加える。そのキャラクターの態度は、物語に応じて変化することがある。各態度の詳細は状態の付録に記載されており、ここではその概要を示す。</p><ul><li><strong>協力的状態:</strong>あなたを進んで助け、あなたの依頼に好意的に応じる。</li><li><strong>友好的状態:</strong>あなたに好意を抱いているが、あなたを助けるために必ずしも危険を冒すわけではない。</li><li><strong>無関心状態:</strong>あなたに対して、好意も反感も抱いていない。(ほとんどのNPCは、最初は無関心状態である。)</li><li><strong>非友好的状態:</strong>あなたを嫌っており、あなたを助けたくないと思っている。</li><li><strong>敵対的状態:</strong>あなたに積極的に敵対する。あなたが嫌いだという理由だけで、あなたを攻撃することもある。</li></ul><p>誰も、これらのスキルによってプレイヤー・キャラクターの態度を変えることは決してできない。あなたはプレイヤー・キャラクターとのやり取りをロールプレイできる。また、あるキャラクターにどれほど説得力や魅力があるかをルール上の数値で把握したいとプレイヤーが望むなら、あなたは《交渉》の結果を使うこともできる。ただし、自分のキャラクターがどのように反応するかを最終的に決定するのは、そのプレイヤーだ。</p>",
       "source": "Pathfinder Player Core"
     },
     "Spasm of the Berserker": {
@@ -2582,7 +2582,7 @@
     },
     "Pointed Question": {
       "name": "ポインテッド・クエスチョン/Pointed Question",
-      "description": "<p>あなたは相手を魅了する、あるいは的確に突き刺すような質問をする。あなたが見ることのできる非同盟のクリーチャー1体に質問を行う。そのクリーチャーの意志DCに対して@Check[diplomacy|against:will] 判定を行う。そのクリーチャーはその後1時間の間、一時的な免疫となる。</p><hr /><p><strong>クリティカル成功</strong> 対象はあなたの質問に直接答えなければならない。それは正直に答える必要はないが、そのクリーチャーがあなたに対して@UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{〈嘘をつく〉}ことを試みた場合、あなたの《知覚》DCに+4の状況ボーナスを得る。</p>\n<p>正直に答えたかどうかにかかわらず、あなたは相手の身振りから何かを読み取る。そして、そのクリーチャーはあなたのターンの終了までにあなたがそれに対して行う、@UUID[Compendium.pf2e.actionspf2e.Item.m0f2B7G9eaaTmhFL]{〈デバイズ・ア・ストラタジェム〉}を使用した〈ストライク〉に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<p><strong>成功</strong> クリティカル成功と同様だが、あなたの《知覚》DCへの状況ボーナスは+2である。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.SScln8qRQgVC6Brz]{効果: ポインテッド・クエスチョン}</p>\n<p><strong>失敗</strong> 対象は通常通りあなたへの回答を拒否できる。</p>\n<p><strong>クリティカル失敗</strong> 対象は通常通りあなたへの回答を拒否できる。さらに、あなたの苛立たしい関心のせいで、その対象のあなたに対する態度が1段階悪化する。</p>",
+      "description": "<p>あなたは相手を魅了する、あるいは的確に突き刺すような質問をする。あなたが見ることのできる非同盟のクリーチャー1体に質問を行う。そのクリーチャーの意志DCに対して@Check[diplomacy|against:will] 判定を行う。そのクリーチャーはその後1時間の間、一時的な完全耐性を得る。</p><hr /><p><strong>クリティカル成功</strong> 対象はあなたの質問に直接答えなければならない。それは正直に答える必要はないが、そのクリーチャーがあなたに対して@UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{〈嘘をつく〉}ことを試みた場合、あなたの《知覚》DCに+4の状況ボーナスを得る。</p>\n<p>正直に答えたかどうかにかかわらず、あなたは相手の身振りから何かを読み取る。そして、そのクリーチャーはあなたのターンの終了までにあなたがそれに対して行う、@UUID[Compendium.pf2e.actionspf2e.Item.m0f2B7G9eaaTmhFL]{〈デバイズ・ア・ストラタジェム〉}を使用した〈ストライク〉に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<p><strong>成功</strong> クリティカル成功と同様だが、あなたの《知覚》DCへの状況ボーナスは+2である。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.SScln8qRQgVC6Brz]{効果: ポインテッド・クエスチョン}</p>\n<p><strong>失敗</strong> 対象は通常通りあなたへの回答を拒否できる。</p>\n<p><strong>クリティカル失敗</strong> 対象は通常通りあなたへの回答を拒否できる。さらに、あなたの苛立たしい関心のせいで、その対象のあなたに対する態度が1段階悪化する。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Resist Magic": {
@@ -2623,7 +2623,7 @@
     },
     "Restore the Mind": {
       "name": "リストア・ザ・マインド/Restore the Mind",
-      "description": "<p>あなたの解放されたプシュケーは、味方の感情とのより密接なつながりをあなたに与え、彼らの心身を回復させる安心感と力を投影できるようにする。あなたが見ることのできる30フィート以内の味方1体に、2つの恩恵のうち1つを選択して与える。その味方はその後10分の間、一時的な免疫となる。</p><ul><li>その味方は、あなたのプシュケーが終了するまで、精神効果に対するセーヴィング・スローに+1のステータス・ボーナスを得る。</li><li>その味方は@Damage[(2+2*@actor.level)[healing]]{2 + あなたのレベルの2倍}</li>に等しいヒット・ポイントを回復する。</ul>",
+      "description": "<p>あなたの解放されたプシュケーは、味方の感情とのより密接なつながりをあなたに与え、彼らの心身を回復させる安心感と力を投影できるようにする。あなたが見ることのできる30フィート以内の味方1体に、2つの恩恵のうち1つを選択して与える。その味方はその後10分の間、一時的な完全耐性を得る。</p><ul><li>その味方は、あなたのプシュケーが終了するまで、精神効果に対するセーヴィング・スローに+1のステータス・ボーナスを得る。</li><li>その味方は@Damage[(2+2*@actor.level)[healing]]{2 + あなたのレベルの2倍}</li>に等しいヒット・ポイントを回復する。</ul>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Hide": {
@@ -2841,7 +2841,7 @@
     },
     "Inspired Stratagem": {
       "name": "インスパイアード・ストラタジェム/Inspired Stratagem",
-      "description": "<p><strong>トリガー</strong>あなたが戦略を検討した味方が、攻撃ロールまたはスキル判定を行おうとしている。</p>\n<hr />\n<p><strong>効果</strong>その味方はトリガーとなった判定を2回ロールし、2つの結果のうち良い方を選択する。その後、その味方はあなたの「Inspired Stratagem」に対して一時的な免疫となる。次の日課の準備まで</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.K0Sv9AHgq245hSLC]{効果: インスパイアード・ストラタジェム}</p>",
+      "description": "<p><strong>トリガー</strong>あなたが戦略を検討した味方が、攻撃ロールまたはスキル判定を行おうとしている。</p>\n<hr />\n<p><strong>効果</strong>その味方はトリガーとなった判定を2回ロールし、2つの結果のうち良い方を選択する。その後、その味方はあなたの「Inspired Stratagem」に対する一時的な完全耐性を得る。次の日課の準備まで</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.K0Sv9AHgq245hSLC]{効果: インスパイアード・ストラタジェム}</p>",
       "source": "Pathfinder Player Core"
     }
   },

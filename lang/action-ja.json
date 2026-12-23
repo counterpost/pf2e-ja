@@ -153,7 +153,7 @@
       "Coerce": {
         "Description": "|||<p>With threats either veiled or overt, you attempt to bully a creature into doing what you want. You must spend at least 1 minute of conversation with the creature. At the end of the conversation, attempt an [[/act coerce]]{Intimidation} check against the target's Will DC, modified by any circumstances the GM determines.</p><hr /><p><strong>Critical Success</strong> The target gives you the information you seek or agrees to follow your directives so long as they aren't likely to harm the target in any way. The target continues to comply for an amount of time determined by the GM but not exceeding 1 day, at which point the target becomes unfriendly (if it wasn't already unfriendly or hostile). However, the target is too scared of you to retaliate—at least in the short term.</p>\n<p><strong>Success</strong> As critical success, but once the target becomes unfriendly, they might decide to act against you—for example, by reporting you to the authorities or assisting your enemies.</p>\n<p><strong>Failure</strong> The target doesn't do what you say, and if they were not already unfriendly or hostile, they become unfriendly.</p>\n<p><strong>Critical Failure</strong> The target refuses to comply, becomes hostile if they weren't already, and is temporarily immune to your Coercion for at least 1 week.</p>|||",
         "Notes": {
-          "criticalFailure": "<strong>クリティカル失敗</strong>対象は従うことを拒否し、まだ敵対的でなかった場合は敵対的になり、少なくとも1週間の間、あなたの〈強要する〉に対して一時的な免疫となる。",
+          "criticalFailure": "<strong>クリティカル失敗</strong>対象は従うことを拒否し、まだ敵対的でなかった場合は敵対的になり、少なくとも1週間の間、あなたの〈強要する〉に対する一時的な完全耐性を得る。",
           "criticalSuccess": "<strong>クリティカル成功</strong> 対象は、あなたが求める情報を与えるか、対象に害が及ぶ可能性がない限り、あなたの指示に従うことに同意する。対象はGMが決定した時間(ただし1日を超えない)の間、従い続ける。その時間が経過した時点で、対象は（まだ不親切や敵対的でなかった場合）不親切になる。しかし、対象はあなたを恐れるあまり、少なくとも短期的には報復してこない（if it wasn't already unfriendly or hostile）。",
           "failure": "<strong>失敗</strong>対象はあなたの言うことに従わず、まだ不親切や敵対的でなかった場合、不親切になる。",
           "success": "<strong>成功</strong>クリティカル成功と同様だが、対象が「非友好的」になると、あなたに不利になるような行動(例えば、当局にあなたを通報したり、あなたの敵を支援したりするなど)をとることを決める可能性がある。"
@@ -288,7 +288,7 @@
         "Title": "〈待機する〉"
       },
       "Demoralize": {
-        "Description": "<p>突然の叫び声、タイミングの良い挑発、あるいは痛烈なけなし言葉によって、あなたは敵の決意を揺るがすことができる。あなたが感知している、あなたから30フィート以内にいるクリーチャーを1体選択する。その対象の意志DCに対して、[[/act demoralize]]{《威圧》}の判定を行う。対象があなたの話している言語を理解できない場合、またはあなたが言語を話していない場合、あなたはその判定に－4の状況ペナルティを受ける。結果に関わらず、対象は10分の間、あなたがその対象を〈怯ませる〉試みに対して一時的な免疫となる。</p><hr /><p><strong>クリティカル成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}となる。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}となる。</p>",
+        "Description": "<p>突然の叫び声、タイミングの良い挑発、あるいは痛烈なけなし言葉によって、あなたは敵の決意を揺るがすことができる。あなたが感知している、あなたから30フィート以内にいるクリーチャーを1体選択する。その対象の意志DCに対して、[[/act demoralize]]{《威圧》}の判定を行う。対象があなたの話している言語を理解できない場合、またはあなたが言語を話していない場合、あなたはその判定に－4の状況ペナルティを受ける。結果に関わらず、対象は10分の間、あなたがその対象を〈怯ませる〉試みに対する一時的な完全耐性を得る。</p><hr /><p><strong>クリティカル成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}となる。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}となる。</p>",
         "Notes": {
           "criticalSuccess": "<strong>クリティカル成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}となる。",
           "success": "<strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。"

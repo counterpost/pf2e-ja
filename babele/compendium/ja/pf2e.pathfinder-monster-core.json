@@ -358,7 +358,7 @@
         },
         "21tFYXEcsuyuh5GQ": {
           "name": "ウォーブリング・ソング/Warbling Song",
-          "description": "<p>カウチューは、近くのクリーチャーを制御不能な状態で激しく暴れさせる、奇妙な遠吠えのような叫び声を上げる。カウチューの声を聞くことができる@Template[emanation|distance:120]内の各クリーチャーは、その効果に抵抗するために@Check[will|dc:32]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、1分の間、一時的な免疫となる。</p>\n<p><strong>成功</strong>対象は影響を受けない。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンドなる。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンドなり、直ちに自分自身を攻撃する(混乱状態で自分自身を攻撃する際の通常の手順に従う)。この〈ストライク〉は、そのクリーチャーが混乱状態から回復するためのフラットチェックを可能にするものではない。</p>"
+          "description": "<p>カウチューは、近くのクリーチャーを制御不能な状態で激しく暴れさせる、奇妙な遠吠えのような叫び声を上げる。カウチューの声を聞くことができる@Template[emanation|distance:120]内の各クリーチャーは、その効果に抵抗するために@Check[will|dc:32]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、1分の間、一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>対象は影響を受けない。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンドなる。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンドなり、直ちに自分自身を攻撃する(混乱状態で自分自身を攻撃する際の通常の手順に従う)。この〈ストライク〉は、そのクリーチャーが混乱状態から回復するためのフラットチェックを可能にするものではない。</p>"
         }
       },
       "name": "カウソジ/Cauthooj",
@@ -502,7 +502,7 @@
         },
         "pCbQWvnnKijSXzRs": {
           "name": "ミラージュ・スポアーズ/Mirage Spores",
-          "description": "<p>120フィート。</p>\n<p>サルガッスム・ヒープは常に幻覚を引き起こす胞子の野原を作り出しており、影響を受けた者はこの怪物を自分が最も望むものとして見てしまう。このエマナシオン内の各クリーチャーは@Check[will|dc:22]セーヴに成功しなければ、サルガッスム・ヒープに対して@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となり、自身のターンにそれに向かって移動することを余儀なくされる。このように魅了されたクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態にもなる。サルガッスム・ヒープが攻撃した場合、気を取られた状態は攻撃されたクリーチャーに対してのみ終了する。セーヴに成功した場合、そのクリーチャーは24時間の間、ミラージュ・スポアに対して一時的な免疫となる。</p>"
+          "description": "<p>120フィート。</p>\n<p>サルガッスム・ヒープは常に幻覚を引き起こす胞子の野原を作り出しており、影響を受けた者はこの怪物を自分が最も望むものとして見てしまう。このエマナシオン内の各クリーチャーは@Check[will|dc:22]セーヴに成功しなければ、サルガッスム・ヒープに対して@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となり、自身のターンにそれに向かって移動することを余儀なくされる。このように魅了されたクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態にもなる。サルガッスム・ヒープが攻撃した場合、気を取られた状態は攻撃されたクリーチャーに対してのみ終了する。セーヴに成功した場合、そのクリーチャーは24時間の間、ミラージュ・スポアに対する一時的な完全耐性を得る。</p>"
         },
         "ZbgwZKFvI1wyjUPu": {
           "name": "絞め付け",
@@ -686,7 +686,7 @@
         },
         "TAIcUgt3JKg5c7fV": {
           "name": "スケアクロウズ・リア/Scarecrow's Leer",
-          "description": "<p>40フィート。</p>\n<p>そのかかしの目は不気味な輝きを放ち、明滅している。クリーチャーがこのオーラの放射範囲内にいる間、そのクリーチャーは自身の@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態を1未満にすることはできない。クリーチャーがこのオーラに入った時、またはこのオーラ内で自身のターンを開始した時、そのクリーチャーは@Check[will|dc:18]セーヴを行わなければならない。鳥類やその他の鳥のようなクリーチャーは、このセーヴに-2の状況ペナルティを受ける。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けず、その後24時間の間、一時的な免疫となる。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となり、次の自身のターンの終了時まで、そのかかしに@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}される。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>"
+          "description": "<p>40フィート。</p>\n<p>そのかかしの目は不気味な輝きを放ち、明滅している。クリーチャーがこのオーラの放射範囲内にいる間、そのクリーチャーは自身の@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態を1未満にすることはできない。クリーチャーがこのオーラに入った時、またはこのオーラ内で自身のターンを開始した時、そのクリーチャーは@Check[will|dc:18]セーヴを行わなければならない。鳥類やその他の鳥のようなクリーチャーは、このセーヴに-2の状況ペナルティを受ける。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けず、その後24時間の間、一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となり、次の自身のターンの終了時まで、そのかかしに@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}される。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>"
         },
         "1V1IFVEwiJA8p72B": {
           "name": "ベールフル・グロー/Baleful Glow",
@@ -1153,7 +1153,7 @@
         },
         "7PQkG1Vfc7aynb2X": {
           "name": "フライトニング・ディスプレイ/Frightening Display",
-          "description": "<p>そのゴリラは恐ろしい誇示として胸を叩く。@Template[emanation|distance:30]{30フィート}以内のクリーチャーは@Check[will|dc:22|options:area-effect,inflicts:frightened,inflicts:off-guard]セーヴを行わなければならない。</p>\n<p>クリーチャーがこの能力によって恐慌状態である間、そのクリーチャーはギガントピテクスに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>効果なし。また、1分の間、一時的な免疫となる。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>"
+          "description": "<p>そのゴリラは恐ろしい誇示として胸を叩く。@Template[emanation|distance:30]{30フィート}以内のクリーチャーは@Check[will|dc:22|options:area-effect,inflicts:frightened,inflicts:off-guard]セーヴを行わなければならない。</p>\n<p>クリーチャーがこの能力によって恐慌状態である間、そのクリーチャーはギガントピテクスに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>効果なし。また、1分の間、一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>"
         }
       },
       "name": "ギガントピテクス/Gigantopithecus",
@@ -1308,7 +1308,7 @@
         },
         "kcYtaqPWsMiKHYty": {
           "name": "ハーンティング・メロディ/Haunting Melody",
-          "description": "<p>ノソイは魅了する歌を歌う。@Template[emanation|distance:60]内のすべての生きているクリーチャーまたはアンデッドクリーチャーは、@Check[will|dc:18]セーヴを行わなければならない。この効果はノソイの次のターンの終了時まで持続するが、ノソイはこれを〈維持〉できる。セーヴに成功したクリーチャーは、24時間の間、この効果に対して一時的な免疫となる。精神効果であるにもかかわらず、この能力はマインドレスなアンデッドにも影響する。</p>\n<p>サイコポンプはこの能力に対する完全耐性を持つ。</p>\n<hr />\n<p><strong>失敗</strong>そのクリーチャーはノソイに対して@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーはノソイに対して気を取られた状態となり、自身のターンに行う各アクションを、明白な危険を避けつつ可能な限り迅速にノソイへ近づくために費やさなければならない。魅了されたクリーチャーがノソイに隣接している場合、そのクリーチャーは動かず、アクションもしない。そのクリーチャーが攻撃された場合、魅了は終了する。</p>"
+          "description": "<p>ノソイは魅了する歌を歌う。@Template[emanation|distance:60]内のすべての生きているクリーチャーまたはアンデッドクリーチャーは、@Check[will|dc:18]セーヴを行わなければならない。この効果はノソイの次のターンの終了時まで持続するが、ノソイはこれを〈維持〉できる。セーヴに成功したクリーチャーは、24時間の間、この効果に対する一時的な完全耐性を得る。精神効果であるにもかかわらず、この能力はマインドレスなアンデッドにも影響する。</p>\n<p>サイコポンプはこの能力に対する完全耐性を持つ。</p>\n<hr />\n<p><strong>失敗</strong>そのクリーチャーはノソイに対して@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーはノソイに対して気を取られた状態となり、自身のターンに行う各アクションを、明白な危険を避けつつ可能な限り迅速にノソイへ近づくために費やさなければならない。魅了されたクリーチャーがノソイに隣接している場合、そのクリーチャーは動かず、アクションもしない。そのクリーチャーが攻撃された場合、魅了は終了する。</p>"
         },
         "NGvH5FW9ME8rdGTi": {
           "name": "ボーンヤード・ロア"
@@ -1975,7 +1975,7 @@
         },
         "Sep8lU0AriLntZmy": {
           "name": "ヴァンスズ・カース/Vanth's Curse",
-          "description": "<p><strong>使用制限</strong> 1日3回</p>\n<hr />\n<p><strong>効果</strong>ヴァンスは鎌で対象に接触することで呪いをかける。対象は@Check[will|dc:25]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、24時間の間、ヴァンスの呪いに対して一時的な免疫となる。</p>\n<p><strong>成功</strong>対象は一瞬の破滅の震えを感じ、その気を散らす感覚によって1分の間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>失敗</strong>対象は自らの避けられない運命を受け入れ、憂鬱で陰気な気分になる。1時間の間、対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる。対象が瀕死状態になるたびに、この混濁状態の値は1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁4}まで上昇する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、効果は永続する。</p>"
+          "description": "<p><strong>使用制限</strong> 1日3回</p>\n<hr />\n<p><strong>効果</strong>ヴァンスは鎌で対象に接触することで呪いをかける。対象は@Check[will|dc:25]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、24時間の間、ヴァンスの呪いに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>対象は一瞬の破滅の震えを感じ、その気を散らす感覚によって1分の間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>失敗</strong>対象は自らの避けられない運命を受け入れ、憂鬱で陰気な気分になる。1時間の間、対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる。対象が瀕死状態になるたびに、この混濁状態の値は1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁4}まで上昇する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、効果は永続する。</p>"
         },
         "T3B78udYCNXsT35C": {
           "name": "ボーンヤード・ロア"
@@ -2306,7 +2306,7 @@
         },
         "cuSg2YxJeOWsi3XS": {
           "name": "ハルシナトリー・ブレス/Hallucinatory Breath",
-          "description": "<p>そのドラゴンは感覚を襲う雲を吐き出し、@Template[cone|distance:30]内に@Damage[7d6[mental]|options:area-damage]ダメージを与える(@Check[will|dc:27|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる(クリティカル失敗した場合は1分)。その後、ハルシネイトリー・ブレスによって混乱状態になることに対して1時間の間、一時的な免疫となる。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、ハルシネイトリー・ブレスを再び使用できない。</p>"
+          "description": "<p>そのドラゴンは感覚を襲う雲を吐き出し、@Template[cone|distance:30]内に@Damage[7d6[mental]|options:area-damage]ダメージを与える(@Check[will|dc:27|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる(クリティカル失敗した場合は1分)。その後、ハルシネイトリー・ブレスによって混乱状態になることに対して1時間の間、一時的な完全耐性を得る。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、ハルシネイトリー・ブレスを再び使用できない。</p>"
         },
         "YGFIBzztMdCKAOGu": {
           "name": "ランジング・バイト/Lunging Bite",
@@ -2505,7 +2505,7 @@
         },
         "VbSNmrPiDeAQyG9N": {
           "name": "ミラージュ・スポアーズ",
-          "description": "<p>300フィート。</p>\n<p>サルガッソ・ヒープは常に幻覚性の胞子の野原を作り出しており、影響を受けた者はこの怪物を自分が最も望むものとして見るようになる。このエマナシオン内の各クリーチャーは@Check[will|dc:27]セーヴに成功しなければ、サルガッソ・ヒープに対して@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となり、自身のターンにそれに向かって移動することを余儀なくされる。このように魅了されたクリーチャーは、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態にもなる。サルガッソ・ヒープが攻撃した場合、気を取られた状態は攻撃されたクリーチャーに対してのみ終了する。セーヴに成功した場合、そのクリーチャーは24時間の間、ミラージュ・スポアに対して一時的な免疫となる。</p>"
+          "description": "<p>300フィート。</p>\n<p>サルガッソ・ヒープは常に幻覚性の胞子の野原を作り出しており、影響を受けた者はこの怪物を自分が最も望むものとして見るようになる。このエマナシオン内の各クリーチャーは@Check[will|dc:27]セーヴに成功しなければ、サルガッソ・ヒープに対して@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となり、自身のターンにそれに向かって移動することを余儀なくされる。このように魅了されたクリーチャーは、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態にもなる。サルガッソ・ヒープが攻撃した場合、気を取られた状態は攻撃されたクリーチャーに対してのみ終了する。セーヴに成功した場合、そのクリーチャーは24時間の間、ミラージュ・スポアに対する一時的な完全耐性を得る。</p>"
         },
         "5s5muUWtH0Wm60W5": {
           "name": "絞め付け",
@@ -2898,7 +2898,7 @@
         },
         "AGjtcz0cAWzBXlEx": {
           "name": "アンラック・オーラ/Unluck Aura",
-          "description": "<p>20フィート。</p>\n<p>アニマル、グレムリン、またはコーロではないクリーチャーがこのオーラに入った時、そのクリーチャーは不運になる可能性がある。そのクリーチャーは@Check[will|dc:16]セーヴを行う。そのクリーチャーは2回ロールし、悪い方の結果を採用しなければならない。成功した場合、そのクリーチャーは24時間の間、パグワンピの不運オーラに対して一時的な免疫となる。失敗した場合、そのクリーチャーはオーラ内にいる限り、すべての判定において2回ロールし、悪い方の結果を採用しなければならない。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.yxgHWK2rTZKKAzDN]{効果: 不運オーラ}</p>"
+          "description": "<p>20フィート。</p>\n<p>アニマル、グレムリン、またはコーロではないクリーチャーがこのオーラに入った時、そのクリーチャーは不運になる可能性がある。そのクリーチャーは@Check[will|dc:16]セーヴを行う。そのクリーチャーは2回ロールし、悪い方の結果を採用しなければならない。成功した場合、そのクリーチャーは24時間の間、パグワンピの不運オーラに対する一時的な完全耐性を得る。失敗した場合、そのクリーチャーはオーラ内にいる限り、すべての判定において2回ロールし、悪い方の結果を採用しなければならない。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.yxgHWK2rTZKKAzDN]{効果: 不運オーラ}</p>"
         }
       },
       "name": "プグワムピ/Pugwampi",
@@ -3729,7 +3729,7 @@
         },
         "azVkPps7BUkHzups": {
           "name": "ベールフル・シュリーク/Baleful Shriek",
-          "description": "<p>レヴナントは恐ろしく泣き叫ぶ。@Template[burst|distance:60]の範囲内にいる各クリーチャーは、@Check[will|dc:23]セーヴを行わなければならない。そのセーヴィング・スローの結果にかかわらず、影響を受けたクリーチャーはその後、1時間の間、Baleful Shriekに対して免疫となる。レヴナントの殺害者は、この能力の無力化トレイトのため、成功段階を改善することは決してできない。</p>\n<p>レヴナントは[[/gmr 1d4 #Recharge Baleful Shriek]]{1d4ラウンド}の間、Baleful Shriekを再び使用することはできない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーはfrightened 2状態となり、さらに@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態に1ラウンドの間なる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、[[/gmr 1d4 #rounds]]{1d4ラウンド}の間paralyzed状態となる。</p>"
+          "description": "<p>レヴナントは恐ろしく泣き叫ぶ。@Template[burst|distance:60]の範囲内にいる各クリーチャーは、@Check[will|dc:23]セーヴを行わなければならない。そのセーヴィング・スローの結果にかかわらず、影響を受けたクリーチャーはその後、1時間の間、Baleful Shriekに対する完全耐性を得る。レヴナントの殺害者は、この能力の無力化トレイトのため、成功段階を改善することは決してできない。</p>\n<p>レヴナントは[[/gmr 1d4 #Recharge Baleful Shriek]]{1d4ラウンド}の間、Baleful Shriekを再び使用することはできない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーはfrightened 2状態となり、さらに@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態に1ラウンドの間なる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、[[/gmr 1d4 #rounds]]{1d4ラウンド}の間paralyzed状態となる。</p>"
         },
         "uekYQ2OOlHBFFZEA": {
           "name": "絞め付け",
@@ -3912,7 +3912,7 @@
         },
         "UJk00lLdw11ZWbLV": {
           "name": "デロ・メディスン/Dero Medicine",
-          "description": "<p><strong>必要条件</strong>そのデロがサイティレッシュ・ツールキットを装備しており、片手が空いている。</p>\n<hr />\n<p><strong>効果</strong>そのデロは損傷した肉を切除し、粗雑に傷口を縫い合わせ、自身またはリーチ内の味方の@Damage[2d8[healing]]{2d8 ヒット・ポイント}を回復させる。1時間の間、対象は斬撃に対する弱点2を得て、デロの《医術》に対して免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
+          "description": "<p><strong>必要条件</strong>そのデロがサイティレッシュ・ツールキットを装備しており、片手が空いている。</p>\n<hr />\n<p><strong>効果</strong>そのデロは損傷した肉を切除し、粗雑に傷口を縫い合わせ、自身またはリーチ内の味方の@Damage[2d8[healing]]{2d8 ヒット・ポイント}を回復させる。1時間の間、対象は斬撃に対する弱点2を得て、デロの《医術》に対する完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
         },
         "eI1CqQ6uSb4iGiLS": {
           "name": "スニーク・アタック",
@@ -3953,7 +3953,7 @@
         },
         "NtFRF9lyIg4kj664": {
           "name": "ツイステッド・ウィスパーズ/Twisted Whispers",
-          "description": "<p>ヴェネデーモンは15フィート以内のクリーチャー1体に囁きかける。そのクリーチャーは@Check[will|dc:22]セーヴに成功しなければならず、失敗すると1分の間@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁3}状態となる)。</p>\n<p>セーヴの結果にかかわらず、そのクリーチャーは24時間の間、ツイステッド・ウィスパーに対して免疫となる。</p>"
+          "description": "<p>ヴェネデーモンは15フィート以内のクリーチャー1体に囁きかける。そのクリーチャーは@Check[will|dc:22]セーヴに成功しなければならず、失敗すると1分の間@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁3}状態となる)。</p>\n<p>セーヴの結果にかかわらず、そのクリーチャーは24時間の間、ツイステッド・ウィスパーに対する完全耐性を得る。</p>"
         },
         "INer2SqoVe5n8IYX": {
           "name": "スクライビング・ロア/Scribing Lore"
@@ -4271,7 +4271,7 @@
         },
         "HxaBXnMAm5tCAkjg": {
           "name": "コマンディング・プレゼンス/Commanding Presence",
-          "description": "<p>20フィート。</p>\n<p>このオーラに入ったクリーチャーは、@Check[will|dc:19]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる)。その後、そのクリーチャーは1分の間、この効果に対して一時的な免疫となる。</p>\n<p>ジニー(他のジャンを除く)は、このセーヴに–4の状況ペナルティを受ける。</p>"
+          "description": "<p>20フィート。</p>\n<p>このオーラに入ったクリーチャーは、@Check[will|dc:19]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる)。その後、そのクリーチャーは1分の間、この効果に対する一時的な完全耐性を得る。</p>\n<p>ジニー(他のジャンを除く)は、このセーヴに–4の状況ペナルティを受ける。</p>"
         },
         "759vyvbtPWquA69w": {
           "name": "エレメンタル・レジスタンス/Elemental Resistance",
@@ -4374,7 +4374,7 @@
         },
         "ALD6vTW44R7JYULF": {
           "name": "ビーン・パニック/Bean Panic",
-          "description": "<p>オニは豆をひどく恐れており、特に季節の変わり目にはその傾向が強い。クリーチャーがインタラクトを行ってオニに豆の束を投げつけた場合、そのオニは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。このように恐れている間、精神ダメージに対する彼らの弱点は5増加する。その後、そのオニは24時間の間、豆によるパニックに対して免疫となる。</p>"
+          "description": "<p>オニは豆をひどく恐れており、特に季節の変わり目にはその傾向が強い。クリーチャーがインタラクトを行ってオニに豆の束を投げつけた場合、そのオニは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。このように恐れている間、精神ダメージに対する彼らの弱点は5増加する。その後、そのオニは24時間の間、豆によるパニックに対する完全耐性を得る。</p>"
         },
         "eaXk793zko55RRmG": {
           "name": "アイシー・ディフレクション/Icy Deflection",
@@ -4577,7 +4577,7 @@
         },
         "9XSp9GMrL4MBcCPF": {
           "name": "キャプティヴェイティング・ディスプレイ/Captivating Display",
-          "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは頭部のひれを広げ、魅了する色彩の輝かしいディスプレイを作り出す。@Template[emanation|distance:30]内の各クリーチャーは@Check[will|dc:33|options:area-effect,inflicts:dazzled,inflicts:slowed]セーヴに成功しなければならず、失敗すると1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、そのクリーチャーはその後1分の間、キャプティベーティング・ディスプレイに対して一時的な免疫となる。</p>"
+          "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは頭部のひれを広げ、魅了する色彩の輝かしいディスプレイを作り出す。@Template[emanation|distance:30]内の各クリーチャーは@Check[will|dc:33|options:area-effect,inflicts:dazzled,inflicts:slowed]セーヴに成功しなければならず、失敗すると1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、そのクリーチャーはその後1分の間、キャプティベーティング・ディスプレイに対する一時的な完全耐性を得る。</p>"
         },
         "WMdK1rdUjXn9ZjQJ": {
           "name": "ドラコニック・フレンジー",
@@ -4589,7 +4589,7 @@
         },
         "cuSg2YxJeOWsi3XS": {
           "name": "ハルシナトリー・ブレス",
-          "description": "<p>そのドラゴンは感覚を攻撃する雲を吐き出し、@Template[cone|distance:40]内に@Damage[12d6[mental]|options:area-damage]ダメージを与える(@Check[will|dc:33|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに1ラウンドの間(クリティカル失敗した場合は1分の間)、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となり、その後1時間の間、ハルシネイトリー・ブレスによる混乱に対して一時的な免疫となる。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、ハルシネイトリー・ブレスを再び使用できない。</p>"
+          "description": "<p>そのドラゴンは感覚を攻撃する雲を吐き出し、@Template[cone|distance:40]内に@Damage[12d6[mental]|options:area-damage]ダメージを与える(@Check[will|dc:33|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに1ラウンドの間(クリティカル失敗した場合は1分の間)、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となり、その後1時間の間、ハルシネイトリー・ブレスによる混乱に対する一時的な完全耐性を得る。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、ハルシネイトリー・ブレスを再び使用できない。</p>"
         },
         "YGFIBzztMdCKAOGu": {
           "name": "ランジング・バイト",
@@ -4667,7 +4667,7 @@
         },
         "czBySBdDeH7WSORn": {
           "name": "スペル・ピルファー/Spell Pilfer",
-          "description": "<p><strong>トリガー</strong>アズレッツィの30フィート以内にいる、有効な呪文効果を受けているクリーチャーが、別のアズレッツィのモッキング・タッチへの抵抗に失敗した。</p>\n<hr />\n<p><strong>効果</strong>アズレッツィは対象のクリーチャーに影響を与えている呪文1つを打ち消すために@Check[thievery]判定を行う。成功した場合、アズレッツィはその呪文効果を自身に移し替え、残り時間をそのまま維持する。その後、対象は24時間の間、呪文ピルファーに対して一時的な免疫となる。</p>"
+          "description": "<p><strong>トリガー</strong>アズレッツィの30フィート以内にいる、有効な呪文効果を受けているクリーチャーが、別のアズレッツィのモッキング・タッチへの抵抗に失敗した。</p>\n<hr />\n<p><strong>効果</strong>アズレッツィは対象のクリーチャーに影響を与えている呪文1つを打ち消すために@Check[thievery]判定を行う。成功した場合、アズレッツィはその呪文効果を自身に移し替え、残り時間をそのまま維持する。その後、対象は24時間の間、呪文ピルファーに対する一時的な完全耐性を得る。</p>"
         },
         "xRcOZkgwBwJLmsbr": {
           "name": "絞め付け",
@@ -4959,11 +4959,11 @@
         },
         "o40ddeHAtx8cJ0uY": {
           "name": "マインド・ラッシュ/Mind Lash",
-          "description": "<p>イルナカースの触手に命中されたクリーチャーは、破滅した人生の腐敗したイメージに圧倒され、@Check[will|dc:28]セーヴィング・スローに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン2}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン4}状態となる)。このセーヴィング・スローを行った後、そのクリーチャーは24時間の間、マインド・ラッシュに対して一時的な免疫となる。</p>"
+          "description": "<p>イルナカースの触手に命中されたクリーチャーは、破滅した人生の腐敗したイメージに圧倒され、@Check[will|dc:28]セーヴィング・スローに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン2}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン4}状態となる)。このセーヴィング・スローを行った後、そのクリーチャーは24時間の間、マインド・ラッシュに対する一時的な完全耐性を得る。</p>"
         },
         "jr6lRjG0ZeZgW116": {
           "name": "ソウル・スクリーム/Soul Scream",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>イルナカースは悪夢のような恐怖と苦痛の異質な叫び声を放つ。@Template[emanation|distance:10]以内の非異形クリーチャーはすべて、@Check[will|dc:28]セーヴィング・スローを行わなければならない。</p>\n<p>イルナカースは最大6ラウンドの間、ソウル・スクリームを〈維持〉できる。維持するたびに、新たなセーヴィング・スローを行わせることなく効果を繰り返す。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けず、24時間の間、ソウル・スクリームに対して一時的な免疫となる。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態に1ラウンドの間なる。</p>\n<p><strong>失敗</strong>そのクリーチャーはステューピファイド1状態となる。ソウル・スクリームに対するセーヴィング・スローにさらに失敗すると、ステューピファイドの値が1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁4}状態となる。キャラクターが十分な夜の休息をとるたびに、ソウル・スクリームによって得たステューピファイド状態は1減少する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、ステューピファイドの値が1ではなく2増加する。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>イルナカースは悪夢のような恐怖と苦痛の異質な叫び声を放つ。@Template[emanation|distance:10]以内の非異形クリーチャーはすべて、@Check[will|dc:28]セーヴィング・スローを行わなければならない。</p>\n<p>イルナカースは最大6ラウンドの間、ソウル・スクリームを〈維持〉できる。維持するたびに、新たなセーヴィング・スローを行わせることなく効果を繰り返す。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けず、24時間の間、ソウル・スクリームに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態に1ラウンドの間なる。</p>\n<p><strong>失敗</strong>そのクリーチャーはステューピファイド1状態となる。ソウル・スクリームに対するセーヴィング・スローにさらに失敗すると、ステューピファイドの値が1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁4}状態となる。キャラクターが十分な夜の休息をとるたびに、ソウル・スクリームによって得たステューピファイド状態は1減少する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、ステューピファイドの値が1ではなく2増加する。</p>"
         },
         "ml69ZMPwkVsbCTC7": {
           "name": "ストーム・オブ・テンタクルズ/Storm of Tentacles",
@@ -5429,7 +5429,7 @@
         },
         "up8Xcig2FrwgbFfb": {
           "name": "テリファイイング・クローク/Terrifying Croak",
-          "description": "<p>ボガード・ウォーリアは恐ろしい鳴き声を解き放つ。@Template[emanation|distance:30]{30フィート}以内にいるボガード以外のクリーチャーは、@Check[will|dc:18]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。クリティカル成功したクリーチャーは1分の間、一時的な免疫となる。</p>"
+          "description": "<p>ボガード・ウォーリアは恐ろしい鳴き声を解き放つ。@Template[emanation|distance:30]{30フィート}以内にいるボガード以外のクリーチャーは、@Check[will|dc:18]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。クリティカル成功したクリーチャーは1分の間、一時的な完全耐性を得る。</p>"
         },
         "MEAPfylvHHHbTqOf": {
           "name": "タング・グラブ/Tongue Grab",
@@ -5583,7 +5583,7 @@
         },
         "RLXxZqgZH5Ym4SGI": {
           "name": "ブラインディング・オーラ/Blinding Aura",
-          "description": "<p>60フィート。</p>\n<p>シャイニング・チャイルドは明るい光を放つ。このオーラ内で自身のターンを開始するクリーチャーは、@Check[fortitude|dc:29]セーヴに成功しなければならない。失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}(1分)となり、クリティカル失敗した場合は永続的に盲目状態となる。セーヴに成功したクリーチャーは、24時間の間、この効果に対して一時的な免疫となる。</p>"
+          "description": "<p>60フィート。</p>\n<p>シャイニング・チャイルドは明るい光を放つ。このオーラ内で自身のターンを開始するクリーチャーは、@Check[fortitude|dc:29]セーヴに成功しなければならない。失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}(1分)となり、クリティカル失敗した場合は永続的に盲目状態となる。セーヴに成功したクリーチャーは、24時間の間、この効果に対する一時的な完全耐性を得る。</p>"
         },
         "98fcfAaERbR2T29q": {
           "name": "オーバーウェルミング・ライト/Overwhelming Light",
@@ -5771,7 +5771,7 @@
         },
         "z8bl09rqF4yCJDy4": {
           "name": "テリファイイング・クローク",
-          "description": "<p>ボガードの沼の予言者は恐ろしい鳴き声を放つ。@Template[emanation|distance:30]{30フィート}以内にいるボガード以外のクリーチャーは、@Check[will|dc:19]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。クリティカル成功した者は1分の間、一時的な免疫となる。</p>"
+          "description": "<p>ボガードの沼の予言者は恐ろしい鳴き声を放つ。@Template[emanation|distance:30]{30フィート}以内にいるボガード以外のクリーチャーは、@Check[will|dc:19]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。クリティカル成功した者は1分の間、一時的な完全耐性を得る。</p>"
         },
         "A33mGw1DCgRJRDSe": {
           "name": "タング・グラブ",
@@ -5837,7 +5837,7 @@
         },
         "ONIHyZ3rL5vCjJod": {
           "name": "インティミデーティング・ディスプレイ/Intimidating Display",
-          "description": "<p>そのジャイアント・フリルド・リザードはストライドを行う。もしその移動を他の少なくとも1体のクリーチャーに隣接して終了したなら、それは突然色鮮やかな首の襟飾りを広げ、恐ろしいシューという音を立てる。隣接する各クリーチャーは@Check[will|dc:21]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態)となる。</p>\n<p>そのクリーチャーはその後、1分の間、「威嚇の誇示」に対して一時的な免疫となる。</p>"
+          "description": "<p>そのジャイアント・フリルド・リザードはストライドを行う。もしその移動を他の少なくとも1体のクリーチャーに隣接して終了したなら、それは突然色鮮やかな首の襟飾りを広げ、恐ろしいシューという音を立てる。隣接する各クリーチャーは@Check[will|dc:21]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態)となる。</p>\n<p>そのクリーチャーはその後、1分の間、「威嚇の誇示」に対する一時的な完全耐性を得る。</p>"
         }
       },
       "name": "ジャイアント・フリルド・リザード/Giant Frilled Lizard",
@@ -5881,7 +5881,7 @@
         },
         "kfdzBPs02IvVMabf": {
           "name": "フォーカス・ゲイズ/Focus Gaze",
-          "description": "<p>バンダースナッチは、20フィート以内にいて自身が見ることのできるクリーチャーを凝視する。対象は直ちに、バンダースナッチの混乱させる凝視に対して意志セーヴを行わなければならない。セーヴを行った後、そのクリーチャーはバンダースナッチの次のターンの開始時まで、バンダースナッチの混乱させる凝視に対して一時的な免疫となる。</p>"
+          "description": "<p>バンダースナッチは、20フィート以内にいて自身が見ることのできるクリーチャーを凝視する。対象は直ちに、バンダースナッチの混乱させる凝視に対して意志セーヴを行わなければならない。セーヴを行った後、そのクリーチャーはバンダースナッチの次のターンの開始時まで、バンダースナッチの混乱させる凝視に対する一時的な完全耐性を得る。</p>"
         },
         "IW0bpDD32dNAHnum": {
           "name": "フルーミアス・チャージ/Frumious Charge",
@@ -6034,7 +6034,7 @@
         },
         "7XdX39vruCh59MIe": {
           "name": "ディバイン・リバルション/Divine Revulsion",
-          "description": "<p>レッドキャップが、クリーチャーが神格の聖印をブランディッシュするのを目撃した(これにはそのクリーチャーによる〈扱う〉アクションが必要である)か、聖印を身につけたままディバイン呪文を発動するのを目撃した場合、レッドキャップは@Check[will|dc:19]セーヴを行わなければならない。その後、彼らは10分の間、ブランディッシュされたすべての聖印に対して一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>レッドキャップは影響を受けない。</p>\n<p><strong>成功</strong>レッドキャップは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>失敗</strong>レッドキャップは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態を1ラウンドの間得て、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている4}状態となる。</p>"
+          "description": "<p>レッドキャップが、クリーチャーが神格の聖印をブランディッシュするのを目撃した(これにはそのクリーチャーによる〈扱う〉アクションが必要である)か、聖印を身につけたままディバイン呪文を発動するのを目撃した場合、レッドキャップは@Check[will|dc:19]セーヴを行わなければならない。その後、彼らは10分の間、ブランディッシュされたすべての聖印に対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>レッドキャップは影響を受けない。</p>\n<p><strong>成功</strong>レッドキャップは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>失敗</strong>レッドキャップは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態を1ラウンドの間得て、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている4}状態となる。</p>"
         },
         "ivsgBmmJjZW5Wr5S": {
           "name": "ブラッド・ソーク/Blood Soak",
@@ -6305,7 +6305,7 @@
         },
         "1vPMh16Kx98sAgCw": {
           "name": "フォーカス・ゲイズ",
-          "description": "<p>ジャイリアは、30フィート以内にいて自分が見ることのできるクリーチャー1体に視線を固定する。対象はそのジャイリアの全知の眼に対して直ちに@Check[will|dc:37|traits:aura,divine,mental,visual]セーヴを行わなければならない。そのクリーチャーが自身を変装させる、あるいは自身の姿を変えるような何らかの魔法効果を受けている場合、ジャイリアはその魔法的な変装効果を打ち消そうと試みる(打ち消し[[/r 1d20+29 #Counteract]]{+29}、第8ランク)。セーヴを行った後、そのクリーチャーはジャイリアの次のターンの開始時まで一時的な免疫となる。</p>"
+          "description": "<p>ジャイリアは、30フィート以内にいて自分が見ることのできるクリーチャー1体に視線を固定する。対象はそのジャイリアの全知の眼に対して直ちに@Check[will|dc:37|traits:aura,divine,mental,visual]セーヴを行わなければならない。そのクリーチャーが自身を変装させる、あるいは自身の姿を変えるような何らかの魔法効果を受けている場合、ジャイリアはその魔法的な変装効果を打ち消そうと試みる(打ち消し[[/r 1d20+29 #Counteract]]{+29}、第8ランク)。セーヴを行った後、そのクリーチャーはジャイリアの次のターンの開始時まで一時的な完全耐性を得る。</p>"
         },
         "SChVzcavpmvFv7GY": {
           "name": "ウォーフェア・ロア"
@@ -6345,7 +6345,7 @@
         },
         "pG17snAKOgqgqba1": {
           "name": "リープ/Reap",
-          "description": "<p>デュラハンはリーチ内の死んだクリーチャーの頭部を取り除く。デュラハンの恐るべき存在感(frightful presence)のエリア内にいる各クリーチャーは、たとえ一時的な免疫であっても、新しいセーヴを行わなければならない。</p>"
+          "description": "<p>デュラハンはリーチ内の死んだクリーチャーの頭部を取り除く。デュラハンの恐るべき存在感(frightful presence)のエリア内にいる各クリーチャーは、たとえ一時的な完全耐性を持っていても、新しいセーヴを行わなければならない。</p>"
         },
         "VRVvTkZmbfIqx7uw": {
           "name": "サモン・スティード/Summon Steed",
@@ -6487,7 +6487,7 @@
         },
         "zbeji4Adkt0WFV5B": {
           "name": "リーガル・シュリーク/Regal Shriek",
-          "description": "<p>そのグリフォンは叫び声を放ち、それが恐ろしい咆哮へと変化する。 @Template[emanation|distance:60]内の各クリーチャーは@Check[will|dc:20]セーヴを行わなければならない。結果にかかわらず、クリーチャーは10分の間、すべてのグリフォンのリーガル・シュリークに対して一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。動物は恐れている状態である限り、 @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。動物は恐れている状態である限り、 @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。</p>"
+          "description": "<p>そのグリフォンは叫び声を放ち、それが恐ろしい咆哮へと変化する。 @Template[emanation|distance:60]内の各クリーチャーは@Check[will|dc:20]セーヴを行わなければならない。結果にかかわらず、クリーチャーは10分の間、すべてのグリフォンのリーガル・シュリークに対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。動物は恐れている状態である限り、 @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。動物は恐れている状態である限り、 @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。</p>"
         }
       },
       "name": "グリフォン/Griffon",
@@ -6704,7 +6704,7 @@
         },
         "7H5EOw27GyoL0zDR": {
           "name": "ノージエーティング・スラップ/Nauseating Slap",
-          "description": "<p>グロブスターの触手に攻撃された生きているクリーチャーは、@Check[fortitude|dc:19]セーヴを行わなければならない。失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。そのクリーチャーがすでに不調状態である場合、その状態値は1増加し、最大で不調4状態となる。</p>\n<p>クリーチャーがそのセーヴィング・スローに成功すると、そのクリーチャーは24時間の間、一時的な免疫となる。</p>"
+          "description": "<p>グロブスターの触手に攻撃された生きているクリーチャーは、@Check[fortitude|dc:19]セーヴを行わなければならない。失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。そのクリーチャーがすでに不調状態である場合、その状態値は1増加し、最大で不調4状態となる。</p>\n<p>クリーチャーがそのセーヴィング・スローに成功すると、そのクリーチャーは24時間の間、一時的な完全耐性を得る。</p>"
         },
         "NO59VkQbOQIqZLrI": {
           "name": "サチュレーテッド/Saturated",
@@ -6752,11 +6752,11 @@
         },
         "9XSp9GMrL4MBcCPF": {
           "name": "キャプティヴェイティング・ディスプレイ",
-          "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは頭部のヒレを広げ、魅了する色彩の輝かしいディスプレイを作り出す。@Template[emanation|distance:30]内の各クリーチャーは@Check[will|dc:41|options:area-effect,inflicts:dazzled,inflicts:slowed]セーヴに成功しなければならず、失敗すると1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態)となる。結果にかかわらず、そのクリーチャーはその後1分の間、キャプティベーティング・ディスプレイに対して一時的な免疫となる。</p>"
+          "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは頭部のヒレを広げ、魅了する色彩の輝かしいディスプレイを作り出す。@Template[emanation|distance:30]内の各クリーチャーは@Check[will|dc:41|options:area-effect,inflicts:dazzled,inflicts:slowed]セーヴに成功しなければならず、失敗すると1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態)となる。結果にかかわらず、そのクリーチャーはその後1分の間、キャプティベーティング・ディスプレイに対する一時的な完全耐性を得る。</p>"
         },
         "cuSg2YxJeOWsi3XS": {
           "name": "ハルシナトリー・ブレス",
-          "description": "<p>そのドラゴンは感覚を襲い、@Damage[17d6[mental]|options:area-damage]ダメージを与える雲を、@Template[cone|distance:50](@Check[will|dc:41|options:area-effect]セーヴ)の範囲に吐き出す。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンド(クリティカル失敗した場合は1分)の間なり、その後1時間の間、ハルシネイトリー・ブレスによって混乱状態になることに対して一時的な免疫となる。</p>\n<p>そのドラゴンはHallucinatory Breathを[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4 rounds}の間、再び使用できない。</p>"
+          "description": "<p>そのドラゴンは感覚を襲い、@Damage[17d6[mental]|options:area-damage]ダメージを与える雲を、@Template[cone|distance:50](@Check[will|dc:41|options:area-effect]セーヴ)の範囲に吐き出す。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンド(クリティカル失敗した場合は1分)の間なり、その後1時間の間、ハルシネイトリー・ブレスによって混乱状態になることに対する一時的な完全耐性を得る。</p>\n<p>そのドラゴンはHallucinatory Breathを[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4 rounds}の間、再び使用できない。</p>"
         },
         "YGFIBzztMdCKAOGu": {
           "name": "ランジング・バイト",
@@ -7038,7 +7038,7 @@
         },
         "KyPmodj8yfI4cI99": {
           "name": "デヴァウアー・ソウル/Devour Soul",
-          "description": "<p><strong>必要条件</strong>アストラデーモンがこのターンにまだ攻撃トレイトを持つアクションを使用していない。</p>\n<hr />\n<p><strong>効果</strong>アストラデーモンは自身が@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}している生きているクリーチャーの魂を引き出し、喰らう。</p>\n<p>そのクリーチャーは@Check[fortitude|dc:35]セーヴに成功しなければならず、失敗すると即座に死亡する。死亡した場合、アストラデーモンは10の一時的ヒット・ポイントを得て、1分の間(犠牲者が15レベル以上であれば1日の間)、攻撃ロールとダメージ・ロールに＋2のステータス・ボーナスを得る。</p>\n<p>この方法で殺害された犠牲者は、通常通り蘇生させることができる。生き残ったクリーチャーは1分の間、一時的な免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.QpG9AaYpXJzDEjZA]{効果: 魂喰らい}</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.S38CM3hyr7DnsmRR]{効果: 魂喰らい(犠牲者のレベルが15以上)}</p>"
+          "description": "<p><strong>必要条件</strong>アストラデーモンがこのターンにまだ攻撃トレイトを持つアクションを使用していない。</p>\n<hr />\n<p><strong>効果</strong>アストラデーモンは自身が@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}している生きているクリーチャーの魂を引き出し、喰らう。</p>\n<p>そのクリーチャーは@Check[fortitude|dc:35]セーヴに成功しなければならず、失敗すると即座に死亡する。死亡した場合、アストラデーモンは10の一時的ヒット・ポイントを得て、1分の間(犠牲者が15レベル以上であれば1日の間)、攻撃ロールとダメージ・ロールに＋2のステータス・ボーナスを得る。</p>\n<p>この方法で殺害された犠牲者は、通常通り蘇生させることができる。生き残ったクリーチャーは1分の間、一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.QpG9AaYpXJzDEjZA]{効果: 魂喰らい}</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.S38CM3hyr7DnsmRR]{効果: 魂喰らい(犠牲者のレベルが15以上)}</p>"
         },
         "YoEkR6sBza4UBMYy": {
           "name": "エッセンス・ドレイン/Essence Drain",
@@ -7844,7 +7844,7 @@
         },
         "Nl0sqXtr54YzMawN": {
           "name": "コンシューム・デス/Consume Death",
-          "description": "<p>ヴロライカイは、30フィート以内で視認できる単一の対象に、死を盗む眼差しを集中させる。対象は直ちに、死を盗む眼差しに対する頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは死を盗む眼差しによる影響を受け、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。もしそのクリーチャーがセーヴを行う前にすでに死を盗む眼差しによって消耗状態1になっていた場合、セーヴに失敗すると消耗状態の値が1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗4}状態になる。ヴロライカイは10一時的ヒット・ポイントを得て、消耗状態になったクリーチャーはヴロライカイの次のターンの開始時まで一時的な免疫となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーの消耗状態の値は2増加する。</p>"
+          "description": "<p>ヴロライカイは、30フィート以内で視認できる単一の対象に、死を盗む眼差しを集中させる。対象は直ちに、死を盗む眼差しに対する頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは死を盗む眼差しによる影響を受け、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。もしそのクリーチャーがセーヴを行う前にすでに死を盗む眼差しによって消耗状態1になっていた場合、セーヴに失敗すると消耗状態の値が1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗4}状態になる。ヴロライカイは10一時的ヒット・ポイントを得て、消耗状態になったクリーチャーはヴロライカイの次のターンの開始時まで一時的な完全耐性を得る。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーの消耗状態の値は2増加する。</p>"
         },
         "ej0lyLnZuPKMNMnI": {
           "name": "フォーカスト・フレイムズ/Focused Flames",
@@ -8968,7 +8968,7 @@
         },
         "4yvGfMCIeRQHkhLP": {
           "name": "マッドニング・ギバーズ/Maddening Gibbers",
-          "description": "<p>スウォームのスペース内にいる各ステュピファイド状態のクリーチャーは、スウォームがアウター・リフトの終わりのない合唱をわめき立てる中、 @Check[will|dc:21]セーヴィング・スローを行わなければならない。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けず、 1分の間、マッドニング・ギバーズに対して一時的な免疫となる。</p>\n<p><strong>成功</strong>対象は影響を受けず、 1ラウンドの間、マッドニング・ギバーズに対して免疫となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となり、 1ラウンドの間持続する。</p>\n<p><strong>クリティカル失敗</strong>対象は1ラウンドの間コンフューズド状態となり、この方法でコンフューズド状態である間はフィーンドを対象に取ることができない。</p>"
+          "description": "<p>スウォームのスペース内にいる各ステュピファイド状態のクリーチャーは、スウォームがアウター・リフトの終わりのない合唱をわめき立てる中、 @Check[will|dc:21]セーヴィング・スローを行わなければならない。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けず、 1分の間、マッドニング・ギバーズに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>対象は影響を受けず、 1ラウンドの間、マッドニング・ギバーズに対する完全耐性を得る。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となり、 1ラウンドの間持続する。</p>\n<p><strong>クリティカル失敗</strong>対象は1ラウンドの間コンフューズド状態となり、この方法でコンフューズド状態である間はフィーンドを対象に取ることができない。</p>"
         },
         "1IPpNFHT1dgYNnrz": {
           "name": "ラベナス・バイツ/Ravenous Bites",
@@ -9190,7 +9190,7 @@
         },
         "yLFnxHxGno0eHAjr": {
           "name": "エナジー・ドレイン",
-          "description": "<p>ウォースウォーンがコープス・ウェーヴ〈ストライク〉でヒットした時、またはトランプルでクリーチャーにダメージを与えた時、対象は@Check[fortitude|dc:35]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態および@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態となる。クリティカル成功した場合、対象は24時間の間、ウォースウォーンのエナジー・ドレインに対して一時的な免疫となる。</p>"
+          "description": "<p>ウォースウォーンがコープス・ウェーヴ〈ストライク〉でヒットした時、またはトランプルでクリーチャーにダメージを与えた時、対象は@Check[fortitude|dc:35]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態および@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態となる。クリティカル成功した場合、対象は24時間の間、ウォースウォーンのエナジー・ドレインに対する一時的な完全耐性を得る。</p>"
         },
         "Dzxj1t6HVexa7Wyz": {
           "name": "プラメット/Plummet",
@@ -9227,7 +9227,7 @@
         },
         "YqWqB6EYv3yk0LPh": {
           "name": "フライトフル・モーン/Frightful Moan",
-          "description": "<p>ゴーストはその運命を嘆き、@Template[emanation|distance:30]{30フィート}以内にいるすべての生きているクリーチャーに@Check[will|dc:29|options:area-effect,inflicts:frightened]セーヴを行わせる。失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})となる。成功した場合、そのクリーチャーは1分間、このゴーストの恐るべき呻きに対して一時的な免疫となる。</p>"
+          "description": "<p>ゴーストはその運命を嘆き、@Template[emanation|distance:30]{30フィート}以内にいるすべての生きているクリーチャーに@Check[will|dc:29|options:area-effect,inflicts:frightened]セーヴを行わせる。失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})となる。成功した場合、そのクリーチャーは1分間、このゴーストの恐るべき呻きに対する一時的な完全耐性を得る。</p>"
         },
         "M7mGcRgzVr9C3wsW": {
           "name": "テレキネティック・アサルト/Telekinetic Assault",
@@ -9495,7 +9495,7 @@
         },
         "uY2J1JrUYcVbFp2j": {
           "name": "スタニング・ディスプレイ/Stunning Display",
-          "description": "<p>サルガントは痙攣する四肢で立ち上がり、その無数の触手と針を突き出して恐ろしい姿をさらけ出す。@Template[emanation|distance:30]以内にいるクリーチャーは@Check[will|dc:40]セーヴを行わなければならない。その後、そのクリーチャーは1分の間、さらなる恐るべき誇示に対して一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン4}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン8}状態となる。</p>"
+          "description": "<p>サルガントは痙攣する四肢で立ち上がり、その無数の触手と針を突き出して恐ろしい姿をさらけ出す。@Template[emanation|distance:30]以内にいるクリーチャーは@Check[will|dc:40]セーヴを行わなければならない。その後、そのクリーチャーは1分の間、さらなる恐るべき誇示に対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン4}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン8}状態となる。</p>"
         },
         "p1rxtsKx33vjytn0": {
           "name": "サルガント・ヴェノム/Thulgant Venom",
@@ -9728,7 +9728,7 @@
         },
         "OjT0pleNnNeCjfub": {
           "name": "ヘイロー・パルス",
-          "description": "<p>そのドラゴンは、自身の鼓舞するオーラの中にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>そのドラゴンは、[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、ヘイロー・パルスを再び使用することはできない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:41]セーヴに成功しなければならず、失敗した場合はオーラの中にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[9d8[healing]]{9d8 ヒット・ポイント}を回復する。</li>\n<li><strong>制限</strong>(無力化、精神)クリーチャーはオーラの中に留まっている間、@Check[will|dc:41]セーヴに成功しなければならず、失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、そのクリーチャーはその後1分の間、制限に対して一時的な免疫となる。</li>\n</ul>"
+          "description": "<p>そのドラゴンは、自身の鼓舞するオーラの中にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>そのドラゴンは、[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、ヘイロー・パルスを再び使用することはできない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:41]セーヴに成功しなければならず、失敗した場合はオーラの中にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[9d8[healing]]{9d8 ヒット・ポイント}を回復する。</li>\n<li><strong>制限</strong>(無力化、精神)クリーチャーはオーラの中に留まっている間、@Check[will|dc:41]セーヴに成功しなければならず、失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、そのクリーチャーはその後1分の間、制限に対する一時的な完全耐性を得る。</li>\n</ul>"
         },
         "kvqqiXW7WeNRoofl": {
           "name": "スピリット・ブレス",
@@ -9985,7 +9985,7 @@
         },
         "uYQrEbjjw3XIQ1cO": {
           "name": "フライトフル・モーン",
-          "description": "<p>そのゴーストは自らの運命を嘆き、@Template[emanation|distance:30]{30フィート}以内にいるすべての生きているクリーチャーに@Check[will|dc:21|options:area-effect,inflicts:frightened]セーヴを行わせる。失敗すると、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})状態となる。成功すると、そのクリーチャーは1分、このゴーストの恐るべき呻きに対して一時的な免疫となる。</p>"
+          "description": "<p>そのゴーストは自らの運命を嘆き、@Template[emanation|distance:30]{30フィート}以内にいるすべての生きているクリーチャーに@Check[will|dc:21|options:area-effect,inflicts:frightened]セーヴを行わせる。失敗すると、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3})状態となる。成功すると、そのクリーチャーは1分、このゴーストの恐るべき呻きに対する一時的な完全耐性を得る。</p>"
         },
         "1h9v3vILKQYAVpKr": {
           "name": "ドゥエリング・ロア(ゴーストが縛られている場所に適用)/Dwelling Lore (applies to the place the ghost is bound to)"
@@ -10144,7 +10144,7 @@
         },
         "zbeji4Adkt0WFV5B": {
           "name": "リーガル・シュリーク",
-          "description": "<p>アルスは金切り声を放ち、それが恐ろしい咆哮へと変化する。@Template[emanation|distance:60]内の各クリーチャーは@Check[will|dc:20]セーヴィング・スローを行わなければならない。結果にかかわらず、クリーチャーはすべてのグリフォンのリーガル・シュリークに対して10分の間、一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。動物はそのクリーチャーが恐れている状態である限り、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。動物はそのクリーチャーが恐れている状態である限り、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。</p>"
+          "description": "<p>アルスは金切り声を放ち、それが恐ろしい咆哮へと変化する。@Template[emanation|distance:60]内の各クリーチャーは@Check[will|dc:20]セーヴィング・スローを行わなければならない。結果にかかわらず、クリーチャーはすべてのグリフォンのリーガル・シュリークに対して10分の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。動物はそのクリーチャーが恐れている状態である限り、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。動物はそのクリーチャーが恐れている状態である限り、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。</p>"
         }
       },
       "name": "アルス/Alce",
@@ -10606,7 +10606,7 @@
         },
         "OjT0pleNnNeCjfub": {
           "name": "ヘイロー・パルス",
-          "description": "<p>ドラゴンは、自身の鼓舞する存在のオーラ内にいるクリーチャーに与える効果を1つ選択する。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びハロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:41]セーヴに成功しなければならず、失敗するとオーラ内にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[9d8[healing]]{9d8 ヒット・ポイント}を回復する。</li>\n<li><strong>制限</strong> (無力化、精神)クリーチャーは@Check[will|dc:41]セーヴに成功しなければならず、失敗するとオーラ内に留まっている間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、クリーチャーはその後1分の間、制限に対して一時的な免疫となる。</li>\n</ul>"
+          "description": "<p>ドラゴンは、自身の鼓舞する存在のオーラ内にいるクリーチャーに与える効果を1つ選択する。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びハロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:41]セーヴに成功しなければならず、失敗するとオーラ内にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[9d8[healing]]{9d8 ヒット・ポイント}を回復する。</li>\n<li><strong>制限</strong> (無力化、精神)クリーチャーは@Check[will|dc:41]セーヴに成功しなければならず、失敗するとオーラ内に留まっている間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、クリーチャーはその後1分の間、制限に対する一時的な完全耐性を得る。</li>\n</ul>"
         },
         "kvqqiXW7WeNRoofl": {
           "name": "スピリット・ブレス",
@@ -10885,7 +10885,7 @@
         },
         "7PQkG1Vfc7aynb2X": {
           "name": "フライトニング・ディスプレイ",
-          "description": "<p>ゴリラは恐るべき誇示として胸を叩く。@Template[emanation|distance:30]{30フィート}以内にいるクリーチャーは@Check[will|dc:20|options:area-effect,inflicts:frightened,inflicts:off-guard]セーヴを行わなければならない。</p>\n<p>クリーチャーがこの能力によって恐慌状態である間、そのクリーチャーはゴリラに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>効果はなく、1分の間、この能力に対して一時的な免疫となる。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>"
+          "description": "<p>ゴリラは恐るべき誇示として胸を叩く。@Template[emanation|distance:30]{30フィート}以内にいるクリーチャーは@Check[will|dc:20|options:area-effect,inflicts:frightened,inflicts:off-guard]セーヴを行わなければならない。</p>\n<p>クリーチャーがこの能力によって恐慌状態である間、そのクリーチャーはゴリラに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>効果はなく、1分の間、この能力に対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>"
         }
       },
       "name": "ゴリラ/Gorilla",
@@ -10960,7 +10960,7 @@
         },
         "AWS8p85NHI3IGL2n": {
           "name": "ドミネート/Dominate",
-          "description": "<p>ヴァンパイアは@UUID[Compendium.pf2e.spells-srd.Item.OsOhx3TGIZ7AhD0P]{ドミネート}を、ディバイン生得呪文として望むままに発動できる。これを発動するには対象の目を見つめる必要があり、この呪文に視覚トレイトを与える(@Check[will|dc:22])。セーヴ DCはヴァンパイアのレベルの呪文 DC(高)を使用し、成功したクリーチャーはそのヴァンパイアのドミネートに対して24時間の間一時的な免疫となる。</p>\n<p>ヴァンパイアを完全に滅ぼせば支配は終了するが、単にヴァンパイアを0 HPまで減少させるだけでは呪文を打ち破るには不十分である。</p>"
+          "description": "<p>ヴァンパイアは@UUID[Compendium.pf2e.spells-srd.Item.OsOhx3TGIZ7AhD0P]{ドミネート}を、ディバイン生得呪文として望むままに発動できる。これを発動するには対象の目を見つめる必要があり、この呪文に視覚トレイトを与える(@Check[will|dc:22])。セーヴ DCはヴァンパイアのレベルの呪文 DC(高)を使用し、成功したクリーチャーはそのヴァンパイアのドミネートに対して24時間の間一時的な完全耐性を得る。</p>\n<p>ヴァンパイアを完全に滅ぼせば支配は終了するが、単にヴァンパイアを0 HPまで減少させるだけでは呪文を打ち破るには不十分である。</p>"
         },
         "KESgZ7EFPclSlLY8": {
           "name": "ドリンク・ブラッド",
@@ -11167,7 +11167,7 @@
         },
         "AuM50DWRYYFugkl6": {
           "name": "テリファイイング・ディスプレイ/Terrifying Display",
-          "description": "<p>メガプライマタスは胸を叩いて恐ろしい誇示を行う。@Template[emanation|distance:50]{50フィート}以内のクリーチャーは@Check[will|dc:27|name:Frightening Display]セーヴを行わなければならない。</p>\n<p>この能力によってクリーチャーが@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}である間、そのクリーチャーはメガプライマタスおよびゴリラに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>効果はなく、1分の間、一時的な免疫を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となり、次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>"
+          "description": "<p>メガプライマタスは胸を叩いて恐ろしい誇示を行う。@Template[emanation|distance:50]{50フィート}以内のクリーチャーは@Check[will|dc:27|name:Frightening Display]セーヴを行わなければならない。</p>\n<p>この能力によってクリーチャーが@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}である間、そのクリーチャーはメガプライマタスおよびゴリラに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>効果はなく、1分の間、一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となり、次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>"
         }
       },
       "name": "メガプリマトゥス/Megaprimatus",
@@ -11364,7 +11364,7 @@
         },
         "2lGYb3ZO8pwxgMhD": {
           "name": "フォーカス・ゲイズ",
-          "description": "<p>メデューサは30フィート以内にいる目視可能なクリーチャーを凝視する。対象は直ちにメデューサの石化の凝視に対する@Check[fortitude|dc:25|options:inflicts:slowed,inflicts:petrified]セーヴを行わなければならない。</p>\n<p>セーヴを行う前にそのクリーチャーが石化の凝視によって既に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態であった場合、セーヴに失敗するとそのクリーチャーは永続的に@UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{石化}状態となる。セーヴを行った後、そのクリーチャーはメデューサの次のターンの開始時まで一時的な免疫となる。</p>"
+          "description": "<p>メデューサは30フィート以内にいる目視可能なクリーチャーを凝視する。対象は直ちにメデューサの石化の凝視に対する@Check[fortitude|dc:25|options:inflicts:slowed,inflicts:petrified]セーヴを行わなければならない。</p>\n<p>セーヴを行う前にそのクリーチャーが石化の凝視によって既に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態であった場合、セーヴに失敗するとそのクリーチャーは永続的に@UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{石化}状態となる。セーヴを行った後、そのクリーチャーはメデューサの次のターンの開始時まで一時的な完全耐性を得る。</p>"
         },
         "FuDdgAP7wwq6LCFO": {
           "name": "サーペント・ヴェノム/Serpent Venom",
@@ -11559,7 +11559,7 @@
         },
         "nbWXPfh7WyVCERN9": {
           "name": "スモーク/Smoke",
-          "description": "<p>15フィート。</p>\n<p>ナイトメアは絶えず黒い煙を吐き出している。オーラ内のクリーチャーはオーラ外の者に対して@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、オーラ外のクリーチャーはオーラ内のクリーチャーに対して視認困難状態となる。ナイトメアとその騎手はこの煙を見通すことができる。</p>\n<p>このエリア内でターンを開始したクリーチャーは@Check[fortitude|dc:23|options:area-effect,inflicts:sickened|traits:inhaled,poison]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。その後、そのクリーチャーは1分の間、この煙による不調状態に対して一時的な免疫となる。これは吸入型の毒であり、ナイトメアとその騎手はこれに対する完全耐性を持つ。</p>"
+          "description": "<p>15フィート。</p>\n<p>ナイトメアは絶えず黒い煙を吐き出している。オーラ内のクリーチャーはオーラ外の者に対して@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、オーラ外のクリーチャーはオーラ内のクリーチャーに対して視認困難状態となる。ナイトメアとその騎手はこの煙を見通すことができる。</p>\n<p>このエリア内でターンを開始したクリーチャーは@Check[fortitude|dc:23|options:area-effect,inflicts:sickened|traits:inhaled,poison]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。その後、そのクリーチャーは1分の間、この煙による不調状態に対する一時的な完全耐性を得る。これは吸入型の毒であり、ナイトメアとその騎手はこれに対する完全耐性を持つ。</p>"
         },
         "Huqh2NJEkx1xBpoO": {
           "name": "フレイミング・ギャロップ/Flaming Gallop",
@@ -11707,7 +11707,7 @@
         },
         "qVHhxPquRcpNmlyB": {
           "name": "デロ・メディスン",
-          "description": "<p><strong>必要条件</strong>デロはサイティレッシュの道具一式を装備しており、片手が空いていること</p>\n<hr />\n<p><strong>効果</strong>デロは損傷した肉を切除し、傷口を粗雑に縫い合わせ、自身またはリーチ内の味方の@Damage[(2d8+10)[healing]]{2d8+10 ヒット・ポイント}を回復させる。1時間の間、対象は斬撃弱点2を得て、デロの《医術》に対して免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
+          "description": "<p><strong>必要条件</strong>デロはサイティレッシュの道具一式を装備しており、片手が空いていること</p>\n<hr />\n<p><strong>効果</strong>デロは損傷した肉を切除し、傷口を粗雑に縫い合わせ、自身またはリーチ内の味方の@Damage[(2d8+10)[healing]]{2d8+10 ヒット・ポイント}を回復させる。1時間の間、対象は斬撃弱点2を得て、デロの《医術》に対する完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
         }
       },
       "name": "デロ・マジスター/Dero Magister",
@@ -11995,7 +11995,7 @@
         },
         "vrMnLtRbLyTqsiGV": {
           "name": "セイクレッド・ラッピングズ/Sacred Wrappings",
-          "description": "<p>クリーチャーがファラオに物理ダメージを与えたか、ファラオの弱点のいずれかを作動させた場合、そのクリーチャーは@Check[will|dc:28]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態となる。</p>\n<p>セーヴの結果にかかわらず、そのクリーチャーはその後24時間の間、そのマミーの神聖な包帯に対して免疫となる。</p>"
+          "description": "<p>クリーチャーがファラオに物理ダメージを与えたか、ファラオの弱点のいずれかを作動させた場合、そのクリーチャーは@Check[will|dc:28]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態となる。</p>\n<p>セーヴの結果にかかわらず、そのクリーチャーはその後24時間の間、そのマミーの神聖な包帯に対する完全耐性を得る。</p>"
         },
         "OaKZ88EQ5UVii9xw": {
           "name": "アンデッド・マスタリー/Undead Mastery",
@@ -12149,7 +12149,7 @@
         },
         "8LvVStEHJB30KVCE": {
           "name": "テリファイイング・クローク",
-          "description": "<p>ボガード・スカウトは恐ろしい鳴き声を放つ。@Template[emanation|distance:30]{30フィート}以内にいるボガード以外のクリーチャーは、@Check[will|dc:17]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。クリティカル成功したクリーチャーは、1分の間、一時的な免疫となる。</p>"
+          "description": "<p>ボガード・スカウトは恐ろしい鳴き声を放つ。@Template[emanation|distance:30]{30フィート}以内にいるボガード以外のクリーチャーは、@Check[will|dc:17]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。クリティカル成功したクリーチャーは、1分の間、一時的な完全耐性を得る。</p>"
         },
         "kGQg9F0ZgW7fp4DB": {
           "name": "タング・グラブ",
@@ -12425,11 +12425,11 @@
         },
         "9XSp9GMrL4MBcCPF": {
           "name": "キャプティヴェイティング・ディスプレイ",
-          "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは頭部のひれを広げ、魅了する色彩の輝かしいディスプレイを作り出す。@Template[emanation|distance:30]内の各クリーチャーは@Check[will|dc:33|options:area-effect,inflicts:dazzled,inflicts:slowed]セーヴに成功しなければならず、失敗すると1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、そのクリーチャーはその後1分の間、キャプティベーティング・ディスプレイに対して一時的な免疫となる。</p>"
+          "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは頭部のひれを広げ、魅了する色彩の輝かしいディスプレイを作り出す。@Template[emanation|distance:30]内の各クリーチャーは@Check[will|dc:33|options:area-effect,inflicts:dazzled,inflicts:slowed]セーヴに成功しなければならず、失敗すると1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、そのクリーチャーはその後1分の間、キャプティベーティング・ディスプレイに対する一時的な完全耐性を得る。</p>"
         },
         "cuSg2YxJeOWsi3XS": {
           "name": "ハルシナトリー・ブレス",
-          "description": "<p>そのドラゴンは感覚を攻撃する雲を吐き出し、@Template[cone|distance:40]内に@Damage[12d6[mental]|options:area-damage]ダメージを与える(@Check[will|dc:33|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに1ラウンドの間(クリティカル失敗した場合は1分の間)、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となり、その後1時間の間、ハルシネイトリー・ブレスによる混乱に対して一時的な免疫となる。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、ハルシネイトリー・ブレスを再び使用できない。</p>"
+          "description": "<p>そのドラゴンは感覚を攻撃する雲を吐き出し、@Template[cone|distance:40]内に@Damage[12d6[mental]|options:area-damage]ダメージを与える(@Check[will|dc:33|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに1ラウンドの間(クリティカル失敗した場合は1分の間)、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となり、その後1時間の間、ハルシネイトリー・ブレスによる混乱に対する一時的な完全耐性を得る。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、ハルシネイトリー・ブレスを再び使用できない。</p>"
         },
         "YGFIBzztMdCKAOGu": {
           "name": "ランジング・バイト",
@@ -12584,7 +12584,7 @@
         },
         "EaavbUg3YVjlCshj": {
           "name": "アイソレイティング・ワーズ/Isolating Words",
-          "description": "<p>セラプティスは、30フィート以内にいるクリーチャー1体に、もっともらしい秘密をテレパシーで説明する。そのクリーチャーは@Check[will|dc:37]セーヴに成功しなければ、周囲の者から精神的に切り離され、1分の間(クリティカル失敗した場合は永続的に)孤立してしまう。影響を受けたクリーチャーは誰のことも味方とは見なさず、耳にするあらゆる会話が歪められて対立を煽るものとなり、アンホーリー(unholy)でないクリーチャーの言語能力は無効化される。</p>\n<p>そのセーヴィング・スローの結果にかかわらず、そのクリーチャーは24時間の間、Isolating Wordsに対して免疫となる。</p>"
+          "description": "<p>セラプティスは、30フィート以内にいるクリーチャー1体に、もっともらしい秘密をテレパシーで説明する。そのクリーチャーは@Check[will|dc:37]セーヴに成功しなければ、周囲の者から精神的に切り離され、1分の間(クリティカル失敗した場合は永続的に)孤立してしまう。影響を受けたクリーチャーは誰のことも味方とは見なさず、耳にするあらゆる会話が歪められて対立を煽るものとなり、アンホーリー(unholy)でないクリーチャーの言語能力は無効化される。</p>\n<p>そのセーヴィング・スローの結果にかかわらず、そのクリーチャーは24時間の間、Isolating Wordsに対する完全耐性を得る。</p>"
         },
         "w8gml9QFMl3qkX5f": {
           "name": "掴み"
@@ -12686,7 +12686,7 @@
         },
         "UKfFDeN7IDKW1okj": {
           "name": "ダンサーズ・カース/Dancer's Curse",
-          "description": "<p>カリグニのダンサーは敵1体に接触し、呪いをかける。</p>\n<p>対象が@Check[will|dc:18]セーヴに失敗した場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態と@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態になる。</p>\n<p>対象はその後、24時間の間、この呪いに対して一時的な免疫となる。</p>\n<p>これらの状態は呪いが解除されるまで持続する。犠牲者は呪いを終了させるために、1時間に1回、新たな@Check[will|dc:18]セーヴを行うことができる。</p>"
+          "description": "<p>カリグニのダンサーは敵1体に接触し、呪いをかける。</p>\n<p>対象が@Check[will|dc:18]セーヴに失敗した場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態と@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態になる。</p>\n<p>対象はその後、24時間の間、この呪いに対する一時的な完全耐性を得る。</p>\n<p>これらの状態は呪いが解除されるまで持続する。犠牲者は呪いを終了させるために、1時間に1回、新たな@Check[will|dc:18]セーヴを行うことができる。</p>"
         },
         "23duj3dLvK5Gn9tK": {
           "name": "スニーク・アタック",
@@ -12814,7 +12814,7 @@
         },
         "cuSg2YxJeOWsi3XS": {
           "name": "ハルシナトリー・ブレス",
-          "description": "<p>そのドラゴンは感覚を襲う雲を吐き出し、@Template[cone|distance:30]内に@Damage[7d6[mental]|options:area-damage]ダメージを与える(@Check[will|dc:27|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる(クリティカル失敗した場合は1分)。その後、ハルシネイトリー・ブレスによって混乱状態になることに対して1時間の間、一時的な免疫となる。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、ハルシネイトリー・ブレスを再び使用できない。</p>"
+          "description": "<p>そのドラゴンは感覚を襲う雲を吐き出し、@Template[cone|distance:30]内に@Damage[7d6[mental]|options:area-damage]ダメージを与える(@Check[will|dc:27|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる(クリティカル失敗した場合は1分)。その後、ハルシネイトリー・ブレスによって混乱状態になることに対して1時間の間、一時的な完全耐性を得る。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、ハルシネイトリー・ブレスを再び使用できない。</p>"
         },
         "YGFIBzztMdCKAOGu": {
           "name": "ランジング・バイト",
@@ -13227,7 +13227,7 @@
         },
         "3ZSVEZBMKleuEd84": {
           "name": "ドミネート/Dominate",
-          "description": "<p>ヴァンパイアは、ディバイン生得呪文として@UUID[Compendium.pf2e.spells-srd.Item.OsOhx3TGIZ7AhD0P]{ドミネート}を望むままに発動できる。これを発動するには対象の目を見つめる必要があり、この呪文に視覚のトレイトを与える(@Check[will|dc:26])。セーヴに成功したクリーチャーは、24時間の間、そのヴァンパイアのドミネートに対して一時的な免疫となる。</p>\n<p>ヴァンパイアを完全に滅ぼせば支配は終了するが、単にヴァンパイアのHPを0にするだけでは呪文を打ち破るには不十分である。</p>"
+          "description": "<p>ヴァンパイアは、ディバイン生得呪文として@UUID[Compendium.pf2e.spells-srd.Item.OsOhx3TGIZ7AhD0P]{ドミネート}を望むままに発動できる。これを発動するには対象の目を見つめる必要があり、この呪文に視覚のトレイトを与える(@Check[will|dc:26])。セーヴに成功したクリーチャーは、24時間の間、そのヴァンパイアのドミネートに対する一時的な完全耐性を得る。</p>\n<p>ヴァンパイアを完全に滅ぼせば支配は終了するが、単にヴァンパイアのHPを0にするだけでは呪文を打ち破るには不十分である。</p>"
         },
         "9ewh7tMyC0NRIpZx": {
           "name": "ドレイン・ボンデッド・アイテム",
@@ -13328,7 +13328,7 @@
         },
         "9XSp9GMrL4MBcCPF": {
           "name": "キャプティヴェイティング・ディスプレイ",
-          "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは頭部のヒレを広げ、魅了する色彩の輝かしいディスプレイを作り出す。@Template[emanation|distance:30]内の各クリーチャーは@Check[will|dc:41|options:area-effect,inflicts:dazzled,inflicts:slowed]セーヴに成功しなければならず、失敗すると1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態)となる。結果にかかわらず、そのクリーチャーはその後1分の間、キャプティベーティング・ディスプレイに対して一時的な免疫となる。</p>"
+          "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは頭部のヒレを広げ、魅了する色彩の輝かしいディスプレイを作り出す。@Template[emanation|distance:30]内の各クリーチャーは@Check[will|dc:41|options:area-effect,inflicts:dazzled,inflicts:slowed]セーヴに成功しなければならず、失敗すると1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態)となる。結果にかかわらず、そのクリーチャーはその後1分の間、キャプティベーティング・ディスプレイに対する一時的な完全耐性を得る。</p>"
         },
         "WMdK1rdUjXn9ZjQJ": {
           "name": "ドラコニック・フレンジー",
@@ -13340,7 +13340,7 @@
         },
         "cuSg2YxJeOWsi3XS": {
           "name": "ハルシナトリー・ブレス",
-          "description": "<p>ドラゴンは感覚を襲い、@Template[cone|distance:50]の範囲に@Damage[17d6[mental]|options:area-damage]ダメージを与える雲を吐き出す(@Check[will|dc:41|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンド間(クリティカル失敗した場合は1分間)なり、その後1時間の間、ハルシネイトリー・ブレスによって混乱状態になることに対して一時的な免疫となる。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、幻覚のブレスを再び使用できない。</p>"
+          "description": "<p>ドラゴンは感覚を襲い、@Template[cone|distance:50]の範囲に@Damage[17d6[mental]|options:area-damage]ダメージを与える雲を吐き出す(@Check[will|dc:41|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンド間(クリティカル失敗した場合は1分間)なり、その後1時間の間、ハルシネイトリー・ブレスによって混乱状態になることに対する一時的な完全耐性を得る。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、幻覚のブレスを再び使用できない。</p>"
         },
         "YGFIBzztMdCKAOGu": {
           "name": "ランジング・バイト",
@@ -13411,7 +13411,7 @@
         },
         "tqSmdxFVDmY2CLns": {
           "name": "ヘヴィ・オーラ/Heavy Aura",
-          "description": "<p>10フィート。</p>\n<p>重圧オーラに進入したクリーチャーは@Check[will|dc:23]セーヴを行わなければならない。その後、そのクリーチャーは10分の間、その効果に対して一時的な免疫となる。</p>\n<hr />\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーはオーラ内に留まっている間、過重状態となる。そのクリーチャーがすでに過重状態である場合、オーラ内に留まっている間は@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、オーラから離れた後も3ラウンドの間、効果が持続する。</p>"
+          "description": "<p>10フィート。</p>\n<p>重圧オーラに進入したクリーチャーは@Check[will|dc:23]セーヴを行わなければならない。その後、そのクリーチャーは10分の間、その効果に対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーはオーラ内に留まっている間、過重状態となる。そのクリーチャーがすでに過重状態である場合、オーラ内に留まっている間は@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、オーラから離れた後も3ラウンドの間、効果が持続する。</p>"
         },
         "myXt3SwrT2L8VMW4": {
           "name": "スティジアン・ガーディアン/Stygian Guardian",
@@ -13480,7 +13480,7 @@
         },
         "NNT17XFQQ7k9rkn3": {
           "name": "ディスクワイエティング・ディスプレイ/Disquieting Display",
-          "description": "<p>ゴンゴリナンはその顎を開き、そこに@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}された姿を露わにし、観察者に自身の肉体について疑念を抱かせる。@Template[emanation|distance:30]内のクリーチャーは@Check[will|dc:30]セーヴを行わなければならず、その後、1分の間、さらなる不安を煽る誇示に対して一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、効果は1分の間続く。</p>"
+          "description": "<p>ゴンゴリナンはその顎を開き、そこに@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}された姿を露わにし、観察者に自身の肉体について疑念を抱かせる。@Template[emanation|distance:30]内のクリーチャーは@Check[will|dc:30]セーヴを行わなければならず、その後、1分の間、さらなる不安を煽る誇示に対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、効果は1分の間続く。</p>"
         },
         "Ng2c5xOHuxNAppwr": {
           "name": "ゴンゴリナン・ヴェノム/Gongorinan Venom",
@@ -13511,7 +13511,7 @@
         },
         "exg8Iba4z6oaCjn4": {
           "name": "リボルティング・オーラ/Revolting Aura",
-          "description": "<p>20フィート。</p>\n<p>このオーラに進入した、あるいはこのオーラ内で自身のターンを開始したクリーチャーは、@Check[fortitude|dc:20|options:area-effect,inflicts:sickened]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる)。成功したクリーチャーは、1分の間、このオーラに対して一時的な免疫となる。</p>"
+          "description": "<p>20フィート。</p>\n<p>このオーラに進入した、あるいはこのオーラ内で自身のターンを開始したクリーチャーは、@Check[fortitude|dc:20|options:area-effect,inflicts:sickened]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる)。成功したクリーチャーは、1分の間、このオーラに対する一時的な完全耐性を得る。</p>"
         },
         "66T3Q6Azf009sHhc": {
           "name": "ボグウィド・フィーバー/Bogwid Fever",
@@ -13546,7 +13546,7 @@
         },
         "qwNhCiHQVyMkQrfX": {
           "name": "デロ・メディスン",
-          "description": "<p><strong>必要条件</strong>デロがサイティレッシュ・ツールキットを装備しており、片手が空いていること</p>\n<hr />\n<p><strong>効果</strong>デロは損傷した肉を切除し、傷口を粗雑に縫い合わせ、自身またはリーチ内の味方の@Damage[2d8[healing]]{2d8 ヒット・ポイント}を回復させる。1時間の間、対象は斬撃の弱点2を得て、デロの《医術》に対して免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
+          "description": "<p><strong>必要条件</strong>デロがサイティレッシュ・ツールキットを装備しており、片手が空いていること</p>\n<hr />\n<p><strong>効果</strong>デロは損傷した肉を切除し、傷口を粗雑に縫い合わせ、自身またはリーチ内の味方の@Damage[2d8[healing]]{2d8 ヒット・ポイント}を回復させる。1時間の間、対象は斬撃の弱点2を得て、デロの《医術》に対する完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
         },
         "ZDJkjnIor7qxsiSU": {
           "name": "首絞め/Strangle",
@@ -13658,7 +13658,7 @@
         },
         "WPtFVQLHQ2T2WxY7": {
           "name": "デフニング・ブロー/Deafening Blow",
-          "description": "<p>リーフ・レシーがシードポッドによる〈ストライク〉を命中させた時、そのポッドは大きな音を立てて爆発する。対象は@Check[fortitude|dc:16]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、24時間の間、一時的な免疫となる。</p>\n<p><strong>成功</strong>対象は影響を受けない。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態で1ラウンドの間過ごす。</p>\n<p><strong>クリティカル失敗</strong>対象は聴覚喪失状態で1分の間過ごす。</p>"
+          "description": "<p>リーフ・レシーがシードポッドによる〈ストライク〉を命中させた時、そのポッドは大きな音を立てて爆発する。対象は@Check[fortitude|dc:16]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、24時間の間、一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>対象は影響を受けない。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態で1ラウンドの間過ごす。</p>\n<p><strong>クリティカル失敗</strong>対象は聴覚喪失状態で1分の間過ごす。</p>"
         },
         "4vfOgL2x3vJgpsBu": {
           "name": "グライド/Glide",
@@ -13893,7 +13893,7 @@
         },
         "3XJEBmHGHfUj7TbN": {
           "name": "ピティアス・モーン/Piteous Moan",
-          "description": "<p>60フィート。</p>\n<p>このエリア内に進入するか、このエリア内でターンを開始した非グロスルットのクリーチャーは、@Check[will|dc:17]セーヴィング・スローに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる)。その後、そのクリーチャーは1分の間、一時的な免疫となる。</p>\n<p>そのグロスルットは、このオーラを〈解除〉できる。</p>\n<p>グロスルットは通常、非グロスルットのクリーチャーの存在を感知するまでうめき声を上げず、そうしたクリーチャーを感知できなくなると通常は停止する。</p>"
+          "description": "<p>60フィート。</p>\n<p>このエリア内に進入するか、このエリア内でターンを開始した非グロスルットのクリーチャーは、@Check[will|dc:17]セーヴィング・スローに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる)。その後、そのクリーチャーは1分の間、一時的な完全耐性を得る。</p>\n<p>そのグロスルットは、このオーラを〈解除〉できる。</p>\n<p>グロスルットは通常、非グロスルットのクリーチャーの存在を感知するまでうめき声を上げず、そうしたクリーチャーを感知できなくなると通常は停止する。</p>"
         }
       },
       "name": "グロスラット/Grothlut",
@@ -13981,7 +13981,7 @@
         },
         "Qk9uAi6gzL2mlrno": {
           "name": "ビーン・パニック",
-          "description": "<p>オニは奇妙なことに豆を恐れており、特に季節の変わり目にはその傾向が強い。クリーチャーが〈インタラクト〉を行ってオニに一掴みの豆を投げつけた場合、そのオニは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。この方法で　恐慌　状態にある間、霊ダメージに対するそのオニの弱点は5増加する。その後、そのオニは24時間の間、豆による恐慌に対して免疫となる。</p>"
+          "description": "<p>オニは奇妙なことに豆を恐れており、特に季節の変わり目にはその傾向が強い。クリーチャーが〈インタラクト〉を行ってオニに一掴みの豆を投げつけた場合、そのオニは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。この方法で　恐慌　状態にある間、霊ダメージに対するそのオニの弱点は5増加する。その後、そのオニは24時間の間、豆による恐慌に対する完全耐性を得る。</p>"
         },
         "zYJRHl6hbvBe1zVk": {
           "name": "リアクティヴ・ストライク"
@@ -14084,7 +14084,7 @@
         },
         "NoNrnnXaKdOmoBx6": {
           "name": "ハンテッド・フィアー/Hunted Fear",
-          "description": "<p>そのミノタウロスは獲物を狩る際に鼻を鳴らして足を踏み鳴らし、恐怖を植え付ける。ミノタウロスは《威圧》判定を行い、ミノタウロスの声は聞こえるが姿は見えない、60フィート以内のすべての生きているクリーチャーを@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{〈怯ませる〉}。1回ロールし、その結果をすべてのクリーチャーに適用する。</p>\n<p>対象が迷路や同様の移動が困難な構造物の中にいる場合、ミノタウロスはこの判定に+4の状況ボーナスを得る。その結果としてfrightened状態になったクリーチャーは、迷子になるのを防ぐための《生存術》判定に、1分の間、–2の状況ペナルティを受ける。各対象は1分の間、一時的な免疫となる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.mFnSXW6HTwS7Iu1k]{効果: 手配 フィアー}</p>"
+          "description": "<p>そのミノタウロスは獲物を狩る際に鼻を鳴らして足を踏み鳴らし、恐怖を植え付ける。ミノタウロスは《威圧》判定を行い、ミノタウロスの声は聞こえるが姿は見えない、60フィート以内のすべての生きているクリーチャーを@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{〈怯ませる〉}。1回ロールし、その結果をすべてのクリーチャーに適用する。</p>\n<p>対象が迷路や同様の移動が困難な構造物の中にいる場合、ミノタウロスはこの判定に+4の状況ボーナスを得る。その結果としてfrightened状態になったクリーチャーは、迷子になるのを防ぐための《生存術》判定に、1分の間、–2の状況ペナルティを受ける。各対象は1分の間、一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.mFnSXW6HTwS7Iu1k]{効果: 手配 フィアー}</p>"
         },
         "MVKA8eKi1YTMeHKK": {
           "name": "パワフル・チャージ",
@@ -14284,7 +14284,7 @@
         },
         "ohHJzQEBpGflXH8x": {
           "name": "チャレンジング・シュリーク/Challenging Shriek",
-          "description": "<p>略奪者は恐ろしい鬨の声を上げる。@Template[emanation|distance:30]内の各敵は@Check[will|dc:21]セーヴを行わなければならない。結果にかかわらず、そのクリーチャーは1分の間、一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、さらに@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>"
+          "description": "<p>略奪者は恐ろしい鬨の声を上げる。@Template[emanation|distance:30]内の各敵は@Check[will|dc:21]セーヴを行わなければならない。結果にかかわらず、そのクリーチャーは1分の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、さらに@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>"
         },
         "fBGjxXIH7xlxx0nY": {
           "name": "シェアード・フィースト",
@@ -14448,7 +14448,7 @@
         },
         "zqXzm6YAzfHGm8sq": {
           "name": "ゴブリン・ソング/Goblin Song",
-          "description": "<p>ウォー・チャンターは耳障りなゴブリンの歌を歌い、愚かで反復的な歌詞で敵の気を散らす。チャンターは@Template[emanation|distance:30]{30フィート}以内にいる最大2体の敵の意志DCに対して、@Check[performance|traits:auditory,concentrate,linguistic]判定を行う。これには《芸能》判定の通常のトレイトと制限が適用される。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は1分の間、《知覚》判定と意志セーヴに-1のステータス・ペナルティを受ける。 @UUID[Compendium.pf2e.feat-effects.Item.bIRIS6mnynr72RDw]{効果: ゴブリンの歌 (クリティカル成功)}</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、対象が影響を受けるのは1ラウンドのみである。 @UUID[Compendium.pf2e.feat-effects.Item.5veOBmMYQxywTudd]{効果: ゴブリンの歌 (成功)}</p>\n<p><strong>クリティカル失敗</strong>対象は1時間の間、ゴブリンの歌に対して一時的な免疫となる。</p>"
+          "description": "<p>ウォー・チャンターは耳障りなゴブリンの歌を歌い、愚かで反復的な歌詞で敵の気を散らす。チャンターは@Template[emanation|distance:30]{30フィート}以内にいる最大2体の敵の意志DCに対して、@Check[performance|traits:auditory,concentrate,linguistic]判定を行う。これには《芸能》判定の通常のトレイトと制限が適用される。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は1分の間、《知覚》判定と意志セーヴに-1のステータス・ペナルティを受ける。 @UUID[Compendium.pf2e.feat-effects.Item.bIRIS6mnynr72RDw]{効果: ゴブリンの歌 (クリティカル成功)}</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、対象が影響を受けるのは1ラウンドのみである。 @UUID[Compendium.pf2e.feat-effects.Item.5veOBmMYQxywTudd]{効果: ゴブリンの歌 (成功)}</p>\n<p><strong>クリティカル失敗</strong>対象は1時間の間、ゴブリンの歌に対する一時的な完全耐性を得る。</p>"
         }
       },
       "name": "ゴブリン・ウォー・チャンター/Goblin War Chanter",
@@ -14484,7 +14484,7 @@
         },
         "FOakiHyYV4zfX0lj": {
           "name": "スモーク",
-          "description": "<p>20フィート。</p>\n<p>ナイトメアは絶えず黒い煙を吐き出している。オーラ内のクリーチャーはオーラ外の者に対して@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、オーラ外のクリーチャーはオーラ内のクリーチャーに対して視認困難状態となる。ナイトメアとその乗り手はこの煙を見通すことができる。</p>\n<p>このエリア内で自身のターンを開始したクリーチャーは、@Check[fortitude|dc:28|options:area-effect,inflicts:sickened|traits:inhaled,poison]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。その後、そのクリーチャーは1分の間、その煙によって不調状態になることに対して一時的な免疫となる。これは吸入型の毒であり、ナイトメアとその乗り手はこれに対する完全耐性を持つ。</p>"
+          "description": "<p>20フィート。</p>\n<p>ナイトメアは絶えず黒い煙を吐き出している。オーラ内のクリーチャーはオーラ外の者に対して@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、オーラ外のクリーチャーはオーラ内のクリーチャーに対して視認困難状態となる。ナイトメアとその乗り手はこの煙を見通すことができる。</p>\n<p>このエリア内で自身のターンを開始したクリーチャーは、@Check[fortitude|dc:28|options:area-effect,inflicts:sickened|traits:inhaled,poison]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。その後、そのクリーチャーは1分の間、その煙によって不調状態になることに対する一時的な完全耐性を得る。これは吸入型の毒であり、ナイトメアとその乗り手はこれに対する完全耐性を持つ。</p>"
         },
         "JhurblUzrKIPeUrP": {
           "name": "フレイミング・ギャロップ",
@@ -14546,7 +14546,7 @@
         },
         "3wMfK5zZSqFhhTgs": {
           "name": "プライモーディアル・ロア/Primordial Roar",
-          "description": "<p>トロールのウォーリーダーは獣のような咆哮を放つ。@Template[emanation|distance:100]内のトロール以外の各クリーチャーは、@Check[will|dc:29]セーヴを行わなければならない。そのクリーチャーはその後、10分の間、一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>"
+          "description": "<p>トロールのウォーリーダーは獣のような咆哮を放つ。@Template[emanation|distance:100]内のトロール以外の各クリーチャーは、@Check[will|dc:29]セーヴを行わなければならない。そのクリーチャーはその後、10分の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>"
         },
         "DCMczhMalqKEgAw0": {
           "name": "シェッド・アーマー/Shed Armor",
@@ -14598,7 +14598,7 @@
         },
         "oNoiHeDgbY6Jt8ky": {
           "name": "ビーン・パニック",
-          "description": "<p>オニは豆をひどく恐れており、特に季節の変わり目にはその傾向が強い。クリーチャーがインタラクトを行ってオニに豆の束を投げつけた場合、そのオニは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。このように恐れている間、精神ダメージに対する彼らの弱点は5増加する。その後、そのオニは24時間の間、豆によるパニックに対して免疫となる。</p>"
+          "description": "<p>オニは豆をひどく恐れており、特に季節の変わり目にはその傾向が強い。クリーチャーがインタラクトを行ってオニに豆の束を投げつけた場合、そのオニは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。このように恐れている間、精神ダメージに対する彼らの弱点は5増加する。その後、そのオニは24時間の間、豆によるパニックに対する完全耐性を得る。</p>"
         },
         "qgcr4u5L4khdCIQS": {
           "name": "リアクティヴ・ストライク"
@@ -15495,7 +15495,7 @@
         },
         "Kv1pkf5Ma30A8n58": {
           "name": "シックニング・ディスプレイ/Sickening Display",
-          "description": "<p>サイスニゴットはその恐ろしい姿を完全にさらけ出し、@Template[emanation|distance:10]にいるクリーチャーは@Check[will|dc:17]セーヴを行わなければならない。クリーチャーがこのセーヴを行うと、そのクリーチャーは1分の間、以降のSickening Displaysに対して一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となり、不調状態である限りoff-guardとなる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。</p>"
+          "description": "<p>サイスニゴットはその恐ろしい姿を完全にさらけ出し、@Template[emanation|distance:10]にいるクリーチャーは@Check[will|dc:17]セーヴを行わなければならない。クリーチャーがこのセーヴを行うと、そのクリーチャーは1分の間、以降のSickening Displaysに対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となり、不調状態である限りoff-guardとなる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。</p>"
         },
         "GCC6Zf1NaPihfEJ0": {
           "name": "タングル・スポアーズ/Tangle Spores",
@@ -15561,7 +15561,7 @@
         },
         "JCVCYsMSue62ekID": {
           "name": "ラベル・メモリーズ/Label Memories",
-          "description": "<p>ルー・チャリックは100フィート以内の対象の精神に侵入し、記憶を伝達のために異質な構造へと整理する。対象は@Check[will|dc:24]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象のクリーチャーは影響を受けず、1分の間、ラベル・メモリーズに対して一時的な免疫となる。</p>\n<p><strong>成功</strong>対象は影響を受けない。</p>\n<p><strong>失敗</strong>対象の精神はルー・チャリックのニーズに合わせて再構成され、1分の間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる。もしこの効果によってすでにステューピファイド状態である場合、対象は代わりに1分の間、あるいはダメージを受けて回復するまで、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗時と同様だが、対象がすでにラベル・メモリーズによってステューピファイド状態である場合、対象は混乱状態になる代わりに1分の間、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。</p>"
+          "description": "<p>ルー・チャリックは100フィート以内の対象の精神に侵入し、記憶を伝達のために異質な構造へと整理する。対象は@Check[will|dc:24]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象のクリーチャーは影響を受けず、1分の間、ラベル・メモリーズに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>対象は影響を受けない。</p>\n<p><strong>失敗</strong>対象の精神はルー・チャリックのニーズに合わせて再構成され、1分の間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる。もしこの効果によってすでにステューピファイド状態である場合、対象は代わりに1分の間、あるいはダメージを受けて回復するまで、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗時と同様だが、対象がすでにラベル・メモリーズによってステューピファイド状態である場合、対象は混乱状態になる代わりに1分の間、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。</p>"
         },
         "vJiApMctVhXsoq99": {
           "name": "トランスミット・メモリーズ/Transmit Memories",
@@ -15590,7 +15590,7 @@
         },
         "Hd5SG091X71rJV1D": {
           "name": "コンフュージング・ディスプレイ/Confusing Display",
-          "description": "<p>オーグナガーののたうち回る四肢と肉体は、当惑させるような不安な様子で沸き立ち、うごめいている。@Template[emanation|distance:30]にいるクリーチャーは@Check[will|dc:34]セーヴを行わなければならず、その後、1分の間、以降のConfusing Displaysに対して一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーはstupefied 1状態となり、1分の間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーは攻撃や呪文によってダメージを受けるするたびに、混乱から回復するためのフラットチェックを行うことができない。</p>"
+          "description": "<p>オーグナガーののたうち回る四肢と肉体は、当惑させるような不安な様子で沸き立ち、うごめいている。@Template[emanation|distance:30]にいるクリーチャーは@Check[will|dc:34]セーヴを行わなければならず、その後、1分の間、以降のConfusing Displaysに対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーはstupefied 1状態となり、1分の間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーは攻撃や呪文によってダメージを受けるするたびに、混乱から回復するためのフラットチェックを行うことができない。</p>"
         },
         "kuW4IJohw5LunECQ": {
           "name": "インヘイル・ヴァイタリティ/Inhale Vitality",
@@ -16022,7 +16022,7 @@
         },
         "PVl8sc8qtB79eDiU": {
           "name": "ビーン・パニック",
-          "description": "<p>オニは豆をひどく恐れており、特に季節の変わり目にはその傾向が強い。クリーチャーがインタラクトを行ってオニに豆の束を投げつけた場合、そのオニは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。このように恐れている間、精神ダメージに対する彼らの弱点は5増加する。その後、そのオニは24時間の間、豆によるパニックに対して免疫となる。</p>"
+          "description": "<p>オニは豆をひどく恐れており、特に季節の変わり目にはその傾向が強い。クリーチャーがインタラクトを行ってオニに豆の束を投げつけた場合、そのオニは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。このように恐れている間、精神ダメージに対する彼らの弱点は5増加する。その後、そのオニは24時間の間、豆によるパニックに対する完全耐性を得る。</p>"
         },
         "Qfrugsr5o7w29pqO": {
           "name": "リアクティヴ・ストライク"
@@ -16330,7 +16330,7 @@
         },
         "XMbOWL8A6tcWyW18": {
           "name": "レイディアント・ウィングス/Radiant Wings",
-          "description": "<p>ケツァルコアトルは、その極彩色の翼と輝く羽毛を広げる。@Template[emanation|distance:30]にいる各敵は、@Check[will|dc:29]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けず、24時間の間、ラディアント・ウィングに対して一時的な免疫となる。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態に1ラウンドの間なる。</p>\n<p><strong>失敗</strong>そのクリーチャーは1分の間、目が眩んだ状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様。さらに、そのクリーチャーがアンホーリーであれば、加えて@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン3}状態となる。</p>"
+          "description": "<p>ケツァルコアトルは、その極彩色の翼と輝く羽毛を広げる。@Template[emanation|distance:30]にいる各敵は、@Check[will|dc:29]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けず、24時間の間、ラディアント・ウィングに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態に1ラウンドの間なる。</p>\n<p><strong>失敗</strong>そのクリーチャーは1分の間、目が眩んだ状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様。さらに、そのクリーチャーがアンホーリーであれば、加えて@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン3}状態となる。</p>"
         },
         "49zcmiZjqimM6a7b": {
           "name": "ラップ・イン・コイルズ",
@@ -16466,7 +16466,7 @@
         },
         "v8X1W0LmbkWRpOS6": {
           "name": "フライトン/Frighten",
-          "description": "<p><strong>必要条件</strong>ポルターガイストは@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態でなければならない。</p>\n<hr />\n<p><strong>効果</strong>ポルターガイストは不可視状態を解除し、骸骨のような幽霊状のヒューマノイドの姿を現す。30フィート以内の各クリーチャーは@Check[will|dc:21]セーヴを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。クリティカル失敗した場合、そのクリーチャーは恐れている状態である限り、さらに@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。成功した場合、そのクリーチャーは1分の間、一時的な免疫となる。</p>\n<p>次のターンの開始時に、ポルターガイストは再び不可視状態となる。</p>"
+          "description": "<p><strong>必要条件</strong>ポルターガイストは@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態でなければならない。</p>\n<hr />\n<p><strong>効果</strong>ポルターガイストは不可視状態を解除し、骸骨のような幽霊状のヒューマノイドの姿を現す。30フィート以内の各クリーチャーは@Check[will|dc:21]セーヴを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。クリティカル失敗した場合、そのクリーチャーは恐れている状態である限り、さらに@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。成功した場合、そのクリーチャーは1分の間、一時的な完全耐性を得る。</p>\n<p>次のターンの開始時に、ポルターガイストは再び不可視状態となる。</p>"
         },
         "RJlLjrzqdXREWyPR": {
           "name": "テレキネティック・ストーム/Telekinetic Storm",
