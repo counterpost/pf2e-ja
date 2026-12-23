@@ -689,7 +689,7 @@
     },
     "Tangle in Riddle": {
       "name": "タングル・イン・リドル/Tangle in Riddle",
-      "description": "<p>あなたは言葉を超越した奇妙な公案を唱え、30フィート以内のただ一体の生物だけがそれを理解する。対象はあなたのクラス DC に対する @Check[will|against:exemplar] セーヴを行わなければならない。その後、対象はこの能力に対して 免疫 になる（免疫など） 1 時間。</p><hr /><p><strong>クリティカル成功</strong> 対象には影響がない。</p>\n<p><strong>成功</strong> 対象は @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1} 状態になり、1 の ラウンド を受ける。</p>\n<p><strong>失敗</strong> 対象はスタペファイド 1 になり、[[/gmr 1d4 #rounds]]{1d4 rounds} の間続く。</p>\n<p><strong>クリティカル失敗</strong> 対象はスタペファイド 1 かつ @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱} になり、[[/gmr 1d4 #rounds]]{1d4 rounds} の間続く。</p>",
+      "description": "<p>あなたは言葉を超越した奇妙な公案を唱え、30フィート以内のただ一体の生物だけがそれを理解する。対象はあなたのクラス DC に対する @Check[will|against:exemplar] セーヴを行わなければならない。その後、対象は1時間の間、この能力に対して免疫となる。</p><hr /><p><strong>クリティカル成功</strong> 対象には影響がない。</p>\n<p><strong>成功</strong> 対象は @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1} 状態になり、1 の ラウンド を受ける。</p>\n<p><strong>失敗</strong> 対象はスタペファイド 1 になり、[[/gmr 1d4 #rounds]]{1d4 rounds} の間続く。</p>\n<p><strong>クリティカル失敗</strong> 対象はスタペファイド 1 かつ @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱} になり、[[/gmr 1d4 #rounds]]{1d4 rounds} の間続く。</p>",
       "source": "Pathfinder #217: Death Sails a Wine-Dark Sea"
     },
     "Practical Research": {
@@ -967,7 +967,7 @@
     },
     "Skirt the Underworld": {
       "name": "スカート・ザ・アンダーワールド/Skirt the Underworld",
-      "description": "<p>あなたは死者の世界に足を踏み入れ、@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態で1ラウンドの間過ごし、その後あなたの移動速度まで〈飛行〉する。この移動中のいずれかの時点であなたに隣接している各敵は、あなたのクラスDCに対する@Check[fortitude|against:exemplar|options:inflicts:blinded]セーヴに成功しなければならず、失敗すると1分の間(クリティカル失敗の場合は永続的に)@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n<p>この効果によって盲目状態になったクリーチャー1体につき、付与された不可視状態の持続時間が1ラウンド延長される。アンデッドや、サイコポンプのように死者の世界と強い結びつきを持つ他のクリーチャーは、この効果に対して免疫である。</p>",
+      "description": "<p>あなたは死者の世界に足を踏み入れ、@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態で1ラウンドの間過ごし、その後あなたの移動速度まで〈飛行〉する。この移動中のいずれかの時点であなたに隣接している各敵は、あなたのクラスDCに対する@Check[fortitude|against:exemplar|options:inflicts:blinded]セーヴに成功しなければならず、失敗すると1分の間(クリティカル失敗の場合は永続的に)@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n<p>この効果によって盲目状態になったクリーチャー1体につき、付与された不可視状態の持続時間が1ラウンド延長される。アンデッドや、サイコポンプのように死者の世界と強い結びつきを持つ他のクリーチャーは、この効果に対する完全耐性を持つ。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Shadows in the Moonlight": {
@@ -1089,7 +1089,7 @@
     },
     "Harvest Blood": {
       "name": "ハーベスト・ブラッド/Harvest Blood",
-      "description": "<p><strong>必要条件</strong> あなたの直前のアクションは、出血に対して免疫ではないクリーチャーに対する貫通または切断の近接〔ストライク〕が成功している</p><hr /><p><strong>効果</strong> あなたは武器に残っている血を消費する。drained状態の値を1減らし、体力修正値に等しい一時的なヒット・ポイントを得る。さらにそのクリーチャーの呪文に対するセーヴィング・スローに対して+1の状況ボーナスを1分間得る、または別のクリーチャーからHarvest Bloodを行うまで。</p>",
+      "description": "<p><strong>必要条件</strong> あなたの直前のアクションは、出血に対する完全耐性を持たないクリーチャーに対する貫通または切断の近接〔ストライク〕が成功している</p><hr /><p><strong>効果</strong> あなたは武器に残っている血を消費する。drained状態の値を1減らし、体力修正値に等しい一時的なヒット・ポイントを得る。さらにそのクリーチャーの呪文に対するセーヴィング・スローに対して+1の状況ボーナスを1分間得る、または別のクリーチャーからHarvest Bloodを行うまで。</p>",
       "selfEffect": "効果: 血液採取",
       "source": "Pathfinder War of Immortals"
     },
@@ -1570,7 +1570,7 @@
     },
     "Extract Element": {
       "name": "エクストラクト・エレメント/Extract Element",
-      "description": "<p>あなたにはクリーチャーの体から元素物質を抽出して弱体化させ、その力を自分のものにする。対象30フィート以内にいる、あなたのキネティック元素のいずれかと一致するトレイトを持つか、あなたのキネティック元素のいずれかで構成されているクリーチャーを対象とする。対象は@Damage[(ceil(@actor.level/2))d4[untyped]]ダメージ(ダメージ種別なし)を受け、あなたのクラスDCに対する@Check[fortitude|against:kineticist]判定の結果に応じて、あなたのインパルスに対して脆弱になる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない</p>\n<p><strong>成功</strong>クリーチャーは半分のダメージを受ける。あなたはその元素物質の一部を自分のキネティック・オーラに加える。あなたのインパルスは、そのクリーチャーが持つ元素トレイトに対するあらゆる無効化を無視し、対象はあなたのインパルスに対するセーヴとACに-1状況ペナルティを受ける。対象が通常、あなたのインパルスによるダメージに適用される耐性を持っている場合、その耐性を無視する。もし対象が通常そのダメージ種別に対して免疫であるならば、代わりにそのインパルスによるダメージに対して、そのレベルに等しい耐性を持つ。あなたが抽出した元素物質がすでにキネティック・オーラ内にある場合、そのクリーチャーを「元素抽出」の対象にすることはできない。これらの効果は5分、またはあなたのキネティック・オーラが終了するまでのいずれか早い方まで持続する</p>\n<p><strong>失敗</strong>成功時と同様だが、クリーチャーは全てのダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>失敗時と同様だが、クリーチャーは2倍のダメージを受ける。</p>\n<hr />\n<p><strong>レベル (+2)</strong>ダメージが1d4増加する。</p>",
+      "description": "<p>あなたにはクリーチャーの体から元素物質を抽出して弱体化させ、その力を自分のものにする。対象30フィート以内にいる、あなたのキネティック元素のいずれかと一致するトレイトを持つか、あなたのキネティック元素のいずれかで構成されているクリーチャーを対象とする。対象は@Damage[(ceil(@actor.level/2))d4[untyped]]ダメージ(ダメージ種別なし)を受け、あなたのクラスDCに対する@Check[fortitude|against:kineticist]判定の結果に応じて、あなたのインパルスに対して脆弱になる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない</p>\n<p><strong>成功</strong>クリーチャーは半分のダメージを受ける。あなたはその元素物質の一部を自分のキネティック・オーラに加える。あなたのインパルスは、そのクリーチャーが持つ元素トレイトに対するあらゆる無効化を無視し、対象はあなたのインパルスに対するセーヴとACに-1状況ペナルティを受ける。対象が通常、あなたのインパルスによるダメージに適用される耐性を持っている場合、その耐性を無視する。もし対象が通常そのダメージ種別に対する完全耐性を持つならば、代わりにそのインパルスによるダメージに対して、そのレベルに等しい耐性を持つ。あなたが抽出した元素物質がすでにキネティック・オーラ内にある場合、そのクリーチャーを「元素抽出」の対象にすることはできない。これらの効果は5分、またはあなたのキネティック・オーラが終了するまでのいずれか早い方まで持続する</p>\n<p><strong>失敗</strong>成功時と同様だが、クリーチャーは全てのダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>失敗時と同様だが、クリーチャーは2倍のダメージを受ける。</p>\n<hr />\n<p><strong>レベル (+2)</strong>ダメージが1d4増加する。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Invest an Item": {
@@ -2101,7 +2101,7 @@
     },
     "Divert Lightning": {
       "name": "ダイバート・ライトニング/Divert Lightning",
-      "description": "<p><strong>必要条件</strong>あなたが電撃に対して免疫ではないこと。</p>\n<p><strong>トリガー</strong>あなたから30フィート以内にいるクリーチャーが、電撃の効果の対象となるか、電撃の効果範囲内にいる。</p>\n<hr />\n<p><strong>効果</strong>あなたは対象をかばうために、避雷針のように電撃をあなた自身に引き寄せる。もしトリガーとなった効果が対象指定型であったなら、それはトリガーとなったクリーチャーの代わりにあなたを対象とする。もしそれが範囲効果であったなら、それは　トリガーとなったクリーチャーのスペースから跳躍し、代わりにあなたのスペースを満たす。これは、その電撃の対象となっている、またはその範囲内にいる他のクリーチャーから電撃を逸らすものではない。あなたは自動的にその効果に命中するか、またはその効果に対するセーヴィング・スローに自動的に失敗する。その後、あなたは[[/r 1d4 #rounds]]{1d4 rounds}の間、Divert Lightningを使用できなくなる。</p>",
+      "description": "<p><strong>必要条件</strong>あなたが電撃に対する完全耐性を持たないこと。</p>\n<p><strong>トリガー</strong>あなたから30フィート以内にいるクリーチャーが、電撃の効果の対象となるか、電撃の効果範囲内にいる。</p>\n<hr />\n<p><strong>効果</strong>あなたは対象をかばうために、避雷針のように電撃をあなた自身に引き寄せる。もしトリガーとなった効果が対象指定型であったなら、それはトリガーとなったクリーチャーの代わりにあなたを対象とする。もしそれが範囲効果であったなら、それは　トリガーとなったクリーチャーのスペースから跳躍し、代わりにあなたのスペースを満たす。これは、その電撃の対象となっている、またはその範囲内にいる他のクリーチャーから電撃を逸らすものではない。あなたは自動的にその効果に命中するか、またはその効果に対するセーヴィング・スローに自動的に失敗する。その後、あなたは[[/r 1d4 #rounds]]{1d4 rounds}の間、Divert Lightningを使用できなくなる。</p>",
       "source": "Pathfinder Secrets of Magic"
     },
     "Summon Sloth": {
@@ -2785,7 +2785,7 @@
     },
     "Sanguine Revitalization": {
       "name": "サングイン・リバイタライゼーション/Sanguine Revitalization",
-      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたの分隊は敵の動脈から噴き出す血によって活力を取り戻す。コマンダーのバナーのオーラ内にいるクリーチャーを1体選び、そのオーラ内にいる、刺突または斬撃の近接武器を構えている、あるいは刺突または斬撃の近接素手攻撃を持つすべての分隊員に合図を送る。その味方はフリー・アクションとして、自身の移動速度の半分まで〈ストライド〉できる。もし彼らがこの移動を対象のリーチ内で終了した場合、彼らはリアクションとして、要求された武器または素手攻撃でその対象を〈ストライク〉できる。</p>\n<p>すべての〈ストライク〉が完了した時点で、対象がダメージを受けており、かつ出血ダメージに対する免疫でない場合、対象はあなたのクラスDCに対する@Check[fortitude|against:commander|options:damaging-effect,inflicts:bleed] セーヴィング・スローを行わなければならず、失敗すると@Damage[10[persistent,bleed]]{10 points of persistent bleed}ダメージを受ける。対象はこの戦術の一部として行われた成功した〈ストライク〉の回数に等しい状況ペナルティをセーヴに受ける(最大で–4の状況ペナルティまで)。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.kJndFOHNBH8SR5IM]{効果: サングイン・リバイタライゼーション}</p>\n<p>あなたの分隊員は敵の差し迫った敗北の光景によって活力を与えられる。@Template[type:emanation|distance:20]にいる各分隊員は@Damage[10d6[healing]] ヒット・ポイントを回復する。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたの分隊は敵の動脈から噴き出す血によって活力を取り戻す。コマンダーのバナーのオーラ内にいるクリーチャーを1体選び、そのオーラ内にいる、刺突または斬撃の近接武器を構えている、あるいは刺突または斬撃の近接素手攻撃を持つすべての分隊員に合図を送る。その味方はフリー・アクションとして、自身の移動速度の半分まで〈ストライド〉できる。もし彼らがこの移動を対象のリーチ内で終了した場合、彼らはリアクションとして、要求された武器または素手攻撃でその対象を〈ストライク〉できる。</p>\n<p>すべての〈ストライク〉が完了した時点で、対象がダメージを受けており、かつ出血ダメージに対する完全耐性を持たない場合、対象はあなたのクラスDCに対する@Check[fortitude|against:commander|options:damaging-effect,inflicts:bleed] セーヴィング・スローを行わなければならず、失敗すると@Damage[10[persistent,bleed]]{10 points of persistent bleed}ダメージを受ける。対象はこの戦術の一部として行われた成功した〈ストライク〉の回数に等しい状況ペナルティをセーヴに受ける(最大で–4の状況ペナルティまで)。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.kJndFOHNBH8SR5IM]{効果: サングイン・リバイタライゼーション}</p>\n<p>あなたの分隊員は敵の差し迫った敗北の光景によって活力を与えられる。@Template[type:emanation|distance:20]にいる各分隊員は@Damage[10d6[healing]] ヒット・ポイントを回復する。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Amassed Assault": {
