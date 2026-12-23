@@ -123,7 +123,7 @@
     },
     "Demoralize": {
       "name": "怯ませる/Demoralize",
-      "description": "<p>突然の叫び、的確な挑発、あるいは切り返しの一言で、敵の決意を揺らすことができる。あなたが認識している範囲内であなたから30フィート以内にいるクリーチャーを選ぶ。その対象に対して[[/act demoralize]]{Intimidation}判定を、その対象の意志 DCに対して行う。対象があなたの話す言語を理解していないか、あなたが言語を話していない場合、判定に対して–4の状況罰を受ける。結果にかかわらず、対象は10分の間、あなたがそれを〔怯ませる〕試みに対して一時的に免疫となる。</p><hr /><p><strong>クリティカル成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態になる。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態になる。</p>",
+      "description": "<p>突然の叫び、的確な挑発、あるいは切り返しの一言で、敵の決意を揺らすことができる。あなたが認識している範囲内であなたから30フィート以内にいるクリーチャーを選ぶ。その対象に対して[[/act demoralize]]{Intimidation}判定を、その対象の意志 DCに対して行う。対象があなたの話す言語を理解していないか、あなたが言語を話していない場合、判定に対して–4の状況罰を受ける。結果にかかわらず、対象は10分の間、あなたがそれを〔怯ませる〕試みに対して一時的な免疫となる。</p><hr /><p><strong>クリティカル成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態になる。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態になる。</p>",
       "source": "Pathfinder Player Core"
     },
     "Crescent Spray": {
@@ -252,7 +252,7 @@
     },
     "Brandish the Gorgon's Gaze": {
       "name": "ブランディッシュ・ザ・ゴーゴンズ・ゲイズ/Brandish the Gorgon's Gaze",
-      "description": "<p>あなたは自分の@UUID[Compendium.pf2e.classfeatures.Item.lJAQPRT2t8IABR4v]{ミラー・イージス}を掲げるが、それは通常の光沢を失い石の鈍い光沢を帯びているように見える。次の自分のターン開始前に鏡状の楯で近接攻撃を@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{シールド・ブロック}すると、そこにあるゴルゴンの目が誘発したクリーチャーに閃き、そのクリーチャーはあなたのクラスDCに対する@Check[fortitude|against:exemplar|options:inflicts:slowed]セーヴを行わなければならない。失敗すると、その者は体が部分的に石化しているため@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態になり、1分間続く。結果にかかわらず、そのクリーチャーはこの効果に対して一時的に免疫となり、24時間続く.</p>",
+      "description": "<p>あなたは自分の@UUID[Compendium.pf2e.classfeatures.Item.lJAQPRT2t8IABR4v]{ミラー・イージス}を掲げるが、それは通常の光沢を失い石の鈍い光沢を帯びているように見える。次の自分のターン開始前に鏡状の楯で近接攻撃を@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{シールド・ブロック}すると、そこにあるゴルゴンの目が誘発したクリーチャーに閃き、そのクリーチャーはあなたのクラスDCに対する@Check[fortitude|against:exemplar|options:inflicts:slowed]セーヴを行わなければならない。失敗すると、その者は体が部分的に石化しているため@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態になり、1分間続く。結果にかかわらず、そのクリーチャーは24時間の間、この効果に対して一時的な免疫となる。</p>",
       "source": "Pathfinder #217: Death Sails a Wine-Dark Sea"
     },
     "Winged Leap": {
@@ -1152,7 +1152,7 @@
     },
     "Jinx": {
       "name": "ジンクス/Jinx",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> あなたは別のクリーチャーに不器用さの呪いをかけることができる。この呪いの射程は30フィートで、対象を視認できなければならない。対象はあなたのクラスDCまたは呪文DCのうち高い方に対して、@Check[will|against:class-spell]のセーヴを得る。</p>\n<hr />\n<p><strong>成功</strong> 対象は影響を受けず、一時的に免疫となる（24時間）。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となり、1分続く。</p>\n<p><strong>クリティカル失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態となり、1分続く。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> あなたは別のクリーチャーに不器用さの呪いをかけることができる。この呪いの射程は30フィートで、対象を視認できなければならない。対象はあなたのクラスDCまたは呪文DCのうち高い方に対して、@Check[will|against:class-spell]のセーヴを得る。</p>\n<hr />\n<p><strong>成功</strong> 対象は影響を受けず、24時間の間、一時的な免疫となる。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となり、1分続く。</p>\n<p><strong>クリティカル失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態となり、1分続く。</p>",
       "source": "Pathfinder Player Core"
     },
     "Influence Rumor": {
@@ -1243,7 +1243,7 @@
     },
     "Visions of Sin": {
       "name": "ビジョンズ・オブ・シン/Visions of Sin",
-      "description": "<p><strong>使用制限</strong> 10分に1回10分</p>\n<p>あなたのアイドロンは、30フィート以内の対象クリーチャーの精神にその罪のイメージを召喚し、対象を苦しめ混乱させる。対象は、以下の効果を伴うあなたの呪文のDCに対して、意志セーヴを行わなければならない。この効果はあなたの次のターン終了時まで持続するが、あなたのアイドロンは集中トレイトを持つ1アクションを使用して、効果を(呪文を維持するのと同様に)あなたの次のターン終了時まで延長することができる。最大持続時間は1分である。</p>\n<p>対象が悪である場合、そのセーヴに－2の状況ペナルティを受ける。成功したかどうかにかかわらず、対象は1日間1日の間、一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象はリアクションを使用できない。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となり、リアクションを使用できない。</p>\n<p><strong>クリティカル失敗</strong> 失敗と同様の効果に加え、対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。混乱状態は延長できないが、その他の効果は延長できる。</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回10分</p>\n<p>あなたのアイドロンは、30フィート以内の対象クリーチャーの精神にその罪のイメージを召喚し、対象を苦しめ混乱させる。対象は、以下の効果を伴うあなたの呪文のDCに対して、意志セーヴを行わなければならない。この効果はあなたの次のターン終了時まで持続するが、あなたのアイドロンは集中トレイトを持つ1アクションを使用して、効果を(呪文を維持するのと同様に)あなたの次のターン終了時まで延長することができる。最大持続時間は1分である。</p>\n<p>対象が悪である場合、そのセーヴに－2の状況ペナルティを受ける。成功したかどうかにかかわらず、対象は1日の間、一時的な免疫となる。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象はリアクションを使用できない。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となり、リアクションを使用できない。</p>\n<p><strong>クリティカル失敗</strong> 失敗と同様の効果に加え、対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。混乱状態は延長できないが、その他の効果は延長できる。</p>",
       "source": "Pathfinder Secrets of Magic"
     },
     "Palm an Object": {

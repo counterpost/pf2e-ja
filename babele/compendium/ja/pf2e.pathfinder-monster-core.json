@@ -4667,7 +4667,7 @@
         },
         "czBySBdDeH7WSORn": {
           "name": "スペル・ピルファー/Spell Pilfer",
-          "description": "<p><strong>トリガー</strong>アズレッツィの30フィート以内にいる、有効な呪文効果を受けているクリーチャーが、別のアズレッツィのモッキング・タッチへの抵抗に失敗した。</p>\n<hr />\n<p><strong>効果</strong>アズレッツィは対象のクリーチャーに影響を与えている呪文1つを打ち消すために@Check[thievery]判定を行う。成功した場合、アズレッツィはその呪文効果を自身に移し替え、残り時間をそのまま維持する。その後、対象は呪文ピルファーに対して一時的な免疫となり、その効果は24時間続く。</p>"
+          "description": "<p><strong>トリガー</strong>アズレッツィの30フィート以内にいる、有効な呪文効果を受けているクリーチャーが、別のアズレッツィのモッキング・タッチへの抵抗に失敗した。</p>\n<hr />\n<p><strong>効果</strong>アズレッツィは対象のクリーチャーに影響を与えている呪文1つを打ち消すために@Check[thievery]判定を行う。成功した場合、アズレッツィはその呪文効果を自身に移し替え、残り時間をそのまま維持する。その後、対象は24時間の間、呪文ピルファーに対して一時的な免疫となる。</p>"
         },
         "xRcOZkgwBwJLmsbr": {
           "name": "絞め付け",
@@ -5583,7 +5583,7 @@
         },
         "RLXxZqgZH5Ym4SGI": {
           "name": "ブラインディング・オーラ/Blinding Aura",
-          "description": "<p>60フィート。</p>\n<p>シャイニング・チャイルドは明るい光を放つ。このオーラ内で自身のターンを開始するクリーチャーは、@Check[fortitude|dc:29]セーヴに成功しなければならない。失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}(1分)となり、クリティカル失敗した場合は永続的に盲目状態となる。セーヴに成功したクリーチャーは、この効果に対して一時的な免疫(24時間)となる。</p>"
+          "description": "<p>60フィート。</p>\n<p>シャイニング・チャイルドは明るい光を放つ。このオーラ内で自身のターンを開始するクリーチャーは、@Check[fortitude|dc:29]セーヴに成功しなければならない。失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}(1分)となり、クリティカル失敗した場合は永続的に盲目状態となる。セーヴに成功したクリーチャーは、24時間の間、この効果に対して一時的な免疫となる。</p>"
         },
         "98fcfAaERbR2T29q": {
           "name": "オーバーウェルミング・ライト/Overwhelming Light",
@@ -6756,7 +6756,7 @@
         },
         "cuSg2YxJeOWsi3XS": {
           "name": "ハルシナトリー・ブレス",
-          "description": "<p>そのドラゴンは感覚を襲い、@Damage[17d6[mental]|options:area-damage]ダメージを与える雲を、@Template[cone|distance:50](@Check[will|dc:41|options:area-effect]セーヴ)の範囲に吐き出す。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンド(クリティカル失敗した場合は1分)の間なり、その後、Hallucinatory Breathによって混乱状態になることに対して一時的な免疫に1時間の間なる。</p>\n<p>そのドラゴンはHallucinatory Breathを[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4 rounds}の間、再び使用できない。</p>"
+          "description": "<p>そのドラゴンは感覚を襲い、@Damage[17d6[mental]|options:area-damage]ダメージを与える雲を、@Template[cone|distance:50](@Check[will|dc:41|options:area-effect]セーヴ)の範囲に吐き出す。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンド(クリティカル失敗した場合は1分)の間なり、その後1時間の間、ハルシネイトリー・ブレスによって混乱状態になることに対して一時的な免疫となる。</p>\n<p>そのドラゴンはHallucinatory Breathを[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4 rounds}の間、再び使用できない。</p>"
         },
         "YGFIBzztMdCKAOGu": {
           "name": "ランジング・バイト",
@@ -13227,7 +13227,7 @@
         },
         "3ZSVEZBMKleuEd84": {
           "name": "ドミネート/Dominate",
-          "description": "<p>ヴァンパイアは、ディバイン生得呪文として@UUID[Compendium.pf2e.spells-srd.Item.OsOhx3TGIZ7AhD0P]{ドミネート}を望むままに発動できる。これを発動するには対象の目を見つめる必要があり、この呪文に視覚のトレイトを与える(@Check[will|dc:26])。セーヴに成功したクリーチャーは、そのヴァンパイアのドミネートに対して一時的な免疫となる(24時間間)。</p>\n<p>ヴァンパイアを完全に滅ぼせば支配は終了するが、単にヴァンパイアのHPを0にするだけでは呪文を打ち破るには不十分である。</p>"
+          "description": "<p>ヴァンパイアは、ディバイン生得呪文として@UUID[Compendium.pf2e.spells-srd.Item.OsOhx3TGIZ7AhD0P]{ドミネート}を望むままに発動できる。これを発動するには対象の目を見つめる必要があり、この呪文に視覚のトレイトを与える(@Check[will|dc:26])。セーヴに成功したクリーチャーは、24時間の間、そのヴァンパイアのドミネートに対して一時的な免疫となる。</p>\n<p>ヴァンパイアを完全に滅ぼせば支配は終了するが、単にヴァンパイアのHPを0にするだけでは呪文を打ち破るには不十分である。</p>"
         },
         "9ewh7tMyC0NRIpZx": {
           "name": "ドレイン・ボンデッド・アイテム",
@@ -13340,7 +13340,7 @@
         },
         "cuSg2YxJeOWsi3XS": {
           "name": "ハルシナトリー・ブレス",
-          "description": "<p>ドラゴンは感覚を襲い、@Template[cone|distance:50]の範囲に@Damage[17d6[mental]|options:area-damage]ダメージを与える雲を吐き出す(@Check[will|dc:41|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンド間(クリティカル失敗した場合は1分間)なり、その後、幻覚のブレスによって混乱状態になることに対して一時的な免疫となる(1時間間)。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、幻覚のブレスを再び使用できない。</p>"
+          "description": "<p>ドラゴンは感覚を襲い、@Template[cone|distance:50]の範囲に@Damage[17d6[mental]|options:area-damage]ダメージを与える雲を吐き出す(@Check[will|dc:41|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンド間(クリティカル失敗した場合は1分間)なり、その後1時間の間、ハルシネイトリー・ブレスによって混乱状態になることに対して一時的な免疫となる。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、幻覚のブレスを再び使用できない。</p>"
         },
         "YGFIBzztMdCKAOGu": {
           "name": "ランジング・バイト",
