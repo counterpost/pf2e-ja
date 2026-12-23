@@ -148,7 +148,7 @@
     },
     "Polished Distraction": {
       "name": "ポリッシュド・ディストラクション/Polished Distraction",
-      "description": "|||<p><strong>Requirements</strong> You aren't in dim light or darkness.</p><hr /><p>You take pride in the sheen of your armor, and how useful it is at distracting your enemies when you reflect light from it. Creatures within a @Template[type:emanation|distance:5] that can see you must attempt a @Check[fortitude|against:class] save against your class DC. Once a creature attempts a save against this effect, it's temporarily immune for 24 hours.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ} for 1 round.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目} for 1 round and dazzled for 2 rounds.</p>\n<p><strong>Critical Failure</strong> The creature is blinded for 2 rounds and dazzled for 1 minute.</p>|||",
+      "description": "<p><strong>必要条件</strong>あなたは薄暗い光や闇の中にいない。</p><hr /><p>あなたは、自分の鎧の輝きと、それに光を反射させて敵の気をそらす際の有用性を誇りにしている。@Template[type:emanation|distance:5]内にいてあなたを見ることができるクリーチャーは、@Check[fortitude|against:class]セーヴをあなたのクラスDCに対して行わなければならない。クリーチャーがこの効果に対して1度セーヴを行うと、そのクリーチャーは一時的な免疫となり、それが24時間持続する。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となり、その状態が1ラウンド持続する。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となり、その状態が1ラウンド持続する。さらに、目が眩んだ状態となり、その状態が2ラウンド持続する。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは盲目状態となり、その状態が2ラウンド持続する。さらに、目が眩んだ状態となり、その状態が1分持続する。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -228,7 +228,7 @@
     },
     "Moderate Enhance Venom": {
       "name": "モデレート・エンハンス・ヴェノム/Moderate Enhance Venom",
-      "description": "|||<p>You upgrade the vishkanyan venom you can apply with @UUID[Compendium.pf2e.actionspf2e.Item.s4V7JWSMF9JPJAeX]{〈エンベノム〉} to moderate vishkanyan venom. Envenom's frequency becomes once per 10 minutes.</p>\n<p><strong>Moderate Vishkanyan Venom</strong> (level 9)</p>\n<p><strong>Frequency</strong> once per 10 minutes</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|against:class-spell]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[3d6[poison]] damage (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[4d6[poison]] damage (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[5d6[poison]] damage (1 round)</p>|||",
+      "description": "<p>あなたは、ヴィシュカニャンの毒のうち、あなたが@UUID[Compendium.pf2e.actionspf2e.Item.s4V7JWSMF9JPJAeX]{〈エンベノム〉}で塗布できるものを、モデレートのヴィシュカニャンの毒へと強化する。〈エンベノム〉の使用制限は10分に1回となる。</p>\n<p><strong>モデレートのヴィシュカニャンの毒</strong>(レベル9)</p>\n<p><strong>使用制限</strong>10分に1回</p>\n<p><strong>セーヴィング・スロー</strong>@Check[fortitude|against:class-spell]</p>\n<p><strong>最大持続時間</strong>6ラウンド</p>\n<p><strong>第1段階</strong>@Damage[3d6[poison]]ダメージ(1ラウンド)</p>\n<p><strong>第2段階</strong>@Damage[4d6[poison]]ダメージ(1ラウンド)</p>\n<p><strong>第3段階</strong>@Damage[5d6[poison]]ダメージ(1ラウンド)</p>",
       "source": "Pathfinder Lost Omens Impossible Lands",
       "prerequisites": [
         {
@@ -1465,7 +1465,7 @@
     },
     "Flying Flame": {
       "name": "フライング・フレイム/Flying Flame",
-      "description": "|||<p>A Tiny shape of flame appears, taking a form of your choice—such as a bird, an arrow, or a simple sphere. It Flies from you up to 30 feet in a path you choose. Each creature it passes through takes @Damage[(floor((@actor.level -1)/2)+1)d6[fire]] damage with a @Check[reflex|against:kineticist|basic] save against your class DC. A creature attempts only one save, even if the flame passes through it multiple times.</p>\n<hr />\n<p><strong>Level (+2)</strong> The damage increases by 1d6.</p>|||",
+      "description": "<p>超小型の炎が現れ、鳥や矢、単純な球体など、あなたが選んだ姿をとる。その炎は、あなたが選んだ経路に沿って、あなたの位置から最大30フィートまで飛行する。炎が通過した各クリーチャーは、@Damage[(floor((@actor.level -1)/2)+1)d6[fire]]のダメージを受ける際に、@Check[reflex|against:kineticist|basic]セーヴをあなたのクラスDCに対して行う。炎が同じクリーチャーを複数回通過しても、そのクリーチャーが行うセーヴは1回だけである。</p>\n<hr />\n<p><strong>レベル (+2)</strong>ダメージが1d6増加する。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Sever Space": {
@@ -2620,7 +2620,7 @@
     },
     "It's Not Over": {
       "name": "イッツ・ノット・オーバー/It's Not Over",
-      "description": "|||<p><strong>Trigger</strong> You're reduced to 0 Hit Points</p>\n<p><strong>Frequency</strong> once per day</p><hr /><p>In the world of drama, the finale of any performance doesn't have to be the end, and for you, this now extends to life itself. When damage reduces you to 0 Hit Points, you can use this reaction to suddenly spring back into action. Instead of gaining the dying condition and falling @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}, you regain a number of Hit Points equal to @Damage[(10+@actor.level+@actor.system.abilities.con.mod)[healing]]{10 + your level + your Constitution modifier}.</p>|||",
+      "description": "<p><strong>トリガー</strong>あなたのヒット・ポイントが0に減少する</p>\n<p><strong>使用制限</strong>1日1回</p><hr /><p>演劇の世界では、公演のフィナーレが必ずしも終わりとは限らない。今やあなたにとって、それは命そのものにも当てはまる。ダメージによってあなたのヒット・ポイントが0に減少したとき、あなたはこのリアクションを使用して、突如としてアクションに復帰できる。あなたは瀕死状態となって@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態に陥る代わりに、ヒット・ポイントを@Damage[(10+@actor.level+@actor.system.abilities.con.mod)[healing]]{10 + あなたのレベル + あなたの耐久力修正値}に等しい値だけ回復する。</p>",
       "source": "Pathfinder #204: Stage Fright",
       "prerequisites": [
         {
@@ -2781,7 +2781,7 @@
     },
     "Improvise Tool": {
       "name": "インプロバイズ・ツール/Improvise Tool",
-      "description": "|||<p>You can jury-rig solutions when you don't have the proper tools on hand. You can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{〈修理〉} damaged items without a repair kit.</p>\n<p>If you have the raw materials available, you can @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{〈製作する〉} a basic @UUID[Compendium.pf2e.equipment-srd.Item.7fSnvJ2xoSfa6JXD]{まきびし} set, @UUID[Compendium.pf2e.equipment-srd.Item.Ti4gWILk69LPxKuU]{ろうそく}, @UUID[Compendium.pf2e.equipment-srd.Item.wob6DB1FFdWs0mbp]{コンパス}, @UUID[Compendium.pf2e.equipment-srd.Item.44F1mfJei4GY8f2X]{バール}, @UUID[Compendium.pf2e.equipment-srd.Item.3tOyV4VZEZhwnAMO]{釣り道具}, @UUID[Compendium.pf2e.equipment-srd.Item.UlIxxLm71UdRgCFE]{火打ち石と打ち金}, @UUID[Compendium.pf2e.equipment-srd.Item.ML0GR2cIEdMn2hoD]{槌}, @UUID[Compendium.pf2e.equipment-srd.Item.5j5KyZsGOfbrJNUZ]{梯子（10フィート）}, @UUID[Compendium.pf2e.equipment-srd.Item.oX39xqMLVB8kNrY0]{ピトン}, @UUID[Compendium.pf2e.equipment-srd.Item.fyYnQf1NAx9fWFaS]{ロープ}, @UUID[Compendium.pf2e.equipment-srd.Item.ccsgob2TZ7WqTrp7]{10フィートの棒}, @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{盗賊用具（交換用ピック）}, @UUID[Compendium.pf2e.equipment-srd.Item.wrpI5z7iWB8XvflQ]{道具（長型）} or @UUID[Compendium.pf2e.equipment-srd.Item.Zr4PwTEuBLE30kkn]{道具（短型）}, or @UUID[Compendium.pf2e.equipment-srd.Item.8Jdw4yAzWYylGePS]{松明} as if you had their formulas.</p>|||",
+      "description": "<p>適切な道具が手元になくても、あなたはその場しのぎの手段で対処できる。あなたは修理用具なしで、損傷したアイテムの@UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{〈修理〉}を行うことができる。</p>\n<p>あなたは原料となる素材を利用できるなら、製法を持っているかのように、以下の品の@UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{〈製作する〉}を行うことができる：基本的な@UUID[Compendium.pf2e.equipment-srd.Item.7fSnvJ2xoSfa6JXD]{まきびし}のセット、@UUID[Compendium.pf2e.equipment-srd.Item.Ti4gWILk69LPxKuU]{ろうそく}、@UUID[Compendium.pf2e.equipment-srd.Item.wob6DB1FFdWs0mbp]{コンパス}、@UUID[Compendium.pf2e.equipment-srd.Item.44F1mfJei4GY8f2X]{バール}、@UUID[Compendium.pf2e.equipment-srd.Item.3tOyV4VZEZhwnAMO]{釣り道具}、@UUID[Compendium.pf2e.equipment-srd.Item.UlIxxLm71UdRgCFE]{火打ち石と打ち金}、@UUID[Compendium.pf2e.equipment-srd.Item.ML0GR2cIEdMn2hoD]{槌}、@UUID[Compendium.pf2e.equipment-srd.Item.5j5KyZsGOfbrJNUZ]{梯子（10フィート）}、@UUID[Compendium.pf2e.equipment-srd.Item.oX39xqMLVB8kNrY0]{ピトン}、@UUID[Compendium.pf2e.equipment-srd.Item.fyYnQf1NAx9fWFaS]{ロープ}、@UUID[Compendium.pf2e.equipment-srd.Item.ccsgob2TZ7WqTrp7]{10フィートの棒}、@UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{交換用ピック}、@UUID[Compendium.pf2e.equipment-srd.Item.wrpI5z7iWB8XvflQ]{道具（長型）}または@UUID[Compendium.pf2e.equipment-srd.Item.Zr4PwTEuBLE30kkn]{道具（短型）}、あるいは@UUID[Compendium.pf2e.equipment-srd.Item.8Jdw4yAzWYylGePS]{松明}。</p>",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
         {
@@ -2974,7 +2974,7 @@
     },
     "Fabricated Credentials": {
       "name": "ファブリケーテッド・クレデンシャルズ/Fabricated Credentials",
-      "description": "|||<p>You're so familiar with the paperwork necessary to maintain your cover that you can easily whip up documents that support your fabrications. You can @UUID[Compendium.pf2e.actionspf2e.Item.ftG89SjTSa9DYDOD]{〈偽造する〉} using [[/act create-forgery skill=deception]]{Deception}, rather than Society, and doing so only takes 10 minutes, or 1 minute if you're legendary in Deception. With your paranoid nature, you're always on the lookout for forgeries. The GM rolls a secret Perception or Society check for you any time you encounter a forgery, even if you don't examine it closely.</p>|||",
+      "description": "<p>あなたは偽装を維持するために必要な書類仕事に精通しており、あなたの作り話を裏付ける書類を容易に作成できる。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.ftG89SjTSa9DYDOD]{〈偽造する〉}を、[[/act create-forgery skill=deception]]{《欺瞞》}を《社会》の代わりに用いて行うことができる。その所要時間はわずか10分であり、あなたの《欺瞞》がレジェンダリーなら1分である。あなたは疑り深い性格のため、常に偽造品に目を光らせている。GMはあなたのためにシークレットの《知覚》または《社会》の判定を、あなたが偽造品に出くわすたびに行う。これは、あなたがその偽造品を詳しく調べなくても行われる。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -3144,7 +3144,7 @@
     },
     "Sense Iniquity": {
       "name": "センス・イニクイティ/Sense Iniquity",
-      "description": "|||<p><strong>Frequency</strong> once per hour</p><hr /><p>Your Hellknight training gives you the ability to focus your senses and root out those who would attempt to deceive or hide from you. For 1 minute, you gain a +2 status bonus to your Perception DC against attempts to @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{〈注意をそらす〉}, @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{〈フェイント〉} you, or @UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{〈嘘をつく〉} to you. During this time, if you @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉} to locate a @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている} creature or to see through a creature's @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{〈なりすます〉} attempt, you gain a +2 status bonus to the Perception check.</p>|||",
+      "description": "<p><strong>使用制限</strong>1時間に1回</p><hr /><p>あなたはヘルナイトの訓練により、感覚を研ぎ澄まし、あなたを欺こうとする者やあなたから隠れようとする者を見つけ出す能力を得る。1分の間、あなたは+2のステータス・ボーナスをあなたの《知覚》DCに得る。このボーナスは、@UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{〈注意をそらす〉}、あなたに対する@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{〈フェイント〉}、またはあなたに対する@UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{〈嘘をつく〉}に対して適用される。この間、あなたが@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を行い、@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態のクリーチャーの位置を特定するか、クリーチャーによる@UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{〈なりすます〉}を見破る場合、あなたは+2のステータス・ボーナスをその《知覚》判定に得る。</p>",
       "selfEffect": "効果：禁忌感知",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
@@ -3348,7 +3348,7 @@
     },
     "Aquatic Elf Warrior": {
       "name": "アクアティック・エルフ・ウォリアー/Aquatic Elf Warrior",
-      "description": "|||<p>You have trained in the use of weapons both above and below water. You have familiarity with @UUID[Compendium.pf2e.equipment-srd.Item.62nnVQvGhoVLLl2K]{クロスボウ}, @UUID[Compendium.pf2e.equipment-srd.Item.giO4LwIKGzJZoaxa]{ヘビー・クロスボウ}, @UUID[Compendium.pf2e.equipment-srd.Item.rQWaJhI5Bko5x14Z]{ダガー}, @UUID[Compendium.pf2e.equipment-srd.Item.aXuJh4i8HqSu6NYV]{ロングスピア}, @UUID[Compendium.pf2e.equipment-srd.Item.tOhoGvmCMw4JpWcS]{スピア}, and @UUID[Compendium.pf2e.equipment-srd.Item.FJrsDoaIXksVjld9]{トライデント}—for the purposes of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons. You don't take a –2 circumstance penalty to melee slashing or bludgeoning attacks while underwater.</p>|||",
+      "description": "<p>あなたは水上と水中の両方での武器の使用に関して訓練済みである。あなたは@UUID[Compendium.pf2e.equipment-srd.Item.62nnVQvGhoVLLl2K]{クロスボウ}、@UUID[Compendium.pf2e.equipment-srd.Item.giO4LwIKGzJZoaxa]{ヘビー・クロスボウ}、@UUID[Compendium.pf2e.equipment-srd.Item.rQWaJhI5Bko5x14Z]{ダガー}、@UUID[Compendium.pf2e.equipment-srd.Item.aXuJh4i8HqSu6NYV]{ロングスピア}、@UUID[Compendium.pf2e.equipment-srd.Item.tOhoGvmCMw4JpWcS]{スピア}、@UUID[Compendium.pf2e.equipment-srd.Item.FJrsDoaIXksVjld9]{トライデント}に精通している。習熟度に関して、あなたはこれらのうち軍用武器であるものを単純武器として、高度な武器であるものを軍用武器として扱う。あなたは水中では、–2の状況ペナルティを近接の斬撃または殴打攻撃に受けない。</p>",
       "source": "Pathfinder Lost Omens High Seas"
     },
     "Shall not Falter, Shall not Rout": {
@@ -4007,7 +4007,7 @@
     },
     "Occult Dragonblood": {
       "name": "オカルト・ドラゴンブラッド/Occult Dragonblood",
-      "description": "|||<p>Your blood contains a tiny fragment of unusual or inexplicable power from a mysterious dragon, such as a conspirator dragon or omen dragon. You are drawn to the stranger parts of the world and can generally spot them with a glance. You gain the trained proficiency rank in Occultism. If you would automatically become trained in Occultism (from your background or class, for example), you instead become trained in a skill of your choice. You gain the @UUID[Compendium.pf2e.feats-srd.Item.hDGosy2ZTwnyctEP]{オディティ・アイデンティフィケーション} skill feat. If you choose a draconic exemplar, you must choose an occult dragon.</p>|||",
+      "description": "<p>あなたの血には、通常とは異なる、または説明のつかない力のごく小さな断片が含まれている。その力は、謎めいたドラゴン、たとえばコンスピレーター・ドラゴンやオーメン・ドラゴンに由来する。あなたは世界の奇妙なものに惹かれ、たいていは一目でそれらを見つけることができる。あなたは《オカルト学》に訓練済みとなる。あなたが《オカルト学》で自動的に訓練済みとなる場合(たとえば、あなたの背景やクラスによって)、あなたは代わりに、あなたが選択したスキルに訓練済みとなる。あなたは@UUID[Compendium.pf2e.feats-srd.Item.hDGosy2ZTwnyctEP]{オディティ・アイデンティフィケーション}スキル特技を得る。あなたがドラコニック・エグゼンプラーを選ぶ場合、オカルトのドラゴンを選ばなければならない。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Steel Yourself!": {
@@ -5517,7 +5517,7 @@
     },
     "No Cause for Alarm": {
       "name": "ノー・コーズ・フォー・アラーム/No Cause for Alarm",
-      "description": "|||<p>You attempt to reduce panic. Attempt a @Check[diplomacy] check, comparing it to the Will DC of creatures in a @Template[emanation|distance:10] around you who are @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}. Each of them is temporarily immune for 1 hour.</p>\n<hr />\n<p><strong>Critical Success</strong> Reduce the creature's frightened value by 2.</p>\n<p><strong>Success</strong> Reduce the creature's frightened value by 1.</p>|||",
+      "description": "<p>あなたはパニックを和らげようとする。あなたは@Check[diplomacy]判定を行い、その結果を意志DCと比較する。比較の対象となるのは、あなたの周囲@Template[emanation|distance:10]内で@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態であるクリーチャーである。それぞれのクリーチャーは一時的な免疫となり、その持続時間は1時間である。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーの恐れている状態の値を2減少させる。</p>\n<p><strong>成功</strong>そのクリーチャーの恐れている状態の値を1減少させる。</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -7559,7 +7559,7 @@
     },
     "Paralyzing Slash": {
       "name": "パラライジング・スラッシュ/Paralyzing Slash",
-      "description": "|||<p>Your enzymes can paralyze your foes rather than merely making it harder for them to heal their wounds. Strike with your claw or jaws. If you hit a living non-elf creature, it becomes @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺} unless it succeeds at a @Check[fortitude|against:class-spell] save against your class DC or spell DC, whichever is higher. Regardless of the result of the save, the creature is temporarily immune to Paralyzing Slash for 24 hours. A creature that becomes paralyzed can attempt a new save to end the paralysis at the end of each of its turns, and the DC cumulatively decreases by 1 on each such save.</p>|||",
+      "description": "<p>あなたの酵素は、敵の傷の治癒を妨げるだけでなく、敵を麻痺させることができる。あなたの爪または顎で〈ストライク〉を行う。あなたが生きているエルフ以外のクリーチャーに命中させたなら、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。ただし、あなたのクラスDCと呪文DCのうち高い方に対する@Check[fortitude|against:class-spell]セーヴに成功した場合を除く。セーヴの結果にかかわらず、そのクリーチャーは24時間の間、パラライジング・スラッシュに対して一時的な免疫となる。麻痺状態となったクリーチャーは、自分の各ターンの終了時に、麻痺状態を終了させるために新たなセーヴを行うことができる。このセーヴを行うたびに、DCは累積で1ずつ減少する。</p>",
       "source": "Pathfinder Book of the Dead",
       "prerequisites": [
         {
@@ -8669,7 +8669,7 @@
     },
     "Protective Pose": {
       "name": "プロテクティブ・ポーズ/Protective Pose",
-      "description": "|||<p><strong>Access</strong> Tian Xia origin</p>\n<p><strong>Requirements</strong> You and your eidolon are within 30 feet of one another.</p><hr /><p>Many physical poses can fortify one's health, but some poses need more than one body to accomplish. As you and your eidolon pose in tandem, you each channel qi into a protective barrier in a @Template[type:emanation|distance:30] until the start of your next turn. Creatures within range of either you or you eidolon gain resistance to your choice of acid, cold, electricity, fire, or sonic damage equal to half your level. In addition, any Medicine check targeting a creature with this resistance gets a +1 status bonus (or a +2 status bonus if you're a master in Medicine).</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.qIPl31SfvT993Lyz]{Effect: Protective Pose}</p>|||",
+      "description": "<p><strong>入手条件</strong>ティエン・シア出身</p>\n<p><strong>必要条件</strong>あなたとあなたのアイドロンが互いに30フィート以内にいる。</p><hr /><p>身体のポーズの多くは健康を増進できるが、中には1人の身体だけではとれないポーズもある。あなたとあなたのアイドロンは息を合わせてポーズをとり、それぞれ気を注ぎ込んで@Template[type:emanation|distance:30]の範囲に防護障壁を作り出す。この障壁はあなたの次のターン開始時まで持続する。あなたかあなたのアイドロンのいずれかの射程内のクリーチャーは、耐性を、あなたが選択した酸、氷雪、電撃、火炎、音波ダメージのいずれかに対して、あなたのレベルの半分に等しい値だけ得る。加えて、《医術》判定は、クリーチャーのうちこの耐性を持つものを対象とする場合、+1のステータス・ボーナスを得る(+2のステータス・ボーナスとなるのは、あなたがマスターの習熟度を《医術》に持つ場合)。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.qIPl31SfvT993Lyz]{効果: プロテクティブ・ポーズ}</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide",
       "prerequisites": [
         {
@@ -8694,7 +8694,7 @@
     },
     "Kraken's Call": {
       "name": "クラーケンズ・コール/Kraken's Call",
-      "description": "|||<p><strong>Frequency</strong> once per day</p><hr /><p>You call forth the sleeping krakens of the deep to crush your enemies. You open a dozen small portals to some lightless, watery abyss in a @Template[burst|distance:30] within 120 feet. The powerful tentacles of a kraken reach through to grab at each creature in the area. Each affected creature takes @Damage[8d6[untyped]|options:area-damage] damage depending on its @Check[fortitude|against:class-spell|options:area-effect,damaging-effect] save against the higher of your class DC or spell DC. You can Sustain the call up to 1 minute. The first time you Sustain it on each subsequent turn, each creature in the area not already @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている} by the tentacles must attempt the save.</p><hr /><p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The creature takes full damage and is grabbed by a tentacle. A creature that's still grabbed by a tentacle at the end of its turn takes @Damage[3d6[bludgeoning]] damage. The tentacles' @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉} DC and AC are both equal to the higher of your class DC or spell DC. A creature can attack a tentacle to attempt to free the creature trapped by it; a tentacle is destroyed if it takes 30 or more damage in a single round.</p>\n<p><strong>Critical Failure</strong> As failure, but double damage.</p>|||",
+      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p>あなたは深海で眠るクラーケンを呼び出し、あなたの敵を押し潰させる。あなたは@Template[burst|distance:30]を120フィート以内に配置し、その範囲に、光の届かない水中の深淵へと通じる小さなポータルを12個開く。クラーケンの力強い触手がポータルから伸び、範囲内の各クリーチャーを掴もうとする。作用を受ける各クリーチャーは@Damage[8d6[untyped]|options:area-damage]のダメージを受ける。このダメージは、そのクリーチャーの@Check[fortitude|against:class-spell|options:area-effect,damaging-effect]セーヴの結果によって変わり、その難易度はあなたのクラスDCと呪文DCのうち高い方となる。あなたはこの呼び出しを〈維持〉することができ、その持続時間は最大1分である。以降の各ターンにあなたが初めてこれを〈維持〉したとき、範囲内の各クリーチャーは、まだ触手による@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態でなければ、このセーヴを行わなければならない。</p><hr /><p><strong>成功</strong>そのクリーチャーは作用を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは全てのダメージを受け、触手によって掴まれている状態となる。そのクリーチャーが自身のターン終了時にも触手によって掴まれている状態であるなら、そのクリーチャーは@Damage[3d6[bludgeoning]]のダメージを受ける。触手の@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}のDCとACは、いずれもあなたのクラスDCと呪文DCのうち高い方に等しい。そのクリーチャーは触手に攻撃を行い、その触手に捕らわれたクリーチャーの解放を行うことができる。触手は30以上のダメージを1ラウンドの間に受けると破壊される。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、ダメージは2倍となる。</p>",
       "source": "Pathfinder Howl of the Wild"
     },
     "Guard's Fury": {
@@ -8858,7 +8858,7 @@
     },
     "Such a Disgrace!": {
       "name": "サッチ・ア・ディスグレイス！/Such a Disgrace!",
-      "description": "|||<p><strong>Trigger</strong> An ally within 30 feet fails a Will saving throw against a mental effect.</p><hr /><p>You expect the same level of urbane sophistication from your allies as you possess, so whenever one of them succumbs to egregious behavior from a mental effect, you're immediately mortified. How dare they make you look bad! Whether you respond with noisy contempt or quiet distress, your reaction gives your ally a second chance to shake off the effect and save the moment, at least socially. Your ally rerolls the triggering Will saving throw with a +1 circumstance bonus and uses the higher result. Regardless of the result of the save, your ally is temporarily immune to Such a Disgrace! for 10 minutes.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.MbLXxoDfRUQJbIhr]{Effect: Such a Disgrace!}</p>|||",
+      "description": "<p><strong>トリガー</strong>30フィート以内にいる味方1体が、精神効果に対する意志セーヴィング・スローに失敗する。</p><hr /><p>あなたは味方にも、あなた自身と同じレベルの都会的な洗練を期待している。そのため、味方の誰かが精神効果によって目に余る振る舞いに及ぶたび、あなたは即座に恥ずかしさに襲われる。あなたに恥をかかせるとは、なんたることか！あなたが声高に侮蔑しようと、静かに苦悩しようと、あなたのリアクションはその味方に、効果を振り払い、少なくとも社交上はその場を取り繕う機会をもう1度与える。あなたの味方は、トリガーとなった意志セーヴィング・スローを+1の状況ボーナスを得て振り直し、高い方の結果を使用する。そのセーヴの結果にかかわらず、あなたの味方はサッチ・ア・ディスグレイス！に対して一時的な免疫を10分の間得る。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.MbLXxoDfRUQJbIhr]{効果: サッチ・ア・ディスグレイス！}</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -9559,7 +9559,7 @@
     },
     "Orator's Filibuster": {
       "name": "オレーターズ・フィリバスター/Orator's Filibuster",
-      "description": "|||<p>When you seek to convince others of the worth of your cause, you are capable of unleashing such an entrancing torrent of rhetoric and metaphor that it is all but impossible to look away from you. When you begin a conversation or similar attempt with the goal of Making an Impression, all creatures who are observing you become @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた} unless they succeed at a @Check[will|against:class-spell] save against the higher of your class DC or spell DC. Creatures who are familiar with you and your verbal techniques, such as allies you've known for at least several days, are immune to this effect, though newer allies who have not heard one of your speeches before might still be affected.</p>\n<p>Affected creatures remain fascinated for as long as you continue your filibuster, though they can attempt a new save to end the effect at the end of each minute while your filibuster lasts. A creature who succeeds at a saving throw to end the fascinated condition from your filibuster is also unaffected by your attempt to @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{〈印象の改善〉}.</p>\n<p>You can continue your filibuster indefinitely, but after every 10 minutes you must attempt a @Check[fortitude|dc:@self.level|adjustment:5|roller:self] saving throw against a hard DC for your level. Failing this save results in your filibuster ending and prevents you from attempting another filibuster for 1 hour.</p>|||",
+      "description": "<p>あなたが自らの大義の価値を他者に納得させようとするとき、あなたは修辞と比喩を織り交ぜた魅惑的な言葉を奔流のように繰り出し、あなたから目をそらすことをほぼ不可能にできる。あなたが印象の改善を目的として会話や同様の働きかけを始めると、あなたを見ているすべてのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となる。ただし、@Check[will|against:class-spell]セーヴに、あなたのクラスDCと呪文DCのうち高い方を難易度として成功したクリーチャーは除く。少なくとも数日前から付き合いのある味方など、あなたとあなたの話術をよく知るクリーチャーは、免疫をこの効果に対して持つ。ただし、まだあなたの演説を聞いたことのない付き合いの浅い味方は、影響を受ける可能性がある。</p>\n<p>影響を受けたクリーチャーは、あなたが長広舌を続けている限り、気を取られた状態のままとなる。ただし、あなたの長広舌が続いている間、影響を受けたクリーチャーは1分が経過するたびに、新たなセーヴを行ってこの効果を終了させることができる。クリーチャーがセーヴィング・スローに成功して、あなたの長広舌による気を取られた状態を終了させた場合、そのクリーチャーは、あなたが行う@UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{〈印象の改善〉}の影響も受けない。</p>\n<p>あなたは長広舌をいつまでも続けることができるが、10分が経過するたびに、あなたは@Check[fortitude|dc:@self.level|adjustment:5|roller:self]セーヴィング・スローを、困難なDCとしてあなたのレベルに対応する値を用いて行わなければならない。このセーヴに失敗すると、あなたの長広舌は終了し、あなたは1時間の間、再び長広舌を行うことができない。</p>",
       "source": "Pathfinder Battlecry!",
       "prerequisites": [
         {
@@ -10038,7 +10038,7 @@
     },
     "Breath of Hungry Death": {
       "name": "ブレス・オブ・ハングリー・デス/Breath of Hungry Death",
-      "description": "|||<p><strong>Frequency</strong> Once per hour</p><hr /><p>You have uncovered occult mysteries that allow you to unleash the devastating hunger of Kabriri upon your foes with a single exhalation, releasing a massive cloud of flesh-eating gas that glows with a sickly green light. You deal @Damage[7d6[acid],7d6[void]|options:area-damage]{7d6 acid and 7d6 void damage} to all creatures within a @Template[cone|distance:30] (@Check[reflex|against:class-spell|basic|options:area-effect] save with a DC equal to your class DC or spell DC, whichever is higher). A creature that gets a critical failure on this Reflex save is also @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺} for 1 round. A creature that succeeds at this save becomes temporarily immune to Breath of Hungry Death for 24 hours.</p>\n<p>When a creature is killed using Breath of Hungry Death, its body is reduced to a smoldering pile of ash wafting with necrotic fumes. You can use a reaction to immediately inhale these fumes and become satiated or fully satiated as if you had used Consume Flesh.</p>|||",
+      "description": "<p><strong>使用制限</strong>1時間に1回</p><hr /><p>あなたはオカルトの神秘を解き明かし、ひと息吐くだけでカブリリの破滅的な飢餓を敵に解き放てるようになった。その吐息は、不気味な緑色の光を放つ、肉を食い尽くすガスの巨大な雲となる。あなたは@Damage[7d6[acid],7d6[void]|options:area-damage]{7d6の酸ダメージおよび7d6の虚無ダメージ}を、@Template[cone|distance:30]内のすべてのクリーチャーに与える(@Check[reflex|against:class-spell|basic|options:area-effect]セーヴ。そのDCは、あなたのクラスDCまたは呪文DCのうち高い方に等しい)。この反応セーヴにクリティカル失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となり、その持続時間は1ラウンドである。このセーヴに成功したクリーチャーは、ブレス・オブ・ハングリー・デスに対する一時的な免疫を24時間にわたって得る。</p>\n<p>ブレス・オブ・ハングリー・デスによってクリーチャーが死亡すると、その肉体は、死霊の煙を漂わせながらくすぶる灰の山と化す。あなたはリアクションを使用して即座にこの煙を吸い込み、コンシューム・フレッシュを使用したかのように満腹または完全な満腹になることができる。</p>",
       "source": "Pathfinder #184: The Ghouls Hunger",
       "prerequisites": [
         {
@@ -11885,7 +11885,7 @@
     },
     "Boarding Party": {
       "name": "ボーディング・パーティ/Boarding Party",
-      "description": "|||<p>You're practiced at scaling ships, and even a wet and slippery exterior won't stand in your way. You can @UUID[Compendium.pf2e.actionspf2e.Climb] a sea vehicle even if you have one hand occupied. If both your hands are free, you gain a +2 circumstance bonus to your Athletics check. You aren't @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備} while @UUID[Compendium.pf2e.actionspf2e.Balance]{Balancing} or Climbing on any part of a sea vehicle.</p>|||",
+      "description": "<p>あなたは船をよじ登ることに慣れており、濡れて滑りやすい船体の外側でさえ、あなたの妨げにはならない。あなたは片手がふさがっていても、船舶を@UUID[Compendium.pf2e.actionspf2e.Climb]できる。あなたの両手が空いている場合、あなたは自分の《運動》判定に+2の状況ボーナスを得る。あなたは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となることなく、船舶のあらゆる部分で@UUID[Compendium.pf2e.actionspf2e.Balance]{バランスを取る}や登攀を行える。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -11944,7 +11944,7 @@
     },
     "Spellshot Dedication": {
       "name": "スペルショット・デディケーション/Spellshot Dedication",
-      "description": "|||<p>You cast arcane spells like a wizard, gaining a spellbook with four common arcane cantrips of your choice. You gain the Cast a Spell activity. You can prepare two cantrips each day from your spellbook. You're trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for spellshot archetype spells is Intelligence, and they are arcane spells. You become trained in Arcana; if you were already trained in Arcana, you instead become trained in a skill of your choice. This feat counts as @UUID[Compendium.pf2e.feats-srd.Item.oQ6EZRFXbHWCx08C]{ウィザード・デディケーション} for the prerequisites of @UUID[Compendium.pf2e.feats-srd.Item.SHUfHzElHZPXJFiP]{ベーシック・ウィザード・スペルキャスティング}.</p><hr /><p><strong>Special</strong> You can't select another dedication feat other than @UUID[Compendium.pf2e.feats-srd.Item.L1gD3VMD5X9JNJzE]{ビースト・ガンナー・デディケーション} until you've gained two other feats from the @UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.FJGPBhYmD7xTFsrW]{Spellshot} or @UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.jTiXRtNNvMOnsg98]{Beast Gunner} archetypes.</p>|||",
+      "description": "<p>あなたはアーケイン呪文をウィザードのように発動し、あなたが選んだコモンのアーケイン・キャントリップ4つが記された呪文書を得る。あなたは〈呪文の発動〉のアクティビティを得る。あなたは毎日、あなたの呪文書から2つのキャントリップを準備できる。あなたは訓練済みの習熟度を、呪文攻撃修正値と呪文DCのデータに対して得る。あなたの主要スペルキャスティング能力値は、スペルショットアーキタイプの呪文については知力であり、それらはアーケイン呪文である。あなたは訓練済みの《秘術》習熟度を得る。あなたがすでに訓練済みの《秘術》習熟度を持つ場合、あなたは代わりに訓練済みの習熟度を、あなたが選んだスキル1つで得る。この特技は、@UUID[Compendium.pf2e.feats-srd.Item.oQ6EZRFXbHWCx08C]{ウィザード・デディケーション}として、@UUID[Compendium.pf2e.feats-srd.Item.SHUfHzElHZPXJFiP]{ベーシック・ウィザード・スペルキャスティング}の前提条件を満たす。</p><hr /><p><strong>特殊</strong>あなたは、別のデディケーション特技を@UUID[Compendium.pf2e.feats-srd.Item.L1gD3VMD5X9JNJzE]{ビースト・ガンナー・デディケーション}以外に選択することは、@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.FJGPBhYmD7xTFsrW]{スペルショット}または@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.jTiXRtNNvMOnsg98]{ビースト・ガンナー}のアーキタイプから他の特技を2つ得るまでできない。</p>",
       "source": "Pathfinder Guns & Gears",
       "prerequisites": [
         {
@@ -12278,7 +12278,7 @@
     },
     "Living Monolith Dedication": {
       "name": "リビング・モノリス・デディケーション/Living Monolith Dedication",
-      "description": "|||<p><strong>Access</strong> You are from the Golden Road region.</p><hr /><p>You've begun to inscribe a magical stone called a <em>@UUID[Compendium.pf2e.equipment-srd.Item.C9VvYnjbWertzgMc]{カ・ストーン}</em> that you will some day tie to your soul. You gain knowledge of Ancient Osirion and a connection to your nascent <em>ka stone</em>. If you fail a recovery check while dying, your dying condition does not increase; if you critically fail, your dying condition increases by only 1. You become trained in Ancient Osirion Lore, or expert if you were already trained.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.PpoPRKuwanrnhd0Y]{Living Monolith} archetype.</p>|||",
+      "description": "<p><strong>入手条件</strong>あなたはゴールデン・ロード地域の出身である。</p><hr /><p>あなたは、いつの日かあなたの魂と結びつける、魔法石である<em>@UUID[Compendium.pf2e.equipment-srd.Item.C9VvYnjbWertzgMc]{カ・ストーン}</em>に刻印を施し始めた。あなたは古代オシーリオンに関する知識と、作り始めたばかりのあなたの<em>カ・ストーン</em>とのつながりを得る。瀕死状態のあなたが回復判定に失敗しても、あなたの瀕死状態の値は増加しない。あなたがクリティカル失敗した場合も、あなたの瀕死状態の値は1しか増加しない。あなたは古代オシーリオン《専門知識》に訓練済みとなる。すでに訓練済みであった場合は、エキスパートとなる。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.PpoPRKuwanrnhd0Y]{リビング・モノリス}アーキタイプ。</p>",
       "source": "Pathfinder Lost Omens World Guide",
       "prerequisites": [
         {
@@ -14706,7 +14706,7 @@
     },
     "Sixth Sense": {
       "name": "シックスス・センス/Sixth Sense",
-      "description": "|||<p>Your psychic abilities also allow you to detect the lingering thoughts of spirits and similar entities. While you're exploring but not @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{〈捜索〉ing}, the GM rolls a secret check for you to find haunts that usually require Searching, as well as spirits, creatures on the Ethereal Plane, and beings made entirely of spiritual essence, such as celestials, fiends, and monitors.</p>\n<p>You can also potentially notice ethereal creatures and spirits inside solid objects, provided they are within 30 feet of you. This applies while Searching, @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉ing}, and on the automatic secret check from Sixth Sense. You can still notice spirits only on a successful check, and you can't see them if they're more than 5 feet inside an object.</p>\n<p>When you notice a creature with your Sixth Sense, you also learn its location, making it @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている} to you if it had been @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}.</p>|||",
+      "description": "<p>あなたの心霊能力により、あなたは霊やそれに類する存在の残留思念も感知できる。あなたが探索中で、かつ@UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{〈捜索〉}を行っていない間、GMはあなたのためにシークレット判定を行う。この判定では、通常は〈捜索〉が必要な怪異に加え、霊、エセリアル次元界にいるクリーチャー、そしてセレスティアル、フィーンド、モニターなど、霊的な精髄のみで構成された存在を発見する。</p>\n<p>あなたは、固体の物体の内部にいるエセリアルのクリーチャーや霊にも、それらがあなたから30フィート以内にいるなら、気づくことができる可能性がある。これは〈捜索〉中、@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}中、およびシックスス・センスによる自動的なシークレット判定に適用される。この場合も、あなたが霊に気づくことができるのは判定に成功したときだけであり、物体の表面から5フィートを超えて奥にいる霊を、あなたは見ることができない。</p>\n<p>あなたが自身のシックスス・センスでクリーチャーに気づくと、あなたはその位置も知る。その結果、そのクリーチャーがあなたに対して@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態となるのは、それまで@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態だった場合である。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Legendary Monster": {
@@ -14901,7 +14901,7 @@
     },
     "Walk Through the Conflagration": {
       "name": "ウォーク・スルー・ザ・コンフラグレーション/Walk Through the Conflagration",
-      "description": "|||<p>You fall through your own kinetic gate, leaving behind an effigy of flame and reappearing majestically near another fire. You instantly transport yourself, and any items you're wearing and holding, from your current space to a clear space within 120 feet you can observe that's adjacent to an open flame or a creature taking persistent fire damage. If this would bring another creature with you—even if you're carrying it in an extradimensional container—the action fails.</p>\n<p>A whorl of fire surrounds you in a @Template[emanation|distance:5] either before you depart or after you arrive. Each creature in the area takes @Damage[(floor((@actor.level -14)/3)+4)d6[fire]|options:area-damage] damage with a @Check[reflex|against:kineticist|basic|options:area-effect] save against your class DC.</p>\n<hr />\n<p><strong>Level (+3)</strong> The fire damage increases by 1d6.</p>|||",
+      "description": "<p>あなたは自分のキネティック・ゲートを通って落下し、炎の似姿を残して別の火の近くに堂々と再出現する。あなたはあなた自身と着用および手に持っているすべてのアイテムを、現在の場所から120フィート以内にある、あなたが視認できる空いた場所へ瞬間移動させる。その場所は、裸火、またはクリーチャーで継続火炎ダメージを受けているものに隣接していなければならない。これによって別のクリーチャーもあなたとともに移動することになる場合、あなたがそれを異次元の容器に入れて運んでいる場合であっても、このアクションは失敗する。</p>\n<p>あなたが出発する前か到着した後のいずれかに、炎の渦が@Template[emanation|distance:5]の範囲であなたを取り囲む。その範囲内の各クリーチャーは@Damage[(floor((@actor.level -14)/3)+4)d6[fire]|options:area-damage]のダメージを受け、@Check[reflex|against:kineticist|basic|options:area-effect]セーヴをあなたのクラスDCに対して行う。</p>\n<hr />\n<p><strong>レベル (+3)</strong>火炎ダメージが1d6増加する。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Arcane Tattoos": {
@@ -15651,7 +15651,7 @@
     },
     "In the Horde's Grip": {
       "name": "イン・ザ・ホードズ・グリップ/In the Horde's Grip",
-      "description": "|||<p>When your skeletons and zombies attack, their skeletal claws and rotting hands clutch and tear flesh. Weaker foes are caught in their grip. You command your horde to perform a @UUID[Compendium.pf2e.actionspf2e.Item.yWTdfPklh8jL94GZ]{〈モビング・アサルト〉}. Instead of being @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}, a creature who takes physical damage from failing the saving throw is @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている} by your horde (@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている} on a critical failure). The DC to @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉} from your horde is equal to your spell DC. Creatures grabbed by your horde that fail a saving throw against the horde's Mobbing Assault take @Damage[2d6[persistent,bleed]] damage.</p>|||",
+      "description": "<p>あなたのスケルトンとゾンビが攻撃すると、それらの骨の爪と腐った手が肉を掴み、引き裂く。弱い敵はそれらに捕らえられる。あなたは自分の群勢に@UUID[Compendium.pf2e.actionspf2e.Item.yWTdfPklh8jL94GZ]{〈モビング・アサルト〉}を行うよう命じる。@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる代わりに、クリーチャーが物理ダメージをセーヴィング・スローへの失敗によって受けた場合、そのクリーチャーはあなたの群勢によって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態となる(@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態となるのはクリティカル失敗の場合)。あなたの群勢からのDCは、@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を行う場合、あなたの呪文DCに等しい。あなたの群勢に掴まれている状態のクリーチャーが、その群勢の〈モビング・アサルト〉に対するセーヴィング・スローに失敗すると、@Damage[2d6[persistent,bleed]]のダメージを受ける。</p>",
       "source": "Pathfinder Battlecry!",
       "prerequisites": [
         {
@@ -15810,7 +15810,7 @@
     },
     "Storming Breath": {
       "name": "ストーミング・ブレス/Storming Breath",
-      "description": "|||<p>You spit out a freezing breath or sonic scream. You deal 4d6 damage, plus 1d6 damage for every level you have beyond 6th (@Damage[(-2+@actor.level)d6[untyped]|options:area-damage]), to all creatures in a @Template[cone|distance:30], with a @Check[reflex|against:class-spell|basic|options:area-effect,damaging-effect] save.</p><hr /><p><strong>Awakening</strong> Your blast powerfully batters your foes. A creature that critically fails its save is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}.</p><hr /><p><strong>Awakening</strong> The kickback of your blast helps you make a speedy escape. When you use this ability, you Fly backward 15 feet in a straight line directly opposite your blast. This movement doesn't trigger reactions based on movement.</p>|||",
+      "description": "<p>あなたは凍てつくブレス、または音波の絶叫を吐き出す。あなたは4d6ダメージに、1d6ダメージをあなたの6を超えるレベルごとに加えたダメージ(@Damage[(-2+@actor.level)d6[untyped]|options:area-damage])を、@Template[cone|distance:30]内のすべてのクリーチャーに与える。そのクリーチャーは@Check[reflex|against:class-spell|basic|options:area-effect,damaging-effect]セーヴを行う。</p><hr /><p><strong>覚醒</strong>あなたの爆風は敵を強烈に打ち据える。セーヴにクリティカル失敗したクリーチャーは、なぎ倒されて@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p><hr /><p><strong>覚醒</strong>あなたの爆風の反動が、あなたの素早い離脱を助ける。あなたがこの能力を使用すると、あなたは爆風と正反対の方向へ、後ろ向きに直線で15フィートだけ〈飛行〉する。この移動は、移動に基づくリアクションをトリガーしない。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Know It All (Eldritch Researcher)": {
@@ -16535,7 +16535,7 @@
     },
     "Counterspell (Prepared)": {
       "name": "カウンタースペル（プリペアード）/Counterspell (Prepared)",
-      "description": "<p><strong>トリガー</strong>クリーチャーが、あなたが準備した呪文を発動する</p>\n<hr />\n<p>When a foe Casts a呪文 and you can see its manifestations, you can use your magic to disrupt it. You expend a prepared spell to counterトリガーとなったクリーチャー's casting of that same spell. You lose your spell slot as if you had cast the triggering spell. You then attempt to打ち消し the triggering spell.</p>\n<hr />\n<p><strong>Special</strong> This feat has the trait corresponding to the系統 of spells you cast (arcane, divine, primal, or occult).</p>",
+      "description": "<p><strong>トリガー</strong>1体のクリーチャーが、あなたが準備している呪文を発動する</p>\n<hr />\n<p>敵が呪文を発動し、あなたがその発現を見ることができる場合、あなたは自分の魔法を使ってその発動を妨害できる。あなたは準備済みの呪文を消費し、トリガーとなったクリーチャーによる同じ呪文の発動に対抗する。あなたは自分の呪文スロットを、トリガーとなった呪文を発動した場合と同様に失う。その後、あなたは打ち消しをトリガーとなった呪文に対して行う。</p>\n<hr />\n<p><strong>特殊</strong>この特技が持つトレイトは、あなたが発動する呪文の系統に対応する(アーケイン、ディバイン、プライマル、またはオカルト)。</p>",
       "source": "Pathfinder Player Core"
     },
     "Natural Swimmer": {
@@ -16615,7 +16615,7 @@
     },
     "Dance of Intercession": {
       "name": "ダンス・オブ・インターセッション/Dance of Intercession",
-      "description": "|||<p><strong>Frequency</strong> three times a day</p>\n<hr />\n<p>You either performed in or stood witness to the dance used to invoke the Celestial Dragon and can harness a sliver of their power. You Stride in a dance up to half your Speed, attempting a @Check[performance|dc:35] check. You can perform this dance up to three times per day. The second time you do so in the same day, use the degree of success one worse than your actual roll on the Performance check. The third time in a day, use the degree of success two lower than your actual roll.</p>\n<hr />\n<p><strong>Critical Success</strong> You perform the movements of the Dance of Intercession so gracefully that you evoke a glimmer of the memory of the Celestial Dragon's awesome power. You cast the 3-action version of either 9th-rank @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{ハーム} or @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール} at any point during your Stride. This does not use any spell slots.</p>\n<p><strong>Success</strong> As critical success, but the spell is 7th rank instead of 9th as you stumble through the movements.</p>\n<p><strong>Failure</strong> As critical success, but the spell is 5th rank instead of 9th as you stumble through the movements.</p>\n<p><strong>Critical Failure</strong> You fail to remember the steps of the dance. You gain no additional effect beyond Striding half your Speed, and you can't attempt the Dance of Intercession again until your next daily preparations.</p>|||",
+      "description": "<p><strong>使用制限</strong>1日に3回</p>\n<hr />\n<p>あなたはセレスティアル・ドラゴンを招来する舞を披露したか、その舞に立ち会ったことがあり、その力の一端を利用できる。あなたは踊りながら、自分の移動速度の半分まで〈ストライド〉し、@Check[performance|dc:35]判定を行う。あなたはこの舞を1日に3回まで披露できる。同じ日に2回目に披露する際、成功段階は、《芸能》判定の実際の出目によるものより1段階悪いものを使用する。その日に3回目に披露する際、成功段階は実際の出目によるものより2段階低いものを使用する。</p>\n<hr />\n<p><strong>クリティカル成功</strong>あなたはダンス・オブ・インターセッションの所作を非常に優雅に披露し、セレスティアル・ドラゴンの驚異的な力の記憶をかすかに呼び覚ます。あなたは〈ストライド〉中の任意の時点で、9ランクの@UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{ハーム}か@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}のいずれかを3アクション版で発動する。これは呪文スロットを消費しない。</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、あなたの所作がぎこちないため、呪文は9ランクではなく7ランクとなる。</p>\n<p><strong>失敗</strong>クリティカル成功と同様だが、あなたの所作がぎこちないため、呪文は9ランクではなく5ランクとなる。</p>\n<p><strong>クリティカル失敗</strong>あなたは舞の足運びを思い出せない。あなたは追加の効果を得ず、自分の移動速度の半分まで〈ストライド〉するだけであり、次の日課の準備まで再びダンス・オブ・インターセッションを行うことはできない。</p>",
       "source": "Pathfinder #168: King of the Mountain",
       "prerequisites": [
         {
@@ -17116,7 +17116,7 @@
     },
     "Acrobatic Performer": {
       "name": "アクロバティック・パフォーマー/Acrobatic Performer",
-      "description": "|||<p>You're an incredible acrobat, evoking wonder and enrapturing audiences with your prowess. You can roll an [[/act perform skill=acrobatics variant=dance]]{Acrobatics} check instead of a Performance check when using the @UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx]{〈芸をする〉} action. If you are trained in both Acrobatics and Performance, you gain a +1 circumstances bonus on Acrobatics checks made to Perform.</p>|||",
+      "description": "<p>あなたは驚異的な軽業師であり、あなたの卓越した技で驚嘆を呼び、観衆を魅了する。あなたは[[/act perform skill=acrobatics variant=dance]]{《軽業》}判定を《芸能》判定の代わりにロールできる。これは@UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx]{〈芸をする〉}アクションを使用する場合に限られる。あなたが訓練済みの習熟度を《軽業》と《芸能》の両方で有する場合、あなたは〈芸をする〉ために行う《軽業》判定に+1の状況ボーナスを得る。</p>",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
         {
@@ -17242,7 +17242,7 @@
     },
     "Sportlebore Choke": {
       "name": "スポートルボア・チョーク/Sportlebore Choke",
-      "description": "|||<p><strong>Requirements</strong> Your swarm is outside your body.</p><hr /><p>Like nefarious sportlebores, a species of insect that plague adventurers by hiding in their rations as counterfeit food, your swarm can crawl down throats. The sportlebores attempt to force their way into the mouth of each creature in your swarm's space. Each creature takes @Damage[(floor(@actor.level/2))d4[piercing]] damage depending on its @Check[fortitude|against:class-spell] save against the higher of your class DC or spell DC. The damage increases by 1d4 at 10th level and every 2 levels thereafter. Regardless of the result of its save, the creature is temporarily immune to sportlebore choke for 1 hour.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage and is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1} as it spits out most of the offending sportlebores.</p>\n<p><strong>Failure</strong> The sportlebores crawl down the creature's throat. The creature takes full damage and is sickened 1.</p>\n<p><strong>Critical Failure</strong> As failure, but the creature takes double damage and is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}.</p>|||",
+      "description": "<p><strong>必要条件</strong>あなたのスウォームがあなたの体外にいる。</p><hr /><p>スポートルボアは、食べ物に擬態して冒険者の携帯食に潜み、冒険者を苦しめる厄介な昆虫の一種である。あなたのスウォームは、このスポートルボアのように喉を這い下ることができる。スポートルボアは、あなたのスウォームの接敵面内にいる各クリーチャーの口に無理やり入り込もうとする。各クリーチャーは@Damage[(floor(@actor.level/2))d4[piercing]]のダメージを受け、その量はそのクリーチャーの@Check[fortitude|against:class-spell]セーヴの結果によって決まる。このセーヴには、あなたのクラスDCまたは呪文DCのうち高い方を用いる。このダメージは10レベル時と、以降2レベルごとに1d4増加する。そのセーヴの結果にかかわらず、そのクリーチャーは一時的な免疫となり、スポートルボア・チョークに対するこの効果は1時間の間持続する。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受け、入り込んだスポートルボアの大半を吐き出す際に@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>失敗</strong>スポートルボアはそのクリーチャーの喉を這い下る。そのクリーチャーは全てのダメージを受け、不調1状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーは2倍のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。</p>",
       "source": "Pathfinder Howl of the Wild",
       "prerequisites": [
         {
@@ -18116,7 +18116,7 @@
     },
     "Draconic Fury": {
       "name": "ドラコニック・フューリー/Draconic Fury",
-      "description": "|||<p><strong>Requirements</strong> You are holding or wearing your draconic gift.</p><hr /><p>You briefly summon spectral claws that lash out in a flurry. All creatures in a @Template[type:cone|distance:15] take @Damage[(1 + floor(@actor.level/4))d6[slashing]|options:area-damage] damage with a @Check[reflex|against:class-spell|basic|options:area-effect] save against the higher of your class DC or spell DC. A creature that critically fails the save also takes @Damage[(floor(@actor.level/4))d4[persistent,bleed]] damage. If you are Channeling Draconic Essence, your spectral dragon's space can be the origin of the cone.</p>\n<p>At 8th level and every 4 levels thereafter, the initial damage increases by 1d6 and the persistent bleed damage on a critical failure increases by 1d4.</p>|||",
+      "description": "<p><strong>必要条件</strong>あなたが自身のドラコニックの賜物を持っているか、着用している。</p><hr /><p>あなたは一瞬だけ幻影の爪を召喚し、その爪が立て続けに襲いかかる。@Template[type:cone|distance:15]内のすべてのクリーチャーは@Damage[(1 + floor(@actor.level/4))d6[slashing]|options:area-damage]のダメージを受ける。その際、それらのクリーチャーは@Check[reflex|against:class-spell|basic|options:area-effect]セーヴを、あなたのクラスDCまたは呪文DCのうち高い方に対して行う。このセーヴにクリティカル失敗したクリーチャーは、さらに@Damage[(floor(@actor.level/4))d4[persistent,bleed]]のダメージを受ける。あなたがドラコニックの精髄を引き出している場合、あなたの幻影のドラゴンの占める空間を、この円錐形の起点にすることができる。</p>\n<p>8レベルの時点と、以降4レベルごとに、即時ダメージが1d6増加し、継続出血ダメージはクリティカル失敗時のものが1d4増加する。</p>",
       "source": "Pathfinder Lost Omens Draconic Codex",
       "prerequisites": [
         {
@@ -18653,7 +18653,7 @@
     },
     "Feathered Flechettes": {
       "name": "フェザード・フレシェッツ/Feathered Flechettes",
-      "description": "|||<p>Unfurling your wings in a quick snap, you send feathers scattering in all directions. Creatures in a @Template[emanation|distance:15] take @Damage[6d6[slashing]|options:area-damage] damage (@Check[reflex|against:class|basic] save against your class DC). This increases to @Damage[10d6[slashing]|options:area-damage] if your unarmed attacks have a greater striking rune, such as by etching it onto @UUID[Compendium.pf2e.equipment-srd.Item.FNDq4NFSN0g2HKWO]{ハンドラップス・オブ・マイティ・ブローズ}, and @Damage[16d6[slashing]|options:area-damage] if they have a major striking rune.</p>|||",
+      "description": "<p>あなたは翼を素早く勢いよく広げ、あらゆる方向に羽根を飛び散らせる。@Template[emanation|distance:15]内のクリーチャーは@Damage[6d6[slashing]|options:area-damage]のダメージを受ける(@Check[reflex|against:class|basic]セーヴをあなたのクラスDCに対して行う)。この値が@Damage[10d6[slashing]|options:area-damage]に増加するのは、あなたの素手攻撃にグレーター・ストライキング・ルーンが備わっている場合であり、その例として@UUID[Compendium.pf2e.equipment-srd.Item.FNDq4NFSN0g2HKWO]{ハンドラップス・オブ・マイティ・ブローズ}にそのルーンを刻む方法がある。メジャー・ストライキング・ルーンが備わっている場合、この値は@Damage[16d6[slashing]|options:area-damage]に増加する。</p>",
       "source": "Pathfinder Howl of the Wild",
       "prerequisites": [
         {
@@ -19062,7 +19062,7 @@
     },
     "Roiling Mudslide": {
       "name": "ロイリング・マッドスライド/Roiling Mudslide",
-      "description": "|||<p>You form water and earth into a mudslide that smashes your opponents and coats them in mud. Each creature in a @Template[cone|distance:30] takes @Damage[(floor((@actor.level -6)/4)+2)d8[bludgeoning]|options:area-damage] damage with a @Check[fortitude|against:kineticist|basic|options:area-effect] save against your class DC. A creature that fails is also pushed 5 feet (or 10 feet on a critical failure) and coated in mud until the end of its next turn. While coated in mud, the creature falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている} at the end of its movement any time it ends a move action other than a @UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{〈這い進む〉} or Step. The creature can attempt an Acrobatics check or @Check[reflex|against:kineticist] save against your class DC, avoiding the fall if it succeeds.</p>\n<hr />\n<p><strong>Level (+4)</strong> The damage increases by 1d8.</p>|||",
+      "description": "<p>あなたは水と土から泥流を作り出し、敵に叩きつけて泥まみれにする。各クリーチャーは、@Template[cone|distance:30]内にいる場合、@Damage[(floor((@actor.level -6)/4)+2)d8[bludgeoning]|options:area-damage]のダメージを受け、@Check[fortitude|against:kineticist|basic|options:area-effect]セーヴをあなたのクラスDCに対して行う。失敗したクリーチャーはさらに5フィート(10フィートとなるのはクリティカル失敗の場合)押しやられ、そのクリーチャーの次のターンの終了時まで泥まみれとなる。泥まみれの間、そのクリーチャーは移動の終了時に@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。これは、移動アクションを終了するたびに発生するが、@UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{〈這い進む〉}または〈ステップ〉の場合は除く。そのクリーチャーは《軽業》判定または@Check[reflex|against:kineticist]セーヴをあなたのクラスDCに対して行うことができ、成功すれば転倒を回避する。</p>\n<hr />\n<p><strong>レベル (+4)</strong>ダメージが1d8増加する。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Esteemed Visitor": {
@@ -19635,7 +19635,7 @@
     },
     "Doom of Sailors": {
       "name": "ドゥーム・オブ・セーラーズ/Doom of Sailors",
-      "description": "|||<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p>Sailors know that the sight of an angry merfolk might well mean that they never see the shore again. You sing a song that foretells the fate of a creature you can see within 60 feet. The fear that grips the target's soul causes @Damage[10d10[mental]] damage, depending on the target's @Check[will|against:class-spell] save against the higher of your class DC or spell DC. A creature who's in the water or onboard a seagoing vessel takes a –4 circumstance penalty to its saving throw.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes half damage and is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1} as it glimpses its demise.</p>\n<p><strong>Failure</strong> The target takes full damage and is frightened 1. In addition, it rolls twice for all skill checks and saving throws it attempts until the end of its next turn and takes the worse result; this is a misfortune effect.</p>\n<p><strong>Critical Failure</strong> As failure, except double damage and @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}.</p>|||",
+      "description": "<p><strong>使用制限</strong>1日1回</p>\n<hr />\n<p>船乗りたちは、怒れるマーフォークの姿を目にすれば、二度と岸に戻れなくなるかもしれないことを知っている。あなたは、クリーチャーのうち、あなたから60フィート以内にいてあなたが見ることのできる1体の運命を予言する歌を歌う。恐怖が対象の魂を捕らえ、@Damage[10d10[mental]]のダメージを与える。その量は、対象が行う@Check[will|against:class-spell]セーヴの結果に応じて決まる。このセーヴは、あなたのクラスDCと呪文DCのうち高い方に対して行う。水中または航洋船の船上にいるクリーチャーは、自身のセーヴィング・スローに–4の状況ペナルティを受ける。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は半分のダメージを受け、自身の最期を垣間見ることで@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は全てのダメージを受け、恐れている1状態となる。加えて、対象は自身の次のターンの終了時までに行う全てのスキル判定とセーヴィング・スローで2回ロールし、悪い方の結果を用いる。これは不運の効果である。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、対象は2倍のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>",
       "source": "Pathfinder Howl of the Wild"
     },
     "Reach for Immortality": {
@@ -19983,7 +19983,7 @@
     },
     "Shielded Tome": {
       "name": "シールデッド・トーム/Shielded Tome",
-      "description": "|||<p>During your daily preparations, you can magically fuse a shield into your favorite book, where it appears as an elaborate bookmark. While the two are fused, the book shares the Hardness, Hit Points, and Broken Threshold of the shield, and it can be used to @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{シールド・ブロック} if you have that reaction, with a requirement of \"You have Raised the Tome\" instead of the usual requirements.</p>\n<p>You can switch the fused item's form from a book to a shield with a book-shaped motif as a single action, which has the concentrate trait. When the item is in book form, you can read the book and Raise the Tome, and when it's in shield form, you can Raise the Shield, Activate it, and gain any other benefits or effects the shield normally has (such as a @UUID[Compendium.pf2e.equipment-srd.Item.OqDAx4HJ39ojVtvg]{スペルガード・シールド} bonus to saving throws against magic).</p>\n<p>The fusion lasts until your next daily preparations.</p>|||",
+      "description": "<p>あなたは日課の準備中に、魔法によって盾をお気に入りの本と融合させることができる。本の中では、その盾は精巧なしおりの姿をとる。両者が融合している間、本の硬度、ヒット・ポイント、破損値は、その盾と同じになる。また、その本は@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{シールド・ブロック}に使用できる。ただし、あなたがそのリアクションを持っている場合に限る。この場合の必要条件は“あなたが書物を掲げている”となり、通常の必要条件に取って代わる。</p>\n<p>あなたは、融合したアイテムの形態を、本から本をかたどった意匠のある盾へと変えることができる。これは1アクションであり、精神集中のトレイトを持つ。そのアイテムが本の形態である間、あなたはその本を読むことや、書物を掲げることができる。盾の形態である間、あなたはそのシールドを掲げることや、それを起動することができ、その他の恩恵や効果のうち、その盾が通常備えるものをすべて得ることができる(@UUID[Compendium.pf2e.equipment-srd.Item.OqDAx4HJ39ojVtvg]{スペルガード・シールド}がもたらす、魔法に対するセーヴィング・スローへのボーナスなど)。</p>\n<p>この融合は次の日課の準備まで持続する。</p>",
       "source": "Pathfinder Secrets of Magic",
       "prerequisites": [
         {
@@ -20253,7 +20253,7 @@
     },
     "On Borrowed Time": {
       "name": "オン・ボロード・タイム/On Borrowed Time",
-      "description": "|||<p>You accelerate a foe's personal timestream, which causes them to experience time at a faster rate, putting a terrible strain on their mind and body. A creature you target within 30 feet takes @Damage[3d6[persistent,mental]] damage with a @Check[will|against:oracle|basic] save. At the end of the subject's turn, they take this persistent damage after all other persistent damage. Before they roll their flat check to end the persistent damage, an additional round passes for them; this affects the duration of all beneficial effects, negative effects, afflictions, conditions, and other persistent damage. The subject attempts saving throws, flat checks, and any other rolls and takes damage as if the time had passed. They don't take the persistent mental damage from On Borrowed Time more than once per round.</p>\n<p>If you are @UUID[Compendium.pf2e.conditionitems.Item.zXZjC8HLaRoLR17U]{カースバウンド2} when you use On Borrowed Time, the persistent damage increases to 4d6. If you are @UUID[Compendium.pf2e.conditionitems.Item.zXZjC8HLaRoLR17U]{カースバウンド3} when you use On Borrowed Time, the persistent damage increases to 5d6.</p>|||",
+      "description": "<p>あなたは敵自身の時間の流れを加速させる。それによってその敵が体験する時間の進みが速くなり、その心身に凄まじい負担がかかる。クリーチャーのうち、あなたが対象とする30フィート以内のものは、@Damage[3d6[persistent,mental]]のダメージを受け、その際に@Check[will|against:oracle|basic]セーヴを行う。対象のターン終了時、その対象がこの継続ダメージを受けるのは、他のすべての継続ダメージを受けた後である。その対象がフラットチェックをロールして継続ダメージを終了させる前に、その対象にとって追加で1ラウンドが経過する。この経過によって持続時間が影響を受けるのは、有益な効果、不利益な効果、苦難、状態、および他の継続ダメージのすべてである。その対象は、その時間が経過したものとしてセーヴィング・スロー、フラットチェック、その他あらゆるロールを行い、ダメージを受ける。その対象がオン・ボロード・タイムによる継続精神ダメージを受ける回数は、最大で1ラウンドにつき1回。</p>\n<p>あなたがオン・ボロード・タイムを使用した時点で@UUID[Compendium.pf2e.conditionitems.Item.zXZjC8HLaRoLR17U]{カースバウンド2}状態であるなら、継続ダメージは4d6に増加する。あなたがオン・ボロード・タイムを使用した時点で@UUID[Compendium.pf2e.conditionitems.Item.zXZjC8HLaRoLR17U]{カースバウンド3}状態であるなら、継続ダメージは5d6に増加する。</p>",
       "source": "Pathfinder Dark Archive (Remastered)",
       "prerequisites": [
         {
@@ -20293,7 +20293,7 @@
     },
     "Claw Snag": {
       "name": "クロー・スナッグ/Claw Snag",
-      "description": "|||<p><strong>Trigger</strong> A creature attempts to @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉} while you have them @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}.</p>\n<hr />\n<p>You hook into the target, pulling yourself forward and rending flesh. Shift into claw stance if you aren't in it already, then make a frenzied claw Strike against the triggering creature.</p>|||",
+      "description": "<p><strong>トリガー</strong>あるクリーチャーが@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を行う際、そのクリーチャーがあなたによって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態となっている。</p>\n<hr />\n<p>あなたは対象に爪を引っかけ、あなた自身を前方へ引き寄せながら肉を引き裂く。あなたがまだ爪の構えでないならその構えへ移行し、その後、トリガーとなったクリーチャーに対して狂乱の爪による〈ストライク〉を行う。</p>",
       "source": "Pathfinder Howl of the Wild",
       "prerequisites": [
         {
@@ -20680,7 +20680,7 @@
     },
     "Conjure Hell": {
       "name": "コンジュア・ヘル/Conjure Hell",
-      "description": "|||<p><strong>Frequency</strong> once per day</p><hr /><p>Though you might not worship Asmodeus or other devils, you've studied enough of Hell to call forth a brief burst of its fire. Each creature in a @Template[type:burst|distance:15] within 120 feet takes @Damage[(2*floor(@actor.level/2) - 3)d6[fire]|options:area-damage] damage with a @Check[fortitude|against:class-spell|basic|options:area-effect] save against your spell DC. This fire damage ignores an amount of fire resistance equal to your level, but not immunity to fire. A creature that fails its save also has its soul set aflame, taking @Damage[2d6[persistent,spirit]|options:area-damage] damage (or @Damage[4d6[persistent,spirit]|options:area-damage] damage on a critical failure). At 14th level and every 2 levels thereafter, the initial fire damage increases by 2d6.</p>|||",
+      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p>あなたはアスモデウスや他のデビルを崇拝していないかもしれないが、地獄の炎の一瞬の爆発を呼び出すことができるほど、地獄について研究してきた。各クリーチャーは、@Template[type:burst|distance:15]の範囲内かつ120フィート以内にいるなら、@Damage[(2*floor(@actor.level/2) - 3)d6[fire]|options:area-damage]のダメージを受け、その際に@Check[fortitude|against:class-spell|basic|options:area-effect]セーヴをあなたの呪文DCに対して行う。この火炎ダメージは、火炎に対する耐性をあなたのレベルに等しい値だけ無視するが、火炎に対する完全耐性は無視しない。セーヴに失敗したクリーチャーは魂にも火がつき、@Damage[2d6[persistent,spirit]|options:area-damage]のダメージを受ける(または@Damage[4d6[persistent,spirit]|options:area-damage]のダメージを受ける。これはクリティカル失敗の場合に適用される)。14レベルの時点と、以降2レベルごとに、最初の火炎ダメージが2d6増加する。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -21048,7 +21048,7 @@
     },
     "Distracting Feint": {
       "name": "ディストラクティング・フェイント/Distracting Feint",
-      "description": "|||<p>Your @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{〈フェイント〉} are far more distracting than normal. While a creature is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備} by your @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{〈フェイント〉}, it also takes a –2 circumstance penalty to Perception checks and Reflex saves.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.7hRgBo0fRQBxMK7g]{Effect: Distracting Feint}</p>|||",
+      "description": "<p>あなたの@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{フェイント}は、通常よりもはるかに注意をそらす力が強い。クリーチャーが@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となっており、それがあなたの@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{〈フェイント〉}によるものである間、そのクリーチャーはさらに、–2の状況ペナルティを《知覚》判定と反応セーヴに受ける。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.7hRgBo0fRQBxMK7g]{効果: ディストラクティング・フェイント}</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -21194,7 +21194,7 @@
     },
     "Scrutinizing Gaze": {
       "name": "スクルーティナイジング・ゲイズ/Scrutinizing Gaze",
-      "description": "|||<p><strong>Access</strong> You are from Dongun Hold or Alkenstar.</p><hr /><p>Your family's traditions of defending against Geb's undead have granted you a sixth sense for detecting spirits, haunts, and other restless dead, no matter their form or the strength of their presence. You gain a +2 circumstance bonus to Perception checks to @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{〈真意看破〉} when trying to determine if a creature is possessed or under the influence of an effect that would make them controlled, a +2 circumstance bonus to Perception checks made to see through disguises worn by undead, and a +2 circumstance bonus when using the @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉} action to find @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている} or undetected haunts or undead within 30 feet of you.</p>\n<p>If you aren't using the @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉} action or searching, the GM automatically rolls a secret check for you to notice haunts or undead within 30 feet anyway. This check doesn't gain the usual +2 circumstance bonus, and instead takes a –2 circumstance penalty.</p>|||",
+      "description": "<p><strong>入手条件</strong>あなたはドングン・ホールドまたはアルケンスターの出身である。</p><hr /><p>ゲブのアンデッドから身を守ってきたあなたの一族の伝統により、あなたは霊や怪異、その他の安らかに眠れぬ死者を、その姿や存在感の強弱にかかわらず感知する第六感を得た。あなたは+2状況ボーナスを《知覚》判定に得る。これは、@UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{〈真意看破〉}を行い、クリーチャーが憑依されているか、支配状態とする効果の影響下にあるかを判断する場合に適用される。また、あなたは+2状況ボーナスを、アンデッドが着用している変装を見破るための《知覚》判定に得る。さらに、あなたは+2状況ボーナスを、@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}アクションを使用して、@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態または未探知状態の怪異やアンデッドをあなたから30フィート以内で発見する際に得る。</p>\n<p>あなたが@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}アクションを使用しておらず、捜索もしていない場合でも、GMはあなたが30フィート以内の怪異やアンデッドに気づくかどうかのシークレット判定を自動的に行う。この判定には通常の+2状況ボーナスは適用されず、代わりに–2状況ペナルティが適用される。</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Archfiend Dedication": {
@@ -21360,7 +21360,7 @@
     },
     "Celestial Armaments": {
       "name": "セレスティアル・アーマメンツ/Celestial Armaments",
-      "description": "|||<p>You imbue a fragment of your divine spark into a weapon, blessing your blade and transforming it into a weapon worthy of the celestial realms. Select one weapon or @UUID[Compendium.pf2e.equipment-srd.Item.FNDq4NFSN0g2HKWO]{ハンドラップス・オブ・マイティ・ブローズ} when you make your daily preparations. The weapon sheds light like a torch, deals an additional 1d8 spirit damage, and creatures who wield it gain the weapon's critical specialization.</p>\n<p>When you critically hit a target with the weapon, the target must succeed at a @Check[fortitude|against:class-spell] save against your class DC or spell DC (whichever is higher) or be @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目} for [[/r 1d4 #rounds]]{1d4 rounds}.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.h8BLaHUFnzCDJf5I]{Effect: Celestial Armaments}</p>\n<p>As a single action that has the concentration trait, you can hold your hand aloft and call this weapon back to your possession; it immediately teleports into your hand.</p>\n<p>While you're holding this weapon, you can spend 1 Mythic Point as a single action to temporarily grant a blessing to weapons wielded by your allies. Each ally within the bright light of your nimbus when you take this action selects one weapon in their possession. For 1 minute, the selected weapons gain the following benefits: the weapon sheds light like a torch, the weapon deals an additional 1d6 spirit damage, and creatures who wield the weapon gain the weapon's critical specialization.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.ORbgwLZpFFHsaJxm]{Effect: Celestial Armaments (Allies)}</p>|||",
+      "description": "<p>あなたは自らの神性の火花の一片を武器に吹き込み、自らの刃を祝福して、天上の領域にふさわしい武器へと変える。武器1つか@UUID[Compendium.pf2e.equipment-srd.Item.FNDq4NFSN0g2HKWO]{ハンドラップス・オブ・マイティ・ブローズ}を、あなたが日課の準備を行う際に選択する。その武器は松明のように光を放ち、追加で1d8のスピリットダメージを与える。また、それを構えるクリーチャーは、その武器のクリティカル・スペシャライゼーションを得る。</p>\n<p>あなたが対象にその武器でクリティカル・ヒットを与えると、対象は@Check[fortitude|against:class-spell]セーヴを、あなたのクラスDCまたは呪文DC(いずれか高い方)に対して行い、成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となり、その持続時間は[[/r 1d4 #rounds]]{1d4ラウンド}となる。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.h8BLaHUFnzCDJf5I]{効果: セレスティアル・アーマメンツ}</p>\n<p>精神集中のトレイトを持つ1アクションとして、あなたは手を高く掲げ、この武器をあなたの手元へと呼び戻すことができる。それは即座にあなたの手の中へテレポートする。</p>\n<p>あなたはこの武器を持っている間、1ミシック・ポイントを消費し、1アクションとして、あなたの味方が構える武器に一時的な祝福を与えることができる。あなたの光輪が放つ明るい光の範囲内に、あなたがこのアクションを行う時点でいる各味方は、自分の所持する武器を1つ選択する。1分の間、選択された武器は以下の恩恵を得る。その武器は松明のように光を放ち、その武器は追加で1d6のスピリットダメージを与え、その武器を構えるクリーチャーは、その武器のクリティカル・スペシャライゼーションを得る。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.ORbgwLZpFFHsaJxm]{効果: セレスティアル・アーマメンツ (味方)}</p>",
       "source": "Pathfinder War of Immortals",
       "prerequisites": [
         {
@@ -22093,7 +22093,7 @@
     },
     "Hail of Splinters": {
       "name": "ヘイル・オブ・スプリンターズ/Hail of Splinters",
-      "description": "|||<p>A fusillade of jagged splinters flies from you. Creatures in a @Template[cone|distance:30] take @Damage[(floor((@actor.level -1)/2)+1)d4[piercing],(floor((@actor.level -1)/2)+1)d4[persistent,bleed]|options:area-damage] damage with a @Check[reflex|against:kineticist|basic|options:area-effect] save against your class DC.</p>\n<hr />\n<p><strong>Level (+2)</strong> Each type of damage increases by 1d4.</p>|||",
+      "description": "<p>鋭くとがった破片があなたから一斉に飛び出す。@Template[cone|distance:30]内のクリーチャーは@Damage[(floor((@actor.level -1)/2)+1)d4[piercing],(floor((@actor.level -1)/2)+1)d4[persistent,bleed]|options:area-damage]のダメージを受ける。そのクリーチャーは@Check[reflex|against:kineticist|basic|options:area-effect]セーヴをあなたのクラスDCに対して行う。</p>\n<hr />\n<p><strong>レベル(+2)</strong>各種別のダメージが1d4増加する。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Harmless Doll": {
@@ -24688,7 +24688,7 @@
     },
     "Winglets": {
       "name": "ウィングレッツ/Winglets",
-      "description": "|||<p>Through the lingering influence of your warren's patron, you've sprouted a small set of wings. While not suitable for full flight, these weak wings can help you jump further with a small flap. When Leaping horizontally, you move an additional 5 feet. This additional distance isn't cumulative with the increased @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{〈跳躍〉} distance from the @UUID[Compendium.pf2e.feats-srd.Item.HJYQlmGTdtyGWr6a]{パワフル・リープ} feat. In addition, when you attempt a @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{〈ロングジャンプ〉}, you can jump a distance up to 10 feet farther than you normally would based on the result of your Athletics check, though you still can't jump farther than your Speed. You don't automatically fail your checks to @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{〈ハイジャンプ〉} or Long Jump if you don't Stride at least 10 feet first.</p>|||",
+      "description": "<p>あなたの巣穴群に残るパトロンの影響により、あなたには小さな翼が生えた。この弱々しい翼は本格的な飛行には適さないが、軽く羽ばたくことで、あなたがより遠くまで跳ぶのを助けることができる。あなたが水平方向に跳躍する際、あなたは追加で5フィート移動する。この追加距離は、@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{〈跳躍〉}の距離を増加させる@UUID[Compendium.pf2e.feats-srd.Item.HJYQlmGTdtyGWr6a]{パワフル・リープ}特技の効果とは累積しない。さらに、あなたが@UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{〈ロングジャンプ〉}を行う際、あなたは《運動》判定の結果に基づく通常の距離より最大10フィート遠くまで跳ぶことができる。ただし、あなたは依然として自分の移動速度を超える距離を跳ぶことはできない。あなたが事前に少なくとも10フィートの〈ストライド〉を行わなくても、あなたの@UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{〈ハイジャンプ〉}または〈ロングジャンプ〉の判定は自動的に失敗とはならない。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Fake It Till You Make It": {
@@ -24881,7 +24881,7 @@
     },
     "Salt Kissed": {
       "name": "ソルト・キスト/Salt Kissed",
-      "description": "|||<p>You have a supernatural ability to survive at sea and keep your companions from drowning. You can cast @UUID[Compendium.pf2e.spells-srd.Item.W69zswpj0Trdy5rj]{エア・バブル} and @UUID[Compendium.pf2e.spells-srd.Item.MZGkMsPBztFN0pUO]{ウォーター・ブリージング} as 4th-rank divine innate spells once per day each. Add the @UUID[Compendium.pf2e.journals.JournalEntry.EEZvDB1Z7ezwaxIr.JournalEntryPage.U8WVR6EDfmUaMCbu]{water} domain to those that you can select with @UUID[Compendium.pf2e.feats-srd.Item.MbNLIACQfPdVOL6F]{リバティーズ・プロミス}.</p>|||",
+      "description": "<p>あなたは、海で生き延び、あなたの仲間が溺れるのを防ぐ超自然的な能力を持つ。あなたは@UUID[Compendium.pf2e.spells-srd.Item.W69zswpj0Trdy5rj]{エア・バブル}と@UUID[Compendium.pf2e.spells-srd.Item.MZGkMsPBztFN0pUO]{ウォーター・ブリージング}を、それぞれ1日1回、4ランクのディバイン生得呪文として発動できる。@UUID[Compendium.pf2e.journals.JournalEntry.EEZvDB1Z7ezwaxIr.JournalEntryPage.U8WVR6EDfmUaMCbu]{ウォーター}の領域を、あなたが@UUID[Compendium.pf2e.feats-srd.Item.MbNLIACQfPdVOL6F]{リバティーズ・プロミス}で選択できるものに追加する。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -25444,7 +25444,7 @@
     },
     "Nidalese Horselord Dedication": {
       "name": "ニダリース・ホースロード・デディケーション/Nidalese Horselord Dedication",
-      "description": "|||<p><strong>Access</strong> You're from Nidal.</p><hr /><p>Thanks to the deep bond you share with your Nidalese horse, the two of you gain remarkable abilities. You both gain darkvision and a +1 status bonus to saving throws against effects with the darkness or shadow trait. Your horse's Speed also increases by 5 feet.</p>\n<p>You gain the following edicts and anathema.</p>\n<p><strong>Edicts</strong> oppose the forces of the Umbral Court where possible, provide comfort to those who suffer in darkness</p>\n<p><strong>Anathema</strong> mistreat your horse, worship Zon-Kuthon or permanently ally with those who worship Zon-Kuthon</p><hr /><p><strong>Special</strong> You can pledge yourself to the cause of the Nidalese horselords if you've already taken the @UUID[Compendium.pf2e.feats-srd.Item.5Q69PI8jdQVkb1ZT]{キャバリア・デディケーション} feat, allowing you to take this dedication feat even if you haven't taken two additional cavalier feats.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.BXfE7LbUyoJbIQBT]{Nidalese Horselord}</p>|||",
+      "description": "<p><strong>入手条件</strong>あなたはナイドールの出身である。</p><hr /><p>あなたとあなたのナイドールの馬を結ぶ深い絆により、両者は並外れた能力を得る。あなたとその馬はともに暗視を得て、闇またはシャドウのトレイトを持つ効果に対するセーヴィング・スローに+1のステータス・ボーナスを得る。あなたの馬の移動速度も5フィート増加する。</p>\n<p>あなたは以下の信条と禁忌を得る。</p>\n<p><strong>信条</strong>可能な限りアンブラル・コートの勢力に対抗する、闇の中で苦しむ者たちに安らぎを与える</p>\n<p><strong>禁忌</strong>あなたの馬を虐待する、ゾン＝クーソンを信仰するか、ゾン＝クーソンを信仰する者たちと恒久的な同盟を結ぶ</p><hr /><p><strong>特殊</strong>あなたがすでに@UUID[Compendium.pf2e.feats-srd.Item.5Q69PI8jdQVkb1ZT]{キャバリア・デディケーション}の特技を取得している場合、あなたはあなた自身をナイドールのホースロードたちの大義に捧げると誓うことができる。これにより、あなたは追加で2つのキャバリア特技を取得していなくても、このデディケーションの特技を取得できる。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.BXfE7LbUyoJbIQBT]{ニダリース・ホースロード}</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -26381,7 +26381,7 @@
     },
     "Thousand Visions": {
       "name": "サウザンド・ビジョンズ/Thousand Visions",
-      "description": "|||<p>You open your senses to numerous visions of the immediate future. The visions grant you subtle details of your immediate surroundings within 30 feet. Within this range, you don't need to succeed at a flat check to target a @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難} creature, you're not @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備} to creatures that are @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている} from you (unless you're off-guard to them for reasons other than the hidden condition), and you need only a successful @Check[flat|dc:5] to target a hidden creature. Beyond 30 feet, the visions become overwhelmed with too many possible futures, making all of your senses imprecise beyond this range. The visions persist for 1 minute.</p>|||",
+      "description": "<p>あなたは感覚を開き、目前の未来に関する無数の幻視を受け入れる。その幻視によって、あなたは周囲30フィート以内の微細な情報を得る。この範囲内では、あなたはフラットチェックに成功しなくても、対象に@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態のクリーチャーを指定できる。また、あなたは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態とはみなされなくなる。これは、あなたから@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態にあるクリーチャーに対して適用される(あなたが隠れている状態以外の理由で、そのクリーチャーに対して無防備状態である場合を除く)。さらに、あなたは@Check[flat|dc:5]に成功するだけで、対象に隠れている状態のクリーチャーを指定できる。30フィートを超えると、あまりにも多くの未来の可能性によって幻視が混乱し、この範囲を超える範囲ではあなたのすべての感覚が不正確になる。この幻視は1分持続する。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Coordinated Charge": {
@@ -26842,7 +26842,7 @@
     },
     "Verdant Presence": {
       "name": "ヴァーダント・プレゼンス/Verdant Presence",
-      "description": "|||<p><strong>Frequency</strong> once per hour</p>\n<p><strong>Trigger</strong> You take damage or cast a primal spell.</p>\n<hr />\n<p>The life-giving properties of the <em>aeon orbs</em> flourish within you. Small plants or fungi magically appear on all surfaces in a @Template[emanation|distance:60] around you. This life withers after 1 day unless the environment can support it. You can choose one of the following options each time you use this feat.</p>\n<ul>\n<li>You can cause any number of 5-foot squares in the area to be light undergrowth, which is difficult terrain and provides lesser cover.</li>\n<li>You can cause a tree or giant mushroom to appear in any unoccupied location in the area; it occupies an entire 5-foot square and provides standard cover. The tree or mushroom has 5 Hardness and 50 Hit Points.</li>\n</ul>|||",
+      "description": "<p><strong>使用制限</strong> 1時間に1回</p>\n<p><strong>トリガー</strong>あなたがダメージを受けるか、プライマルの呪文を発動する。</p>\n<hr />\n<p><em>イーオン・オーブ</em>の生命を育む力が、あなたの内で満ちあふれている。小型の植物や菌類が、あなたの周囲の@Template[emanation|distance:60]内にあるあらゆる表面に魔法によって現れる。これらの生命は、その環境で生存できない限り、1日後に枯れる。あなたはこの特技を使用するたびに、以下の選択肢から1つを選ぶことができる。</p>\n<ul>\n<li>あなたは範囲内の任意の数の5フィート四方のマスを、まばらな下生えにすることができる。この下生えは移動困難地形であり、軽遮蔽を提供する。</li>\n<li>あなたは範囲内の何にも占められていない任意の場所に、樹木か巨大なキノコを出現させることができる。それは5フィート四方のマス全体を占め、通常遮蔽を提供する。その樹木またはキノコは5の硬度と50のヒット・ポイントを持つ。</li>\n</ul>",
       "source": "Pathfinder #156: The Apocalypse Prophet"
     },
     "Swift Application": {
@@ -26857,7 +26857,7 @@
     },
     "Slink": {
       "name": "スリンク/Slink",
-      "description": "|||<p>You can move through gloom with the speed of darkness. You can move 5 feet farther when you take the Sneak action, up to your Speed. In addition, as long as you continue to use Sneak actions and succeed at your Stealth check, you don't become @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{視認されている} if you end a Sneak action in dim light or darkness, as long as you have cover or greater cover or are @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難} at the end of your turn.</p>|||",
+      "description": "<p>あなたは、闇にも匹敵する速さで、薄闇を移動できる。あなたは通常より5フィート遠くまで、〈忍び歩き〉アクションを行う際に移動できる。ただし、移動距離はあなたの移動速度を上限とする。加えて、あなたが〈忍び歩き〉アクションを使い続け、あなたの《隠密》判定に成功している限り、あなたは@UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{視認されている}状態とはならない。これは、あなたが〈忍び歩き〉アクションを薄暗い光または闇の中で終了し、かつ、あなたのターン終了時に、あなたが遮蔽または重遮蔽を得ているか、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態である場合に限る。</p>",
       "source": "Pathfinder Lost Omens Ancestry Guide"
     },
     "Finned Ridges": {
@@ -28723,7 +28723,7 @@
     },
     "Retch Rust": {
       "name": "レッチ・ラスト/Retch Rust",
-      "description": "|||<p>You exhale tendrils formed from flakes of rusted metal. All creatures in a @Template[cone|distance:30] take @Damage[(floor((@actor.level -8)/2)+4)d10[slashing]|options:area-damage] damage with a @Check[fortitude|against:kineticist|basic|options:area-effect] save against your class DC. A metal creature that fails its save also takes @Damage[(floor((@actor.level -8)/2)+2)d4[persistent,slashing]] damage.</p>\n<hr />\n<p><strong>Level (+2)</strong> The cloud's slashing damage increases by 1d10 and the persistent damage increases by 1d4.</p>|||",
+      "description": "<p>あなたは、錆びた金属片でできた蔓状のものを吐き出す。@Template[cone|distance:30]内のすべてのクリーチャーは@Damage[(floor((@actor.level -8)/2)+4)d10[slashing]|options:area-damage]のダメージを受ける。この際、@Check[fortitude|against:kineticist|basic|options:area-effect]セーヴにはあなたのクラスDCを用いる。セーヴに失敗した金属製のクリーチャーは、さらに@Damage[(floor((@actor.level -8)/2)+2)d4[persistent,slashing]]のダメージを受ける。</p>\n<hr />\n<p><strong>レベル (+2)</strong>この雲の斬撃ダメージが1d10増加し、継続ダメージが1d4増加する。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Mobile Swarm": {
@@ -28761,7 +28761,7 @@
     },
     "Hell of 1,000,000 Needles": {
       "name": "ヘル・オブ・1,000,000・ニードルズ/Hell of 1,000,000 Needles",
-      "description": "|||<p>The landscape fills with monumental filaments of metal. The needles lance into a cube 30 feet on a side within 500 feet. Each creature in the area takes @Damage[(ternary(gte(@actor.level,20),17,13))d6[piercing]|options:area-damage] damage, with a @Check[reflex|against:kineticist|basic|options:area-effect] save against your class DC. Each creature that fails its save is impaled, becoming @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能} until it @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉} (the DC is your class DC); a creature that critically failed is also off-guard as long as it's impaled. The hell remains until the end of your next turn, but you can Sustain it up to 1 minute. Using this impulse again ends any previous one. The first time you Sustain it each round, lightning crisscrosses the needles. Each creature in the area takes @Damage[3d12[electricity]|options:area-damage] damage with a @Check[reflex|against:kineticist|basic] save against your class DC. Squares in the area are hazardous terrain. A creature takes @Damage[(ternary(gte(@actor.level,20),7,6))[piercing]] damage for every square of the area it moves through.</p><hr /><p><strong>Level (20th)</strong> The initial damage is 17d6, and the hazardous terrain damage is 7.</p>|||",
+      "description": "<p>周囲の景観が巨大な金属の細線で埋め尽くされる。針が、500フィート以内の1辺30フィートの立方体の範囲に突き刺さる。範囲内の各クリーチャーは@Damage[(ternary(gte(@actor.level,20),17,13))d6[piercing]|options:area-damage]のダメージを受け、あなたのクラスDCに対する@Check[reflex|against:kineticist|basic|options:area-effect]セーヴを行う。セーヴに失敗した各クリーチャーは串刺しにされ、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。この状態は、そのクリーチャーが@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}するまで続く(そのDCはあなたのクラスDCに等しい)。クリティカル失敗したクリーチャーは、串刺しにされている間、無防備状態にもなる。この地獄はあなたの次のターン終了時まで残るが、あなたはこれを〈維持〉して最大1分持続させることができる。この衝動を再び使用すると、それ以前のこの衝動はすべて終了する。各ラウンドにあなたが初めてこれを〈維持〉したとき、稲妻が針の間を縦横に走る。範囲内の各クリーチャーは@Damage[3d12[electricity]|options:area-damage]のダメージを受け、あなたのクラスDCに対する@Check[reflex|against:kineticist|basic]セーヴを行う。範囲内のマスは障害地形である。クリーチャーは@Damage[(ternary(gte(@actor.level,20),7,6))[piercing]]のダメージを、この範囲内で通過するマス1つごとに受ける。</p><hr /><p><strong>レベル(20)</strong>即時ダメージは17d6となり、障害地形のダメージは7となる。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Gaze of Veracity": {
@@ -29054,7 +29054,7 @@
     },
     "Dualborn": {
       "name": "デュアルボーン/Dualborn",
-      "description": "|||<p>Your suli heritage can be traced back to two geniekin ancestors of opposing elements, or to an elemental ancestor that embodied two combined elements. Choose two of the following elements: air, earth, fire, and water. Once made, this choice can't be changed. You gain resistance equal to half your level (minimum 1) to all damaging effects with the traits of either of your chosen elements.</p>\n<hr />\n<p><strong>Special</strong> If you take the Elemental Assault or Elemental Bulwark ancestry feats, you can use them only with your chosen elements. You can add your resistance from this feat to the resistance you gain from Elemental Bulwark against effects with your elements' traits, for a total of 5 + half your level, or 10 + half your level with Improved Elemental Bulwark. If you take the Tetraelemental Assault feat, you can choose each of your two elements twice each, instead of choosing each of the four elements once each.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.XaZdQHF9GvaJINqH]{Effect: Elemental Assault}</p>|||",
+      "description": "<p>あなたのスリのヘリテージは、対立する元素に属する2人のジニーキンの祖先、あるいは2つの元素の組み合わせを体現するエレメンタルの祖先に由来する。風、地、火、水のうち2つの元素を選択する。この選択は1度行うと変更できない。あなたは耐性を得る。その値はあなたのレベルの半分(最低1)に等しく、あなたが選択したいずれかの元素のトレイトを持つ、ダメージを与えるすべての効果に適用される。</p>\n<hr />\n<p><strong>特殊</strong>あなたがエレメンタル・アサルトまたはエレメンタル・ブルワークのアンセストリー特技を修得した場合、あなたは選択した元素でのみそれらを使用できる。あなたは耐性のうちこの特技から得るものを、耐性のうちエレメンタル・ブルワークから得るものに加算できる。この加算はあなたの元素のトレイトを持つ効果に対して適用され、合計値は5 + あなたのレベルの半分、または10 + あなたのレベルの半分となる。後者の値はエレメンタル・ブルワーク強化を修得している場合に適用される。あなたがテトラエレメンタル・アサルトの特技を修得した場合、あなたは4つの元素をそれぞれ1回ずつ選択する代わりに、あなたの2つの元素をそれぞれ2回ずつ選択できる。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.XaZdQHF9GvaJINqH]{効果: エレメンタル・アサルト}</p>",
       "source": "Pathfinder Lost Omens Ancestry Guide"
     },
     "Celebrity Dedication": {
@@ -29074,7 +29074,7 @@
     },
     "Battleforger": {
       "name": "バトルフォージャー/Battleforger",
-      "description": "|||<p>You can sharpen weapons, polish armor, and apply special techniques to temporarily gain better effects from your armaments. By spending 1 hour working on a weapon or armor, you can grant it the effects of a <em>+1 potency</em> rune until your next daily preparations, gaining a +1 item bonus to attack rolls for a weapon or increasing armor's item bonus to AC by 1. This has no effect if the weapon or armor already had a <em>potency</em> rune.</p>|||",
+      "description": "<p>あなたは武器を研ぎ、鎧を磨き、特殊な技法を施すことで、あなたの武具から一時的により優れた効果を得ることができる。あなたは1時間を費やして武器または鎧を手入れすることで、それに効果として<em>+1ポテンシー</em>・ルーンの効果を次の日課の準備まで付与できる。これにより、あなたが+1のアイテム・ボーナスを攻撃ロールに得るのが武器の場合の効果であり、鎧の場合はアイテム・ボーナスがACに対して1増加する。その効果は、武器または鎧にすでに<em>ポテンシー</em>・ルーンがある場合には生じない。</p>",
       "source": "Pathfinder Lost Omens Character Guide",
       "prerequisites": [
         {
@@ -29571,7 +29571,7 @@
     },
     "Merciful Elixir": {
       "name": "マーシフル・エリクサー/Merciful Elixir",
-      "description": "|||<p><strong>Frequency</strong> once per round</p>\n<p><strong>Trigger</strong> You craft an @UUID[Compendium.pf2e.equipment-srd.Item.hDLbR56Id2OtU318]{エリクサー・オブ・ライフ（マイナー）} using @UUID[Compendium.pf2e.classfeatures.Item.sPtl05wwTpqFI0lL]{クイック・アルケミー}, and that elixir is at least 2 levels lower than your advanced alchemy level</p>\n<hr />\n<p>You mix a special additive into your elixir that calms the drinker's body and mind.</p>\n<p>The elixir of life attempts to counteract one fear effect or one effect imposing the @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺} condition on the drinker using the item's level and a counteract modifier equal to your class DC - 10.</p>|||",
+      "description": "<p><strong>使用制限</strong>1ラウンドにつき1回</p>\n<p><strong>トリガー</strong>あなたが@UUID[Compendium.pf2e.equipment-srd.Item.hDLbR56Id2OtU318]{エリクサー・オブ・ライフ}を@UUID[Compendium.pf2e.classfeatures.Item.sPtl05wwTpqFI0lL]{クイック・アルケミー}を用いて作成し、そのエリクサーがあなたの高度な錬金術レベルより2レベル以上低い</p>\n<hr />\n<p>あなたは特殊な添加物をあなたのエリクサーに混ぜ、飲用者の心身を落ち着かせる。</p>\n<p>エリクサー・オブ・ライフは、飲用者が受けている恐怖効果1つ、または飲用者に@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態を与えている効果1つの打ち消しを試みる。その際、そのアイテムのレベルを用い、打ち消し修正値にはあなたのクラスDC - 10に等しい値を用いる。</p>",
       "source": "Pathfinder Core Rulebook"
     },
     "Telepathic Union": {
@@ -29729,7 +29729,7 @@
     },
     "Fell Rider": {
       "name": "フェル・ライダー/Fell Rider",
-      "description": "|||<p>You have trained with your animal companion to become a terrifying juggernaut on the battlefield. Your animal companion becomes trained in Intimidation. If your animal companion uses Support while serving as your mount, it grants you the effects of the @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{〈援護〉} reaction on your first Intimidation check to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{〈怯ませる〉} on the same turn, even though it can't take reactions.</p>|||",
+      "description": "<p>あなたは戦場で恐るべき破壊者となるために、アニマル・コンパニオンとともに訓練を重ねてきた。あなたのアニマル・コンパニオンは《威圧》に訓練済みとなる。あなたのアニマル・コンパニオンがあなたの乗騎となっている間にサポートを使用した場合、それはリアクションを行うことができないにもかかわらず、あなたに効果として@UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{〈援護〉}リアクションによる恩恵を与える。この恩恵は、同じターンにあなたが最初に行う《威圧》判定で@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{〈怯ませる〉}を行う際に適用される。</p>",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
         {
@@ -29899,7 +29899,7 @@
     },
     "Legendary Sneak": {
       "name": "レジェンダリー・スニーク/Legendary Sneak",
-      "description": "|||<p>You're always sneaking unless you choose to be seen, even when there's nowhere to hide. You can @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉} and @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉} even without cover or being @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}. When you employ an exploration tactic other than @UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]{〈気配を消す〉}, you also gain the benefits of Avoiding Notice unless you choose not to.</p>|||",
+      "description": "<p>あなたが姿を見せることを選ばない限り、隠れる場所がなくても、あなたは常に忍び歩いている。あなたは遮蔽がなく、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態でなくても、@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}と@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}を行うことができる。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]{〈気配を消す〉}以外の探索戦術を用いる場合、あなたが望まない場合を除き、あなたは〈気配を消す〉の恩恵も得る。</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -30762,7 +30762,7 @@
     },
     "Final Form": {
       "name": "ファイナル・フォーム/Final Form",
-      "description": "|||<p><strong>Frequency</strong> once per day</p>\n<hr />\n<p>You embrace your monstrous blood and make it your own, screaming out to the heavens and hells alike in rage, pain, and defiance. Reality buckles and twists under your sudden power—each tiefling has a unique transformation, but it might include sulfurous flames, choruses of shrieks, or twisting, serpentine lightning. Every creature within 10 feet of you is @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失} and @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ} for 1 round unless they succeed at a @Check[fortitude|against:class-spell] save using your class DC or spell DC, whichever is higher. Your final form has the effects of @UUID[Compendium.pf2e.spells-srd.Item.hiVL8qsnTJtpouw0]{ディバイン・ヴェッセル} for a deity that shares an alignment with your fiendish lineage. Your final form resembles a creature from your fiendish lineage, and you remain in that form for 1 minute. While in your final form, you can cast @UUID[Compendium.pf2e.spells-srd.Item.sRfSBHWHdbIa0aGc]{チリング・ダークネス}, @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{ファイアボール}, and @UUID[Compendium.pf2e.spells-srd.Item.9AAkVUCwF6WVNNY2]{ライトニング・ボルト} as 6th-rank divine innate spells, once each per use of this feat.</p>\n<p>When you emerge from your final form, you become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗3}. In addition, if you have this feat, you gain weakness 10 to holy even when not in your final form.</p>\n<hr />\n<p><strong>Special</strong> At the GM's discretion, the specific elements of this feat can be adjusted to better fit the tiefling's lineage—for example, a GM might decide that a particular beastbrood tiefling could cast a 6th-rank @UUID[Compendium.pf2e.spells-srd.Item.tlcrVRqW1MSKJ5IC]{ファンタズマル・キラー} instead of <em>fireball</em>.</p>|||",
+      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p>あなたは自らの怪物じみた血を受け入れて我がものとし、怒りと苦痛、そして反抗の叫びを天界にも地獄にも響かせる。あなたが突如として発揮した力によって、現実がひしゃげ、ねじ曲がる。変身の様相はティーフリングごとに異なるが、硫黄の炎や絶叫の合唱、蛇のようにうねる稲妻などを伴うことがある。あなたから10フィート以内にいるすべてのクリーチャーは、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態および@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となり、これらは1ラウンド持続する。ただし、そのクリーチャーが、あなたのクラスDCまたは呪文DCのうち高い方を用いた@Check[fortitude|against:class-spell]セーヴに成功した場合、これらの状態とはならない。あなたの最終形態がもたらす効果は、@UUID[Compendium.pf2e.spells-srd.Item.hiVL8qsnTJtpouw0]{ディバイン・ヴェッセル}のものであり、あなたのフィーンドの血統と属性を共有する神格に対応する。あなたの最終形態は、あなたのフィーンドの血統に属するクリーチャーに似た姿であり、あなたは1分の間その形態を維持する。最終形態の間、あなたは@UUID[Compendium.pf2e.spells-srd.Item.sRfSBHWHdbIa0aGc]{チリング・ダークネス}、@UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{ファイアボール}、@UUID[Compendium.pf2e.spells-srd.Item.9AAkVUCwF6WVNNY2]{ライトニング・ボルト}を6ランクのディバイン生得呪文として発動できる。各呪文は、この特技の使用1回につきそれぞれ1回発動できる。</p>\n<p>あなたが最終形態から元の姿に戻ると、あなたは@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗3}状態となる。加えて、あなたがこの特技を持っている場合、あなたは最終形態でない間もホーリーに対する弱点10を得る。</p>\n<hr />\n<p><strong>特殊</strong> GMの裁量により、この特技の具体的な要素を、ティーフリングの血統により適したものに調整できる。例えばGMは、特定のビーストブルード・ティーフリングなら6ランクの@UUID[Compendium.pf2e.spells-srd.Item.tlcrVRqW1MSKJ5IC]{ファンタズマル・キラー}を<em>ファイアボール</em>の代わりに発動できると判断してもよい。</p>",
       "source": "Pathfinder Lost Omens Ancestry Guide"
     },
     "Ward Slumber": {
@@ -31872,7 +31872,7 @@
     },
     "Dimensional Disappearance": {
       "name": "ディメンショナル・ディサピアランス/Dimensional Disappearance",
-      "description": "|||<p>You take advantage of teleportation to better hide your position. When you cast @UUID[Compendium.pf2e.spells-srd.Item.5p9Y4ACrtRM4gTpN]{ディメンショナル・アサルト}, you're affected by an @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{インビジビリティ} spell at the end of the teleport.</p>\n<p>You can choose not to make the Strike that is normally part of <em>dimensional assault</em>. If you do make the Strike, your <em>invisibility</em> ends after the Strike, as normal for <em>invisibility</em>.</p>|||",
+      "description": "<p>あなたはテレポーテーションを利用し、自分の位置をより巧みに隠す。あなたが@UUID[Compendium.pf2e.spells-srd.Item.5p9Y4ACrtRM4gTpN]{ディメンショナル・アサルト}を発動すると、あなたは瞬間移動の終了時に@UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{インビジビリティ}の呪文の効果を受ける。</p>\n<p>あなたは、通常は〈ストライク〉が含まれる<em>ディメンショナル・アサルト</em>において、その攻撃を行わないことを選択できる。あなたが〈ストライク〉を行った場合、あなたの<em>インビジビリティ</em>はその〈ストライク〉の後に終了する。これは<em>インビジビリティ</em>の通常の処理に従う。</p>",
       "source": "Pathfinder Secrets of Magic",
       "prerequisites": [
         {
@@ -32166,7 +32166,7 @@
     },
     "Prophet of Kalistrade Dedication": {
       "name": "プロフェット・オブ・カリストレード・デディケーション/Prophet of Kalistrade Dedication",
-      "description": "|||<p><strong>Access</strong> You're from Druma</p><hr /><p>After induction into the ranks of the Kalistocrats, you learned the skills necessary to succeed in business and rise above others by following a set of detailed strictures. Unless you take measures to hide your affiliation, anyone who has heard of the Prophets of Kalistrade will know you're one of them when they see you. You become an expert in Society and can use [[/act make-an-impression skill=society]]{Society} instead of Diplomacy to @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{〈印象の改善〉} on merchants and traders.</p>\n<p>Additionally, if you don't already cast spells from spell slots, you learn to cast spontaneous spells and gain the Cast a Spell activity. You gain a spell repertoire with two common occult cantrips, plus either @UUID[Compendium.pf2e.spells-srd.Item.Qw3fnUlaUbnn7ipC]{プレスティディジテーション} or @UUID[Compendium.pf2e.spells-srd.Item.OhD2Z6rIGGD5ocZA]{リード・オーラ}. You're trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for these spells is Charisma, and they're occult spells.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.JCcY9pCEShhWSr9D]{Prophet of Kalistrade}</p>|||",
+      "description": "<p><strong>入手条件</strong>あなたはドルーマの出身である</p><hr /><p>あなたはカリストクラットの一員となった後、詳細な戒律に従うことで、商売で成功し、他者よりも上に立つために必要なスキルを学んだ。あなたが所属を隠す手段を講じない限り、カリストレードの予言者について聞いたことがある者は誰でも、あなたを見ればその一員だとわかる。あなたはエキスパートの習熟度を《社会》で得て、商人や交易商に対して[[/act make-an-impression skill=society]]{《社会》}を《交渉》の代わりに使用して@UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{〈印象の改善〉}を行うことができる。</p>\n<p>加えて、あなたがまだ呪文スロットから呪文を発動していない場合、あなたは任意発動呪文の発動方法を学び、〈呪文の発動〉のアクティビティを得る。あなたは、2つのコモンのオカルト・キャントリップに加えて@UUID[Compendium.pf2e.spells-srd.Item.Qw3fnUlaUbnn7ipC]{プレスティディジテーション}か@UUID[Compendium.pf2e.spells-srd.Item.OhD2Z6rIGGD5ocZA]{リード・オーラ}のいずれかを収めた呪文レパートリーを得る。あなたは訓練済みの習熟度を、呪文攻撃修正値と呪文DCのデータに得る。これらの呪文に対するあなたのスペルキャスティングの主要能力値は魅力であり、これらはオカルト呪文である。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.JCcY9pCEShhWSr9D]{プロフェット・オブ・カリストレード}</p>",
       "source": "Pathfinder Lost Omens Shining Kingdoms",
       "prerequisites": [
         {
@@ -33615,7 +33615,7 @@
     },
     "Primadonna": {
       "name": "プリマドンナ/Primadonna",
-      "description": "|||<p><strong>Frequency</strong> once per hour</p><hr /><p>The spotlight should always be on you and you alone. Attempt a @Check[performance|defense:will] check against the Will DCs of all enemies within @Template[emanation|distance:30]{30 feet} who can see or hear you. On a success, the targets focus on you and gain a +1 circumstance bonus to hit you, but they're @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備} to all creatures other than yourself. On a critical success, the effect lasts for 3 rounds.</p>|||",
+      "description": "<p><strong>使用制限</strong>1時間に1回</p><hr /><p>脚光を浴びるべきなのは、常にあなた1人だけだ。@Check[performance|defense:will]判定を、@Template[emanation|distance:30]{30フィート}以内にいてあなたの姿を見るか声を聞くことができる敵すべての意志DCに対して行う。成功の場合、対象はあなたに集中し、あなたに命中させるための判定に+1の状況ボーナスを得るが、対象は@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となり、あなた自身以外のすべてのクリーチャーに対してこの状態が適用される。クリティカル成功の場合、この効果は3ラウンド持続する。</p>",
       "source": "Pathfinder #204: Stage Fright",
       "prerequisites": [
         {
@@ -34045,7 +34045,7 @@
     },
     "Sanguivolent Roots": {
       "name": "サングイボレント・ルーツ/Sanguivolent Roots",
-      "description": "|||<p>Blood-drinking vines grow from the ground in a @Template[burst|distance:15] within 120 feet. Each living enemy in the area has its blood drained, taking @Damage[(floor((@actor.level -8)/2)+3)d6[piercing]|options:area-damage] damage with a @Check[fortitude|against:kineticist|basic|options:area-effect] save against your class DC. Each time the vines drink blood, living creatures in the area who aren't your enemies regain HP equal to half the damage a single creature took; calculate this using the highest damage a single creature took. This is a healing vitality effect. Your enemies with void healing in the area take vitality damage in the same amount as the healing.</p>\n<p>The vines last until the end of your next turn, and you can Sustain the impulse. The first time you Sustain the impulse on subsequent turns, you can repeat the effect.</p>\n<hr />\n<p><strong>Level (+2)</strong> The damage increases by 1d6.</p>|||",
+      "description": "<p>血を吸う蔓が、@Template[burst|distance:15]を範囲として120フィート以内の地面から生える。範囲内の生きている敵はそれぞれ血を吸われ、@Damage[(floor((@actor.level -8)/2)+3)d6[piercing]|options:area-damage]のダメージを受ける。その際、各敵は@Check[fortitude|against:kineticist|basic|options:area-effect]セーヴをあなたのクラスDCに対して行う。蔓が血を吸うたびに、範囲内の生きているクリーチャーのうち、あなたの敵ではないものはHPを回復する。その回復量は、ダメージを受けた1体のクリーチャーが受けた量の半分に等しい。計算には、受けたダメージが最も多い1体のクリーチャーの値を用いる。これは治癒と生命力の効果である。ボイド・ヒーリングを持つ範囲内のあなたの敵は、生命力ダメージを治癒と同じ量だけ受ける。</p>\n<p>蔓はあなたの次のターン終了時まで持続し、あなたはこの衝動を〈維持〉できる。以降の各ターンにあなたが初めてこの衝動を〈維持〉するとき、あなたはこの効果を繰り返すことができる。</p>\n<hr />\n<p><strong>レベル(+2)</strong>ダメージが1d6増加する。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Master Sorcerer Spellcasting": {
@@ -34217,7 +34217,7 @@
     },
     "For the Fallen!": {
       "name": "フォー・ザ・フォールン！/For the Fallen!",
-      "description": "|||<p>So many other hopefuls have attempted the Test of the <em>Starstone</em> before you and failed. Whether they were killed or disappeared, you vow to honor their memories by succeeding where they failed. This drive allows to push forward after you've already made an attack. You Step and then Strike.</p>|||",
+      "description": "<p>あなたより前に、実に多くの志願者たちが<em>スターストーン</em>の試練を行い、失敗してきた。彼らが命を落としたにせよ、行方不明になったにせよ、あなたは彼らが果たせなかった成功を収めることで、彼らの記憶を称えると誓う。この決意によって、あなたはすでに攻撃を行った後でも前進できる。あなたは〈ステップ〉を行い、その後に〈ストライク〉を行う。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -35014,7 +35014,7 @@
     },
     "Molten Wire": {
       "name": "モルテン・ワイヤー/Molten Wire",
-      "description": "|||<p>Spinning molten iron through a vortex of fire, you trap your foe in searing wires. Make an @Check[impulse|defense:ac]{impulse attack} roll against a creature within 15 feet. On a success, the target takes @Damage[(floor((@actor.level -6)/4)+2)d6[slashing]] damage and is wrapped in molten wire for 1 minute. It is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1} and takes @Damage[(floor((@actor.level -6)/4)+2)d4[fire]] damage at the start of each of its turns, with a basic Reflex save. The wire's @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉} DC is your class DC. The wire has AC 10 and 75 HP. The impulse ends if the creature Escapes or the wire is destroyed.</p>\n<hr />\n<p><strong>Level (+4)</strong> The slashing damage increases by 1d6, the fire damage increases by 1d4, and the wire's HP increases by 25.</p>|||",
+      "description": "<p>あなたは溶鉄を炎の渦の中で回転させ、焼けつくような金属線で敵を捕らえる。@Check[impulse|defense:ac]{衝動攻撃}ロールを、クリーチャーのうち15フィート以内にいる1体に対して行う。成功すると、対象は@Damage[(floor((@actor.level -6)/4)+2)d6[slashing]]ダメージを受け、1分の間、溶けた金属線に絡め取られる。そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となり、そのクリーチャーの各ターンの開始時に@Damage[(floor((@actor.level -6)/4)+2)d4[fire]]ダメージを受ける。このダメージに対して基本反応セーヴを行う。金属線の@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}のDCは、あなたのクラスDCに等しい。金属線はAC10と75HPを持つ。そのクリーチャーが〈エスケープ〉するか、金属線が破壊されると、この衝動は終了する。</p>\n<hr />\n<p><strong>レベル (+4)</strong>斬撃ダメージが1d6増加し、火炎ダメージが1d4増加し、金属線のHPが25増加する。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Home in the Deep": {
@@ -35029,7 +35029,7 @@
     },
     "Unleash the Blight": {
       "name": "アンリーシュ・ザ・ブライト/Unleash the Blight",
-      "description": "|||<p>You unleash the rot infecting you, spreading the blight to those nearby. All living creatures in a @Template[emanation|distance:60] take @Damage[(floor(@actor.level/2)d6)[void]|options:area-damage]{1d6 void} damage for every 2 levels you have, with a @Check[fortitude|against:class-spell|basic|options:area-effect] save.</p>\n<p><strong>Awakening</strong> The blight is infectious. Creatures damaged by your blight take an additional @Damage[1d6[persistent,void]] damage, as they begin to decompose.</p>\n<p><strong>Awakening</strong> The blight is debilitating. Creatures damaged become @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1} for one round on a success, drained 1 for 1 minute on a failure, and @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2} for 1 minute on a critical failure.</p>|||",
+      "description": "<p>あなたは自分を蝕む腐敗を解き放ち、周囲に疫病を広める。@Template[emanation|distance:60]内の生きているクリーチャーはすべて、あなたの2レベルごとに@Damage[(floor(@actor.level/2)d6)[void]|options:area-damage]{1d6の虚無}ダメージを受け、@Check[fortitude|against:class-spell|basic|options:area-effect]セーヴを行う。</p>\n<p><strong>覚醒</strong>この疫病は感染性を持つ。あなたの疫病によってダメージを受けたクリーチャーは腐敗し始め、追加で@Damage[1d6[persistent,void]]のダメージを受ける。</p>\n<p><strong>覚醒</strong>この疫病は衰弱をもたらす。ダメージを受けたクリーチャーは、成功の場合は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となり、失敗の場合は1分の間消耗1状態となり、クリティカル失敗の場合は1分の間@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となる。</p>",
       "source": "Pathfinder #202: Severed at the Root"
     },
     "Basic Field Training": {
@@ -35044,12 +35044,12 @@
     },
     "The Thousand Lashes of the Weeping Willow": {
       "name": "ザ・サウザンド・ラッシズ・オブ・ザ・ウィーピング・ウィロー/The Thousand Lashes of the Weeping Willow",
-      "description": "|||<p>You conjure a massive willow tree, which lashes your foes with a thousand branches. The trunk of the weeping willow tree is 10-feet in diameter and appears in an unoccupied space within 500 feet. The tree whips its branches at all your enemies within a @Template[emanation|distance:30]{30-foot-radius emanation} centered on the willow's trunk, dealing @Damage[(10 + floor(@actor.level/20)*4)d8[slashing]|options:area-damage] damage with a @Check[reflex|against:kineticist|basic|options:area-effect,inflicts:slowed] save against your class DC. A creature that fails its save is also overcome with sorrow, becoming @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1} for as long as the willow remains, as it weeps uncontrollably. The willow doesn't target you or your allies.</p>\n<p>The willow tree remains until the end of your next turn, but you can Sustain it up to 1 minute. The first time you Sustain the impulse each round, the weeping willow attacks again, dealing @Damage[floor(@actor.level/4)d8[slashing]|options:area-damage] damage to all enemies in the area with a basic reflex save. If you use this impulse again, the previous one ends.</p><hr /><p><strong>Level (20th)</strong> The initial damage is 14d8, and the Sustained damage is 5d8.</p>|||",
+      "description": "<p>あなたは巨大な柳の木を召喚し、その木は1000本の枝であなたの敵を打ち据える。このシダレヤナギの幹は直径10フィートで、500フィート以内の何も占めていない空間に出現する。この木は、柳の幹を中心とする@Template[emanation|distance:30]{半径30フィートの放射}内にいるあなたのすべての敵を枝で打ち、@Damage[(10 + floor(@actor.level/20)*4)d8[slashing]|options:area-damage]のダメージを与える。各敵はこのダメージに対し、@Check[reflex|against:kineticist|basic|options:area-effect,inflicts:slowed]セーヴをあなたのクラスDCに対して行う。セーヴに失敗したクリーチャーはさらに悲しみに打ちのめされ、抑えきれずに泣き続けるため、柳が存在する間は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。この柳はあなたやあなたの味方を対象にしない。</p>\n<p>柳の木はあなたの次のターン終了時まで残るが、あなたはこれを〈維持〉することで最大1分残すことができる。あなたがこの衝動を〈維持〉するのが各ラウンドで初めてなら、シダレヤナギは再び攻撃し、範囲内のすべての敵に@Damage[floor(@actor.level/4)d8[slashing]|options:area-damage]のダメージを与える。このダメージに対しては基本反応セーヴを行う。あなたがこの衝動を再び使用すると、それ以前の衝動は終了する。</p><hr /><p><strong>レベル(20)</strong>即時ダメージは14d8となり、維持した際のダメージは5d8となる。</p>",
       "source": "Pathfinder #202: Severed at the Root"
     },
     "Edict of Mortality": {
       "name": "エディクト・オブ・モータリティ/Edict of Mortality",
-      "description": "|||<p>You recite an excerpt of the Laws of Mortality, often the first law: \"Let no mortal be beholden to a god.\" Attempt an @Check[intimidation|against:will] check against all enemies within 60 feet that worship a deity, comparing your result against each target's Will DC. Targets are then temporarily immune to your use of this ability for 24 hours.</p><hr /><p><strong>Critical Success</strong> The target becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}. Until the start of your next turn, if the target attempts to Cast a Spell with the divine trait, it must succeed at a @Check[flat|showDC:all|dc:7] or the action is lost.</p>\n<p><strong>Success</strong> As critical success, but @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}, and the DC of the @Check[flat|showDC:all|dc:5] is 5.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.6lwPOXa25qx9Lo46]{Effect: Edict of Mortality}</p>|||",
+      "description": "<p>あなたは定命の理の一節を朗唱する。多くの場合、それは第1法である。“いかなる定命の者も神に恩義を負うことなかれ。”@Check[intimidation|against:will]判定を、60フィート以内にいる、神格を信仰するすべての敵に対して行う。あなたの結果を各対象の意志DCと比較する。その後、対象はあなたによるこの能力の使用に対して一時的な免疫となり、その持続時間は24時間である。</p><hr /><p><strong>クリティカル成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。あなたの次のターンの開始時まで、対象がディバインのトレイトを持つ〈呪文の発動〉を行う場合、その対象は@Check[flat|showDC:all|dc:7]に成功しなければ、アクションを失う。</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となり、DCは@Check[flat|showDC:all|dc:5]について5となる。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.6lwPOXa25qx9Lo46]{効果: エディクト・オブ・モータリティ}</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -35082,7 +35082,7 @@
     },
     "Horizon Walker Dedication": {
       "name": "ホライズン・ウォーカー・デディケーション/Horizon Walker Dedication",
-      "description": "|||<p>You've mastered travel within a specific type of terrain. You gain the @UUID[Compendium.pf2e.feats-srd.Item.sgo7J9BVofBqwlsF]{フェイバード・テレイン} feat.</p>\n<p>When in your favored terrain, you gain a +10-foot circumstance bonus to your travel Speed. When other creatures @UUID[Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29]{〈専門家にならう〉} with you as a guide in your favored terrain, they gain both the ability to ignore non-magical difficult terrain for the purpose of their travel Speed and the bonus to travel Speed.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.M5QOocGyP4zkMo9m]{Horizon Walker}</p>|||",
+      "description": "<p>あなたは特定の種類の地形での移動に熟達している。あなたは@UUID[Compendium.pf2e.feats-srd.Item.sgo7J9BVofBqwlsF]{フェイバード・テレイン}特技を得る。</p>\n<p>あなたは得意な地形にいる間、+10フィートの状況ボーナスを移動時の移動速度に得る。他のクリーチャーがあなたの得意な地形であなたを案内役として@UUID[Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29]{〈専門家にならう〉}を行う場合、それらのクリーチャーは、魔法ではない移動困難地形を移動時の移動速度に関して無視する能力と、移動時の移動速度へのボーナスの両方を得る。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.M5QOocGyP4zkMo9m]{ホライズン・ウォーカー}</p>",
       "source": "Pathfinder Advanced Player's Guide",
       "prerequisites": [
         {
@@ -35285,7 +35285,7 @@
     },
     "Propulsive Leap": {
       "name": "プロパルシブ・リープ/Propulsive Leap",
-      "description": "|||<p>By expelling flames from your feet or levitating through electrical repulsion, you propel yourself through the air. For 1 minute, you gain a fly Speed equal to your Speed or 20 feet, whichever is greater. If you aren't on solid ground at the end of your turn, you must attempt another backlash check for your deviation, though you remain airborne even if you fail your check unless the damage from the check renders you @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}.</p><hr /><p><strong>Awakening</strong> You blast through the air at great speed, gaining a +15-foot status bonus to your Fly speed from Propulsive Leap.</p><hr /><p><strong>Awakening</strong> You can use your propulsion as a makeshift weapon. The first time each round you Fly starting from the ground, all creatures adjacent to you take @Damage[(floor(@actor.level/2)d4)[untyped]|options:area-damage]{1d4 damage for every 2 levels} you have, with a @Check[reflex|against:class-spell|basic|options:area-effect] save.</p>|||",
+      "description": "<p>あなたは足から炎を噴き出すか、電気的な反発力で浮遊することで、あなた自身を空中へ推進する。1分の間、あなたは飛行移動速度を得る。その値はあなたの移動速度または20フィートのうち、大きい方となる。あなたのターンの終了時にあなたが固い地面の上にいない場合、あなたは自身の変異による反動の判定をもう1回行わなければならない。ただし、あなたがその判定に失敗しても、その判定によるダメージで@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態とならない限り、あなたは空中に留まる。</p><hr /><p><strong>覚醒</strong>あなたは猛烈な速さで空中を突き進み、+15フィートのステータス・ボーナスを、プロパルシブ・リープによるあなたの〈飛行〉移動速度に得る。</p><hr /><p><strong>覚醒</strong>あなたは自身の推進力を即席の武器として使用できる。各ラウンドであなたが初めて地面から〈飛行〉する際、あなたに隣接するすべてのクリーチャーは@Damage[(floor(@actor.level/2)d4)[untyped]|options:area-damage]{あなたのレベル2ごとに1d4ダメージ}を受ける。このダメージには@Check[reflex|against:class-spell|basic|options:area-effect]セーヴを行う。</p>",
       "selfEffect": "効果: 推進力 〔跳躍〕",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
@@ -35796,7 +35796,7 @@
     },
     "Hidden Intentions": {
       "name": "ヒドゥン・インテンションズ/Hidden Intentions",
-      "description": "|||<p>You layer meanings in your words, and only those you've taken into your confidence can divine your true plans. You gain the @UUID[Compendium.pf2e.feats-srd.Item.qibU5SZPFHMNnpAP]{ダブルスピーク} and @UUID[Compendium.pf2e.feats-srd.Item.RiuZT3H4QZIIEQXJ]{スリッパリー・シークレッツ} skill feats. On the first round of combat, if you roll Deception for initiative, creatures that haven't acted are @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備} to you.</p>|||",
+      "description": "<p>あなたは自分の言葉に幾重もの意味を込め、あなたが秘密を打ち明けた者だけが、あなたの真の計画を見抜くことができる。あなたは@UUID[Compendium.pf2e.feats-srd.Item.qibU5SZPFHMNnpAP]{ダブルスピーク}と@UUID[Compendium.pf2e.feats-srd.Item.RiuZT3H4QZIIEQXJ]{スリッパリー・シークレッツ}のスキル特技を得る。戦闘の最初のラウンドに、あなたが《欺瞞》でイニシアチブをロールした場合、まだ行動していないクリーチャーはあなたに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -35809,7 +35809,7 @@
     },
     "Heaven's Thunder": {
       "name": "ヘブンズ・サンダー/Heaven's Thunder",
-      "description": "|||<p>Until the end of your next turn, your unarmed attacks and any monk weapons you wield deal additional electricity and sonic damage; the amount of each damage type is equal to the number of damage dice for the weapon or unarmed attack. Any creature who successfully @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉} you or is successfully Grappled by you takes this damage immediately after the Grapple check is resolved (using the number of damage dice of your unarmed attack to determine the damage dealt).</p>\n<p>If you also know the @UUID[Compendium.pf2e.spells-srd.Item.oo7YcRC2gcez81PV]{気の爆発} ki spell, you can choose to deal either electricity or sonic damage with the spell instead of force while this effect is active (<em>ki blast</em> loses the force trait and gains the electricity or sonic trait instead).</p>|||",
+      "description": "<p>あなたの次のターンの終了時まで、あなたの素手攻撃と、あなたが構えているすべてのモンク武器は、追加の電撃ダメージと音波ダメージを与える。それぞれのダメージ種別の量は、ダメージダイスがその武器または素手攻撃にいくつあるかに等しい。いずれのクリーチャーも、あなたへの@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉}に成功するか、あなたがそのクリーチャーへの〈組み付き〉に成功すると、このダメージを〈組み付き〉の判定の解決直後に受ける(ダメージダイスの数はあなたの素手攻撃のものを用いて、与えるダメージを決定する)。</p>\n<p>あなたが@UUID[Compendium.pf2e.spells-srd.Item.oo7YcRC2gcez81PV]{気の爆発}の気呪文も修得しているなら、あなたは電撃ダメージまたは音波ダメージのいずれかを、その呪文で力場ダメージの代わりに与えることを、この効果が有効な間は選択できる(<em>気の爆発</em>は力場のトレイトを失い、代わりに電撃または音波のトレイトを得る)。</p>",
       "selfEffect": "効果: 天の雷",
       "source": "Pathfinder Lost Omens Impossible Lands",
       "prerequisites": [
@@ -35846,7 +35846,7 @@
     },
     "Liberty's Devotion": {
       "name": "リバティーズ・ディボーション/Liberty's Devotion",
-      "description": "|||<p>You've deepened your connection with the ideals of Andoran. You gain an advanced domain spell from one domain you selected with @UUID[Compendium.pf2e.feats-srd.Item.MbNLIACQfPdVOL6F]{リバティーズ・プロミス}. Increase the number of Focus Points in your focus pool by 1.</p><hr /><p><strong>Special</strong> You can take this feat multiple times, each time selecting a different advanced domain spell from a domain you selected with Liberty's Promise.</p>|||",
+      "description": "<p>あなたはアンドーランの理念との結びつきを深めた。あなたは高度な領域呪文を、領域のうちあなたが@UUID[Compendium.pf2e.feats-srd.Item.MbNLIACQfPdVOL6F]{リバティーズ・プロミス}で選択したもの1つから得る。あなたのフォーカス・ポイントの数を、あなたのフォーカス・プール内で1増加させる。</p><hr /><p><strong>特殊</strong>あなたはこの特技を複数回修得できる。そのたびに、あなたは異なる高度な領域呪文を、領域のうちあなたがリバティーズ・プロミスで選択したものから選択する。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -37107,7 +37107,7 @@
     },
     "Ferocious Will": {
       "name": "フェローシャス・ウィル/Ferocious Will",
-      "description": "|||<p><strong>Frequency</strong> once per hour</p>\n<p><strong>Trigger</strong> You succeed at a saving throw against a magical mental effect.</p><hr /><p>You send a blast of magical feedback at the effect's source, dealing @Damage[ceil(@actor.level/2)d6[mental]] damage with a @Check[will|against:class-spell|basic|options:inflicts:slowed] save against your class DC or spell DC, whichever is higher. If the target critically fails, it's also @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1} for 1 round. At 11th level and every 2 levels thereafter, the damage increases by 1d6.</p>|||",
+      "description": "<p><strong>使用制限</strong>1時間に1回</p>\n<p><strong>トリガー</strong>あなたがセーヴィング・スローに成功し、それが魔法精神効果に対するものである。</p><hr /><p>あなたは魔法フィードバックの衝撃をその効果の発生源に送り込み、@Damage[ceil(@actor.level/2)d6[mental]]のダメージを与える。これには@Check[will|against:class-spell|basic|options:inflicts:slowed]セーヴが伴い、あなたのクラスDCまたは呪文DCのうち高い方を用いる。対象がクリティカル失敗した場合、対象はさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となり、その持続時間は1ラウンドである。11レベルの時点と以降2レベルごとに、このダメージは1d6増加する。</p>",
       "source": "Pathfinder Lost Omens Draconic Codex"
     },
     "Tear Tendons": {
@@ -37255,7 +37255,7 @@
     },
     "Flower Street Infamy": {
       "name": "フラワー・ストリート・インファミー/Flower Street Infamy",
-      "description": "|||<p>Your history of coquetries, flirtations, dalliances, and liaisons is so lengthy that, even in a city as large as Absalom, you're bound to run into your past at inopportune moments. Fortunately, the individual involved might be just as shocked as you are by the unexpected encounter. Choose a target within 30 feet and spin a lascivious tale of how the two of you might have met before. Attempt a @Check[deception|against:will] check against the target's Will DC. Regardless of your result, the target is temporarily immune to your Flower Street Infamy for 24 hours.</p><hr /><p><strong>Critical Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁3} for 1 minute.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2} for 1 minute.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1} until the start of your next turn.</p>\n<p><strong>Critical Failure</strong> The target is unaffected.</p>|||",
+      "description": "<p>あなたはこれまで数えきれないほど色目を使い、戯れに口説き、恋を楽しみ、情事を重ねてきたため、アブサロムほどの大都市でさえ、間の悪い時に過去の相手と鉢合わせするのは避けられない。幸いにも、その相手も予期せぬ出会いにあなたと同じくらい驚くかもしれない。対象を30フィート以内から選び、あなたと相手が以前どのように出会ったかについて、ありそうな好色な作り話を語る。@Check[deception|against:will]判定を、対象の意志DCに対して行う。あなたの結果にかかわらず、対象はあなたのフラワー・ストリート・インファミーに対して一時的な免疫となり、その期間は24時間である。</p><hr /><p><strong>クリティカル成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁3}状態となり、その持続時間は1分である。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となり、その持続時間は1分である。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となり、あなたの次のターン開始時まで持続する。</p>\n<p><strong>クリティカル失敗</strong>対象は影響を受けない。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -37348,7 +37348,7 @@
     },
     "Rebellious Existence": {
       "name": "リベリアス・エグジステンス/Rebellious Existence",
-      "description": "|||<p>You have tied yourself so absolutely to the cause of liberty that your very existence is an act of rebellion. You ignore any mental effects without the fear trait that would rob you of your agency (for example, on a failed save against @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]{チャーム} you would still be able to take hostile actions, and against @UUID[Compendium.pf2e.spells-srd.Item.tlSE7Ly8vi1Dgddv]{ラフィング・フィット} you would still be able to take reactions but would remain @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}, but on a critical failure against @UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]{フィアー} you would still be @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走} because it's a fear effect).</p>\n<p>Additionally, you are immune to effects that would imprison your soul (such as @UUID[Compendium.pf2e.spells-srd.Item.GYmXvS9NJ7QwfWGg]{シーズ・ソウル}, or a @UUID[Compendium.pf2e.equipment-srd.Item.5Q5MfHX43Sjm8C6Z]{ファイナル・ブレード}).</p>|||",
+      "description": "<p>あなたはあなた自身を自由の大義に完全に捧げているため、あなたの存在そのものが反逆の行為となっている。あなたは精神への効果のうち、恐怖のトレイトを持たず、あなたの自律性を奪うものをすべて無視する(例えば、@UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]{チャーム}に対するセーヴに失敗しても、あなたは引き続き敵対アクションを行うことができる。また、@UUID[Compendium.pf2e.spells-srd.Item.tlSE7Ly8vi1Dgddv]{ラフィング・フィット}に対しても、あなたは引き続きリアクションを行うことができるが、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態のままとなる。ただし、クリティカル失敗となったのが@UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]{フィアー}に対するセーヴなら、あなたは通常どおり@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。これは恐怖の効果であるためだ)。</p>\n<p>さらに、あなたは免疫を持ち、あなたの魂を幽閉する効果(@UUID[Compendium.pf2e.spells-srd.Item.GYmXvS9NJ7QwfWGg]{シーズ・ソウル}や@UUID[Compendium.pf2e.equipment-srd.Item.5Q5MfHX43Sjm8C6Z]{ファイナル・ブレード}など)を受けない。</p>",
       "source": "Pathfinder War of Immortals",
       "prerequisites": [
         {
@@ -37358,7 +37358,7 @@
     },
     "Thaumaturge's Demesne": {
       "name": "ソーマタージズ・ディメーン/Thaumaturge's Demesne",
-      "description": "|||<p>You have claimed an area or location as your demesne, granting you the ability to ward and protect it. When you select this feat, choose a demesne, an area of no more than 2,000 square feet. You must legitimately own the area or, if its a public area, you must lay claim to the area without anyone contesting it.</p>\n<p>Once you've chosen your demesne, it's automatically protected by an arcane @UUID[Compendium.pf2e.spells-srd.Item.onjZCEHs3JJJRTD0]{ピースフル・バブル} spell with an unlimited duration, heightened to half your level rounded up and using your thaumaturge class DC in place of a spell DC, if necessary. Additionally, the demesne is attended by three unseen custodians, as a successful @UUID[Compendium.pf2e.spells-srd.Item.uuoPmbjEtqzWZs0v]{ファンタズマル・カストディアンズ} ritual, and one object in the area gains an elemental sentinel, as a successful @UUID[Compendium.pf2e.spells-srd.Item.rOwOLlfVgLMg1FND]{エレメンタル・センチネル} ritual.</p>|||",
+      "description": "<p>あなたはある区域や場所を自分の領地と定め、そこに防護を施して守る能力を得た。あなたがこの特技を選択する際、2,000平方フィート以下の区域を領地として選ぶ。あなたはその区域を正当に所有していなければならない。公共の区域である場合、あなたは誰からも異議を唱えられることなく、その区域の領有の宣言を行わなければならない。</p>\n<p>あなたが領地を選ぶと、その領地は自動的にアーケインの@UUID[Compendium.pf2e.spells-srd.Item.onjZCEHs3JJJRTD0]{ピースフル・バブル}の呪文によって守られる。この呪文は無制限の持続時間を持つ。高位化されるランクはあなたのレベルの半分を端数切り上げした値となり、必要な場合、あなたのソーマタージのクラスDCを呪文DCの代わりに使用する。さらに、その領地には、@UUID[Compendium.pf2e.spells-srd.Item.uuoPmbjEtqzWZs0v]{ファンタズマル・カストディアンズ}の儀式に成功した場合と同様に、姿の見えない管理人3体が仕える。また、その区域内の物体1つにはエレメンタルの番人が宿る。これは@UUID[Compendium.pf2e.spells-srd.Item.rOwOLlfVgLMg1FND]{エレメンタル・センチネル}の儀式に成功した場合と同様である。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Insistent Command": {
@@ -37503,7 +37503,7 @@
     },
     "Emblazon Energy": {
       "name": "エンブレーゾン・エナジー/Emblazon Energy",
-      "description": "|||<p>With elemental forces, you make your emblazoned symbols more potent. When you Emblazon an Armament, you can choose from the following effects instead of the effects listed in that feat. These effects have the same restrictions as the base options.</p>\n<ul>\n<li><strong>Shield</strong> Choose acid, cold, electricity, fire, or sonic. The wielder gains the shield's circumstance bonus to saving throws against that damage type and can use Shield Block against damage of that type. The shield also gains resistance to that damage type equal to half your level if you have a domain spell with a trait matching that type (such as @UUID[Compendium.pf2e.spells-srd.Item.oJKZi8OQgmVXHOc0]{ファイア・レイ}).</li>\n<li><strong>Weapon</strong> Choose acid, cold, electricity, fire, or sonic. The weapon deals an extra 1d4 damage of that type. Increase this extra damage to 1d6 if you have a domain spell with a trait matching that type (such as <em>fire ray</em>).</li>\n</ul>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.jUUjgpEEOeZeG7II]{Effect: Emblazon Energy}</p>|||",
+      "description": "<p>あなたはエレメンタルの力によって、刻んだ紋章の力を強める。あなたが武装への紋章付与を行う際、あなたはその特技に記載された効果の代わりに、以下の効果から選択できる。これらの効果には、基本の選択肢と同じ制限が適用される。</p>\n<ul>\n<li><strong>シールド</strong>酸、氷雪、電撃、火炎、音波のいずれかを選ぶ。使用者は、そのダメージ種別に対するセーヴィング・スローに、その盾の状況ボーナスを得る。また、使用者はその種別のダメージに対して〈シールド・ブロック〉を使用できる。その盾はさらに、あなたがその種別に合致するトレイトを持つ領域の呪文を有している場合、そのダメージ種別に対してあなたのレベルの半分に等しい耐性を得る(該当する呪文の例は@UUID[Compendium.pf2e.spells-srd.Item.oJKZi8OQgmVXHOc0]{ファイア・レイ})。</li>\n<li><strong>武器</strong>酸、氷雪、電撃、火炎、音波のいずれかを選ぶ。その武器は、その種別の追加の1d4ダメージを与える。この追加のダメージは、あなたがその種別に合致するトレイトを持つ領域の呪文を有している場合、1d6に増加させる(該当する呪文の例は<em>ファイア・レイ</em>)。</li>\n</ul>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.jUUjgpEEOeZeG7II]{効果: エンブレーゾン・エナジー}</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -37610,7 +37610,7 @@
     },
     "Unusual Treatment": {
       "name": "アンユージュアル・トリートメント/Unusual Treatment",
-      "description": "|||<p>Your medical training extends to less obvious conditions. When you succeed against a DC 20 check to @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{〈傷の手当て〉}, you can also reduce the value of one @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}, or @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁} condition on the patient by 1. If you're able to treat more than one creature at once, choose only one to gain this benefit. A creature can benefit from Unusual Treatment only once per day. If the condition results from an affliction, the affliction isn't cured, though the condition is reduced as long as the affliction remains at that stage. If you are a master in Medicine, add the @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗} condition to the list of conditions you can remove if you succeed at a DC 30 check. If you are legendary in Medicine, you reduce the chosen condition by 2 instead of by 1.</p>|||",
+      "description": "<p>あなたの医学訓練は、外見からは分かりにくい状態にも及ぶ。あなたがDC20の判定に成功して@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{〈傷の手当て〉}を行ったとき、患者の@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}、または@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}の状態のうち1つの値も1減少させることができる。あなたが同時に複数のクリーチャーを治療できる場合、この恩恵を得るものを1体だけ選ぶ。クリーチャーがアンユージュアル・トリートメントの恩恵を受けることができるのは1日1回だけである。その状態が苦難に起因する場合、その苦難は治癒しない。ただし、その状態は、その苦難が同じ段階にとどまる限り、減少したままとなる。あなたが《医術》のマスターなら、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗}の状態を、あなたが取り除くことのできる状態の一覧に追加する。ただし、これを取り除くには、あなたがDC30の判定に成功する必要がある。あなたが《医術》のレジェンダリーなら、あなたは選んだ状態の値を1ではなく2減少させる。</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -38538,7 +38538,7 @@
     },
     "Shifting Terrain": {
       "name": "シフティング・テレイン/Shifting Terrain",
-      "description": "|||<p><strong>Requirements</strong> Your terrain attunement matches the terrain you're in and you're in Rough Terrain Stance.</p><hr /><p>You slam your fist into the ground or twirl your arms about to cause the terrain around you to shift and ripple, potentially throwing others off balance. Each creature within your area of difficult terrain from Rough Terrain Stance must attempt a @Check[reflex] saving throw against your spell DC with the following effects.</p>\n<p>After you use this action, you can't use it again for [[/r 1d4 #rounds]]{1d4 rounds}.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1} for 1 round.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2} for 1 round.</p>\n<p><strong>Critical Failure</strong> The creature is clumsy 2 for 1 round and falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}.</p>|||",
+      "description": "<p><strong>必要条件</strong>あなたの地形への同調があなたのいる地形と一致しており、あなたがラフ・テレイン・スタンスをとっている。</p><hr /><p>あなたは拳を地面に叩きつけるか、両腕を振り回すことで、あなたの周囲の地形を変動させ、波打たせる。これにより、他者の体勢を崩す可能性がある。ラフ・テレイン・スタンスによるあなたの移動困難地形の範囲内にいる各クリーチャーは、@Check[reflex]セーヴィング・スローをあなたの呪文DCに対して行わなければならず、以下の効果を受ける。</p>\n<p>あなたはこのアクションを使用した後、[[/r 1d4 #rounds]]{1d4ラウンド}の間、再び使用することはできない。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となる。持続時間は1ラウンドである。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態となる。持続時間は1ラウンドである。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーはぎこちない2状態となる。持続時間は1ラウンドであり、さらに転倒して@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>",
       "source": "Pathfinder Secrets of Magic",
       "prerequisites": [
         {
@@ -38637,7 +38637,7 @@
     },
     "Sonic Dash": {
       "name": "ソニック・ダッシュ/Sonic Dash",
-      "description": "|||<p>You bounce up and down once, then sprint forward. You Stride twice in a straight line. You can use Sonic Dash while Burrowing, Climbing, Flying, or Swimming instead of Striding if you have the corresponding movement type.</p>\n<p><strong>Awakening</strong> Your Sonic Dash generates a sonic boom, dealing 1d4 sonic damage for every two levels you have (@Damage[floor(@actor.level/2)d4[sonic]|options:area-damage]) to all creatures other than you in a @Template[type:emanation|distance:5] at the point you end your Sonic Dash, with a @Check[fortitude|against:deviant|basic|options:area-effect,inflicts:deafened] save. Creatures that fail are @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失} for 1 round, or 1 minute on a critical failure.</p>\n<p><strong>Awakening</strong> Your speed generates a slipstream that allows you to reposition your allies. You can dash through a willing ally's space during your Sonic Dash, causing them to be drawn by winds alongside you. You deposit them in any unoccupied space adjacent to you at the end of your Sonic Dash.</p>|||",
+      "description": "<p>あなたはその場で1回跳びはねてから、前方へ疾走する。あなたは直線上を2回〈ストライド〉する。あなたはソニック・ダッシュを、対応する移動種別を持つ場合、〈ストライド〉の代わりに〈穴掘り〉、〈登攀〉、〈飛行〉、または〈水泳〉で使用できる。</p>\n<p><strong>覚醒</strong>あなたのソニック・ダッシュは音波の衝撃波を生み出し、あなたの2レベルごとに1d4の音波ダメージ(@Damage[floor(@actor.level/2)d4[sonic]|options:area-damage])を与える。このダメージは@Template[type:emanation|distance:5]内にいるあなた以外のすべてのクリーチャーに与えられ、この範囲の起点はあなたがソニック・ダッシュを終了する地点となる。このダメージには@Check[fortitude|against:deviant|basic|options:area-effect,inflicts:deafened]セーヴが適用される。失敗したクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。その持続時間は1ラウンドだが、1分となるのはクリティカル失敗の場合である。</p>\n<p><strong>覚醒</strong>あなたの速さは気流を生み出し、あなたはその気流で味方を再配置できる。あなたはソニック・ダッシュ中、同意する味方の接敵面を通り抜けることができる。そうすると、その味方は風に引かれてあなたと並んで移動する。あなたはソニック・ダッシュの終了時に、あなたに隣接する占有されていない任意の場所にその味方を配置する。</p>",
       "source": "Gatewalkers Player's Guide (Remastered)"
     },
     "Acupuncturist": {
@@ -39960,7 +39960,7 @@
     },
     "Rain of Rust": {
       "name": "レイン・オブ・ラスト/Rain of Rust",
-      "description": "|||<p>You conjure a red raincloud in a @Template[burst|distance:10] within 60 feet, which pours rust-colored rain directly below it. Any creature in the rain with the metal trait, that is made of metal, or is wearing metal armor is covered in corrosive build-up. Any such creature is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1} as long as it remains in the area. If such a creature is in the rain at the start of its turn, it takes @Damage[(floor((@actor.level -4)/2)+3)d6[untyped]|options:area-damage] damage with a @Check[fortitude|against:kineticist|basic|options:area-effect] save against your class DC, plus @Damage[1d6[persistent,untyped]|options:area-damage] damage if it fails. Damage from this impulse ignores Hardness. The cloud lasts 1 minute but ends if you use the impulse again.</p><hr /><p><strong>Level (+2)</strong> The initial damage increases by 1d6.</p>|||",
+      "description": "<p>あなたは@Template[burst|distance:10]の赤い雨雲を60フィート以内に召喚する。この雨雲は真下に錆色の雨を降らせる。この雨の中にいるクリーチャーのうち、金属のトレイトを持つもの、金属製のもの、または金属製の鎧を着用しているものは、腐食性の付着物に覆われる。これらに該当するクリーチャーは、その範囲内にとどまる限り@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となる。これらに該当するクリーチャーが自身のターン開始時にこの雨の中にいる場合、そのクリーチャーは@Damage[(floor((@actor.level -4)/2)+3)d6[untyped]|options:area-damage]のダメージを受ける際に、@Check[fortitude|against:kineticist|basic|options:area-effect]セーヴをあなたのクラスDCに対して行い、失敗した場合はさらに@Damage[1d6[persistent,untyped]|options:area-damage]のダメージを受ける。この衝動によるダメージは硬度を無視する。この雨雲は1分持続するが、あなたがこの衝動を再び使用すると消滅する。</p><hr /><p><strong>レベル (+2)</strong>即時ダメージが1d6増加する。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Experienced Smuggler": {
@@ -41213,7 +41213,7 @@
     },
     "Binds That Tie": {
       "name": "バインズ・ザット・タイ/Binds That Tie",
-      "description": "|||<p>You excel at assisting in capturing your foes. When you attempt a check to @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉} an opponent who's already @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている} by an ally, you can spend a Mythic Point to attempt the check at mythic proficiency. On a success, you deal additional bludgeoning damage to the target equal to @Damage[(2*(@actor.system.abilities.str.mod))[bludgeoning]]{twice your Strength modifier}.</p>|||",
+      "description": "<p>あなたは敵の捕縛を手助けすることに長けている。あなたが判定を行って@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉}を行う相手が、すでに味方によって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態となっているなら、あなたはミシック・ポイントを1点消費することで、その判定をミシック習熟度で行うことができる。成功すると、あなたは追加の殴打ダメージを対象に与え、その値は@Damage[(2*(@actor.system.abilities.str.mod))[bludgeoning]]{あなたの筋力修正値の2倍}に等しい。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Skeletal Transformation": {
@@ -41278,7 +41278,7 @@
     },
     "Exorcist Dedication": {
       "name": "エクソシスト・デディケーション/Exorcist Dedication",
-      "description": "|||<p>You've learned to attract, quell, and purify spirits, housing them in a special receptacle called a <em>spirit dwelling</em> until they're ready to move on. Through the power of prayers or ritual incantations, one mundane object in your possession becomes a <em>spirit dwelling</em>. Your <em>spirit dwelling</em> functions as a lure for lost spirits weakened by their time on the Material Plane. Each day during your daily preparations, your <em>spirit dwelling</em> attracts a spirit wisp who comes to dwell inside. If your <em>spirit dwelling</em> contains no wisps, you can spend 10 minutes in a minor ritual to cast your <em>spirit dwelling</em> around an area and attract another wisp. You can also capture stronger spirit remnants from vanquished undead spirits. As long as your <em>spirit dwelling</em> contains any spirits, it glows faintly, casting dim light in a 10-foot radius.</p>\n<p>As an exorcist, you do more than just collect spirits: you also help rid them of their burdens and lingering resentments, aiding their transition from the Material Plane. Every day, before your daily preparations, any spirit wisps and remnants remaining within your <em>spirit dwelling</em> from the previous day are purified and can join the River of Souls in their final journey to Pharasma's Boneyard.</p>\n<p>You can also learn abilities that let you purify a spirit in your <em>spirit dwelling</em> immediately in a cathartic surge, granting you a helpful effect as they depart for the afterlife. Any actions you gain from the exorcist archetype gain either the divine or occult trait, depending on whether you used Occultism or Religion to qualify for Exorcist Dedication. @UUID[Compendium.pf2e.actionspf2e.Item.SPtzUNatWJvTK61y]{〈スピリッツ・マーシー〉} is the simplest of the purifications.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.WvleaXPfigawBvtN]{Exorcist}</p>|||",
+      "description": "<p>あなたは霊を引き寄せ、鎮め、浄化し、霊が旅立つ準備を整えるまで、<em>スピリットの宿り</em>と呼ばれる特別な器に収める術を学んだ。祈りや儀式の詠唱の力により、あなたの持つありふれた物体1つが、<em>スピリットの宿り</em>となる。あなたの<em>スピリットの宿り</em>は、物質界で時を過ごすうちに弱ってしまった、迷える霊をおびき寄せる役割を果たす。毎日、あなたの日課の準備の間に、あなたの<em>スピリットの宿り</em>はスピリット・ウィスプを1つ引き寄せ、そのウィスプは内部に宿る。あなたの<em>スピリットの宿り</em>にウィスプが1つも入っていない場合、あなたは10分を費やして小規模な儀式を行い、あなたの<em>スピリットの宿り</em>を周囲の一帯へと差し向けて、別のウィスプを引き寄せることができる。あなたはまた、打ち倒されたアンデッドの霊から、より強力なスピリットの残滓を捕らえることもできる。あなたの<em>スピリットの宿り</em>は、内部に霊がいる限りかすかに輝き、薄暗い光を10フィートの半径に放つ。</p>\n<p>エクソシストであるあなたは、単に霊を集めるだけではない。あなたは霊が重荷や消えぬ恨みを手放すのも助け、物質界からの旅立ちを支援する。毎日、あなたの日課の準備の前に、前日からあなたのもとにあるスピリット・ウィスプや残滓のうち、あなたの<em>スピリットの宿り</em>の内部に残っているものはすべて浄化され、魂の川に加わり、ファラズマのボーンヤードへと最後の旅路を進むことができる。</p>\n<p>あなたはまた、霊があなたの<em>スピリットの宿り</em>の中にいるとき、感情を解き放つ奔流によってその霊を即座に浄化する能力を学ぶこともできる。その霊は死後の世界へ旅立つ際、あなたに有益な効果をもたらす。あなたがエクソシストのアーキタイプから得るアクションはすべて、ディバインまたはオカルトのトレイトを得る。どちらを得るかは、あなたがエクソシスト・デディケーションの前提条件を満たすために《オカルト学》と《宗教》のどちらを用いたかによって決まり、前者を用いた場合はオカルト、後者を用いた場合はディバインとなる。@UUID[Compendium.pf2e.actionspf2e.Item.SPtzUNatWJvTK61y]{〈スピリッツ・マーシー〉}は、こうした浄化の中で最も単純なものだ。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.WvleaXPfigawBvtN]{エクソシスト}</p>",
       "source": "Pathfinder Book of the Dead",
       "prerequisites": [
         {
@@ -41895,7 +41895,7 @@
     },
     "Wild Mimic Dedication": {
       "name": "ワイルド・ミミック・デディケーション/Wild Mimic Dedication",
-      "description": "|||<p>Fighting in the wilds has honed your understanding of the unique abilities many creatures have. You're trained in Wild Mimic Lore, a special Lore skill that can be used only to @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{〈思い出す〉} about creatures to learn their abilities. If you have legendary proficiency in Nature, you gain expert proficiency in Wild Mimic Lore, but you can't increase your proficiency in Wild Mimic Lore by any other means. When you succeed at a Wild Mimic Lore to Recall Knowledge, you gain a +1 circumstance bonus to your saving throws against the next attack or ability that the subject of your Recall Knowledge targets you with.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.G6ytTRTwu9kBi59S]{Effect: Wild Mimic Dedication}</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.l4isOHQIdkrWLch0]{Wild Mimic}</p>|||",
+      "description": "<p>荒野での戦いを通じて、あなたは多くのクリーチャーが持つ独自の能力への理解を深めてきた。あなたは訓練済みのワイルド・ミミック《専門知識》を修得している。これは特別な《専門知識》スキルであり、クリーチャーの能力を知るために、そのクリーチャーについて@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{〈思い出す〉}を行う用途にのみ使用できる。あなたがレジェンダリーの習熟度を《自然》に持つなら、あなたはエキスパートの習熟度をワイルド・ミミック《専門知識》に得る。ただし、あなたは他のいかなる方法でも、あなたの習熟度をワイルド・ミミック《専門知識》において上昇させることはできない。あなたがワイルド・ミミック《専門知識》による〈思い出す〉に成功すると、あなたは+1の状況ボーナスをあなたのセーヴィング・スローに得る。このボーナスは、次に攻撃または能力によってあなたの〈思い出す〉の対象があなたを対象とした際のセーヴに適用される。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.G6ytTRTwu9kBi59S]{効果: ワイルド・ミミック・デディケーション}</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.l4isOHQIdkrWLch0]{ワイルド・ミミック}</p>",
       "source": "Pathfinder Howl of the Wild",
       "prerequisites": [
         {
@@ -42024,7 +42024,7 @@
     },
     "Twilight Speaker Dedication": {
       "name": "トワイライト・スピーカー・デディケーション/Twilight Speaker Dedication",
-      "description": "|||<p>You have carefully studied the histories, customs, and etiquette of many of the younger peoples of Golarion. You become an expert in Society. At 7th level, you become a master in Society, and at 15th level, you become legendary in Society. You can use the [[/act make-an-impression skill=society]]{Society} skill instead of the Diplomacy skill when you attempt to @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{〈印象の改善〉} on a non-elven intelligent humanoid creature.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.YQXGtBHVoiSYUjtl]{Twilight Speaker}</p>|||",
+      "description": "<p>あなたはゴラリオンの比較的歴史の浅い多くの民族について、その歴史、慣習、礼儀作法を入念に学んできた。あなたはエキスパートの習熟度を《社会》で得る。7レベルで、あなたはマスターの習熟度を《社会》で得て、15レベルで、あなたはレジェンダリーの習熟度を《社会》で得る。あなたは[[/act make-an-impression skill=society]]{《社会》}スキルを《交渉》スキルの代わりに使用して、@UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{〈印象の改善〉}を、エルフではない知性ある人型のクリーチャーに対して行うことができる。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.YQXGtBHVoiSYUjtl]{トワイライト・スピーカー}</p>",
       "source": "Pathfinder Adventure Path: Gatewalkers",
       "prerequisites": [
         {
@@ -42080,7 +42080,7 @@
     },
     "Sister of the Golden Erinys Dedication": {
       "name": "シスター・オブ・ザ・ゴールデン・エリニュス・デディケーション/Sister of the Golden Erinys Dedication",
-      "description": "|||<p><strong>Access</strong> You're from Isger or a member of the Sisterhood of the Golden Erinys.</p><hr /><p>The fighting style of the Sisterhood of the Golden Erinys is rooted in their understanding of devils. You gain the @UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{アディショナル・ロア} general feat for Devil Lore. When you choose this feat, you can choose to become sanctified as unholy.</p>\n<p>You gain access to the asp coil. You have familiarity with the @UUID[Compendium.pf2e.equipment-srd.Item.DP03AwxQxCOAxch0]{アスプ・コイル} and @UUID[Compendium.pf2e.equipment-srd.Item.I5DJUbAFGMwa6qCz]{スカージ}, treating them as simple weapons for the purposes of proficiency. If you're unholy, your Strikes using those weapons and your unarmed Strikes gain the unholy trait.</p><hr /><p><strong>Special</strong> If you have the @UUID[Compendium.pf2e.feats-srd.Item.YW4FdWgzTwRFneFF]{モナスティック・ウェポンリー} feat, the asp coil gains the monk trait for you.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.UO4n5TKJSA1o4Cup]{Sister of the Golden Erinys}</p>|||",
+      "description": "<p><strong>入手条件</strong>あなたはイズガー出身であるか、シスターフッド・オブ・ザ・ゴールデン・エリニュスの一員である。</p><hr /><p>シスターフッド・オブ・ザ・ゴールデン・エリニュスの戦闘様式は、デビルに対する理解に根ざしている。あなたは@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{アディショナル・ロア}の汎用特技を、デビル《専門知識》について得る。あなたがこの特技を選択する際、あなたはアンホーリーとして神聖化されることを選択できる。</p>\n<p>あなたはアスプ・コイルを利用できるようになる。あなたは@UUID[Compendium.pf2e.equipment-srd.Item.DP03AwxQxCOAxch0]{アスプ・コイル}と@UUID[Compendium.pf2e.equipment-srd.Item.I5DJUbAFGMwa6qCz]{スカージ}に習熟しており、これらを単純武器として扱って習熟度を適用する。あなたがアンホーリーである場合、これらの武器を用いたあなたの〈ストライク〉と、あなたの素手〈ストライク〉は、アンホーリーのトレイトを得る。</p><hr /><p><strong>特殊</strong>あなたが@UUID[Compendium.pf2e.feats-srd.Item.YW4FdWgzTwRFneFF]{モナスティック・ウェポンリー}の特技を持つ場合、あなたにとってアスプ・コイルはモンクのトレイトを得る。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.UO4n5TKJSA1o4Cup]{シスター・オブ・ザ・ゴールデン・エリニュス}</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches"
     },
     "Makeshift Strike": {
@@ -42277,7 +42277,7 @@
     },
     "Solar Detonation": {
       "name": "ソーラー・デトネーション/Solar Detonation",
-      "description": "|||<p>Blinding flames explode in a swirling sphere! The detonation fills a @Template[burst|distance:20] within 60 feet of you. Each creature in the area takes @Damage[(floor((@actor.level -8)/2)+6)d6[fire],(floor((@actor.level -8)/2)+2)d6[vitality]|options:area-damage] damage, and can become @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ} or @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目} depending on the result of its @Check[reflex|against:kineticist|options:area-effect,damaging-effect] save. The light from Solar Detonation is sunlight for creatures with a particular vulnerability to sunlight. Each creature that attempts a save becomes temporarily immune to being dazzled or blinded by Solar Detonation for 10 minutes, but not the impulse's other effects.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage and is dazzled until the start of your next turn.</p>\n<p><strong>Failure</strong> The creature takes full damage and is blinded until the start of your next turn.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is blinded for 1 minute.</p>\n<hr />\n<p><strong>Level (+2)</strong> Increase the fire damage by 1d6 and the vitality damage by 1d6.</p>|||",
+      "description": "<p>目も眩む炎が、渦巻く球体となって爆発する！爆発は@Template[burst|distance:20]を満たし、その範囲はあなたから60フィート以内にある。範囲内の各クリーチャーは@Damage[(floor((@actor.level -8)/2)+6)d6[fire],(floor((@actor.level -8)/2)+2)d6[vitality]|options:area-damage]のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態または@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる可能性がある。どちらの状態となるかは、そのクリーチャーの@Check[reflex|against:kineticist|options:area-effect,damaging-effect]セーヴの結果によって決まる。ソーラー・デトネーションの光は、日光に対して特に脆弱なクリーチャーにとっては日光として扱われる。セーヴを行う各クリーチャーは、一時的な免疫を10分にわたって得る。ただし、これはソーラー・デトネーションによって目が眩んだ状態または盲目状態となることに対してのみであり、この衝動の他の効果には適用されない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受け、目が眩んだ状態となり、あなたの次のターン開始時まで持続する。</p>\n<p><strong>失敗</strong>そのクリーチャーは全てのダメージを受け、盲目状態となり、あなたの次のターン開始時まで持続する。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受け、盲目状態となり、1分持続する。</p>\n<hr />\n<p><strong>レベル(+2)</strong>火炎ダメージを1d6増加させ、生命力ダメージを1d6増加させる。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Let My Creature Live!": {
@@ -42555,7 +42555,7 @@
     },
     "False Priest Form": {
       "name": "フォールス・プリースト・フォーム/False Priest Form",
-      "description": "|||<p>Nobody respects tanuki, but most everyone respects an esteemed priest, so what better form to take if you want to get by a little easier? When you Change Shape, you can assume the shape of a priest or other religious official from a religion of your choosing. While in your false priest form, you can attempt Deception checks to [[/act recall-knowledge skill=deception]]{Recall Knowledge} about Religion, and you can cast @UUID[Compendium.pf2e.spells-srd.Item.qwZBXN6zBoB9BHXE]{ディバイン・ランス} and @UUID[Compendium.pf2e.spells-srd.Item.b5BQbwmuBhgPXTyi]{ハーンティング・ヒム} as primal innate cantrips. If you critically fail at a Deception check while in your false priest form, your transformation is broken, returning you to your tanuki form, and you're so embarrassed that you can't resume your False Priest Form until your next daily preparations, after you've taken a night to sleep on it.</p>|||",
+      "description": "<p>誰もタヌキを敬わないが、ほとんどの者は高名な神官を敬う。ならば、あなたが少しでも楽に世渡りしたいとき、これ以上にうってつけの姿があるだろうか？あなたは〈姿変化〉を行う際、あなたが選んだ宗教の神官や、その他の宗教上の役職者の姿をとることができる。偽の神官の姿でいる間、あなたは《欺瞞》判定を用いて[[/act recall-knowledge skill=deception]]{〈思い出す〉}を《宗教》について行うことができ、@UUID[Compendium.pf2e.spells-srd.Item.qwZBXN6zBoB9BHXE]{ディバイン・ランス}と@UUID[Compendium.pf2e.spells-srd.Item.b5BQbwmuBhgPXTyi]{ハーンティング・ヒム}をプライマルの生得キャントリップとして発動できる。あなたが《欺瞞》の判定でクリティカル失敗したとき、偽の神官の姿であれば、あなたの変身は解け、あなたはタヌキの姿に戻る。あなたは恥ずかしさのあまり、偽の神官の姿を次の日課の準備まで再びとることができず、その準備には一晩の睡眠を経る必要がある。</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide",
       "prerequisites": [
         {
@@ -44096,7 +44096,7 @@
     },
     "Determined Dash": {
       "name": "ディターミンド・ダッシュ/Determined Dash",
-      "description": "|||<p>Nothing can keep you from your enemy. Stride twice. During this movement you ignore difficult terrain, greater difficult terrain, and any effects that would impose a penalty to Speed.</p>\n<p>You can attempt an [[/act balance skill=athletics]]{Athletics} check instead of an Acrobatics check to @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{〈バランスを取る〉} when moving across narrow surfaces or uneven ground, using the same DC. This doesn't prevent you from being harmed by hazardous terrain.</p>\n<p>You can increase the number of actions this activity takes to 3 to Stride three times instead.</p>|||",
+      "description": "<p>あなたが敵に迫るのを阻めるものは何もない。〈ストライド〉を2回行う。この移動中、あなたは移動困難地形、重度の移動困難地形、および効果のうちペナルティを移動速度に与えるものすべてを無視する。</p>\n<p>あなたは狭い足場や不整地を移動する際、[[/act balance skill=athletics]]{《運動》}判定を《軽業》判定の代わりに行うことで、@UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{〈バランスを取る〉}を行うことができる。その際のDCは同じである。これによって、あなたが障害地形から害を受けなくなるわけではない。</p>\n<p>あなたは、必要なアクション数をこのアクティビティでは3に増加させ、代わりに〈ストライド〉を3回行うことができる。</p>",
       "source": "Pathfinder Advanced Player's Guide"
     },
     "Bond Conservation": {
@@ -47316,7 +47316,7 @@
     },
     "Spelldrinker": {
       "name": "スペルドリンカー/Spelldrinker",
-      "description": "|||<p><strong>Requirements</strong> Your last action was to Harvest Blood.</p>\n<p><strong>Frequency</strong> once per hour</p><hr /><p>You temporarily add a 3rd-rank spell to your spell repertoire, as determined by the type of creature whose blood you just drank (see table below). If the creature has more than one of the listed traits, choose one and gain the appropriate spell. If the granted spell is not on your chosen tradition's list, you cast the spell as though it was from your chosen tradition. The spell is removed from your spell repertoire after 24 hours, the next time you use Spelldrinker, or when you next make your daily preparations, whichever comes first.</p><table class=\"pf2-table remaster\"><thead><tr><th>Trait</th><th>Spell</th><th>Notes</th></tr></thead><tbody><tr><td>Aberration</td><td>@UUID[Compendium.pf2e.spells-srd.Item.N1Z1oLPdBxaSgrEE]{ヴァンパイアリック・フィースト}</td><td></td></tr><tr><td>Animal, beast</td><td>@UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu]{サモン・アニマル}</td><td>Summoned creatures appear as otherworldly versions of the creature whose blood you drank.</td></tr><tr><td>Celestial</td><td>@UUID[Compendium.pf2e.spells-srd.Item.DyiD239dNS7RIxZE]{ホーリー・ライト}</td><td></td></tr><tr><td>Dragon</td><td>@UUID[Compendium.pf2e.spells-srd.Item.ZxHC7V7HtjUsB8zH]{ブレイジング・ボルト}</td><td>Instead of fire damage, this spell deals the same damage as the dragon breath of the dragon whose blood you drank (if applicable).</td></tr><tr><td>Fey</td><td>@UUID[Compendium.pf2e.spells-srd.Item.KsWhliKfUs3IpW3c]{ウォール・オブ・ソーンズ}</td><td></td></tr><tr><td>Fiend</td><td>@UUID[Compendium.pf2e.spells-srd.Item.sRfSBHWHdbIa0aGc]{チリング・ダークネス}</td><td></td></tr><tr><td>Giant</td><td>@UUID[Compendium.pf2e.spells-srd.Item.Rn2LkoSq1XhLsODV]{パメリング・ラブル}</td><td></td></tr><tr><td>Humanoid</td><td>@UUID[Compendium.pf2e.spells-srd.Item.3x6eUCm17n6ROzUa]{クライシス・オブ・フェイス}</td><td></td></tr><tr><td>Monitor</td><td>@UUID[Compendium.pf2e.spells-srd.Item.rfFZKfeCSweFv7P3]{インペンディング・ドゥーム}</td><td></td></tr></tbody></table><hr /><p><strong>Special</strong> If you have @UUID[Compendium.pf2e.feats-srd.Item.LLhVVhDPv9Z8Kd1k]{サージング・ブラッド・マジック}, you can add the spell at 4th rank. If you have @UUID[Compendium.pf2e.feats-srd.Item.Iqlv8dQHGweSNW7V]{エグザルタント・ブラッド・マジック}, you can add the spell at 7th rank.</p>|||",
+      "description": "<p><strong>必要条件</strong>あなたの直前のアクションが〈ハーベスト・ブラッド〉であった。</p>\n<p><strong>使用制限</strong>1時間に1回</p><hr /><p>あなたは3ランクの呪文を一時的にあなたの呪文レパートリーに加える。加える呪文は、あなたが今しがた血を飲んだクリーチャーの種別によって決まる(下の表を参照)。そのクリーチャーが表に挙げられたトレイトを複数持つ場合、あなたはそのうち1つを選び、対応する呪文を得る。与えられた呪文が、あなたが選択した系統のリストにない場合、あなたはその呪文を、あなたが選択した系統の呪文であるかのように発動する。その呪文があなたの呪文レパートリーから取り除かれるのは、24時間が経過した時点、あなたが次にスペルドリンカーを使用した時点、あなたが次に日課の準備を行った時点のうち、最も早い時点である。</p><table class=\"pf2-table remaster\"><thead><tr><th>トレイト</th><th>呪文</th><th>備考</th></tr></thead><tbody><tr><td>異形</td><td>@UUID[Compendium.pf2e.spells-srd.Item.N1Z1oLPdBxaSgrEE]{ヴァンパイアリック・フィースト}</td><td></td></tr><tr><td>動物、ビースト</td><td>@UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu]{サモン・アニマル}</td><td>召喚されたクリーチャーは、あなたが血を飲んだクリーチャーの異界の姿で出現する。</td></tr><tr><td>セレスティアル</td><td>@UUID[Compendium.pf2e.spells-srd.Item.DyiD239dNS7RIxZE]{ホーリー・ライト}</td><td></td></tr><tr><td>ドラゴン</td><td>@UUID[Compendium.pf2e.spells-srd.Item.ZxHC7V7HtjUsB8zH]{ブレイジング・ボルト}</td><td>火炎ダメージの代わりに、この呪文は、あなたが血を飲んだドラゴンのドラゴン・ブレスと同じダメージを与える(該当する場合)。</td></tr><tr><td>フェイ</td><td>@UUID[Compendium.pf2e.spells-srd.Item.KsWhliKfUs3IpW3c]{ウォール・オブ・ソーンズ}</td><td></td></tr><tr><td>フィーンド</td><td>@UUID[Compendium.pf2e.spells-srd.Item.sRfSBHWHdbIa0aGc]{チリング・ダークネス}</td><td></td></tr><tr><td>ジャイアント</td><td>@UUID[Compendium.pf2e.spells-srd.Item.Rn2LkoSq1XhLsODV]{パメリング・ラブル}</td><td></td></tr><tr><td>人型</td><td>@UUID[Compendium.pf2e.spells-srd.Item.3x6eUCm17n6ROzUa]{クライシス・オブ・フェイス}</td><td></td></tr><tr><td>モニター</td><td>@UUID[Compendium.pf2e.spells-srd.Item.rfFZKfeCSweFv7P3]{インペンディング・ドゥーム}</td><td></td></tr></tbody></table><hr /><p><strong>特殊</strong>あなたが@UUID[Compendium.pf2e.feats-srd.Item.LLhVVhDPv9Z8Kd1k]{サージング・ブラッド・マジック}を持つ場合、あなたはその呪文を4ランクで加えることができる。あなたが@UUID[Compendium.pf2e.feats-srd.Item.Iqlv8dQHGweSNW7V]{エグザルタント・ブラッド・マジック}を持つ場合、あなたはその呪文を7ランクで加えることができる。</p>",
       "source": "Pathfinder War of Immortals",
       "prerequisites": [
         {
@@ -49296,7 +49296,7 @@
     },
     "Promise of Pain": {
       "name": "プロミス・オブ・ペイン/Promise of Pain",
-      "description": "|||<p><strong>Frequency</strong> once per minute</p><hr /><p>You call out to an enemy in distress, promising them a future of unending pain. Choose an enemy with the @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調} condition that you can see within 120 feet. That creature takes @Damage[max(10,(floor(@actor.level/2)*2))d4[mental]] damage with a @Check[will|against:class-spell|basic] save against your class DC or spell DC, whichever is higher. At 12th level and every 2 levels thereafter, the damage increases by 2d4.</p>|||",
+      "description": "<p><strong>使用制限</strong>1分に1回</p><hr /><p>あなたは苦しんでいる敵に呼びかけ、終わりのない苦痛に満ちた未来を約束する。@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態で、120フィート以内にいてあなたから見える敵を1体選ぶ。そのクリーチャーは@Damage[max(10,(floor(@actor.level/2)*2))d4[mental]]のダメージを受け、これに対する@Check[will|against:class-spell|basic]セーヴを、あなたのクラスDCか呪文DCのいずれか高い方に対して行う。12レベルの時点と、以降2レベルごとに、このダメージが2d4増加する。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -49994,7 +49994,7 @@
     },
     "Seize an Advantage": {
       "name": "シーズ・アン・アドバンテージ/Seize an Advantage",
-      "description": "|||<p><strong>Requirements</strong> Your last action this turn was to attempt a @UUID[Compendium.pf2e.feats-srd.Item.5eNKs6738aykAhK2]{ダーティ・トリック} against a foe.</p><hr /><p>You take any momentary advantage you can when fighting dirty. You make a ranged Strike or Interact to Reload; doing so does not trigger any reactions from the required foe. If you succeeded or critically succeeded on your Dirty Trick, making ranged attacks and Interacting to Reload do not trigger reactions from that foe for as long as they remain @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない} because of your Dirty Trick.</p>|||",
+      "description": "<p><strong>必要条件</strong>このターンにおけるあなたの直前のアクションは、敵1体に対して@UUID[Compendium.pf2e.feats-srd.Item.5eNKs6738aykAhK2]{ダーティ・トリック}を行うことだった。</p><hr /><p>あなたは卑劣な戦いの中で、一瞬の隙も逃さず利用する。あなたは遠隔〈ストライク〉を行うか、装填のために〈扱う〉を行う。このアクションは、必要条件で指定された敵のいかなるリアクションもトリガーしない。あなたがダーティ・トリックに成功またはクリティカル成功した場合、あなたが遠隔攻撃を行うことや装填のために〈扱う〉を行うことは、その敵のリアクションをトリガーしない。この効果は、その敵があなたのダーティ・トリックによって@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態である限り続く。</p>",
       "source": "Pathfinder Lost Omens High Seas",
       "prerequisites": [
         {
@@ -50057,7 +50057,7 @@
     },
     "Fleeing Diversion": {
       "name": "フリーイング・ダイバージョン/Fleeing Diversion",
-      "description": "|||<p>You are quick to capitalize on your distractions. If you critically succeed at your check to @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{〈注意をそらす〉} against the majority of the creatures (at least half of the creatures) whose attention you're trying to divert, you can use your reaction to immediately @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}, @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}, or Step. As normal, you are only @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている} to creatures against which you succeed on your check to @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{〈注意をそらす〉}, even if you manage to Hide or Sneak away.</p>|||",
+      "description": "<p>あなたは自らの陽動をすかさず活用する。あなたが注意をそらそうとしているクリーチャーの過半数(クリーチャーの少なくとも半数)に対し、あなたが判定を行って@UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{〈注意をそらす〉}にクリティカル成功したなら、あなたはリアクションを使用して即座に@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}、@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}、または〈ステップ〉を行うことができる。通常どおり、あなたが@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態となる相手は、あなたが判定を行って@UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{〈注意をそらす〉}に成功したクリーチャーだけである。これは、あなたが〈隠れる〉ことや〈忍び歩き〉で立ち去ることに成功した場合でも変わらない。</p>",
       "source": "Pathfinder Lost Omens Firebrands",
       "prerequisites": [
         {
@@ -50077,7 +50077,7 @@
     },
     "Vengeful Spirit Deck": {
       "name": "ヴェンジフル・スピリット・デッキ/Vengeful Spirit Deck",
-      "description": "|||<p><strong>Requirements</strong> You have an active harrow omen.</p>\n<hr />\n<p>You manifest a ghostly deck of harrow cards. Draw a card from a harrow deck, then select a target within 60 feet. The card flies through the air to strike at that target, inflicting 4d6 damage, with a @Check[reflex|against:class-spell|basic] saving throw against your class DC or spell DC. The type of damage inflicted is determined by your active harrow omen; if the card drawn is in the same suit as your active harrow omen, the target takes a –2 status penalty to its saving throw. The damage increases to 6d6 if you're 10th level and 8d6 if you're 15th level. You can continue to throw cards at targets on your turn as long as you Sustain the Vengeful Spirit Deck—throwing a card takes two actions. This effect lasts as long as you Sustain it, up to 1 minute, or until you no longer have an active harrow omen. Once the effect ends, you lose your active harrow omen.</p>\n<p><strong>Hammers:</strong> @Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[cold]]</p>\n<p><strong>Keys:</strong> @Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[fire]]</p>\n<p><strong>Shields:</strong> @Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[poison]]</p>\n<p><strong>Books:</strong> @Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[electricity]]</p>\n<p><strong>Stars:</strong> @Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[mental]]</p>\n<p><strong>Crowns:</strong> @Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[acid]]</p>|||",
+      "description": "<p><strong>必要条件</strong>あなたに有効なハロウの前兆がある。</p>\n<hr />\n<p>あなたは幽霊のようなハロウ・カードのデックを具現化する。ハロウ・デックからカードを1枚引き、その後、対象を60フィート以内から選ぶ。そのカードは空中を飛んでその対象を攻撃し、4d6のダメージを与える。これには@Check[reflex|against:class-spell|basic]セーヴィング・スローが伴い、その難易度にはあなたのクラスDCまたは呪文DCを用いる。与えるダメージの種別は、あなたの有効なハロウの前兆によって決まる。引いたカードのスートがあなたの有効なハロウの前兆と同じなら、対象はそのセーヴィング・スローに–2のステータス・ペナルティを受ける。ダメージは、あなたが10レベルなら6d6に、15レベルなら8d6に増加する。あなたは〈維持〉によってヴェンジフル・スピリット・デックを保っている限り、あなたのターンに対象へカードを投げ続けることができる。カードを1枚投げるには2アクションを要する。この効果は、あなたがこれを〈維持〉する限り、最大1分、またはあなたに有効なハロウの前兆がなくなるまで持続する。この効果が終了すると、あなたは有効なハロウの前兆を失う。</p>\n<p><strong>ハンマー：</strong>@Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[cold]]</p>\n<p><strong>鍵：</strong>@Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[fire]]</p>\n<p><strong>盾：</strong>@Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[poison]]</p>\n<p><strong>書物：</strong>@Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[electricity]]</p>\n<p><strong>星：</strong>@Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[mental]]</p>\n<p><strong>王冠：</strong>@Damage[(ternary(gte(@actor.level,15),8,ternary(gte(@actor.level,10),6,4)))d6[acid]]</p>",
       "source": "Pathfinder Stolen Fate Player's Guide",
       "prerequisites": [
         {
@@ -50204,7 +50204,7 @@
     },
     "Spectral Dagger": {
       "name": "スペクトラル・ダガー/Spectral Dagger",
-      "description": "|||<p>By touching the splinter of finality in your neck, you conjure a @UUID[Compendium.pf2e.equipment-srd.Item.ts5z3xR9j48Cic5H]{スペクトラル・ダガー} into your hand that resembles the splinter wrapped in a crude hilt. This weapon acts like a <em>+1 ghost touch dagger</em>, and each successful Strike with it deals 1 additional spirit damage. If the attack is a critical hit, this damage increases to 1d6.</p>\n<p>If the <em>spectral dagger</em> ever leaves your hand, it vanishes and you must spend an action to conjure it again. If this occurs as the result of you making a ranged thrown Strike with the dagger, you resolve the attack before the weapon vanishes.</p>\n<p>You can increase the power of your <em>spectral dagger</em> with runes like you can other weapons, transferring the rune from a <em>runestone</em> or other weapon by meditating over the rune as a downtime activity that takes 1 day.</p>|||",
+      "description": "<p>あなたはあなたの首にある終焉の破片に触れることで、@UUID[Compendium.pf2e.equipment-srd.Item.ts5z3xR9j48Cic5H]{スペクトラル・ダガー}をあなたの手の中に召喚する。この短剣は、粗雑な柄を取り付けた破片のような姿をしている。この武器は<em>+1ゴースト・タッチ・ダガー</em>として機能し、これによる〈ストライク〉が成功するたびに、1の追加のスピリットダメージを与える。その攻撃がクリティカルヒットの場合、このダメージは1d6に増加する。</p>\n<p><em>スペクトラル・ダガー</em>があなたの手を離れると、それは消滅し、あなたは再び召喚するために1アクションを消費しなければならない。あなたがこの短剣で遠隔投擲〈ストライク〉を行った結果としてこれが起こった場合、あなたはその攻撃を解決してから、この武器を消滅させる。</p>\n<p>あなたは他の武器と同様に、ルーンによってあなたの<em>スペクトラル・ダガー</em>の威力を増加させることができる。そのためには、<em>ルーンストーン</em>または他の武器からルーンを移す。これはダウンタイムのアクティビティとして、そのルーンについて瞑想することで行い、1日を要する。</p>",
       "source": "Pathfinder Lost Omens Shining Kingdoms",
       "prerequisites": [
         {
@@ -50249,7 +50249,7 @@
     },
     "You Failed to Account For... This!": {
       "name": "ユー・フェイルド・トゥ・アカウント・フォー・ディス！/You Failed to Account For... This!",
-      "description": "|||<p><strong>Trigger</strong> A creature you can see targets you with an attack against your AC.</p><hr /><p>When your foes try to attack you, you always seem to have some outlandish invention you can pull out at the last second to protect you from whatever attack they throw at you. Describe a device you're attempting to use to protect yourself from the foe's attack—for instance, when attacked by an elemental hurricane's lightning lash Strike, you might pull out a specially grounded lightning rod from that time you tried to power an invention by harnessing a thunderstorm! Using an invention to defend in this way means that the attack roll for the triggering attack targets your Crafting DC instead of your AC.</p>\n<p>Since you're using your Crafting DC instead of your AC, any penalties to your AC don't apply, but this doesn't remove any conditions or other effects that are causing you such penalties. For instance, if you were @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備} and used an invention to defend against a sneak attack, you'd still take the extra precision damage if you were hit, even though the –2 penalty to AC from being off-guard wouldn't apply to your Crafting DC.</p>|||",
+      "description": "<p><strong>トリガー</strong>あなたが見ることのできるクリーチャーが、あなたのACに対する攻撃であなたを対象とする。</p><hr /><p>あなたの敵があなたに攻撃を仕掛けようとすると、あなたはいつも、敵が繰り出すどのような攻撃からもあなたを守るために、土壇場で取り出せる奇抜な発明品を持っているようだ。敵の攻撃からあなた自身を守るために、あなたがどのような装置を使おうとしているのか説明すること。例えば、エレメンタル・ハリケーンのライトニング・ラッシュの〈ストライク〉で攻撃されたとき、あなたはかつて雷雨の力で発明品を動かそうとした際に用意した、特別な接地処理を施した避雷針を取り出してもよい！このように発明品を使って防御する場合、攻撃ロールは、トリガーとなった攻撃において、あなたのACの代わりにあなたの《製作》DCを目標とする。</p>\n<p>あなたは《製作》DCをACの代わりに使うため、あなたのACへのペナルティはいずれも適用されない。ただし、これによって、あなたにそのようなペナルティを与えている状態やその他の効果が取り除かれることはない。例えば、あなたが@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態で、発明品を使ってスニーク・アタックを防御した場合でも、あなたに攻撃が命中すれば、あなたは追加の精密ダメージを受ける。無防備状態による–2のペナルティは、ACに対するものであり、あなたの《製作》DCには適用されないが、追加ダメージは防げない。</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Shatter Defenses": {
