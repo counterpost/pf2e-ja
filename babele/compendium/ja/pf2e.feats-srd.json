@@ -8483,7 +8483,7 @@
     },
     "Pistol Twirl": {
       "name": "ピストル・トワール/Pistol Twirl",
-      "description": "<p><strong>必要条件</strong>あなたは装填された片手の 遠隔武器を振るっている。</p>\n<hr />\n<p>あなたの素早いジェスチャーとパフォーマンスの技巧が相手を気を散らせ、あなたのその後の攻撃が相手に対して脆弱になる。あなたは要求された武器の第一の射程増分内にいる相手に対して@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{〈フェイント〉}し、近接抵抗にある相手に対してではない。成功した場合、敵はあなたの近接と 遠隔攻撃に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}され、あなたの近接攻撃のみに対してではない。クリティカル失敗した場合、あなたは対象の近接と 遠隔攻撃に対して無防備状態になり、単にその近接攻撃に対してだけではない。</p>",
+      "description": "<p><strong>必要条件</strong>あなたは装填済みの片手用の遠隔武器を構えている。</p>\n<hr />\n<p>あなたの素早い身振りと華のある見せ方が相手の気を散らし、相手はあなたの続く攻撃を受けやすくなる。あなたは、近接リーチ内の相手ではなく、必要条件の武器の最初の射程単位内にいる相手に対して@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{〈フェイント〉}を行う。成功した場合、その敵は、あなたの近接攻撃だけでなく、あなたの近接攻撃と遠隔攻撃に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。クリティカル失敗した場合、あなたは、対象の近接攻撃だけでなく、対象の近接攻撃と遠隔攻撃に対して無防備状態となる。</p>",
       "source": "Pathfinder Guns & Gears",
       "prerequisites": [
         {
@@ -27728,7 +27728,7 @@
     },
     "Spellmaster's Tenacity": {
       "name": "スペルマスターズ・テナシティ/Spellmaster's Tenacity",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong>あなたは敵の呪文に対してセーヴィング・スローでクリティカル失敗し、その呪文はあなたが@UUID[Compendium.pf2e.feats-srd.Item.dWkf6LhYBfBkeyOA]{スペルマスターズ・レジリエンス}フィートで選んだ系統の魔法で発動または創造された。</p>\n<hr />\n<p>あなたはあなたの呪文の力を呼び起こして、あなたに向かってくる最悪の魔法から守られる。あなたはセーヴィング・スローを失敗する代わりにクリティカル失敗する。1分の間、呪文使いの抵抗フィートからのセーヴィング・スローへの状況ボーナスを +2に増加させ、与えるダメージに対して耐性を10に増加させる。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong>あなたは敵の呪文に対してセーヴィング・スローでクリティカル失敗し、その呪文はあなたが@UUID[Compendium.pf2e.feats-srd.Item.dWkf6LhYBfBkeyOA]{スペルマスターズ・レジリエンス}特技で選んだ系統の魔法で発動または創造された。</p>\n<hr />\n<p>あなたは自分の呪文の力を呼び起こし、向かってくる魔法の最悪の影響から身を守る。あなたのセーヴィング・スローは、クリティカル失敗ではなく失敗となる。1分の間、スペルマスターズ・レジリエンス特技によるセーヴィング・スローへの状況ボーナスは+2に増加し、その特技が与えるダメージへの耐性は10に増加する。</p>",
       "source": "Pathfinder Lost Omens Pathfinder Society Guide",
       "prerequisites": [
         {
