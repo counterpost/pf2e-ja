@@ -1211,7 +1211,7 @@
     },
     "Hijack Undead": {
       "name": "ハイジャック・アンデッド/Hijack Undead",
-      "description": "<p> <strong>使用制限</strong>1時間に1回</p>\n<hr />\n<p>あなたの機械装置は、アンデッドの体を奪い取り、あなたの意志に従わせることができる。隣接するアンデッドクリーチャーに対して近接 〔ストライク〕を行う。成功した場合、その対象はダメージを受けず、あなたによって@UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{支配}される。対象のレベルがあなたのレベル-3以下でなければならない。それはあなたのクラスのDCまたは呪文DCのうち高い方に対して@Check[will|against:class-spell]セーヴィング・スローを行い、あなたによってコントロールされるのを抵抗する。対象がすでに他の誰かの指揮下にある場合、コントロールしているクリーチャーもセーヴィング・スローを振り、アンデッドは良い方の結果を使う。</p>\n<hr />\n<p> <strong>クリティカル成功</strong>対象は影響を受けず、24時間の間、一時的な完全耐性を得る。</p>\n<p> <strong>成功</strong>対象は影響を受けない。</p>\n<p> <strong>失敗</strong>そのアンデッドクリーチャーは、あなたの指揮下のミニオンになる。1分の間。制御は、あなたまたは仲間がミニオンであるアンデッドを攻撃した場合に終了する。</p>\n<p> <strong>クリティカル失敗</strong>失敗した場合のように、しかし持続時間は1時間である。</p>",
+      "description": "<p> <strong>使用制限</strong>1時間に1回</p>\n<hr />\n<p>あなたのクロックワーク装置は、アンデッドの体を乗っ取り、あなたの意志に従わせることができる。隣接するアンデッドのクリーチャーに対して近接〈ストライク〉を行う。成功した場合、対象のレベルがあなたのレベル-3以下であれば、対象はダメージを受ける代わりに、あなたに@UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{支配}された状態となる。対象は、あなたに支配されることに抵抗するため、あなたのクラスDCと呪文DCのうち高い方に対する@Check[will|against:class-spell]セーヴィング・スローを試みることができる。対象がすでに他者の指揮下にある場合、支配しているクリーチャーもセーヴィング・スローをロールし、アンデッドは良い方の結果を使用する。</p>\n<hr />\n<p> <strong>クリティカル成功</strong>対象は影響を受けず、24時間の間、一時的な完全耐性を得る。</p>\n<p> <strong>成功</strong>対象は影響を受けない。</p>\n<p><strong>失敗</strong>そのアンデッドのクリーチャーは、1分間、あなたの支配下のミニオンとなる。あなたまたは味方がミニオンのアンデッドを攻撃すると、この支配は終了する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、持続時間は1時間である。</p>",
       "source": "Pathfinder #180: The Smoking Gun",
       "prerequisites": [
         {
@@ -6172,7 +6172,7 @@
     },
     "Command Elemental": {
       "name": "コマンド・エレメンタル/Command Elemental",
-      "description": "<p>あなたは元素クリーチャー内にある動きを活性化する力をつかみ、それをあなたの意志に曲げる。あなたの運動的要素の1つに適合するトレイトを選び、そのトレイトを持つ元素クリーチャーを30フィート以内で対象にする。元素は、あなたのレベル - 3以下である場合はあなたによって制御される、またはレベルがあなたのレベル - 2以上である場合は、あなたがこの効果を 〔維持〕 している限り@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。元素は、あなたのクラスの DCに対して@Check[will|against:kineticist]セーヴィング・スローを行うことができ、あなたによって@UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{支配}されるのを抵抗するか、遅延した効果を終了させることができる。対象が他の誰かの命令下にある場合、この能力によって遅延させることはできず、制御するクリーチャーもセーヴィング・スローをロールし、元素はより良い結果を使用する。 </p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、 24時間の間、一時的な完全耐性を得る。 </p>\n<p><strong>成功</strong>対象は影響を受けない。 </p>\n<p><strong>失敗</strong>元素クリーチャーは、あなたが 〔維持〕 している限り制御されたり遅延されたりする最大1分。この効果は、あなたまたは同盟者が元素を攻撃した場合に終了する。 </p>\n<p><strong>クリティカル失敗</strong>失敗の場合と同じだが、あなたは1時間までインパルスを 〔維持〕 することができる。 </p>",
+      "description": "<p>あなたは、エレメンタルのクリーチャーを動かす力を掴み、あなたの意志に従わせる。あなたのキネティック元素の1つに対応するトレイトを選択し、そのトレイトを持つ30フィート以内のエレメンタルのクリーチャー1体を対象とする。エレメンタルは、レベルがあなたのレベル-3以下であればあなたに支配された状態となり、レベルがあなたのレベル-2以上であれば、あなたがこの効果を〈維持〉している限り@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。エレメンタルは、あなたに@UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{支配}されることに抵抗するため、またはスロウの効果を終了させるために、あなたのクラスDCに対する@Check[will|against:kineticist]セーヴィング・スローを試みることができる。対象がすでに他者の指揮下にある場合、この能力によってスロウ状態になることはなく、支配しているクリーチャーもセーヴィング・スローをロールし、エレメンタルは良い方の結果を使用する。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、24時間の間、一時的な完全耐性を得る。 </p>\n<p><strong>成功</strong>対象は影響を受けない。 </p>\n<p><strong>失敗</strong>あなたがこのインパルスを〈維持〉している限り、最大1分間、エレメンタルのクリーチャーは支配された状態またはスロウ状態となる。あなたまたは味方がエレメンタルを攻撃すると、この効果は終了する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、あなたはこのインパルスを最大1時間〈維持〉できる。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Mythic Counterspell": {
@@ -6198,7 +6198,7 @@
     },
     "Trample (Summoner)": {
       "name": "トランプル（サモナー）/Trample (Summoner)",
-      "description": "<p>あなたのアイダロンは、二倍の移動速度までストライドし、少なくとも1サイズ小さいクリーチャーのスペースを通過することができ、その空間に入ったクリーチャーをすべて踏みつける。同じクリーチャーをトランプルしようとするのは、一度のトランプルの中で一度だけ可能である。 </p>\n<p>彼はこれらのクリーチャーに対して二次攻撃のダメージに等しい殴打ダメージを与え、あなたの呪文の DCに対して基本的な反応セーヴを行うことができる。 </p>",
+      "description": "<p>あなたのアイドロンは自身の移動速度の2倍まで〈ストライド〉し、少なくとも1段階小さいサイズのクリーチャーのスペースを通過でき、スペースに入った各クリーチャーを蹂躙する。1回の蹂躙の間、同じクリーチャーに対して蹂躙を試みることができるのは1回だけである。</p>\n<p>アイドロンは、これらのクリーチャーに自身の副次攻撃のダメージに等しい殴打ダメージを与える。クリーチャーはあなたの呪文DCに対する基本反応セーヴを試みることができる。</p>",
       "source": "Pathfinder Secrets of Magic"
     },
     "Quick Unlock": {
@@ -6223,7 +6223,7 @@
     },
     "Feline Dance": {
       "name": "フィーライン・ダンス/Feline Dance",
-      "description": "<p><strong>アクセス</strong>猫人の血統</p>\n<p><strong>使用制限</strong> 1時間に1回</p>\n<p><strong>トリガー</strong>あなたは基本的な反応セーヴを行う。</p>\n<p><strong>必要条件</strong>あなたは爪の姿勢か爪先の姿勢にいる。</p>\n<hr />\n<p>あなたは回避している過程で、姿勢を滑らかに移動させる。 セーヴを2回振り、高い結果を取る。あなたが爪の姿勢にいる場合、爪先の姿勢に移行し、その逆も同様。</p>",
+      "description": "<p><strong>入手条件</strong>キャットフォークのアンセストリー</p>\n<p><strong>使用制限</strong> 1時間に1回</p>\n<p><strong>トリガー</strong>あなたは基本反応セーヴを行う。</p>\n<p><strong>必要条件</strong>あなたがクロー・スタンスまたはタロン・スタンスを取っている。</p>\n<hr />\n<p>あなたは、身をかわす流れの中で、2つの構えの間を滑らかに移る。セーヴを2回ロールし、高い方の結果を採用する。クロー・スタンスを取っていた場合はタロン・スタンスに移行し、その逆も同様である。</p>",
       "source": "Pathfinder Howl of the Wild",
       "prerequisites": [
         {
@@ -6769,7 +6769,7 @@
     },
     "Breath of the Dragon (Dragonblood)": {
       "name": "ブレス・オブ・ザ・ドラゴン（ドラゴンブラッド）/Breath of the Dragon (Dragonblood)",
-      "description": "<p>あなたはドラゴンの祖先の生理を引き出し、@Template[cone|distance:15]または@Template[line|distance:30]でエネルギーの洪水を吐き出すことができ、1d4ダメージを与える。エリア内の各クリーチャーは、あなたのクラスのDCまたは呪文のDCのいずれか高い方に対して基本的なセーヴィング・スローを行わなければならない。この能力は[[/r 1d4 #ブレス・オブ・ザ・ドラゴンのリチャージ]]{1d4 rounds}にもう一度使用できない。</p>\n<p>3レベルおよびその後の2レベルごとにダメージは1d4増加する。息の形、ダメージ種別、およびセーヴィング・スローが、あなたのドラゴンの見本と一致する。この能力は、与えるダメージの種類に関連するトレイトを持つ。</p>",
+      "description": "<p>ドラゴンの祖先の生理機能を引き出し、あなたは@Template[cone|distance:15]または@Template[line|distance:30]にエネルギーの奔流を吐き出して1d4ダメージを与えることができる。範囲内の各クリーチャーは、あなたのクラスDCと呪文DCのうち高い方に対する基本セーヴィング・スローを試みなければならない。あなたは[[/r 1d4 #ブレス・オブ・ザ・ドラゴンのリチャージ]]{1d4ラウンド}の間、この能力を再び使用できない。</p>\n<p>3レベルの時点と、その後2レベルごとに、ダメージは1d4増加する。ブレスの形状、ダメージ種別、セーヴィング・スローは、あなたのドラゴンの見本のものと一致する。この能力は、与えるダメージの種別に対応するトレイトを持つ。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Basic Oracle Spellcasting": {
@@ -8252,7 +8252,7 @@
     },
     "Can't You See?": {
       "name": "キャント・ユー・シー？/Can't You See?",
-      "description": "<p>目が反抗し、心がひるむ。あなたが見えている者たちがそこに何があるかを説明しようとも、彼らの友人の視線はあなたをかすめるだけで、着地を恐れる鳥のようだ。あなたの場所を〔指し示す〕しようとするキャラクターは@Check[flat|dc:14]を試みなければならない。失敗した場合、彼らの味方は誤解して、あなたがどこにいるのかわからなくなる。クリティカル失敗すると、彼らの味方はあなたを全く別の場所に指し示したと思い込む。それはGMによって選ばれた場所だ。同様に、クリーチャーがあなたを[[/act seek]]するのにクリティカル失敗すると、あなたが@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}しているか@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}されている間、別の場所にいると思い込む。それはGMによって選ばれた場所だ。いずれの場合も、あなたは別の場所にいると思い込んでいるクリーチャーにとって隠れているように見えるが、実際にはそれによって狙われず、さらに〔見回す〕アクションの使用ができない状態だ。</p>",
+      "description": "<p>目は抗い、心は怯む。あなたが見える者がそこに何があるのかをどれほど説明しようとしても、その仲間の視線は、降り立つのを恐れる鳥のように、あなたの上を滑っていくだけである。あなたの位置を〈指し示す〉ことを試みるキャラクターは、@Check[flat|dc:14]を試みなければならない。失敗した場合、その味方は誤解し、あなたがどこにいるのか分からない。クリティカル失敗した場合、その味方は、GMが選んだまったく別の場所にあなたがいると示されたと思い込む。同様に、あなたがクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態または@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態のときに、そのクリーチャーがあなたに対する[[/act seek]]にクリティカル失敗すると、GMが選んだ別の場所にあなたがいると思い込む。いずれの場合も、別の場所にいると思い込んでいるクリーチャーにとって、あなたは隠れている状態に見えるが、対象の選択や以後の〈見回す〉アクションの使用に関しては、実際には未探知状態である。</p>",
       "source": "Pathfinder Dark Archive (Remastered)",
       "prerequisites": [
         {
@@ -10968,7 +10968,7 @@
     },
     "Terrain Stalker": {
       "name": "テレイン・ストーカー/Terrain Stalker",
-      "description": "<p>次のリストから1つの移動困難地形の種類を選択する: がれき、雪、または低木。あなたがその種類の地形で全ての非味方に@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}されている間、あなたは@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}を行うことなく、《隠密》判定として行動することができる、移動中に5フィートを超えず、敵の10フィートの内側を通過しない限り。</p>\n<p>あなたの探索の間、他の生物に15フィートの範囲内に自動的に近づくことができる。@UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]{〈気配を消す〉}、それらが積極的に@UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{〈捜索〉ing}していない限り、または警戒していない限り。</p><hr /><p><strong>特殊</strong>あなたはこの特技を複数回選択できる。毎回、異なる種類の地形を選ぶ。</p>",
+      "description": "<p>以下のリストから移動困難地形の種類を1つ選択する: 瓦礫、雪、または下生え。その種類の地形で、味方ではないすべての者に対して@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態である間、5フィートを超えて移動せず、移動中に敵から10フィート以内を通過しない限り、あなたは《隠密》判定を試みることなく@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}を行うことができる。</p>\n<p>探索中、これによりあなたは、@UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]{〈気配を消す〉}を行っている間、他のクリーチャーが積極的に@UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{〈捜索〉}を行っているか警戒しているのでない限り、そのクリーチャーから15フィート以内まで自動的に近づくこともできる。</p><hr /><p><strong>特殊</strong>あなたはこの特技を複数回選択できる。毎回、異なる種類の地形を選ぶ。</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -17665,7 +17665,7 @@
     },
     "Ambushing Knockdown": {
       "name": "アンブッシング・ノックダウン/Ambushing Knockdown",
-      "description": "<p><strong>アクセス</strong>ウォッシュボード・ドッグとギャングの抗争に味方する。</p>\n<p><strong>必要条件</strong>近接の武器を振るっており、殴打ダメージを与え、敵から@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}または@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}されている。</p>\n<hr />\n<p>隠れた場所から出て、敵を地面に倒す叩きを与える。移動速度の半分まで〔ストライド〕するが、隠れている敵または検知されていない敵の隣で移動を終了しなければならない。その後、その敵に必要な武器で〔ストライク〕を行う。命中した場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}にノックダウンされる。</p>",
+      "description": "<p><strong>入手条件</strong>ギャングの抗争でウォッシュボード・ドッグズに味方する。</p>\n<p><strong>必要条件</strong>あなたが殴打ダメージを与える近接武器を構えており、敵に対して@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態または@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態である。</p>\n<hr />\n<p>あなたは隠れ場所から現れ、敵を地面に打ち倒しうる一撃を放つ。あなたは移動速度の半分まで〈ストライド〉するが、あなたが隠れている状態または未探知状態である敵の隣で移動を終了しなければならない。その後、必要条件の武器でその敵に〈ストライク〉を行う。ヒットした場合、対象は打ち倒されて@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>",
       "source": "Pathfinder #159: All or Nothing",
       "prerequisites": [
         {
@@ -19898,7 +19898,7 @@
     },
     "Basic Beast Gunner Spellcasting": {
       "name": "ベーシック・ビースト・ガンナー・スペルキャスティング/Basic Beast Gunner Spellcasting",
-      "description": "<p>あなたは獣砲の最初の秘密を解き明かし、それらの相乗効果を持つ魔法の力を通じて、あなた自身の魔法の力の源を得る。あなたは@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.DOc3Pf8wmVxanTIv#basic-spellcasting-feat]{basic spellcasting 恩恵}を得る。この範疇から新しいランクの呪文スロットを得るたびに、あなたのレパートリーに、そのランクにふさわしい呪文を追加する。あなたの選んだ系統の一般的な呪文、または学んだり発見した別の系統の呪文のいずれかを選択する。</p>",
+      "description": "<p>あなたはビースト・ガンの最初の秘密を解き明かし、その相乗的な魔法の増幅する力を通じて、自分自身の魔力の蓄えを得た。あなたは@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.DOc3Pf8wmVxanTIv#basic-spellcasting-feat]{基本的な呪文発動の恩恵}を得る。このアーキタイプから新しいランクの呪文スロットを得るたびに、対応する呪文ランクの呪文を1つ、あなたのレパートリーに追加する。その呪文は、あなたが選択した系統のコモンの呪文、またはあなたが習得もしくは発見したその系統の別の呪文でなければならない。</p>",
       "source": "Pathfinder Guns & Gears",
       "prerequisites": [
         {
@@ -21069,7 +21069,7 @@
     },
     "Wither Away": {
       "name": "ウィザー・アウェイ/Wither Away",
-      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたは生きているクリーチャーの時間の流れを加速させ、早すぎる老いによって衰弱させる。60フィート以内にいる生きているクリーチャーは@Damage[14d6[void]]ダメージを受け、あなたが選択した身体の一部が萎縮し、その結果に応じて以下のペナルティを受ける。このペナルティは、対象があなたのクラスDCまたは呪文DC(いずれか高い方)に対して行う@Check[fortitude|against:class-spell] セーヴィング・スローの結果に基づく。</p><ul><li><strong>腕</strong> 対象の腕は弱くなる。対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</li><li><strong>頭</strong> 対象は思考がまとまらなくなる。対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</li><li><strong>脚</strong> 対象は移動するたびに脚が折れそうになる。対象は移動速度に–10フィートのステータス・ペナルティを受ける。</li><li><strong>胴体</strong> 対象の皮膚は薄く紙のようになる。対象は斬撃ダメージに対する弱点 10を得る。</li></ul><hr /><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象は半分のダメージを受けるし、その萎縮ペナルティはあなたの次のターン終了時まで持続する。</p>\n<p><strong>失敗</strong> そのクリーチャーは全てのダメージを受けるし、その萎縮ペナルティは1分持続する。</p>\n<p><strong>クリティカル失敗</strong> そのクリーチャーは2倍のダメージを受けるし、あなたは萎縮させる身体の部位をもう1つ選択できる。両方のペナルティは1分持続する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.ICUcmwY504WHCs3N]{効果: ウィザー・アウェイ}</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたは生きているクリーチャーの時の流れを早め、若くして老いさらばえさせる。60フィート以内の生きているクリーチャー1体は@Damage[14d6[void]]ダメージを受け、あなたが選択した身体の部位が萎縮し、あなたのクラスDCと呪文DCのうち高い方に対する@Check[fortitude|against:class-spell]セーヴィング・スローの結果に応じて、以下のペナルティを受ける。</p><ul><li><strong>腕</strong> 対象の腕は弱くなる。対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</li><li><strong>頭</strong> 対象は思考がまとまらなくなる。対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</li><li><strong>脚</strong> 対象は移動するたびに脚が折れそうになる。対象は移動速度に-10フィートのステータス・ペナルティを受ける。</li><li><strong>胴体</strong> 対象の皮膚は薄く紙のようになる。対象は斬撃ダメージに対する弱点10を得る。</li></ul><hr /><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象は半分のダメージを受け、その萎縮ペナルティはあなたの次のターン終了時まで持続する。</p>\n<p><strong>失敗</strong> そのクリーチャーは全てのダメージを受け、その萎縮ペナルティは1分持続する。</p>\n<p><strong>クリティカル失敗</strong> そのクリーチャーは2倍のダメージを受け、あなたは萎縮させる身体の部位をもう1つ選択できる。両方のペナルティは1分持続する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.ICUcmwY504WHCs3N]{効果: ウィザー・アウェイ}</p>",
       "source": "Pathfinder War of Immortals",
       "prerequisites": [
         {
@@ -22921,7 +22921,7 @@
     },
     "Energy Ablation": {
       "name": "エナジー・アブレーション/Energy Ablation",
-      "description": "<p>あなたが敵に破壊的なエネルギーを向けるとき、その一部の力をあなたを守るバリアに逸らすことができる。あなたの次のアクションがエネルギーダメージのうち少なくとも1つのタイプの呪文 〔呪文の発動〕 である場合(酸, 冷気、電気、火、力、音、生命力、または虚無)、あなたは選択したエネルギーダメージタイプの耐性を呪文ランクに等しい値で得る。この耐性はあなたの次のターン終了時まで持続する。呪文がダメージを与えたかどうかにかかわらず、あなたは耐性を得る。</p>",
+      "description": "<p>破壊的なエネルギーを敵に向けるとき、あなたはその力の一部を、自分を害から守る防護の障壁へと振り向けることができる。あなたの次のアクションが、少なくとも1種類のエネルギーダメージ(酸、冷気、電撃、火炎、フォース、音波、生命力、または虚無)を与える〈呪文の発動〉である場合、あなたは選択したエネルギーダメージ種別1つに対して、その呪文のランクに等しい耐性を得る。この耐性はあなたの次のターン終了時まで持続する。呪文がダメージを与えたかどうかにかかわらず、あなたはこの耐性を得る。</p>",
       "selfEffect": "効果：エネルギーアブレーション",
       "source": "Pathfinder Player Core"
     },
@@ -23180,7 +23180,7 @@
     },
     "Moisture Bath": {
       "name": "モイスチャー・バス/Moisture Bath",
-      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたの湿った肌は温度を変化させる効果に対して特に抵抗力がある。@Check[flat|dc:10]を行う; 成功すると、あなたは持続する炎および持続する冷気ダメージから回復する。さらに、あなたは半分のレベルに等しい火と冷気への耐性を得る。1分。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたの湿った肌は、温度を変化させる効果によるダメージに特に強い。@Check[flat|dc:10]を試みる。成功した場合、あなたは受けているすべての継続火炎ダメージと継続冷気ダメージから回復する。さらに、あなたは1分間、あなたのレベルの半分に等しい火炎への耐性と冷気への耐性を得る。</p>",
       "selfEffect": "効果：水分浴",
       "source": "Pathfinder Player Core 2"
     },
@@ -26752,7 +26752,7 @@
     },
     "Scatter Blast": {
       "name": "スキャッター・ブラスト/Scatter Blast",
-      "description": "<p><strong>必要条件</strong>あなたは散弾トレイトを持つ弾薬が装填された火器を扱っている。</p>\n<hr />\n<p>あなたは武器に追加の弾薬と火薬を詰め、危険だが壊滅的な破壊の波を生み出す。火器を使って遠隔の〔ストライク〕を行う。この火器の射程の増分は20フィート増加し、その散弾の半径は20フィート増加する。〔ストライク〕は次の失敗条件を得る。</p>\n<p><strong>失敗</strong>火器が誤作動するが、以下に記載された他のクリティカル失敗効果は引き起こさない。</p>\n<p><strong>クリティカル失敗</strong>火器が誤作動し、爆発する。それは壊れ、火器の周囲の@Template[burst|distance:20]内にいるすべてのクリーチャーに通常の武器のダメージを与え、あなたのクラスのDCに対して基本的な反応セーヴを行う。このダメージには、武器の基本的およびトレイトのルーンからのダメージが含まれる。</p>",
+      "description": "<p><strong>必要条件</strong>あなたが、散弾トレイトを持つ装填済みの火器を構えている。</p>\n<hr />\n<p>あなたは武器に追加の弾と火薬を詰め、危険だが壊滅的な破壊の波を生み出す。その火器で遠隔〈ストライク〉を行う。火器の射程単位は20フィート増加し、散弾の半径は20フィート増加する。この〈ストライク〉は以下の失敗条件を得る。</p>\n<p><strong>失敗</strong>火器は不発となるが、以下に記載されたその他のクリティカル失敗の効果は発生しない。</p>\n<p><strong>クリティカル失敗</strong>火器は不発となり、さらに爆発する。火器は破損状態となり、火器を中心とした@Template[burst|distance:20]内のすべてのクリーチャーに通常の武器ダメージを与える(あなたのクラスDCに対する基本反応セーヴ)。このダメージには、武器のファンダメンタル・ルーンとプロパティ・ルーンによるダメージも含まれる。</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Medium's Awareness": {
@@ -28579,7 +28579,7 @@
     },
     "Uncanny Suction": {
       "name": "アンキャニー・サクション/Uncanny Suction",
-      "description": "<p>あなたの手足は奇妙な吸盤状の成長物を生成し、壁や物体、ほとんどの他の表面に付着することを可能にする。あなたは地上の移動速度の半分に等しい@UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{〈登攀〉}移動速度を得る(最低5フィート)。あなたが@UUID[Compendium.pf2e.feats-srd.Item.P04Hw8E6WAWARKHP]{クイック・クライム}特技を持っていれば、あなたの登攀移動速度はあなたの地上の移動速度に等しくなる。さらに、あなたは反応 DCに対する+2の状況ボーナスを得て、 @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{〈ディスアーム〉}されるのを避ける。</p>",
+      "description": "<p>あなたの手足には奇妙な吸盤状の突起が生じ、壁や物体、その他ほとんどの表面に張り付くことができる。あなたは地上移動速度の半分に等しい@UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{登攀}移動速度を得る(最低5フィート)。特技@UUID[Compendium.pf2e.feats-srd.Item.P04Hw8E6WAWARKHP]{クイック・クライム}を持っている場合、登攀移動速度は地上移動速度に等しくなる。さらに、@UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{〈ディスアーム〉}されることを避けるための反応DCに+2の状況ボーナスを得る。</p>",
       "source": "Pathfinder Adventure: The Slithering",
       "prerequisites": [
         {
@@ -33683,7 +33683,7 @@
     },
     "Danse Macabre": {
       "name": "ダンス・マカーブル/Danse Macabre",
-      "description": "<p><strong>使用制限</strong> 1回10分</p>の間に\n<p><strong>必要条件</strong>あなたの群れが蘇る。</p><hr /><p>あなたの群れは進む際に unwillingな犠牲者を引きずることができる。あなたの群れは移動速度まで Stridesし、 大型およびそれより小さいクリーチャーの空間を通り抜けることができるが、移動は占有されていない空間で終わる必要がある。移動を通り抜ける各クリーチャーは群れの@UUID[Compendium.pf2e.actionspf2e.Item.yWTdfPklh8jL94GZ]{〈モビング・アサルト〉}にさらされ、通常通り基本の反応セーヴに成功を行う。 セーヴィング・スローに失敗したクリーチャーは、群れの最終位置に隣接する占有されていないマスに@UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{〈位置をずらす〉}される。あなたはクリーチャーを障害物に移動させたり、通り抜けさせたりすることはできない。</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<p><strong>必要条件</strong>あなたのホードが起き上がっている。</p><hr /><p>あなたのホードは、よろめきながら進む際に、嫌がる犠牲者を引きずっていくことができる。あなたのホードは移動速度まで〈ストライド〉し、大型以下のクリーチャーのスペースを通過できるが、占有されていないスペースで移動を終了しなければならない。ホードがそのスペースを通過した各クリーチャーは、ホードの@UUID[Compendium.pf2e.actionspf2e.Item.yWTdfPklh8jL94GZ]{〈モビング・アサルト〉}を受け、通常どおり基本反応セーヴを試みる。セーヴィング・スローに失敗したクリーチャーは、さらに、ホードの最終位置に隣接する、あなたが選んだ占有されていないマスへ@UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{〈位置をずらす〉}を受ける。クリーチャーを障害物の中へ、または障害物を通過させて移動させることはできない。</p>",
       "source": "Pathfinder Battlecry!",
       "prerequisites": [
         {
@@ -39104,7 +39104,7 @@
     },
     "Burn It!": {
       "name": "バーン・イット！/Burn It!",
-      "description": "<p>火はあなたを魅了する。あなたの呪文やアルケミーアイテムが火炎ダメージに関連している場合、そのダメージに対して呪文のランクの半分またはアイテムのレベルの四分の一(最低ボーナス +1)のステータス・ボーナスを得る。また、あなたは持続する火炎ダメージに対して+1のステータス・ボーナスを得る。</p>",
+      "description": "<p>火はあなたを魅了する。火炎ダメージを与えるあなたの呪文と錬金術アイテムは、呪文のランクの半分またはアイテムのレベルの4分の1(最低ボーナス+1)に等しい、ダメージへのステータス・ボーナスを得る。また、あなたが与える継続火炎ダメージに+1のステータス・ボーナスを得る。</p>",
       "source": "Pathfinder Player Core"
     },
     "Dual-Weapon Reload": {
@@ -40062,7 +40062,7 @@
     },
     "Trampling Charge": {
       "name": "トランプリング・チャージ/Trampling Charge",
-      "description": "<p><strong>必要条件</strong>あなたは近接を持つ乗り物に乗っている。〔ストライク〕を使用する(爪、つめ、ひづめなど)。</p><hr /><p>あなたは乗り物に突進を命じ、あなたの道に立ち塞がるすべての敵を踏みつける。あなたは乗り物に対して、最大2倍の移動速度まで〔ストライド〕するよう命じる(または、対応する移動タイプがある場合、@UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{〈穴掘り〉}、@UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{〈登攀〉}、@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{飛行}、または@UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{〈水泳〉}へ)。あなたの乗り物は、通過するマスのそれぞれのクリーチャーに対して、1つの近接ストライクのダメージを与え、あなたの乗り物の《運動》 DCに対して基本的な反応セーヴを行う。クリティカル失敗により、そのクリーチャーはあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になる。ダメージは一度だけ振る。あなたはこの移動中に特定のクリーチャーに対してダメージを与えることができるのは一度だけである。</p>",
+      "description": "<p><strong>必要条件</strong>あなたが、脚(爪、鉤爪、蹄など)を使用する近接〈ストライク〉を持つ乗騎に騎乗している。</p><hr /><p>あなたは乗騎を駆り立てて乱戦の中へ突撃させ、行く手に立ちはだかるすべての敵を蹂躙する。あなたは乗騎に、自身の移動速度の2倍まで〈ストライド〉するよう命令し(対応する移動種別を持っている場合は、@UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{〈穴掘り〉}、@UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{〈登攀〉}、@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{〈飛行〉}、または@UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{〈水泳〉}でもよい)、経路上の、乗騎より1段階小さいサイズまでの敵のスペースを通過させる。乗騎は、スペースを通過した各クリーチャーに、自身の近接〈ストライク〉1つのダメージを与える(乗騎の《運動》DCに対する基本反応セーヴ)。クリティカル失敗したクリーチャーは、さらにあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。ダメージは1回だけロールする。この移動の間、同じクリーチャーにダメージを与えることができるのは1回だけである。</p>",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
         {
@@ -41574,7 +41574,7 @@
     },
     "Stifle Flames": {
       "name": "スタイフル・フレイムズ/Stifle Flames",
-      "description": "<p>あなたの森林経験は野火と戦う技術の開発に役立った。非魔法の火を消すためにスキル判定を行うとき、あなたは判定に+2の状況ボーナスを得る。持続する火炎ダメージを終わらせるフラットチェックのあなたのDCは15から10に、特に適切な助けを受けた後は10から5に減少する。</p>",
+      "description": "<p>森での経験により、あなたは山火事と戦う技術を身につけた。魔法によらない火を消すためのスキル判定を試みるとき、あなたはその判定に+2の状況ボーナスを得る。継続火炎ダメージを終わらせるためのフラットチェックのDCは15から10に、特に適切な支援を受けた後は10から5に減少する。</p>",
       "source": "Pathfinder Lost Omens Shining Kingdoms",
       "prerequisites": [
         {
@@ -44951,7 +44951,7 @@
     },
     "Roar Mimicry": {
       "name": "ロアー・ミミクリー/Roar Mimicry",
-      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたは耳に届くのと同じくらい深く感じられるほど大きな咆哮を放つ。@Template[emanation|distance:15]内のすべてのクリーチャーは@Damage[(max(8,(floor(@actor.level/2)*2)-4))d6[sonic]|options:area-damage]のダメージを受け、あなたのクラスDCまたは呪文DCのうち高い方に対して@Check[fortitude|against:class-spell|options:area-effect,damaging-effect]セーヴを行わなければならない。このダメージは14レベルで、その後2レベルごとに2d6増加する。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは全てのダメージを受けるし、{@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}}状態となる。もしそのクリーチャーがあなたに隣接しているなら、彼らはさらに@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態に1ラウンドの間なる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受けるし、{@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン2}}状態となる。もしそのクリーチャーがあなたに隣接しているなら、彼らはさらに1分の間、deafened状態となる。</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたは、耳で聞こえるのと同じくらい体の奥で感じられるほどの大咆哮を放つ。@Template[emanation|distance:15]内のすべてのクリーチャーは@Damage[(max(8,(floor(@actor.level/2)*2)-4))d6[sonic]|options:area-damage]ダメージを受け、あなたのクラスDCと呪文DCのうち高い方に対する@Check[fortitude|against:class-spell|options:area-effect,damaging-effect]セーヴを試みなければならない。このダメージは、14レベルの時点と、その後2レベルごとに2d6増加する。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは全てのダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。そのクリーチャーがあなたに隣接している場合、さらに1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン2}状態となる。そのクリーチャーがあなたに隣接している場合、さらに1分間、聴覚喪失状態となる。</p>",
       "source": "Pathfinder Howl of the Wild",
       "prerequisites": [
         {
@@ -49132,7 +49132,7 @@
     },
     "Gladiator's Roar": {
       "name": "グラディエーターズ・ロアー/Gladiator's Roar",
-      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたは高音の叫び声を放ち、敵にダメージを与えることができる。あなたの咆哮は通常の2倍の距離まで聞こえ、@Template[cone|distance:15]内のクリーチャーは@Damage[6d10[sonic]|options:area-damage]ダメージを受け、あなたのクラスのDCまたは呪文のDCのうち高い方に対して@Check[fortitude|against:class-spell|options:area-effect,damaging-effect]セーヴを行わなければならない。もしあなたの「グラディエーターの咆哮」が「観客へのアピール」を誘発した場合、それを行うための《芸能》判定に+2のステータス・ボーナスを得る。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受けるし、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは全てのダメージを受けるし、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受けるし、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、さらに@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたは高音の叫び声を放ち、敵にダメージを与えることができる。あなたの咆哮は通常の2倍の距離まで聞こえ、@Template[cone|distance:15]内のクリーチャーは@Damage[6d10[sonic]|options:area-damage]ダメージを受け、あなたのクラスDCと呪文DCのうち高い方に対して@Check[fortitude|against:class-spell|options:area-effect,damaging-effect]セーヴを行わなければならない。あなたのグラディエーターズ・ロアーがプレイ・トゥ・ザ・クラウドをトリガーした場合、それを行うための《芸能》判定に+2のステータス・ボーナスを得る。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは全てのダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、さらに@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>",
       "source": "Pathfinder #204: Stage Fright",
       "prerequisites": [
         {
