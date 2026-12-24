@@ -253,7 +253,7 @@
       "disable": "<p>@Check[performance|dc:28|name:Sing a Different Tune|traits:haunt] (訓練済み)を行い、別の旋律で歌の共鳴を妨害する、あるいは@Check[religion|dc:28|name:Ritually Silence the Haunt|traits:haunt] (訓練済み)を行い、儀式的に霊を沈黙させる</p>"
     },
     "Flensing Blades": {
-      "reset": "<p>そのハーントは1時間かけてギザギザの破片をそのエリアに引き戻し、その後再び作動できる。</p>",
+      "reset": "<p>そのハーントは1時間かけてギザギザの破片をその範囲に引き戻し、その後再び作動できる。</p>",
       "items": {
         "jSBfyDGUXAPbIJTT": {
           "name": "ワーリング・ブレイズ/Whirling Blades",
@@ -299,7 +299,7 @@
           "description": "<p><strong>トリガー</strong> クリーチャーがセンサーの検知範囲に入る。</p>\n<hr />\n<p><strong>効果</strong> 車輪が回転し始め、イニシアチブをロールする。</p>"
         }
       },
-      "routine": "<p>(2アクション)イニシアチブにおいて、この罠は1つ目のアクションを使用して回転し、その後停止する。車輪の回転が止まったときにどのセグメントが一番上になるかを決定するために1d6をロールする。車輪は2つ目のアクションを使用して、そのセグメントに記載された呪文(3レベル、DC 24、呪文攻撃修正+14)を再現する。この呪文の対象は、エリア内で最も近いクリーチャーを中心とするか、あるいはそのクリーチャーを含むものとする。必要であれば、この呪文の射程は100フィートに増加する。この罠によって発動される呪文はすべて秘術である。</p>\n<p><strong>1</strong> @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{スリープ}</p>\n<p><strong>2</strong> @UUID[Compendium.pf2e.spells-srd.Item.DCQHaLrYXMI37dvW]{パラライズ}</p>\n<p><strong>3</strong> @UUID[Compendium.pf2e.spells-srd.Item.9AAkVUCwF6WVNNY2]{ライトニング・ボルト}（100フィート直線）</p>\n<p><strong>4</strong> @UUID[Compendium.pf2e.spells-srd.Item.VosLNn2M8S7JH67D]{ブラインドネス}</p>\n<p><strong>5</strong> @UUID[Compendium.pf2e.spells-srd.Item.thAHF1zxNplLCJPO]{コースティック・ブラスト}</p>\n<p><strong>6</strong> @UUID[Compendium.pf2e.spells-srd.Item.J7Y7tl0bbdz7TcCc]{エンフィーブル}</p>",
+      "routine": "<p>(2アクション)イニシアチブにおいて、この罠は1つ目のアクションを使用して回転し、その後停止する。車輪の回転が止まったときにどのセグメントが一番上になるかを決定するために1d6をロールする。車輪は2つ目のアクションを使用して、そのセグメントに記載された呪文(3レベル、DC 24、呪文攻撃修正+14)を再現する。この呪文の対象は、範囲内で最も近いクリーチャーを中心とするか、あるいはそのクリーチャーを含むものとする。必要であれば、この呪文の射程は100フィートに増加する。この罠によって発動される呪文はすべて秘術である。</p>\n<p><strong>1</strong> @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{スリープ}</p>\n<p><strong>2</strong> @UUID[Compendium.pf2e.spells-srd.Item.DCQHaLrYXMI37dvW]{パラライズ}</p>\n<p><strong>3</strong> @UUID[Compendium.pf2e.spells-srd.Item.9AAkVUCwF6WVNNY2]{ライトニング・ボルト}（100フィート直線）</p>\n<p><strong>4</strong> @UUID[Compendium.pf2e.spells-srd.Item.VosLNn2M8S7JH67D]{ブラインドネス}</p>\n<p><strong>5</strong> @UUID[Compendium.pf2e.spells-srd.Item.thAHF1zxNplLCJPO]{コースティック・ブラスト}</p>\n<p><strong>6</strong> @UUID[Compendium.pf2e.spells-srd.Item.J7Y7tl0bbdz7TcCc]{エンフィーブル}</p>",
       "stealth": "<p>(エキスパート)で魔法のセンサーを感知する；（魔法のセンサーの）判定難易度（DC）が0であることに気づく</p>",
       "name": "ホイール・オブ・ミザリー/Wheel Of Misery",
       "description": "<p>壁にはめ込まれた華やかな車輪(6つのセグメントに分かれており、それぞれに色付きのルーンが刻まれている)は、その正面100フィート以内にいるクリーチャーを検知する魔法のセンサーによって制御されている。</p>",
@@ -440,7 +440,7 @@
           "description": "<p><strong>トリガー</strong> 3体以上の生きたクリーチャーが、6秒間以上、トラップの100フィート以内にとどまる。</p>\n<hr />\n<p><strong>効果</strong>トラップは、40フィートの代わりに100フィートの半径エマナシオンを持つ、秘術の<em>バンシーの叫び</em> (DC 40)を放ち、範囲内のすべての生きたクリーチャーを対象とし、イニシアチブをロールする。</p>"
         }
       },
-      "routine": "<p>(1アクション)この罠はそのアクションを使用して、前のターンに<em>バンシーの叫び</em>に対するセーヴに失敗したランダムなクリーチャー1体を、元のものと同じ統計を持つ<em>バンシーの叫び</em>を放つよう強制する。そのクリーチャーは、たとえ死亡していても、あるいは話すことができなくても、罠からどれだけ離れていようと叫ぶ。呪文の詠唱とは異なり、この罠の<em>バンシーの叫び</em>呪文による消耗状態は、対象の消耗状態の値を増加させる。いずれかのセーヴにクリティカル成功したクリーチャーは、将来のラウンドで罠の影響を受ける可能性はあるが、罠によって叫ぶことを強制されることはない。</p>",
+      "routine": "<p>(1アクション)この罠はそのアクションを使用して、前のターンに<em>バンシーの叫び</em>に対するセーヴに失敗したランダムなクリーチャー1体を、元のものと同じ統計を持つ<em>バンシーの叫び</em>を放つよう強制する。そのクリーチャーは、たとえ死亡していても、あるいは話すことができなくても、罠からどれだけ離れていようと叫ぶ。呪文の発動とは異なり、この罠の<em>バンシーの叫び</em>呪文による消耗状態は、対象の消耗状態の値を増加させる。いずれかのセーヴにクリティカル成功したクリーチャーは、将来のラウンドで罠の影響を受ける可能性はあるが、罠によって叫ぶことを強制されることはない。</p>",
       "stealth": "<p>(レジェンダリー)</p>",
       "name": "バンシー・シンフォニー/Banshee's Symphony",
       "description": "<p>魔法的に伝染する<em>バンシーの嘆き</em>呪文が、不可視でミイラ化したエルフの喉頭に閉じ込められている。</p>",
@@ -477,7 +477,7 @@
       "items": {
         "E8X8ETVNwXuUF08C": {
           "name": "シアリング・アゴニー/Searing Agony",
-          "description": "<p><strong>トリガー</strong>生きているクリーチャーが、かつての火災の犠牲者の遺骸から10フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>火災の過去の犠牲者が受けた苦痛の記憶が、トリガーとなったクリーチャーの精神を襲う。そのクリーチャーは@Check[will|dc:25]セーヴを行わなければならず、その後ハーントがイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調3}状態となり、そのハーントのエリア内に留まっている間およびその後3ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
+          "description": "<p><strong>トリガー</strong>生きているクリーチャーが、かつての火災の犠牲者の遺骸から10フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>火災の過去の犠牲者が受けた苦痛の記憶が、トリガーとなったクリーチャーの精神を襲う。そのクリーチャーは@Check[will|dc:25]セーヴを行わなければならず、その後ハーントがイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調3}状態となり、そのハーントの範囲内に留まっている間およびその後3ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
         }
       },
       "routine": "<p>(1アクション)ファントムの炎が怨念の宿る区域全体に猛威を振るい、区域内の各生きているクリーチャーに@Damage[4d6[fire]]ダメージを与える (@Check[will|dc:23|basic]セーヴ)。区域内のアンデッドのクリーチャーは、次のラウンドの間、炎を吹き込まれる。それらは火炎のトレイトと火炎に対する完全耐性を獲得し、すべての攻撃が追加で@Damage[1d6[fire]]ダメージを与える。区域内の物体は影響を受けない。</p>",
@@ -561,14 +561,14 @@
       "disable": "<p>@Check[survival|dc:18|name:Remove Brown Mold|traits:environmental,fungus] (訓練済み)で安全にカビを除去する</p>"
     },
     "Confounding Betrayal": {
-      "reset": "<p>このハーントは、すべてのクリーチャーがそのエリアを離れてから1分後に非活性化し、その直後にリセットされる。</p>",
+      "reset": "<p>このハーントは、すべてのクリーチャーがその範囲を離れてから1分後に非活性化し、その直後にリセットされる。</p>",
       "items": {
         "QrgnumULVnz8pWfK": {
           "name": "アンマスク/Unmask",
-          "description": "<p><strong>トリガー</strong> 2体以上のクリーチャーがそのハーントのエリアに侵入する。</p>\n<hr />\n<p><strong>効果</strong>各クリーチャーは、近くのクリーチャーの姿が歪んで変化し、血に飢えた悪魔的または異形の存在に変身するように見える。エリア内の各クリーチャーは@Check[will|dc:30]意志セーヴを行わなければならない。その後、ハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは幻影を完全に見抜き、1分間、そのハーントのルーチンに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは奇妙なイメージの影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは幻影が真実であると信じ込む。もしハーントのルーチンによって@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態になった場合、ダメージを受けても混乱状態を終了させるためのフラットチェックを行うことはできない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーは他者に対する疑念を抱き続け、24時間の間、〈援護〉リアクションから恩恵を得ることができない。</p>"
+          "description": "<p><strong>トリガー</strong> 2体以上のクリーチャーがそのハーントの範囲に侵入する。</p>\n<hr />\n<p><strong>効果</strong>各クリーチャーは、近くのクリーチャーの姿が歪んで変化し、血に飢えた悪魔的または異形の存在に変身するように見える。範囲内の各クリーチャーは@Check[will|dc:30]意志セーヴを行わなければならない。その後、ハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは幻影を完全に見抜き、1分間、そのハーントのルーチンに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは奇妙なイメージの影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは幻影が真実であると信じ込む。もしハーントのルーチンによって@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態になった場合、ダメージを受けても混乱状態を終了させるためのフラットチェックを行うことはできない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーは他者に対する疑念を抱き続け、24時間の間、〈援護〉リアクションから恩恵を得ることができない。</p>"
         }
       },
-      "routine": "<p>(1アクション; 幻術、無力化、秘術)このハーントは犠牲者の感覚を混乱させ続け、互いに暴力を振るうよう仕向ける。ハーントのエリア内にいる各クリーチャーは、@Check[will|dc:26]セーヴを行わなければならない。</p>\n<hr>\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けず、1分間、そのハーントのルーチンに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは1分間、混乱状態となる。</p>",
+      "routine": "<p>(1アクション; 幻術、無力化、秘術)このハーントは犠牲者の感覚を混乱させ続け、互いに暴力を振るうよう仕向ける。ハーントの範囲内にいる各クリーチャーは、@Check[will|dc:26]セーヴを行わなければならない。</p>\n<hr>\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けず、1分間、そのハーントのルーチンに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは1分間、混乱状態となる。</p>",
       "stealth": "<p>(エキスパート)</p>",
       "name": "コンファウンディング・ビトレイアル/Confounding Betrayal",
       "description": "<p>味方が変装を解き、邪悪な怪物であることが明らかになる。</p>",
@@ -579,7 +579,7 @@
       "items": {
         "hK2a0NJwqQgjs15q": {
           "name": "マーク・フォー・ダムネイション/Mark for Damnation",
-          "description": "<p><strong>トリガー</strong> 13レベル以上の意識を持つ生きたクリーチャーが3体以上、そのハーントのエリアに侵入する。</p>\n<hr />\n<p><strong>効果</strong> ハーントはエリア内の各クリーチャーに@Damage[(6d12+35)[void]]ダメージを与え、各クリーチャーは@Check[will|dc:40|traits:damaging-effect]意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong> そのクリーチャーはダメージを受けず、破滅1状態となる。</p>\n<p><strong>成功</strong> そのクリーチャーは半分のダメージを受け、破滅1状態となる。</p>\n<p><strong>失敗</strong> そのクリーチャーは全てのダメージを受け、破滅2状態となり、マーク・フォー・ダムネイションを付与される。</p>\n<p><strong>クリティカル失敗</strong> そのクリーチャーは2倍のダメージを受け、破滅3状態となり、マーク・フォー・ダムネイションを付与される。</p>\n<p>マーク・フォー・ダムネイションを付与されたクリーチャーが、ハーントによるダメージを含め、次の24時間以内に死亡した場合、その魂は直ちにその呪われた霊たちが仕えていた邪悪な神格の次元界へと引きずり込まれ、そこでその神格の強力な下僕の1人によって魂を捕らえられる。失われた魂を直接取り戻すことができるのは、<em>ウィッシュ</em>や同様に強力な効果のみである。ただし、その邪悪な次元界へ旅をし、魂の捕らえ手を打ち倒すことでも魂を取り戻すことは可能である。</p>"
+          "description": "<p><strong>トリガー</strong> 13レベル以上の意識を持つ生きたクリーチャーが3体以上、そのハーントの範囲に侵入する。</p>\n<hr />\n<p><strong>効果</strong> ハーントは範囲内の各クリーチャーに@Damage[(6d12+35)[void]]ダメージを与え、各クリーチャーは@Check[will|dc:40|traits:damaging-effect]意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong> そのクリーチャーはダメージを受けず、破滅1状態となる。</p>\n<p><strong>成功</strong> そのクリーチャーは半分のダメージを受け、破滅1状態となる。</p>\n<p><strong>失敗</strong> そのクリーチャーは全てのダメージを受け、破滅2状態となり、マーク・フォー・ダムネイションを付与される。</p>\n<p><strong>クリティカル失敗</strong> そのクリーチャーは2倍のダメージを受け、破滅3状態となり、マーク・フォー・ダムネイションを付与される。</p>\n<p>マーク・フォー・ダムネイションを付与されたクリーチャーが、ハーントによるダメージを含め、次の24時間以内に死亡した場合、その魂は直ちにその呪われた霊たちが仕えていた邪悪な神格の次元界へと引きずり込まれ、そこでその神格の強力な下僕の1人によって魂を捕らえられる。失われた魂を直接取り戻すことができるのは、<em>ウィッシュ</em>や同様に強力な効果のみである。ただし、その邪悪な次元界へ旅をし、魂の捕らえ手を打ち倒すことでも魂を取り戻すことは可能である。</p>"
         }
       },
       "stealth": "<p>(master)</p>",
@@ -614,7 +614,7 @@
       },
       "stealth": "<p>(expert)</p>",
       "name": "槌・オブ・フォービダンス/Hammer Of Forbiddance",
-      "description": "<p>大建造物の入口に設えられた巨大なハンマーが、エリアに侵入しようとするクリーチャーにダメージを与えて押し戻し、それ以上の侵入を阻止するために振り下ろされる。</p>",
+      "description": "<p>大建造物の入口に設えられた巨大なハンマーが、区域に侵入しようとするクリーチャーにダメージを与えて押し戻し、それ以上の侵入を阻止するために振り下ろされる。</p>",
       "disable": "<p>@Check[thievery|dc:28|name:Prevent Hammer from Swinging|traits:action:disable-a-device](エキスパート)をハンマー本体に1回、その接合部に1回行って、ハンマーが振り下ろされるのを防ぐ</p>"
     },
     "Hallucination Powder Trap": {
@@ -641,7 +641,7 @@
         },
         "17gJOHIRtWXfYMKa": {
           "name": "サップ・バイタリティ/Sap Vitality",
-          "description": "<p>リフレクションの影の棘によってヒットされたクリーチャーは、ハーントがその生命の本質の一部を鏡の中に引き込もうとするため、@Check[fortitude|dc:22]セーヴを行わなければならない。対象はセーヴィング・スローに失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となり、クリティカル失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となる。</p>"
+          "description": "<p>リフレクションの影の棘が命中したクリーチャーは、ハーントがその生命の本質の一部を鏡の中に引き込もうとするため、@Check[fortitude|dc:22]セーヴを行わなければならない。対象はセーヴィング・スローに失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となり、クリティカル失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となる。</p>"
         },
         "V7tWWuB9NSEsMEae": {
           "name": "スペシャル/Special",
@@ -715,13 +715,13 @@
       "items": {
         "8yNeU3TLczTIlFjP": {
           "name": "ランジング・デッド/Lunging Dead",
-          "description": "<p><strong>トリガー</strong> 生きているクリーチャーがトンネルの中間地点を横切る。</p>\n<hr />\n<p><strong>効果</strong> 死者たちが壁や天井から手を伸ばし、うめき声を上げながら、のたうち回るウジ虫を吐き出す。部屋にいるクリーチャーは@Check[will|dc:21]セーヴを行わなければならない。その後、この罠はイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態となる。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。対象は罠のエリア内にいる間、自身の恐怖の値を1未満に減らすことはできない。</p>\n<p><strong>クリティカル失敗</strong> 失敗時と同様の効果に加え、対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となり、1ラウンドの間持続する。</p>"
+          "description": "<p><strong>トリガー</strong> 生きているクリーチャーがトンネルの中間地点を横切る。</p>\n<hr />\n<p><strong>効果</strong> 死者たちが壁や天井から手を伸ばし、うめき声を上げながら、のたうち回るウジ虫を吐き出す。部屋にいるクリーチャーは@Check[will|dc:21]セーヴを行わなければならない。その後、この罠はイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態となる。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。対象は罠の範囲内にいる間、自身の恐怖の値を1未満に減らすことはできない。</p>\n<p><strong>クリティカル失敗</strong> 失敗時と同様の効果に加え、対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となり、1ラウンドの間持続する。</p>"
         }
       },
       "routine": "<p>(1アクション)アンデッドの拳が広間内のすべてのクリーチャーを襲い、@Damage[4d6[bludgeoning]]ダメージを与える。広間内のクリーチャーは@Check[reflex|dc:21]を行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は半分のダメージを受ける。</p>\n<p><strong>失敗</strong>対象は全てのダメージを受ける。さらに、対象の移動速度は1ラウンドの間、10フィート減少する(最低でも5フィート)。</p>\n<p><strong>クリティカル失敗</strong>対象は2倍のダメージを受けるし、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。</p>",
       "name": "グレイヴホール・トラップ/Gravehall Trap",
       "description": "<p>生きているクリーチャーが罠の仕掛けられたトンネルの中間地点を横切ると、死霊術の魔法が壁や天井に埋められた死体を部分的に動かす。</p>",
-      "disable": "<p>@Check[thievery|dc:24|name:Disrupt Magical Trigger|traits:action:disable-a-device](エキスパート)を行ってハザードがイニシアチブをロールする前に魔法のトリガーを妨害する。あるいは、@Check[religion|dc:18|name:Overwhelm the Area with Vitality Energy](訓練済み)を行ってそのエリアを生命エネルギーで圧倒し、ハザードが1ラウンドの間ルーチンを使用するのを防ぐ。3回目の《宗教》判定に成功すると、死霊術的なエネルギーは妨害され、ハザードは破壊される。</p>"
+      "disable": "<p>@Check[thievery|dc:24|name:Disrupt Magical Trigger|traits:action:disable-a-device](エキスパート)を行ってハザードがイニシアチブをロールする前に魔法のトリガーを妨害する。あるいは、@Check[religion|dc:18|name:Overwhelm the Area with Vitality Energy](訓練済み)を行ってその範囲を生命エネルギーで圧倒し、ハザードが1ラウンドの間ルーチンを使用するのを防ぐ。3回目の《宗教》判定に成功すると、死霊術的なエネルギーは妨害され、ハザードは破壊される。</p>"
     },
     "Bottomless Pit": {
       "reset": "<p>この罠は依然として、クリーチャーが落ちれば永遠に落下させるが、罠が再び隠れている状態になるためには、落とし戸を手動でリセットしなければならない。</p>",
