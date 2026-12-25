@@ -1181,7 +1181,7 @@
     },
     "Shape of the Cloud Dragon": {
       "name": "シェイプ・オブ・ザ・クラウド・ドラゴン/Shape of the Cloud Dragon",
-      "description": "<p>あなたはあなた自身をクラウド・ドラゴンに変身させる方法を見出した。あなたは1日に1回、7ランクの@UUID[Compendium.pf2e.spells-srd.Item.5c692cCcTDXjSEzk]{ドラゴン・フォーム}をアーケイン生得呪文として発動し、クラウド・ドラゴンに変身することができる。この呪文は、あなたが16レベルなら自動的に8レベルに、あなたが18レベルなら自動的に9ランクに高位化される。</p>\n<p>ドラゴン・フォームによって得た素手〈ストライク〉でクリティカルヒットを出すと、あなたは即座にその呪文のブレス武器を再チャージする。</p>\n<p>この形態の間、あなたは以下のクラウド・ドラゴン固有の能力を得る：</p>\n<ul>\n<li><strong>クラウド</strong>雲渡り(あなたは雲や霧の上を歩くことができる)；\n<ul>\n<li><strong>近接</strong><span class=\"action-glyph\">1</span>顎、<strong>ダメージ</strong>2d10の刺突、加えて1d12の[雷撃]；</li>\n<li><strong>近接</strong><span class=\"action-glyph\">1</span>爪(機敏)、<strong>ダメージ</strong>3d10の斬撃；</li>\n<li><strong>近接</strong><span class=\"action-glyph\">1</span>尾(間合い10フィート)、<strong>ダメージ</strong>3d10の殴打；</li>\n<li><strong>近接</strong><span class=\"action-glyph\">1</span>角(間合い10フィート)、<strong>ダメージ</strong>3d8の刺突；</li>\n<li>ブレス武器@Template[cone|distance:30]、6d12の[雷撃]。</li>\n</ul>\n</li>\n</ul>\n<hr />\n<p><strong>特殊</strong>あなたは特技の必要条件を満たすために、@UUID[Compendium.pf2e.feats-srd.Item.eR0sifECG27CC4do]{シェイプ・オブ・ザ・ドラゴン}の代わりにこの特技を使用できる。</p>",
+      "description": "<p>あなたはあなた自身をクラウド・ドラゴンに変身させる方法を見出した。あなたは1日に1回、7ランクの@UUID[Compendium.pf2e.spells-srd.Item.5c692cCcTDXjSEzk]{ドラゴン・フォーム}をアーケイン生得呪文として発動し、クラウド・ドラゴンに変身することができる。この呪文は、あなたが16レベルなら自動的に8レベルに、あなたが18レベルなら自動的に9ランクに高位化される。</p>\n<p>ドラゴン・フォームによって得た素手〈ストライク〉でクリティカルヒットを出すと、あなたは即座にその呪文のブレス武器を再チャージする。</p>\n<p>この形態の間、あなたは以下のクラウド・ドラゴン固有の能力を得る：</p>\n<ul>\n<li><strong>クラウド</strong>雲渡り(あなたは雲や霧の上を歩くことができる)；\n<ul>\n<li><strong>近接</strong><span class=\"action-glyph\">1</span>顎、<strong>ダメージ</strong>2d10の刺突、加えて1d12の[電撃]；</li>\n<li><strong>近接</strong><span class=\"action-glyph\">1</span>爪(機敏)、<strong>ダメージ</strong>3d10の斬撃；</li>\n<li><strong>近接</strong><span class=\"action-glyph\">1</span>尾(間合い10フィート)、<strong>ダメージ</strong>3d10の殴打；</li>\n<li><strong>近接</strong><span class=\"action-glyph\">1</span>角(間合い10フィート)、<strong>ダメージ</strong>3d8の刺突；</li>\n<li>ブレス武器@Template[cone|distance:30]、6d12の[電撃]。</li>\n</ul>\n</li>\n</ul>\n<hr />\n<p><strong>特殊</strong>あなたは特技の必要条件を満たすために、@UUID[Compendium.pf2e.feats-srd.Item.eR0sifECG27CC4do]{シェイプ・オブ・ザ・ドラゴン}の代わりにこの特技を使用できる。</p>",
       "source": "Pathfinder #171: Hurricane's Howl",
       "prerequisites": [
         {
@@ -1659,7 +1659,7 @@
     },
     "This is What it's Like to Die": {
       "name": "ディス・イズ・ワット・イッツ・ライク・トゥ・ダイ/This is What it's Like to Die",
-      "description": "<p>あなたが前世を覚えていることと、そのそれぞれでどのように死んだかを覚えていることは、まったく別の話だ。あなたは、気の遠くなるような長い歳月の中で経験してきた、激痛、屈辱、絶望に満ちた最期を、数十通り、あるいはそれ以上に思い出すことができる。そして、あなたはこうした苦痛の幻視を敵に与えることができる。あなたは@UUID[Compendium.pf2e.spells-srd.Item.MJx7DmjsWYzDZ3a4]{ファンタズマゴリア}を、1日1回発動できるオカルト生得呪文として得る。</p>\n<p>あなたがこの特技を得たとき、以下のダメージ種別から任意の2種類を選ぶ：酸、殴打、冷気、雷撃、火炎、刺突、毒、斬撃、音波。これらのダメージ種別は、あなたの前世での死因の大半を占めていた。クリーチャーが、あなたの発動した<em>ファンタズマゴリア</em>の呪文によってダメージを受けるたびに、あなたはその呪文が通常与える精神ダメージを、あなたが選んだ2種類のダメージ種別のいずれかに置き換えることができる。</p>",
+      "description": "<p>あなたが前世を覚えていることと、そのそれぞれでどのように死んだかを覚えていることは、まったく別の話だ。あなたは、気の遠くなるような長い歳月の中で経験してきた、激痛、屈辱、絶望に満ちた最期を、数十通り、あるいはそれ以上に思い出すことができる。そして、あなたはこうした苦痛の幻視を敵に与えることができる。あなたは@UUID[Compendium.pf2e.spells-srd.Item.MJx7DmjsWYzDZ3a4]{ファンタズマゴリア}を、1日1回発動できるオカルト生得呪文として得る。</p>\n<p>あなたがこの特技を得たとき、以下のダメージ種別から任意の2種類を選ぶ：酸、殴打、冷気、電撃、火炎、刺突、毒、斬撃、音波。これらのダメージ種別は、あなたの前世での死因の大半を占めていた。クリーチャーが、あなたの発動した<em>ファンタズマゴリア</em>の呪文によってダメージを受けるたびに、あなたはその呪文が通常与える精神ダメージを、あなたが選んだ2種類のダメージ種別のいずれかに置き換えることができる。</p>",
       "source": "Pathfinder Season of Ghosts Hardcover Compilation"
     },
     "Oozemorph Dedication": {
@@ -4713,7 +4713,7 @@
     },
     "Breath of Vital Ash": {
       "name": "ブレス・オブ・ヴァイタル・アッシュ/Breath of Vital Ash",
-      "description": "<p><strong>使用法</strong>体のアイコンに刻まれた</p><hr /><p>赤褐色の灰があなたのアイコンに染み込む。その灰は拭き取ることができない。あなたが息を吐くたびに、赤みがかった色合いと香辛料の煙の香りがあなたの息の中に漂う。その刻まれたアイコンは次の能力を得る。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.jD8RW5PdLI6snlsO]{マーク・ザ・センター}</strong> <span class=\"action-glyph\">1</span>(超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.jD8RW5PdLI6snlsO inline]</p>",
+      "description": "<p><strong>使用法</strong>体のイコンに刻まれた</p><hr /><p>赤褐色の灰があなたのイコンに染み込む。その灰は拭き取ることができない。あなたが息を吐くたびに、赤みがかった色合いと香辛料の煙の香りがあなたの息の中に漂う。その刻まれたイコンは次の能力を得る。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.jD8RW5PdLI6snlsO]{マーク・ザ・センター}</strong> <span class=\"action-glyph\">1</span>(超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.jD8RW5PdLI6snlsO inline]</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Raging Thrower": {
@@ -5137,7 +5137,7 @@
     },
     "Lightning Swap": {
       "name": "ライトニング・スワップ/Lightning Swap",
-      "description": "<p><strong>模範者</strong>あなたは戦闘スタイルを素早く切り替えることと、それに必要な装備品を練習してきた。特にあなたが複数の武器のアイコンを構えた場合に。あなたは〈扱う〉を使って手に持っているアイテムを任意の数だけ収納し、その後最大2つの武器または1つの盾と1つの武器を引き出す。</p>\n<p><strong>ファイター</strong>あなたは戦闘スタイルを素早く切り替えることと、それに必要な装備品を練習してきた。あなたは〈扱う〉を使って手に持っているアイテムを任意の数だけ収納し、その後最大2つの武器または1つの盾と1つの武器を引き出す。</p>",
+      "description": "<p><strong>模範者</strong>あなたは戦闘スタイルを素早く切り替えることと、それに必要な装備品を練習してきた。特にあなたが複数の武器のイコンを構えた場合に。あなたは〈扱う〉を使って手に持っているアイテムを任意の数だけ収納し、その後最大2つの武器または1つの盾と1つの武器を引き出す。</p>\n<p><strong>ファイター</strong>あなたは戦闘スタイルを素早く切り替えることと、それに必要な装備品を練習してきた。あなたは〈扱う〉を使って手に持っているアイテムを任意の数だけ収納し、その後最大2つの武器または1つの盾と1つの武器を引き出す。</p>",
       "source": "Pathfinder Player Core"
     },
     "Smoke Sight": {
@@ -7496,7 +7496,7 @@
     },
     "Mark of the Sage": {
       "name": "マーク・オブ・ザ・セージ/Mark of the Sage",
-      "description": "<p><strong>使用法</strong>の着用アイコンに注入された</p><hr /><p>あなたのアイコンには、あなたが自分の技の達人であることを示すピン、ストライプ、または類似のマーキングが与えられる。注入されたアイコンは次の能力を得る。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.c40APnn4a7bWhtcZ]{ア・チャレンジ・フォー・ヒーローズ}</strong> <span class=\"action-glyph\">2</span>(集中、精神、精神、超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.c40APnn4a7bWhtcZ inline]</p>",
+      "description": "<p><strong>使用法</strong>の着用イコンに注入された</p><hr /><p>あなたのイコンには、あなたが自分の技の達人であることを示すピン、ストライプ、または類似のマーキングが与えられる。注入されたイコンは次の能力を得る。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.c40APnn4a7bWhtcZ]{ア・チャレンジ・フォー・ヒーローズ}</strong> <span class=\"action-glyph\">2</span>(集中、精神、精神、超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.c40APnn4a7bWhtcZ inline]</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Spirit Familiar (Animist)": {
@@ -8669,7 +8669,7 @@
     },
     "Protective Pose": {
       "name": "プロテクティブ・ポーズ/Protective Pose",
-      "description": "<p><strong>入手条件</strong>ティエン・シア出身</p>\n<p><strong>必要条件</strong>あなたとあなたのアイドロンが互いに30フィート以内にいる。</p><hr /><p>身体のポーズの多くは健康を増進できるが、中には1人の身体だけではとれないポーズもある。あなたとあなたのアイドロンは息を合わせてポーズをとり、それぞれ気を注ぎ込んで@Template[type:emanation|distance:30]の範囲に防護障壁を作り出す。この障壁はあなたの次のターン開始時まで持続する。あなたかあなたのアイドロンのいずれかの射程内のクリーチャーは、耐性を、あなたが選択した酸、氷雪、電撃、火炎、音波ダメージのいずれかに対して、あなたのレベルの半分に等しい値だけ得る。加えて、《医術》判定は、クリーチャーのうちこの耐性を持つものを対象とする場合、+1のステータスボーナスを得る(+2のステータスボーナスとなるのは、あなたがマスターの習熟度を《医術》に持つ場合)。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.qIPl31SfvT993Lyz]{効果: プロテクティブ・ポーズ}</p>",
+      "description": "<p><strong>入手条件</strong>ティエン・シア出身</p>\n<p><strong>必要条件</strong>あなたとあなたのアイドロンが互いに30フィート以内にいる。</p><hr /><p>身体のポーズの多くは健康を増進できるが、中には1人の身体だけではとれないポーズもある。あなたとあなたのアイドロンは息を合わせてポーズをとり、それぞれ気を注ぎ込んで@Template[type:emanation|distance:30]の範囲に防護障壁を作り出す。この障壁はあなたの次のターン開始時まで持続する。あなたかあなたのアイドロンのいずれかの射程内のクリーチャーは、耐性を、あなたが選択した酸、冷気、電撃、火炎、音波ダメージのいずれかに対して、あなたのレベルの半分に等しい値だけ得る。加えて、《医術》判定は、クリーチャーのうちこの耐性を持つものを対象とする場合、+1のステータスボーナスを得る(+2のステータスボーナスとなるのは、あなたがマスターの習熟度を《医術》に持つ場合)。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.qIPl31SfvT993Lyz]{効果: プロテクティブ・ポーズ}</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide",
       "prerequisites": [
         {
@@ -8772,7 +8772,7 @@
     },
     "Primal Aegis": {
       "name": "プライマル・イージス/Primal Aegis",
-      "description": "<p>あなたはあなた自身を、防護のプライマルエネルギーの厚い場で包み込む。あなたと、あなたから30フィート以内にいる味方は、酸、冷気、雷撃、火炎、活力、および虚無ダメージに対して、あなたの判断力修正値に等しい耐性を得る。</p>",
+      "description": "<p>あなたはあなた自身を、防護のプライマルエネルギーの厚い場で包み込む。あなたと、あなたから30フィート以内にいる味方は、酸、冷気、電撃、火炎、活力、および虚無ダメージに対して、あなたの判断力修正値に等しい耐性を得る。</p>",
       "source": "Pathfinder Player Core"
     },
     "Ghosts in the Storm": {
@@ -14347,7 +14347,7 @@
     },
     "Branched Tree of Pain": {
       "name": "ブランチド・ツリー・オブ・ペイン/Branched Tree of Pain",
-      "description": "<p><strong>使用</strong>武器のアイコンに注入され、 刺突または斬撃ダメージを与える。</p><hr /><p>あなたのアイコンの刃は1つ以上の切り込みを持ち、敵に致命的な痛みを与える能力がある。</p>\n<p><strong>即効性</strong>あなたがアイコンで〈ストライク〉を行うと、サイコロで19を出した場合、成功となる限り、それはクリティカル成功となる。この結果が失敗である場合、19は効果がない。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.cfQb0mBbyrjhyGf5]{プラント・サーティ・バーブズ}</strong> <span class=\"action-glyph\">1</span> (死、超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.cfQb0mBbyrjhyGf5 inline]</p>",
+      "description": "<p><strong>使用</strong>武器のイコンに注入され、 刺突または斬撃ダメージを与える。</p><hr /><p>あなたのイコンの刃は1つ以上の切り込みを持ち、敵に致命的な痛みを与える能力がある。</p>\n<p><strong>即効性</strong>あなたがイコンで〈ストライク〉を行うと、サイコロで19を出した場合、成功となる限り、それはクリティカル成功となる。この結果が失敗である場合、19は効果がない。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.cfQb0mBbyrjhyGf5]{プラント・サーティ・バーブズ}</strong> <span class=\"action-glyph\">1</span> (死、超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.cfQb0mBbyrjhyGf5 inline]</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Agile Shield Grip": {
@@ -17863,7 +17863,7 @@
     },
     "Mated Birds in Paired Flight": {
       "name": "メイテッド・バーズ・イン・ペアード・フライト/Mated Birds in Paired Flight",
-      "description": "<p> <strong>使用</strong>投げるトレイトを持つ1個または2個の武器アイコンに注入される(本文を参照)</p> <hr /> <p>あなたのアイコンは片翼の鳥のペアのように結びつく。この特技は、@UUID[Compendium.pf2e.classfeatures.Item.ktgzHtKoeUZ5H8KA]{シャドウ・シース}によって作られた複数のコピーを持つ1つのアイコンに、または@UUID[Compendium.pf2e.feats-srd.Item.pJaJUmTrQkXW2s9G]{ツイン・スターズ}の特技である2つの別々のアイコンに注入できる(アイコン特技ごとの通常の制限を回避する)。</p>\n<p> <strong>インマネンス</strong>あなたが1つのアイコンを持っている限り、もう1つはそのパートナーを探しに戻る。両方のアイコンはリターンルーンを得る。</p>\n<p> <strong>トランセンデンス—@UUID[Compendium.pf2e.actionspf2e.Item.I08t3hnpMZSRX5Ug]{リジョイン・イン・フライト} </strong> <span class=\"action-glyph\">2</span>(トランセンデンス)</p>\n<p> @Embed[Compendium.pf2e.actionspf2e.Item.I08t3hnpMZSRX5Ug inline] </p>",
+      "description": "<p> <strong>使用</strong>投げるトレイトを持つ1個または2個の武器イコンに注入される(本文を参照)</p> <hr /> <p>あなたのイコンは片翼の鳥のペアのように結びつく。この特技は、@UUID[Compendium.pf2e.classfeatures.Item.ktgzHtKoeUZ5H8KA]{シャドウ・シース}によって作られた複数のコピーを持つ1つのイコンに、または@UUID[Compendium.pf2e.feats-srd.Item.pJaJUmTrQkXW2s9G]{ツイン・スターズ}の特技である2つの別々のイコンに注入できる(イコン特技ごとの通常の制限を回避する)。</p>\n<p> <strong>インマネンス</strong>あなたが1つのイコンを持っている限り、もう1つはそのパートナーを探しに戻る。両方のイコンはリターンルーンを得る。</p>\n<p> <strong>トランセンデンス—@UUID[Compendium.pf2e.actionspf2e.Item.I08t3hnpMZSRX5Ug]{リジョイン・イン・フライト} </strong> <span class=\"action-glyph\">2</span>(トランセンデンス)</p>\n<p> @Embed[Compendium.pf2e.actionspf2e.Item.I08t3hnpMZSRX5Ug inline] </p>",
       "source": "Pathfinder War of Immortals"
     },
     "Devoted Focus": {
@@ -19640,7 +19640,7 @@
     },
     "Reach for Immortality": {
       "name": "リーチ・フォー・イモータリティ/Reach for Immortality",
-      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p>あなたの神聖な火花は今やあなたの魂の中の大火となり、あなたを不滅の境地へと導く。あなたは老化を止める。いかなる理由で死亡する場合、あなたは瞬時に発動できるフリーアクションとしてSpark Transcendenceを行うことができる。あなたはあなたの神聖な火花に手を伸ばし、生き残るためにそれを手に掴む。あなたは0ヒットポイントで生き残り、あなた自身から負のエネルギー状態を除去する。この生への復帰によって活力を得て、あなたは次に総ヒットポイントの半分をあなた自身に治癒し、〈立ち上がる〉、保持されたアイコンズを手に召喚し、あなたのアイコンズのいずれかにあなたの現れをシフトする。</p>",
+      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p>あなたの神聖な火花は今やあなたの魂の中の大火となり、あなたを不滅の境地へと導く。あなたは老化を止める。いかなる理由で死亡する場合、あなたは瞬時に発動できるフリーアクションとしてSpark Transcendenceを行うことができる。あなたはあなたの神聖な火花に手を伸ばし、生き残るためにそれを手に掴む。あなたは0ヒットポイントで生き残り、あなた自身から負のエネルギー状態を除去する。この生への復帰によって活力を得て、あなたは次に総ヒットポイントの半分をあなた自身に治癒し、〈立ち上がる〉、保持されたイコンを手に召喚し、あなたのイコンのいずれかにあなたの現れをシフトする。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Spirit's Wrath": {
@@ -20331,7 +20331,7 @@
     },
     "Infinite Blades Celestial Arrow": {
       "name": "インフィニット・ブレーズ・セレスティアル・アロー/Infinite Blades Celestial Arrow",
-      "description": "<p><strong>使用法</strong>遠距離武器のアイコンに宿る</p><hr /><p>あなたが放つ各ショットは、精神的な刃、リング、そして他のミサイルで自身を増幅し、敵に降り注ぐ。あなたの武器アイコンは次の能力を得る。</p>\n<p><strong>インマネンス</strong>あなたの武器アイコンで敵を成功裏に 〈ストライク〉 すると、対象に隣接する最大2体の敵は、複製されたミサイルに当たって、あなたの武器アイコンのダメージサイコロと同等の霊的ダメージを受ける。</p>\n<p><strong>トランセンダンス—@UUID[Compendium.pf2e.actionspf2e.Item.JtEzSceixS0WA8wn]{ヘブン・レインズ・アン・エンディング}</strong> <span class=\"action-glyph\">3</span> (トランセンダンス)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.JtEzSceixS0WA8wn inline]</p>",
+      "description": "<p><strong>使用法</strong>遠距離武器のイコンに宿る</p><hr /><p>あなたが放つ各ショットは、精神的な刃、リング、そして他のミサイルで自身を増幅し、敵に降り注ぐ。あなたの武器イコンは次の能力を得る。</p>\n<p><strong>インマネンス</strong>あなたの武器イコンで敵を成功裏に 〈ストライク〉 すると、対象に隣接する最大2体の敵は、複製されたミサイルに当たって、あなたの武器イコンのダメージサイコロと同等の霊的ダメージを受ける。</p>\n<p><strong>トランセンダンス—@UUID[Compendium.pf2e.actionspf2e.Item.JtEzSceixS0WA8wn]{ヘブン・レインズ・アン・エンディング}</strong> <span class=\"action-glyph\">3</span> (トランセンダンス)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.JtEzSceixS0WA8wn inline]</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Radiant Armament": {
@@ -22485,7 +22485,7 @@
     },
     "Explosive Metamorphosis": {
       "name": "エクスプローシブ・メタモルフォシス/Explosive Metamorphosis",
-      "description": "<p>あなたは追加のプライマルエネルギーを使って変身し、その変身に伴ってエレメンタルエネルギーの爆発を生み出す。あなたの次のアクションが、キャントリップではないモーフまたはポリモーフの呪文を発動するものであるなら、酸、冷気、雷撃、火炎のいずれかを選択する。あなたの変身は、新たな姿の周囲に@Template[emanation|distance:5]を生み出し、呪文のランクごとに1d6の、選択した種別のダメージを与える。その範囲内の各クリーチャーは、あなたの呪文DCに対して基本反応セーヴを行う。</p>\n<p>あなたのポリモーフのアクションにエネルギー種別に対応するトレイトがある場合、あなたは可能ならそのエネルギー種別の選択を行わなければならない。このアクションは、選択したエネルギー種別に対応するトレイトを得る。</p>",
+      "description": "<p>あなたは追加のプライマルエネルギーを使って変身し、その変身に伴ってエレメンタルエネルギーの爆発を生み出す。あなたの次のアクションが、キャントリップではないモーフまたはポリモーフの呪文を発動するものであるなら、酸、冷気、電撃、火炎のいずれかを選択する。あなたの変身は、新たな姿の周囲に@Template[emanation|distance:5]を生み出し、呪文のランクごとに1d6の、選択した種別のダメージを与える。その範囲内の各クリーチャーは、あなたの呪文DCに対して基本反応セーヴを行う。</p>\n<p>あなたのポリモーフのアクションにエネルギー種別に対応するトレイトがある場合、あなたは可能ならそのエネルギー種別の選択を行わなければならない。このアクションは、選択したエネルギー種別に対応するトレイトを得る。</p>",
       "source": "Pathfinder Howl of the Wild"
     },
     "Amp Focus": {
@@ -23354,7 +23354,7 @@
     },
     "Riddle The Sphinx": {
       "name": "リドル・ザ・スフィンクス/Riddle The Sphinx",
-      "description": "<p><strong>使用</strong>ボディアイコンに宿る</p><hr /><p>あなたはスフィンクスの謎の秘密を学び、あなたのアイコンをそれで強化した。あなたはこれらの神秘を声に出し、他者にそれを克服させることができる。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.cGCQkCz14sF238gE]{タングル・イン・リドル}</strong> <span class=\"action-glyph\">1</span>(聴覚、精神、超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.cGCQkCz14sF238gE inline]</p>",
+      "description": "<p><strong>使用</strong>ボディイコンに宿る</p><hr /><p>あなたはスフィンクスの謎の秘密を学び、あなたのイコンをそれで強化した。あなたはこれらの神秘を声に出し、他者にそれを克服させることができる。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.cGCQkCz14sF238gE]{タングル・イン・リドル}</strong> <span class=\"action-glyph\">1</span>(聴覚、精神、超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.cGCQkCz14sF238gE inline]</p>",
       "source": "Pathfinder #217: Death Sails a Wine-Dark Sea"
     },
     "Legendary Thief": {
@@ -25732,7 +25732,7 @@
     },
     "Shroud of Ghosts": {
       "name": "シュラウド・オブ・ゴースツ/Shroud of Ghosts",
-      "description": "<p><strong>使用</strong>着用アイコンに付与された</p><hr /><p>あなたのアイコンは霊の世界とつながっており、そこに部分的に消えて代わりにいることができる。付与されたアイコンは次の能力を得る。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.exuTl8tvVlewxVGJ]{スカート・ザ・アンダーワールド}</strong> <span class=\"action-glyph\">2</span>(集中、幻術、無力化、超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.exuTl8tvVlewxVGJ inline]</p>",
+      "description": "<p><strong>使用</strong>着用イコンに付与された</p><hr /><p>あなたのイコンは霊の世界とつながっており、そこに部分的に消えて代わりにいることができる。付与されたイコンは次の能力を得る。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.exuTl8tvVlewxVGJ]{スカート・ザ・アンダーワールド}</strong> <span class=\"action-glyph\">2</span>(集中、幻術、無力化、超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.exuTl8tvVlewxVGJ inline]</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Horselord's Bond": {
@@ -27315,7 +27315,7 @@
     },
     "Binding Serpents Celestial Arrow": {
       "name": "バインディング・サーペンツ・セレスティアル・アロー/Binding Serpents Celestial Arrow",
-      "description": "<p><strong>使用法</strong>遠隔武器のアイコンに注入された、または投擲トレイトを持つ近接武器のアイコン</p><hr /><p>あなたが武器を撃つ準備をする際、あなたは敵を束縛する神聖な蛇を呼び出す。注入されたアイコンは次の能力を得る。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.mbOa48mQCqj86lVw]{コイリング・サーペンツ}</strong> <span class=\"action-glyph\">2</span>(超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.mbOa48mQCqj86lVw inline]</p>",
+      "description": "<p><strong>使用法</strong>遠隔武器のイコンに注入された、または投擲トレイトを持つ近接武器のイコン</p><hr /><p>あなたが武器を撃つ準備をする際、あなたは敵を束縛する神聖な蛇を呼び出す。注入されたイコンは次の能力を得る。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.mbOa48mQCqj86lVw]{コイリング・サーペンツ}</strong> <span class=\"action-glyph\">2</span>(超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.mbOa48mQCqj86lVw inline]</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Grasping Corpses": {
@@ -28604,7 +28604,7 @@
     },
     "Second Ikon": {
       "name": "セカンド・イコン/Second Ikon",
-      "description": "<p>あなたは追加のアイコンを得る。あなたが Spark Transcendenceを行うと、あなたのスパークは自動的に先ほど使ったアイコンから他のアイコンへ移動する。</p>",
+      "description": "<p>あなたは追加のイコンを得る。あなたが Spark Transcendenceを行うと、あなたのスパークは自動的に先ほど使ったイコンから他のイコンへ移動する。</p>",
       "source": "Pathfinder War of Immortals",
       "prerequisites": [
         {
@@ -32697,7 +32697,7 @@
     },
     "Only the Worthy": {
       "name": "オンリー・ザ・ワーシー/Only the Worthy",
-      "description": "<p>あなたはあなた自身の手だけで動かせるようにあなたのアイコンを指定できる。石にひし形されたように、アイコンはその場に固定される。あなたがアイコンを〈手放す〉するとき、あなたはそれに動かないよう命令するためにアクションを費やすことができる。アイコンが動かない間、それは8,000ポンドの圧力が加えられるか、またはクリーチャーが《運動》を使ってアイコンを__@UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{〈こじ開ける〉}するためにあなたのクラスDCに等しいDCを持たない限り移動できない。アイコンを隣接する@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}の敵に対して〈手放す〉ことで、アイコンの不動でその敵を押さえることができる。そのように解放されている間、あなたはアイコンを使うことができないが、敵は成功しなければならない《運動》判定を取得し、〈立ち上がる〉か移動する。効果が破られたとき、アイコンは自動的にあなたの手に戻り、あなたが手を差し出して引き戻すために〈扱う〉アクションを費やした場合も同様である。</p>",
+      "description": "<p>あなたはあなた自身の手だけで動かせるようにあなたのイコンを指定できる。石にひし形されたように、イコンはその場に固定される。あなたがイコンを〈手放す〉するとき、あなたはそれに動かないよう命令するためにアクションを費やすことができる。イコンが動かない間、それは8,000ポンドの圧力が加えられるか、またはクリーチャーが《運動》を使ってイコンを__@UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{〈こじ開ける〉}するためにあなたのクラスDCに等しいDCを持たない限り移動できない。イコンを隣接する@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}の敵に対して〈手放す〉ことで、イコンの不動でその敵を押さえることができる。そのように解放されている間、あなたはイコンを使うことができないが、敵は成功しなければならない《運動》判定を取得し、〈立ち上がる〉か移動する。効果が破られたとき、イコンは自動的にあなたの手に戻り、あなたが手を差し出して引き戻すために〈扱う〉アクションを費やした場合も同様である。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Ash-Piercing Gaze": {
@@ -35112,7 +35112,7 @@
     },
     "Destined Victory": {
       "name": "デスティンド・ビクトリー/Destined Victory",
-      "description": "<p> <strong>使用法</strong>着用のアイコンに注入された</p> <hr /> <p>あなたは選んだ敵との戦いを要求する。注入されたアイコンは以下の能力を持つ。</p>\n<p> <strong>即時性</strong>敵があなたに近接の武器で成功して攻撃した場合、次の攻撃が開始される前にその敵からの攻撃に対してあなたの ACに+2のステータスボーナスを得る。</p>\n<p> <strong>超越— @UUID[Compendium.pf2e.actionspf2e.Item.8r9ePG6BnrnO6YE1]{オンリー・ユー・アンド・アイ} </strong> <span class=\"action-glyph\">1</span>(集中、超越)</p>\n<p> @Embed[Compendium.pf2e.actionspf2e.Item.8r9ePG6BnrnO6YE1 inline] </p>",
+      "description": "<p> <strong>使用法</strong>着用のイコンに注入された</p> <hr /> <p>あなたは選んだ敵との戦いを要求する。注入されたイコンは以下の能力を持つ。</p>\n<p> <strong>即時性</strong>敵があなたに近接の武器で成功して攻撃した場合、次の攻撃が開始される前にその敵からの攻撃に対してあなたの ACに+2のステータスボーナスを得る。</p>\n<p> <strong>超越— @UUID[Compendium.pf2e.actionspf2e.Item.8r9ePG6BnrnO6YE1]{オンリー・ユー・アンド・アイ} </strong> <span class=\"action-glyph\">1</span>(集中、超越)</p>\n<p> @Embed[Compendium.pf2e.actionspf2e.Item.8r9ePG6BnrnO6YE1 inline] </p>",
       "source": "Pathfinder War of Immortals"
     },
     "Experienced Harrower": {
@@ -36205,7 +36205,7 @@
     },
     "Through the Needle's Eye": {
       "name": "スルー・ザ・ニードルズ・アイ/Through the Needle's Eye",
-      "description": "<p><strong>使用</strong>武器のアイコンに込められた</p><hr /><p>あなたの武器は、あなたの意志が要求する完璧さで打撃を与える。</p>\n<p><strong>超越 - @UUID[Compendium.pf2e.actionspf2e.Item.Y6ee2ZvIE2fzzvAY]{ブラインディング・オブ・ザ・ニードル}</strong> <span class=\"action-glyph\">2</span> (超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.Y6ee2ZvIE2fzzvAY inline]</p>",
+      "description": "<p><strong>使用</strong>武器のイコンに込められた</p><hr /><p>あなたの武器は、あなたの意志が要求する完璧さで打撃を与える。</p>\n<p><strong>超越 - @UUID[Compendium.pf2e.actionspf2e.Item.Y6ee2ZvIE2fzzvAY]{ブラインディング・オブ・ザ・ニードル}</strong> <span class=\"action-glyph\">2</span> (超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.Y6ee2ZvIE2fzzvAY inline]</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Bloodsense": {
@@ -36308,7 +36308,7 @@
     },
     "Warped by Rage": {
       "name": "ワープド・バイ・レイジ/Warped by Rage",
-      "description": "<p> <strong>使用</strong>が体に注がれているか、着用のアイコン</p> <hr /> <p>レイジがあなたの体を駆け巡り、あなたを戦闘の獣に変える。注がれたアイコンは次の能力を得る。</p>\n<p> <strong>インメナンス</strong>あなたは4ランクの@UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]{エンラージ}呪文の影響を受ける。あなたの体のアイコンが強化されるとき、この効果を放棄することを選択できる。</p>\n<p> <strong>トランセンデンス—@UUID[Compendium.pf2e.actionspf2e.Item.tHHpBREXDaafK3TF]{スパズム・オブ・ザ・バーサーカー} </strong> <span class=\"action-glyph\">1</span>(トランセンデンス)</p>\n<p> @Embed[Compendium.pf2e.actionspf2e.Item.tHHpBREXDaafK3TF inline] </p>",
+      "description": "<p> <strong>使用</strong>が体に注がれているか、着用のイコン</p> <hr /> <p>レイジがあなたの体を駆け巡り、あなたを戦闘の獣に変える。注がれたイコンは次の能力を得る。</p>\n<p> <strong>インメナンス</strong>あなたは4ランクの@UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]{エンラージ}呪文の影響を受ける。あなたの体のイコンが強化されるとき、この効果を放棄することを選択できる。</p>\n<p> <strong>トランセンデンス—@UUID[Compendium.pf2e.actionspf2e.Item.tHHpBREXDaafK3TF]{スパズム・オブ・ザ・バーサーカー} </strong> <span class=\"action-glyph\">1</span>(トランセンデンス)</p>\n<p> @Embed[Compendium.pf2e.actionspf2e.Item.tHHpBREXDaafK3TF inline] </p>",
       "source": "Pathfinder War of Immortals"
     },
     "Sudden Mindfulness": {
@@ -36424,7 +36424,7 @@
     },
     "Eternity-Incinerating Blaze": {
       "name": "エターニティインシネレーティング・ブレイズ/Eternity-Incinerating Blaze",
-      "description": "<p><strong>使用</strong>武器に宿ったアイコン</p><hr /><p>あなたの神聖な火花の炎は、現在だけでなく過去や未来にも燃え広がるほど熱い。宿ったアイコンでクリティカルヒットを達成するたびに、対象は@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態になるか、呪われた状態を1増加させる。対象の最大臨死値がこの能力によって0に減少した場合、即座に精神の火の閃光の中で死に、体が灰になる。この効果はアイコンが強化されていない時でも適用される。アイコンは次の超越能力も獲得する。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.ZhVJ7EUTJngrIO2Z]{バーン・アウト・オブ・タイム}</strong> <span class=\"action-glyph\">2</span> (精神、超越、虚無)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.ZhVJ7EUTJngrIO2Z inline]</p>",
+      "description": "<p><strong>使用</strong>武器に宿ったイコン</p><hr /><p>あなたの神聖な火花の炎は、現在だけでなく過去や未来にも燃え広がるほど熱い。宿ったイコンでクリティカルヒットを達成するたびに、対象は@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態になるか、呪われた状態を1増加させる。対象の最大臨死値がこの能力によって0に減少した場合、即座に精神の火の閃光の中で死に、体が灰になる。この効果はイコンが強化されていない時でも適用される。イコンは次の超越能力も獲得する。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.ZhVJ7EUTJngrIO2Z]{バーン・アウト・オブ・タイム}</strong> <span class=\"action-glyph\">2</span> (精神、超越、虚無)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.ZhVJ7EUTJngrIO2Z inline]</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Consolidated Overlay Panopticon": {
@@ -36483,7 +36483,7 @@
     },
     "Exemplar Dedication": {
       "name": "エグゼンプラー・デディケーション/Exemplar Dedication",
-      "description": "<p>内在する神聖な力のひらめきが、あなたの中で自身を照らした。あなたは武器戦闘において訓練済みとなる。アイコンを1つ得て、アイコンの内在性および超越アクションを使用する能力を得て、@UUID[Compendium.pf2e.actionspf2e.Item.9cGJBXSJW6EpgibP]{〈シフト・イマネンス〉}アクションを得る。アイコンが1つしかないため、スパーク・トランセンダンスを行うと、あなたの神聖な火花は再び魂の深淵に戻り、アイコンを再強化するにはシフト・イマナンスが必要になる。あなたは模範クラスで訓練済みとなる。DC。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.IBJrhr3Sj6CSIBWo]{Exemplar}</p>",
+      "description": "<p>内在する神聖な力のひらめきが、あなたの中で自身を照らした。あなたは武器戦闘において訓練済みとなる。イコンを1つ得て、イコンの内在性および超越アクションを使用する能力を得て、@UUID[Compendium.pf2e.actionspf2e.Item.9cGJBXSJW6EpgibP]{〈シフト・イマネンス〉}アクションを得る。イコンが1つしかないため、スパーク・トランセンダンスを行うと、あなたの神聖な火花は再び魂の深淵に戻り、イコンを再強化するにはシフト・イマナンスが必要になる。あなたは模範クラスで訓練済みとなる。DC。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.IBJrhr3Sj6CSIBWo]{Exemplar}</p>",
       "source": "Pathfinder War of Immortals",
       "prerequisites": [
         {
@@ -37503,7 +37503,7 @@
     },
     "Emblazon Energy": {
       "name": "エンブレーゾン・エナジー/Emblazon Energy",
-      "description": "<p>あなたはエレメンタルの力によって、刻んだ紋章の力を強める。あなたが武装への紋章付与を行う際、あなたはその特技に記載された効果の代わりに、以下の効果から選択できる。これらの効果には、基本の選択肢と同じ制限が適用される。</p>\n<ul>\n<li><strong>シールド</strong>酸、氷雪、電撃、火炎、音波のいずれかを選ぶ。使用者は、そのダメージ種別に対するセーヴィング・スローに、その盾の状況ボーナスを得る。また、使用者はその種別のダメージに対して〈シールド・ブロック〉を使用できる。その盾はさらに、あなたがその種別に合致するトレイトを持つ領域の呪文を有している場合、そのダメージ種別に対してあなたのレベルの半分に等しい耐性を得る(該当する呪文の例は@UUID[Compendium.pf2e.spells-srd.Item.oJKZi8OQgmVXHOc0]{ファイア・レイ})。</li>\n<li><strong>武器</strong>酸、氷雪、電撃、火炎、音波のいずれかを選ぶ。その武器は、その種別の追加の1d4ダメージを与える。この追加のダメージは、あなたがその種別に合致するトレイトを持つ領域の呪文を有している場合、1d6に増加させる(該当する呪文の例は<em>ファイア・レイ</em>)。</li>\n</ul>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.jUUjgpEEOeZeG7II]{効果: エンブレーゾン・エナジー}</p>",
+      "description": "<p>あなたはエレメンタルの力によって、刻んだ紋章の力を強める。あなたが武装への紋章付与を行う際、あなたはその特技に記載された効果の代わりに、以下の効果から選択できる。これらの効果には、基本の選択肢と同じ制限が適用される。</p>\n<ul>\n<li><strong>シールド</strong>酸、冷気、電撃、火炎、音波のいずれかを選ぶ。使用者は、そのダメージ種別に対するセーヴィング・スローに、その盾の状況ボーナスを得る。また、使用者はその種別のダメージに対して〈シールド・ブロック〉を使用できる。その盾はさらに、あなたがその種別に合致するトレイトを持つ領域の呪文を有している場合、そのダメージ種別に対してあなたのレベルの半分に等しい耐性を得る(該当する呪文の例は@UUID[Compendium.pf2e.spells-srd.Item.oJKZi8OQgmVXHOc0]{ファイア・レイ})。</li>\n<li><strong>武器</strong>酸、冷気、電撃、火炎、音波のいずれかを選ぶ。その武器は、その種別の追加の1d4ダメージを与える。この追加のダメージは、あなたがその種別に合致するトレイトを持つ領域の呪文を有している場合、1d6に増加させる(該当する呪文の例は<em>ファイア・レイ</em>)。</li>\n</ul>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.jUUjgpEEOeZeG7II]{効果: エンブレーゾン・エナジー}</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -41425,7 +41425,7 @@
     },
     "Overwhelming Energy": {
       "name": "オーバーウェルミング・エナジー/Overwhelming Energy",
-      "description": "<p><strong>ドルイド</strong>あなたは複雑な身振りで、あなたの呪文のプライマルの力を呼び起こし、敵の耐性を打ち破る。</p>\n<p><strong>ソーサラー</strong>あなたは自分の呪文を変化させ、敵の防御を貫く。</p>\n<p><strong>ウィザード</strong>あなたが敵の防御を貫くために自分の呪文に過剰な力を注ぐと、複数のルーンの環があなたの手の周囲で回転する。</p><hr /><p>あなたが次に使用するアクションが〈呪文の発動〉なら、その呪文は、対象の酸、冷気、雷撃、火炎、または音波ダメージに対する耐性を、あなたのレベルに等しい値だけ無視する。これは、その呪文が与えるすべてのダメージに適用される。継続ダメージに加え、その呪文の持続する効果によるダメージも含まれ、その例として@UUID[Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu]{ウォール・オブ・ファイア}が作り出す壁が挙げられる。クリーチャーの完全耐性は影響を受けない。</p>",
+      "description": "<p><strong>ドルイド</strong>あなたは複雑な身振りで、あなたの呪文のプライマルの力を呼び起こし、敵の耐性を打ち破る。</p>\n<p><strong>ソーサラー</strong>あなたは自分の呪文を変化させ、敵の防御を貫く。</p>\n<p><strong>ウィザード</strong>あなたが敵の防御を貫くために自分の呪文に過剰な力を注ぐと、複数のルーンの環があなたの手の周囲で回転する。</p><hr /><p>あなたが次に使用するアクションが〈呪文の発動〉なら、その呪文は、対象の酸、冷気、電撃、火炎、または音波ダメージに対する耐性を、あなたのレベルに等しい値だけ無視する。これは、その呪文が与えるすべてのダメージに適用される。継続ダメージに加え、その呪文の持続する効果によるダメージも含まれ、その例として@UUID[Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu]{ウォール・オブ・ファイア}が作り出す壁が挙げられる。クリーチャーの完全耐性は影響を受けない。</p>",
       "source": "Pathfinder Player Core"
     },
     "Butterfly Blade Dedication": {
@@ -41634,7 +41634,7 @@
     },
     "Leap the Falls": {
       "name": "リープ・ザ・フォールズ/Leap the Falls",
-      "description": "<p><strong>使用</strong>体のアイコンに注入された</p><hr /><p>神聖なエネルギーで足を強化することで、あなたは鰻が滝を越えるかのように戦場を飛び越えられる。注入されたアイコンは次の能力を持つ。</p>\n<p><strong>即現</strong>あなたは@UUID[Compendium.pf2e.feats-srd.Item.HJYQlmGTdtyGWr6a]{パワフル・リープ}と@UUID[Compendium.pf2e.feats-srd.Item.ZBhvJ9O8MvBFAlhq]{クイック・ジャンプ}のスキル特技を得る。これによって、条件を満たしていなくても、さらに速く、遠くジャンプできる。</p>",
+      "description": "<p><strong>使用</strong>体のイコンに注入された</p><hr /><p>神聖なエネルギーで足を強化することで、あなたは鰻が滝を越えるかのように戦場を飛び越えられる。注入されたイコンは次の能力を持つ。</p>\n<p><strong>即現</strong>あなたは@UUID[Compendium.pf2e.feats-srd.Item.HJYQlmGTdtyGWr6a]{パワフル・リープ}と@UUID[Compendium.pf2e.feats-srd.Item.ZBhvJ9O8MvBFAlhq]{クイック・ジャンプ}のスキル特技を得る。これによって、条件を満たしていなくても、さらに速く、遠くジャンプできる。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Packed with Flavor": {
@@ -44715,7 +44715,7 @@
     },
     "Hurl at the Horizon": {
       "name": "ハール・アット・ザ・ホライズン/Hurl at the Horizon",
-      "description": "<p><strong>使用</strong>投げられたまたは近接武器のアイコンに充填されている</p><hr /><p>あなたの武器は、自らの力で推進されるかのようにあなたの手から飛んでいく。充填されたアイコンは次の能力を得る。</p>\n<p><strong>即時性</strong>あなたの武器は投げられた15フィートトレイトを得るか、もしすでに投げられたトレイトを持っている場合、その投げられた距離が10フィート増加する。</p>",
+      "description": "<p><strong>使用</strong>投げられたまたは近接武器のイコンに充填されている</p><hr /><p>あなたの武器は、自らの力で推進されるかのようにあなたの手から飛んでいく。充填されたイコンは次の能力を得る。</p>\n<p><strong>即時性</strong>あなたの武器は投げられた15フィートトレイトを得るか、もしすでに投げられたトレイトを持っている場合、その投げられた距離が10フィート増加する。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Plague Rat": {
@@ -45209,7 +45209,7 @@
     },
     "Motionless Cutter": {
       "name": "モーションレス・カッター/Motionless Cutter",
-      "description": "<p><strong>使用法</strong>近接の武器アイコンに注入され、斬撃ダメージを扱う。</p> <hr /> <p>あなたの武器は非常に鋭く、静止した刃に昆虫がとまっても切り離される。あなたの武器アイコンは次の能力を得る。</p>\n<p> <strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.XFdTDDAPO7U0r4Et]{セバー・フォー・ドラゴンフライ・ウィングズ} </strong> <span class=\"action-glyph\">3</span>(超越)</p>\n<p> @Embed[Compendium.pf2e.actionspf2e.Item.XFdTDDAPO7U0r4Et inline] </p>",
+      "description": "<p><strong>使用法</strong>近接の武器イコンに注入され、斬撃ダメージを扱う。</p> <hr /> <p>あなたの武器は非常に鋭く、静止した刃に昆虫がとまっても切り離される。あなたの武器イコンは次の能力を得る。</p>\n<p> <strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.XFdTDDAPO7U0r4Et]{セバー・フォー・ドラゴンフライ・ウィングズ} </strong> <span class=\"action-glyph\">3</span>(超越)</p>\n<p> @Embed[Compendium.pf2e.actionspf2e.Item.XFdTDDAPO7U0r4Et inline] </p>",
       "source": "Pathfinder War of Immortals"
     },
     "Improved Twin Riposte (Fighter)": {
@@ -48124,7 +48124,7 @@
     },
     "Complete the Hero's Journey": {
       "name": "コンプリート・ザ・ヒーローズ・ジャーニー/Complete the Hero's Journey",
-      "description": "<p><strong>使用制限</strong>あなたは10分の1回の使用を持つ。</p>\n<p><strong>必要条件</strong>あなたは過去の10分の間に少なくとも2つの異なるアイコンでスパーク・トランセンダンスを持ち、現在は3番目のアイコンにあなたの神聖なスパークが宿っている。</p><hr /><p>あなたの神聖なスパークが各アイコンを順番に通過する際に、力を得て、3番目のアイコンに入った時にその旅を終える。あなたは最後のアイコンのスパーク・トランセンダンスを引き起こすが、通常の効果の代わりに、そのアイテムは3アクション版の@UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{ハーム}または@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}を発動し、あなたのレベルの半分に切り上げて高位化される。</p>",
+      "description": "<p><strong>使用制限</strong>あなたは10分の1回の使用を持つ。</p>\n<p><strong>必要条件</strong>あなたは過去の10分の間に少なくとも2つの異なるイコンでスパーク・トランセンダンスを持ち、現在は3番目のイコンにあなたの神聖なスパークが宿っている。</p><hr /><p>あなたの神聖なスパークが各イコンを順番に通過する際に、力を得て、3番目のイコンに入った時にその旅を終える。あなたは最後のイコンのスパーク・トランセンダンスを引き起こすが、通常の効果の代わりに、そのアイテムは3アクション版の@UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{ハーム}または@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}を発動し、あなたのレベルの半分に切り上げて高位化される。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Awakened Jewel": {
@@ -49230,7 +49230,7 @@
     },
     "Elemental Wrath": {
       "name": "エレメンタル・ラス/Elemental Wrath",
-      "description": "<p>あなたは、周囲からエネルギーの矢を呼び出すことができるほど、大地と深く同調している。あなたがこの特技を得たとき、あなたは酸、冷気、雷撃、火炎のいずれかを選択する。あなたは大地に呼びかけ、@UUID[Compendium.pf2e.spells-srd.Item.gISYsBFby1TiXfBt]{アシッド・スプラッシュ}のキャントリップをプライマル生得呪文として回数無制限で発動できる。ただし、この呪文の構成要素は音声のみであり、酸ダメージの代わりに、あなたが選択した種別のダメージを与える。また、この呪文は酸のトレイトの代わりに、そのダメージに対応するトレイトを得る。キャントリップは、あなたのレベルの半分に等しい呪文ランクまで、端数を切り上げて高位化される。</p>",
+      "description": "<p>あなたは、周囲からエネルギーの矢を呼び出すことができるほど、大地と深く同調している。あなたがこの特技を得たとき、あなたは酸、冷気、電撃、火炎のいずれかを選択する。あなたは大地に呼びかけ、@UUID[Compendium.pf2e.spells-srd.Item.gISYsBFby1TiXfBt]{アシッド・スプラッシュ}のキャントリップをプライマル生得呪文として回数無制限で発動できる。ただし、この呪文の構成要素は音声のみであり、酸ダメージの代わりに、あなたが選択した種別のダメージを与える。また、この呪文は酸のトレイトの代わりに、そのダメージに対応するトレイトを得る。キャントリップは、あなたのレベルの半分に等しい呪文ランクまで、端数を切り上げて高位化される。</p>",
       "source": "Pathfinder Lost Omens Character Guide"
     },
     "Thaumaturgic Ritualist": {
@@ -49836,7 +49836,7 @@
     },
     "Cutting Without Blade": {
       "name": "カッティング・ウィズアウト・ブレード/Cutting Without Blade",
-      "description": "<p>あなたの神聖なアイコンの物語は広く知られているが、あなたはそれがすべてあなたの魂の表れであるため、その対象は自身必要ではないことに気付いた。あなたのアイコンは金色の光に崩壊する。あなたが取得したアイコン特技は、今では選択した任意のアイコンに適用され、特定のアイコンに対してだけではなく、あなたは同時に複数回選んだアイコン特技をすぐに再訓練することができる。</p>\n<p>あなたの日課の準備の毎日中に、あなたは16レベル以下のアイコン特技1つを選択し、その日のために一時的にそれを得ることができる。あなたは、持ち物の任意の物体、例えそれが単なる草のひとすじのような無害なものであっても、それにあなたの神聖な火花を置いて、完全に機能するアイコンのコピーを純粋な神聖な輝きで作り出すことができる。これを、アイコンを使って攻撃したり使用したりする直前または直後にフリーアクションとして行うことができる。</p>",
+      "description": "<p>あなたの神聖なイコンの物語は広く知られているが、あなたはそれがすべてあなたの魂の表れであるため、その対象は自身必要ではないことに気付いた。あなたのイコンは金色の光に崩壊する。あなたが取得したイコン特技は、今では選択した任意のイコンに適用され、特定のイコンに対してだけではなく、あなたは同時に複数回選んだイコン特技をすぐに再訓練することができる。</p>\n<p>あなたの日課の準備の毎日中に、あなたは16レベル以下のイコン特技1つを選択し、その日のために一時的にそれを得ることができる。あなたは、持ち物の任意の物体、例えそれが単なる草のひとすじのような無害なものであっても、それにあなたの神聖な火花を置いて、完全に機能するイコンのコピーを純粋な神聖な輝きで作り出すことができる。これを、イコンを使って攻撃したり使用したりする直前または直後にフリーアクションとして行うことができる。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Uncanny Cheeks": {
@@ -50097,7 +50097,7 @@
     },
     "Additional Ikon": {
       "name": "アディショナル・イコン/Additional Ikon",
-      "description": "<p>あなたの物語は豊かになりすぎて、3つのアイコンではその全ての複雑さを含むことができなくなった。あなたは4つ目のアイコンを得る。それは任意のタイプにすることができる。</p>",
+      "description": "<p>あなたの物語は豊かになりすぎて、3つのイコンではその全ての複雑さを含むことができなくなった。あなたは4つ目のイコンを得る。それは任意のタイプにすることができる。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Greater Armament": {
@@ -50933,7 +50933,7 @@
     },
     "Red-Gold Mortality": {
       "name": "レッドゴールド・モータリティ/Red-Gold Mortality",
-      "description": "<p><strong>使用</strong>武器のアイコンに注入される</p><hr /><p>あなたが攻撃と共にクリーチャーに神性を通じることで、回復能力を妨害できる。注入されたアイコンは以下の能力を得る。</p>\n<p><strong>イマネンス</strong>あなたがアイコンで敵にダメージを与えたとき、傷の周りに印が現れ、死者の血の赤と神のイコルの金で塗られる。対象がヒットポイントを回復しようとしたとき、例えば回復効果やファスト・ヒーリング、再生のような能力から、対象はあなたのクラスDCに対して@Check[will|against:exemplar]セーヴを行わなければならず、その後印は消える。印は、1分後に消える。</p><hr /><p><strong>成功</strong>そのクリーチャーは回復するはずのヒットポイントの全量を回復する。</p>\n<p><strong>失敗</strong>そのクリーチャーは相反するエネルギーが渦巻くため、回復するヒットポイントの数が半分になる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは何のヒットポイントも回復しない。</p>",
+      "description": "<p><strong>使用</strong>武器のイコンに注入される</p><hr /><p>あなたが攻撃と共にクリーチャーに神性を通じることで、回復能力を妨害できる。注入されたイコンは以下の能力を得る。</p>\n<p><strong>イマネンス</strong>あなたがイコンで敵にダメージを与えたとき、傷の周りに印が現れ、死者の血の赤と神のイコルの金で塗られる。対象がヒットポイントを回復しようとしたとき、例えば回復効果やファスト・ヒーリング、再生のような能力から、対象はあなたのクラスDCに対して@Check[will|against:exemplar]セーヴを行わなければならず、その後印は消える。印は、1分後に消える。</p><hr /><p><strong>成功</strong>そのクリーチャーは回復するはずのヒットポイントの全量を回復する。</p>\n<p><strong>失敗</strong>そのクリーチャーは相反するエネルギーが渦巻くため、回復するヒットポイントの数が半分になる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは何のヒットポイントも回復しない。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Occult Resistance": {
