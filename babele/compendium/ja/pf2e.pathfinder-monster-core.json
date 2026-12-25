@@ -632,7 +632,7 @@
         },
         "Z7PO71C8UMa9vrP4": {
           "name": "コンシューム・フレッシュ/Consume Flesh",
-          "description": "<p><strong>必要条件</strong>グールが、1時間以内に死亡したクリーチャーの死体に隣接していること。</p>\n<hr />\n<p><strong>効果</strong>グールはその死体の一部を貪り食い、@Damage[2d6[healing]]ヒット・ポイントを回復する。</p>\n<p>グールは特定の1つの死体からヒット・ポイントを回復できるのは1回のみである。</p>"
+          "description": "<p><strong>必要条件</strong>グールが、1時間以内に死亡したクリーチャーの死体に隣接していること。</p>\n<hr />\n<p><strong>効果</strong>グールはその死体の一部を貪り食い、@Damage[2d6[healing]]ヒットポイントを回復する。</p>\n<p>グールは特定の1つの死体からヒットポイントを回復できるのは1回のみである。</p>"
         },
         "KHysHMKYybPFeqI5": {
           "name": "グール・ウィスパーズ/Ghoul Whispers",
@@ -856,11 +856,11 @@
         },
         "4fyqV0qYe1BZBmnT": {
           "name": "インフェスト・エンヴァイロンズ/Infest Environs",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>必要条件</strong>テロトリカスが沼地または森林地帯にいること</p><hr /><p><strong>効果</strong>テロトリカスは近くの樹木や下草から栄養を吸収し、同時にそれらに真菌を繁殖させる。@Template[emanation|distance:60]内のすべての非魔法的な植物(植物クリーチャーは除く)は枯れて、不快なカビやぬるぬるしたキノコが生え、樹木や下草によってもたらされていたあらゆる遮蔽や隠蔽が取り除かれる。さらに、テロトリカスは@Damage[200[healing,vitality]]{200 ヒット・ポイント}を回復する(これは生命力による回復効果である)。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>必要条件</strong>テロトリカスが沼地または森林地帯にいること</p><hr /><p><strong>効果</strong>テロトリカスは近くの樹木や下草から栄養を吸収し、同時にそれらに真菌を繁殖させる。@Template[emanation|distance:60]内のすべての非魔法的な植物(植物クリーチャーは除く)は枯れて、不快なカビやぬるぬるしたキノコが生え、樹木や下草によってもたらされていたあらゆる遮蔽や隠蔽が取り除かれる。さらに、テロトリカスは@Damage[200[healing,vitality]]{200 ヒットポイント}を回復する(これは生命力による回復効果である)。</p>"
         },
         "1Vdy1h0xvUBMB9Mg": {
           "name": "スティッキー・スポアーズ/Sticky Spores",
-          "description": "<p>テロトリカスの胞子に命中したクリーチャーは、1分の間、すべての移動速度に-10フィートのステータス・ペナルティを受ける。もしその〈ストライク〉がクリティカルヒットであった場合、そのクリーチャーは[[/act escape dc=40]]{エスケープ}するまで@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態にもなる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.g4CRjb2zS1pkVDbk]{効果: スティッキー・スポア}</p>"
+          "description": "<p>テロトリカスの胞子に命中したクリーチャーは、1分の間、すべての移動速度に-10フィートのステータスペナルティを受ける。もしその〈ストライク〉がクリティカルヒットであった場合、そのクリーチャーは[[/act escape dc=40]]{エスケープ}するまで@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態にもなる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.g4CRjb2zS1pkVDbk]{効果: スティッキー・スポア}</p>"
         },
         "ZfDN0qrqMsIVdq7W": {
           "name": "掴み強化"
@@ -1073,7 +1073,7 @@
         },
         "S375NGCdok3X6iek": {
           "name": "インスパイアリング・プレゼンス/Inspiring Presence",
-          "description": "<p>20フィート。</p>\n<p>エンピリアル・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーはセーヴィング・スローとスキル判定に+1のステータス・ボーナスを得る。そのエンピリアル・ドラゴンは自身のオーラやそのオーラを使用する他のアクションの恩恵を得ることはできず、また、オーラやそのオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
+          "description": "<p>20フィート。</p>\n<p>エンピリアル・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーはセーヴィング・スローとスキル判定に+1のステータスボーナスを得る。そのエンピリアル・ドラゴンは自身のオーラやそのオーラを使用する他のアクションの恩恵を得ることはできず、また、オーラやそのオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
         },
         "vUZ5gWFlcQncu9SL": {
           "name": "ダイレクト・ヘイロー/Direct Halo",
@@ -1081,7 +1081,7 @@
         },
         "OjT0pleNnNeCjfub": {
           "name": "ヘイロー・パルス/Halo Pulse",
-          "description": "<p>そのドラゴンは、自身の鼓舞する存在オーラ内にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びヘイロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:29]セーヴを行わなければならず、失敗するとオーラ外に出るまで押し出される。</li>\n<li><strong>レストレーション</strong>(回復、生命力)各クリーチャーは@Damage[5d8[healing]]{5d8 ヒット・ポイント}を回復する。</li>\n</ul>"
+          "description": "<p>そのドラゴンは、自身の鼓舞する存在オーラ内にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びヘイロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:29]セーヴを行わなければならず、失敗するとオーラ外に出るまで押し出される。</li>\n<li><strong>レストレーション</strong>(回復、生命力)各クリーチャーは@Damage[5d8[healing]]{5d8 ヒットポイント}を回復する。</li>\n</ul>"
         },
         "kvqqiXW7WeNRoofl": {
           "name": "スピリット・ブレス/Spirit Breath",
@@ -1274,7 +1274,7 @@
         },
         "kq0boAEZsA01NsEH": {
           "name": "パワフル・ダイヴ/Powerful Dive",
-          "description": "<p>そのワイバーンは自身の飛行移動速度まで飛行し、前方へ少なくとも20フィート移動し、かつ少なくとも10フィート降下しなければならない。もしその移動を、自身のサイズ以下の敵少なくとも1体の近接間合い以内で終了したなら、その敵に対して爪による〈ストライク〉を行える。爪が命中した場合、フリー・アクションとして、そのワイバーンは対象を自動的に掴むか、あるいは対象を@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}にすることができる。</p>"
+          "description": "<p>そのワイバーンは自身の飛行移動速度まで飛行し、前方へ少なくとも20フィート移動し、かつ少なくとも10フィート降下しなければならない。もしその移動を、自身のサイズ以下の敵少なくとも1体の近接間合い以内で終了したなら、その敵に対して爪による〈ストライク〉を行える。爪が命中した場合、フリーアクションとして、そのワイバーンは対象を自動的に掴むか、あるいは対象を@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}にすることができる。</p>"
         },
         "2ECIwvcXVQ6w8vi5": {
           "name": "パニッシング・モメンタム/Punishing Momentum",
@@ -1587,7 +1587,7 @@
         },
         "S375NGCdok3X6iek": {
           "name": "インスパイアリング・プレゼンス",
-          "description": "<p>20フィート。</p>\n<p>エンピリアル・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーはセーヴィング・スローとスキル判定に+1のステータス・ボーナスを得る。そのエンピリアル・ドラゴンは自身のオーラやそのオーラを使用する他のアクションの恩恵を得ることはできず、また、オーラやそのオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
+          "description": "<p>20フィート。</p>\n<p>エンピリアル・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーはセーヴィング・スローとスキル判定に+1のステータスボーナスを得る。そのエンピリアル・ドラゴンは自身のオーラやそのオーラを使用する他のアクションの恩恵を得ることはできず、また、オーラやそのオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
         },
         "vUZ5gWFlcQncu9SL": {
           "name": "ダイレクト・ヘイロー",
@@ -1603,7 +1603,7 @@
         },
         "OjT0pleNnNeCjfub": {
           "name": "ヘイロー・パルス",
-          "description": "<p>そのドラゴンは、自身の鼓舞する存在オーラ内にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びヘイロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:29]セーヴを行わなければならず、失敗するとオーラ外に出るまで押し出される。</li>\n<li><strong>レストレーション</strong>(回復、生命力)各クリーチャーは@Damage[5d8[healing]]{5d8 ヒット・ポイント}を回復する。</li>\n</ul>"
+          "description": "<p>そのドラゴンは、自身の鼓舞する存在オーラ内にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>そのドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びヘイロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:29]セーヴを行わなければならず、失敗するとオーラ外に出るまで押し出される。</li>\n<li><strong>レストレーション</strong>(回復、生命力)各クリーチャーは@Damage[5d8[healing]]{5d8 ヒットポイント}を回復する。</li>\n</ul>"
         },
         "kvqqiXW7WeNRoofl": {
           "name": "スピリット・ブレス",
@@ -1914,7 +1914,7 @@
         },
         "ABE8at8xt3SIvjqx": {
           "name": "インプラント・コア/Implant Core",
-          "description": "<p>グリッキトグはその核を隣接する土や石の一部に埋め込み、周囲の岩と見分けがつかないように融合し、外見を変化させる。グリッキトグは@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となるが、周囲の石に〈なりすます〉ための《欺瞞》判定には自動的に成功する。積極的に探索を行っているクリーチャーは、通常通りその《欺瞞》DCに対して《知覚》判定を行うことができる。グリッキトグはフリー・アクションとして埋め込みを解除できる。このアクションは手作業トレイトを持つ。グリッキトグの侵食オーラと多重視覚は、埋め込まれている間のみ有効となる。</p>"
+          "description": "<p>グリッキトグはその核を隣接する土や石の一部に埋め込み、周囲の岩と見分けがつかないように融合し、外見を変化させる。グリッキトグは@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となるが、周囲の石に〈なりすます〉ための《欺瞞》判定には自動的に成功する。積極的に探索を行っているクリーチャーは、通常通りその《欺瞞》DCに対して《知覚》判定を行うことができる。グリッキトグはフリーアクションとして埋め込みを解除できる。このアクションは手作業トレイトを持つ。グリッキトグの侵食オーラと多重視覚は、埋め込まれている間のみ有効となる。</p>"
         },
         "39ZIhV5v80216sO2": {
           "name": "マニフォールド・ヴィジョン/Manifold Vision",
@@ -1926,7 +1926,7 @@
         },
         "bDkXVdgOwJv0PBRc": {
           "name": "バーブド・モー/Barbed Maw",
-          "description": "<p><strong>トリガー</strong>グリッキトグがクリーチャーに対して顎による〈ストライク〉を行った。</p>\n<hr />\n<p><strong>効果</strong>グリッキトグはその対象に有刺の歯を突き立てる。対象は@Check[reflex|dc:34|options:inflicts:immobilized]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。この状態の間、犠牲者は@Damage[3d8[persistent,bleed]]ダメージを受け、グリッキトグはその肉を食らう。このクリーチャーは、グリッキトグがフリー・アクションとしてこの効果を終了させるか、対象がDC 38の判定に成功して[[/act escape dc=38]]を行うまで、この状態のままである。</p>\n<p>グリッキトグは、これらの顎を用いて任意の数のクリーチャーを移動不能にできる。</p>"
+          "description": "<p><strong>トリガー</strong>グリッキトグがクリーチャーに対して顎による〈ストライク〉を行った。</p>\n<hr />\n<p><strong>効果</strong>グリッキトグはその対象に有刺の歯を突き立てる。対象は@Check[reflex|dc:34|options:inflicts:immobilized]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。この状態の間、犠牲者は@Damage[3d8[persistent,bleed]]ダメージを受け、グリッキトグはその肉を食らう。このクリーチャーは、グリッキトグがフリーアクションとしてこの効果を終了させるか、対象がDC 38の判定に成功して[[/act escape dc=38]]を行うまで、この状態のままである。</p>\n<p>グリッキトグは、これらの顎を用いて任意の数のクリーチャーを移動不能にできる。</p>"
         },
         "ADJpet8hkChh9ljl": {
           "name": "アース・グライド",
@@ -2262,7 +2262,7 @@
         },
         "wvm4r5nQM5hhQ41O": {
           "name": "アンヒーリング・ウーンド/Unhealing Wound",
-          "description": "<p>バーゲストの爪によってダメージを受けたクリーチャーは、@Check[fortitude|dc:21]セーヴに成功しなければ呪われる。呪われたクリーチャーは、最大ヒット・ポイントに戻るまで、魔法以外ではヒット・ポイントを回復できない。そのクリーチャーは24時間ごとに、その呪いに対して新たなセーヴィング・スローを行うことができる。</p>"
+          "description": "<p>バーゲストの爪によってダメージを受けたクリーチャーは、@Check[fortitude|dc:21]セーヴに成功しなければ呪われる。呪われたクリーチャーは、最大ヒットポイントに戻るまで、魔法以外ではヒットポイントを回復できない。そのクリーチャーは24時間ごとに、その呪いに対して新たなセーヴィング・スローを行うことができる。</p>"
         },
         "pDhfqZxCN1JT8gHg": {
           "name": "ノックダウン"
@@ -2364,7 +2364,7 @@
         },
         "TNAO4qk6h9SrlrOP": {
           "name": "セバー・フェイト/Sever Fate",
-          "description": "<p>ノルンが〈ストライク〉で虚無ダメージを与えた時、彼女は@Damage[10[healing]]{10 ヒット・ポイント}を回復する。対象は@Check[fortitude|dc:39]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となる)。</p>\n<p>ノルンがさらに与える虚無ダメージは、セーヴに失敗した場合は消耗状態の値を1(クリティカル失敗した場合は2)増加させ、最大で@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗4}まで増加する。</p>"
+          "description": "<p>ノルンが〈ストライク〉で虚無ダメージを与えた時、彼女は@Damage[10[healing]]{10 ヒットポイント}を回復する。対象は@Check[fortitude|dc:39]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となる)。</p>\n<p>ノルンがさらに与える虚無ダメージは、セーヴに失敗した場合は消耗状態の値を1(クリティカル失敗した場合は2)増加させ、最大で@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗4}まで増加する。</p>"
         },
         "EPXehWRhcO5caYov": {
           "name": "シフト・フェイト/Shift Fate",
@@ -2473,7 +2473,7 @@
         },
         "botvN8o1GKlyczJu": {
           "name": "トランスファー・プロテクション/Transfer Protection",
-          "description": "<p>クリーチャーは、同意しているカッシシアンを兜として着用することができる。そうしている間、そのカッシシアンは行動できないが、カッシシアンはアンホーリーのクリーチャーに対するACとセーヴへの＋1のステータス・ボーナスを着用者に与える。カッシシアンはいつでも、1アクションとして着用者から離れることができる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.kHRbOHKEedKaBFH5]{効果: Transfer プロテクション}</p>"
+          "description": "<p>クリーチャーは、同意しているカッシシアンを兜として着用することができる。そうしている間、そのカッシシアンは行動できないが、カッシシアンはアンホーリーのクリーチャーに対するACとセーヴへの＋1のステータスボーナスを着用者に与える。カッシシアンはいつでも、1アクションとして着用者から離れることができる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.kHRbOHKEedKaBFH5]{効果: Transfer プロテクション}</p>"
         },
         "E0mO28h15c34tr9P": {
           "name": "チェンジ・シェイプ",
@@ -2598,7 +2598,7 @@
         },
         "8cJQY3xEuodUaxz6": {
           "name": "ハーモナイジング・オーラ/Harmonizing Aura",
-          "description": "<p>20フィート。</p>\n<p>オーラ内の味方は、音波ダメージロールに+2のステータス・ボーナスを得、聴覚トレイトや音波トレイトを持つ効果に対するACとすべてのセーヴに+1のステータス・ボーナスを得る。オーラ内の敵は、音波ダメージロールに-2のステータス・ペナルティを受け、音波効果や聴覚効果に対するACとすべてのセーヴに-1のステータス・ペナルティを受ける。</p>"
+          "description": "<p>20フィート。</p>\n<p>オーラ内の味方は、音波ダメージロールに+2のステータスボーナスを得、聴覚トレイトや音波トレイトを持つ効果に対するACとすべてのセーヴに+1のステータスボーナスを得る。オーラ内の敵は、音波ダメージロールに-2のステータスペナルティを受け、音波効果や聴覚効果に対するACとすべてのセーヴに-1のステータスペナルティを受ける。</p>"
         },
         "09tr8RqXPJwNExtR": {
           "name": "デフェニング・アリア/Deafening Aria",
@@ -2946,7 +2946,7 @@
         },
         "h4qPfDnAjrfUEFX6": {
           "name": "シルヴァン・ワイン/Sylvan Wine",
-          "description": "<p>サテュロスのワイン袋は、中に入れたあらゆるアルコールに魔法を付与する。〈扱う〉アクションを行うことで、生きているクリーチャーはアルコールを飲み、その後1時間、意志セーヴに+1のアイテム・ボーナスを得るとともに、恐怖効果に対する意志セーヴに+3のアイテム・ボーナスを得る。このワイン袋がサテュロスの身から離れると、魔法はそのワインが腐るまでしか持続しない。このワイン袋は最大8ドラフトのワインを保持できる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.QDs8t1U1IepzYlyi]{効果: シルヴァンワイン}</p>"
+          "description": "<p>サテュロスのワイン袋は、中に入れたあらゆるアルコールに魔法を付与する。〈扱う〉アクションを行うことで、生きているクリーチャーはアルコールを飲み、その後1時間、意志セーヴに+1のアイテムボーナスを得るとともに、恐怖効果に対する意志セーヴに+3のアイテムボーナスを得る。このワイン袋がサテュロスの身から離れると、魔法はそのワインが腐るまでしか持続しない。このワイン袋は最大8ドラフトのワインを保持できる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.QDs8t1U1IepzYlyi]{効果: シルヴァンワイン}</p>"
         },
         "hbBhekpAkC55ljY1": {
           "name": "フリート・パフォーマー/Fleet Performer",
@@ -2988,7 +2988,7 @@
         },
         "eoHwXTgs9Au82i4J": {
           "name": "ナイトメア・ガーディアン/Nightmare Guardian",
-          "description": "<p>イエティは恐怖に対するセーヴ、および夢に影響を与える呪文や能力に対するセーヴに+4のステータス・ボーナスを得る。超自然的な悪夢の犠牲となったイエティはこの能力を失い、永続的に激怒状態となり、攻撃ロールとダメージ・ロールに+1のステータス・ボーナスを得るが、ACに-1のステータス・ペナルティを受ける。</p>"
+          "description": "<p>イエティは恐怖に対するセーヴ、および夢に影響を与える呪文や能力に対するセーヴに+4のステータスボーナスを得る。超自然的な悪夢の犠牲となったイエティはこの能力を失い、永続的に激怒状態となり、攻撃ロールとダメージ・ロールに+1のステータスボーナスを得るが、ACに-1のステータスペナルティを受ける。</p>"
         },
         "wfIAFcaANDUUhMSm": {
           "name": "ヴァニッシュ/Vanish",
@@ -3258,7 +3258,7 @@
         },
         "GoEK3KTZm6r0vhaU": {
           "name": "インフェクシャス・オーラ/Infectious Aura",
-          "description": "<p>30フィート。</p>\n<p>ロイコデーモンは感染を放射する。ロイコデーモンの30フィート以内にいるすべてのクリーチャーは、病気に対するセーヴに-2のステータス・ペナルティを受ける。射程内のクリーチャーが病気に感染するか病気が進行した場合、隣接するすべてのクリーチャーは同じ病気に、同じDCでさらされる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.T2tfacwoOozQfsIz]{効果: 感染のオーラ}</p>"
+          "description": "<p>30フィート。</p>\n<p>ロイコデーモンは感染を放射する。ロイコデーモンの30フィート以内にいるすべてのクリーチャーは、病気に対するセーヴに-2のステータスペナルティを受ける。射程内のクリーチャーが病気に感染するか病気が進行した場合、隣接するすべてのクリーチャーは同じ病気に、同じDCでさらされる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.T2tfacwoOozQfsIz]{効果: 感染のオーラ}</p>"
         },
         "DjE8LDaTqE6Y8m1b": {
           "name": "ダエモニック・ペスティレンス/Daemonic Pestilence",
@@ -3342,7 +3342,7 @@
         },
         "eiF3caXCeUyEeCyp": {
           "name": "アバンドン・アーマー/Abandon Armor",
-          "description": "<p>アダマンティンドラゴンのヒット・ポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
+          "description": "<p>アダマンティンドラゴンのヒットポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
         },
         "2Fy5iLD2TzN5Y4ks": {
           "name": "フライトフル・プレゼンス",
@@ -3481,11 +3481,11 @@
         },
         "a70MJXZ0VXENP2vX": {
           "name": "ハイドラ・リジェネレーション/Hydra Regeneration",
-          "description": "<p>ヒドラは、自身が持っている頭の数の3倍に等しいリジェネレーションを持つ。ヒドラの体に頭が欠けており、かつ残った切り株が焼灼されていない場合、ヒドラはリジェネレーションによってヒット・ポイントを回復した後、@Check[fortitude|immutable:true|dc:25]セーヴを行う。成功すると、焼灼されていない切り株1つから頭が2つ再生する。クリティカル成功すると、焼灼されていない切り株2つからそれぞれ頭が2つ再生する。ヒドラは通常持っている頭の数の2倍を超える頭を再生することはできない。リジェネレーションは、すべての頭が切断され、すべての切り株が焼灼された場合にのみ完全に停止し、その時点でヒドラは死亡する。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Regeneration]</p>"
+          "description": "<p>ヒドラは、自身が持っている頭の数の3倍に等しいリジェネレーションを持つ。ヒドラの体に頭が欠けており、かつ残った切り株が焼灼されていない場合、ヒドラはリジェネレーションによってヒットポイントを回復した後、@Check[fortitude|immutable:true|dc:25]セーヴを行う。成功すると、焼灼されていない切り株1つから頭が2つ再生する。クリティカル成功すると、焼灼されていない切り株2つからそれぞれ頭が2つ再生する。ヒドラは通常持っている頭の数の2倍を超える頭を再生することはできない。リジェネレーションは、すべての頭が切断され、すべての切り株が焼灼された場合にのみ完全に停止し、その時点でヒドラは死亡する。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Regeneration]</p>"
         },
         "m2aEAnMnepSKN57G": {
           "name": "ヘッド・リグロース/Head Regrowth",
-          "description": "<p>ヒドラは通常5つの頭を持つ。クリーチャーは、ヒドラの頭の1つを具体的に標的にし、その頭のヒット・ポイントに等しいダメージを与えることで、その頭を切断することを試みることができる。完全に切断されなかった頭は、いずれかのクリーチャーのターンの終了時に、完全なヒット・ポイントまで回復する。</p>\n<p>ヒドラはリジェネレーションを使用して、切断された頭を再生できる。クリーチャーは切り株に酸または火炎ダメージを与えて焼灼することで、この再生を阻止できる。単体対象の酸または火炎効果は特定の切り株を標的にする必要があるが、飛散ダメージを与える効果や、ヒドラのスペース全体を覆う範囲に影響する効果は、酸または火炎ダメージを与えるならば、すべての切り株を焼灼する。頭を切断した攻撃が酸または火炎ダメージを与える場合、その切り株は即座に焼灼される。5つすべての頭が焼灼された場合、ヒドラは死亡する。</p>\n<hr />\n<p><strong>ヒュドラの頭</strong></p>\n<ul>\n<li><strong>ヒット・ポイント</strong> 15</li>\n<li><strong>完全耐性</strong>範囲ダメージ</li>\n<li><strong>弱点</strong>斬撃5</li>\n</ul>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.uZJOdounIHaFDC1t]{効果: ヒュドラの頭}</p>"
+          "description": "<p>ヒドラは通常5つの頭を持つ。クリーチャーは、ヒドラの頭の1つを具体的に標的にし、その頭のヒットポイントに等しいダメージを与えることで、その頭を切断することを試みることができる。完全に切断されなかった頭は、いずれかのクリーチャーのターンの終了時に、完全なヒットポイントまで回復する。</p>\n<p>ヒドラはリジェネレーションを使用して、切断された頭を再生できる。クリーチャーは切り株に酸または火炎ダメージを与えて焼灼することで、この再生を阻止できる。単体対象の酸または火炎効果は特定の切り株を標的にする必要があるが、飛散ダメージを与える効果や、ヒドラのスペース全体を覆う範囲に影響する効果は、酸または火炎ダメージを与えるならば、すべての切り株を焼灼する。頭を切断した攻撃が酸または火炎ダメージを与える場合、その切り株は即座に焼灼される。5つすべての頭が焼灼された場合、ヒドラは死亡する。</p>\n<hr />\n<p><strong>ヒュドラの頭</strong></p>\n<ul>\n<li><strong>ヒットポイント</strong> 15</li>\n<li><strong>完全耐性</strong>範囲ダメージ</li>\n<li><strong>弱点</strong>斬撃5</li>\n</ul>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.uZJOdounIHaFDC1t]{効果: ヒュドラの頭}</p>"
         },
         "pSKjTPdO8e9KO9LI": {
           "name": "リアクティヴ・ヘッズ/Reactive Heads",
@@ -3636,7 +3636,7 @@
         },
         "Y2DikEsO4R95MHFo": {
           "name": "ヴァーダント・バースト/Verdant Burst",
-          "description": "<p>ファンガス・レシーが死亡すると、その死体から原始のエネルギーが噴出し、@Template[emanation|distance:30]内にいる各菌類クリーチャーのヒット・ポイントを@Damage[2d8[healing]]回復させる。この範囲は菌類で満たされ、移動困難地形となる。</p>\n<p>その地形がこの菌類にとって適した環境でない場合、それらは24時間後に枯れる。</p>"
+          "description": "<p>ファンガス・レシーが死亡すると、その死体から原始のエネルギーが噴出し、@Template[emanation|distance:30]内にいる各菌類クリーチャーのヒットポイントを@Damage[2d8[healing]]回復させる。この範囲は菌類で満たされ、移動困難地形となる。</p>\n<p>その地形がこの菌類にとって適した環境でない場合、それらは24時間後に枯れる。</p>"
         },
         "ki3C4xNREH5G9Knv": {
           "name": "チェンジ・シェイプ",
@@ -3722,7 +3722,7 @@
         },
         "nPZlZs1rfnERketf": {
           "name": "アンダイイング・ヴェンデッタ/Undying Vendetta",
-          "description": "<p>レヴナントを殺した者が死亡した場合、レヴナントは即座に滅びる。自分を殺した者を感知できないレヴナントは、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態および@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になるのを避けるため、24時間ごとに@Check[flat|dc:11]判定を行わなければならない。自分を殺した者を感知できるようになれば、レヴナントは即座に再び立ち上がる。アンデッドとなった殺害者は、最終的に滅ぼされるまでレヴナントの滅びのトリガーとはならない。レヴナントは自分を殺した者に対する判定とDCに+2のステータス・ボーナスを得る。</p>"
+          "description": "<p>レヴナントを殺した者が死亡した場合、レヴナントは即座に滅びる。自分を殺した者を感知できないレヴナントは、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態および@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になるのを避けるため、24時間ごとに@Check[flat|dc:11]判定を行わなければならない。自分を殺した者を感知できるようになれば、レヴナントは即座に再び立ち上がる。アンデッドとなった殺害者は、最終的に滅ぼされるまでレヴナントの滅びのトリガーとはならない。レヴナントは自分を殺した者に対する判定とDCに+2のステータスボーナスを得る。</p>"
         },
         "BsWqKRfyrcDU8ksf": {
           "name": "ヴォイド・ヒーリング"
@@ -3765,7 +3765,7 @@
         },
         "J6pZtpCOYKA1AxsU": {
           "name": "ブラッド・オブ・ザ・ナイト/Blood of the Night",
-          "description": "<p>ダンピールの、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗}状態によるペナルティとヒット・ポイント減少は、その状態値が1低いものとして軽減される。</p>"
+          "description": "<p>ダンピールの、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗}状態によるペナルティとヒットポイント減少は、その状態値が1低いものとして軽減される。</p>"
         },
         "C0y22etsAkFpPbDt": {
           "name": "ヴォイド・ヒーリング"
@@ -3912,7 +3912,7 @@
         },
         "UJk00lLdw11ZWbLV": {
           "name": "デロ・メディスン/Dero Medicine",
-          "description": "<p><strong>必要条件</strong>そのデロがサイティレッシュ・ツールキットを装備しており、片手が空いている。</p>\n<hr />\n<p><strong>効果</strong>そのデロは損傷した肉を切除し、粗雑に傷口を縫い合わせ、自身またはリーチ内の味方の@Damage[2d8[healing]]{2d8 ヒット・ポイント}を回復させる。1時間の間、対象は斬撃に対する弱点2を得て、デロの《医術》に対する完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
+          "description": "<p><strong>必要条件</strong>そのデロがサイティレッシュ・ツールキットを装備しており、片手が空いている。</p>\n<hr />\n<p><strong>効果</strong>そのデロは損傷した肉を切除し、粗雑に傷口を縫い合わせ、自身またはリーチ内の味方の@Damage[2d8[healing]]{2d8 ヒットポイント}を回復させる。1時間の間、対象は斬撃に対する弱点2を得て、デロの《医術》に対する完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
         },
         "eI1CqQ6uSb4iGiLS": {
           "name": "スニーク・アタック",
@@ -3945,7 +3945,7 @@
         },
         "EXFfGINJSbHmcAki": {
           "name": "レジデュアル・フォース/Residual Force",
-          "description": "<p><strong>必要条件</strong>ヴェネデーモンの直前のアクションが呪文の発動であった。</p>\n<hr />\n<p><strong>効果</strong>消えかかるルーンがヴェネデーモンの触手にまとわりつく。ヴェネデーモンはリーチ20フィートを持ち、2d4の追加のフォース・ダメージを与える触手による〈ストライク〉を行う。</p>"
+          "description": "<p><strong>必要条件</strong>ヴェネデーモンの直前のアクションが呪文の発動であった。</p>\n<hr />\n<p><strong>効果</strong>消えかかるルーンがヴェネデーモンの触手にまとわりつく。ヴェネデーモンはリーチ20フィートを持ち、2d4の追加のフォースダメージを与える触手による〈ストライク〉を行う。</p>"
         },
         "1E0sdxKyksdPrnuZ": {
           "name": "ソウル・スペル/Soul Spell",
@@ -4122,7 +4122,7 @@
         },
         "S375NGCdok3X6iek": {
           "name": "インスパイアリング・プレゼンス",
-          "description": "<p>40フィート。</p>\n<p>エンピリアン・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーは、セーヴィング・スローとスキル判定に+1のステータス・ボーナスを得る。そのエンピリアン・ドラゴンは、自身のオーラやそのオーラを使用する他のアクションの恩恵を得ることはできず、またオーラやそのオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
+          "description": "<p>40フィート。</p>\n<p>エンピリアン・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーは、セーヴィング・スローとスキル判定に+1のステータスボーナスを得る。そのエンピリアン・ドラゴンは、自身のオーラやそのオーラを使用する他のアクションの恩恵を得ることはできず、またオーラやそのオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
         },
         "vUZ5gWFlcQncu9SL": {
           "name": "ダイレクト・ヘイロー",
@@ -4130,7 +4130,7 @@
         },
         "OjT0pleNnNeCjfub": {
           "name": "ヘイロー・パルス",
-          "description": "<p>ドラゴンは、自身の鼓舞する存在オーラ内にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びハロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:34]セーヴに成功しなければならず、失敗するとオーラ内にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[7d8[healing]]{7d8 ヒット・ポイント}を回復する。</li>\n</ul>"
+          "description": "<p>ドラゴンは、自身の鼓舞する存在オーラ内にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びハロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:34]セーヴに成功しなければならず、失敗するとオーラ内にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[7d8[healing]]{7d8 ヒットポイント}を回復する。</li>\n</ul>"
         },
         "kvqqiXW7WeNRoofl": {
           "name": "スピリット・ブレス",
@@ -4157,7 +4157,7 @@
         },
         "8vghvmECBI3rKMmv": {
           "name": "エレメンタル・フィールド/Elemental Field",
-          "description": "<p>エレメンタリストは強力な静電気を@Template[emanation|distance:20]に解き放ち、それは1分持続する。その範囲内のすべての広場は他のクリーチャーにとって障害地形となる。クリーチャーがこれらの広場のいずれかに移動するたびに、そのクリーチャーは@Damage[1[electricity]|options:area-damage]ダメージを受ける。その範囲内にいる間、クリーチャーは電撃呪文に対するセーヴに-1のステータス・ペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.f8HuM5Ar6SSHNHBx]{効果: エレメンタル Field}</p>"
+          "description": "<p>エレメンタリストは強力な静電気を@Template[emanation|distance:20]に解き放ち、それは1分持続する。その範囲内のすべての広場は他のクリーチャーにとって障害地形となる。クリーチャーがこれらの広場のいずれかに移動するたびに、そのクリーチャーは@Damage[1[electricity]|options:area-damage]ダメージを受ける。その範囲内にいる間、クリーチャーは電撃呪文に対するセーヴに-1のステータスペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.f8HuM5Ar6SSHNHBx]{効果: エレメンタル Field}</p>"
         },
         "1wf9jTihNjCNB1TM": {
           "name": "エルフ・ステップ/Elf Step",
@@ -4209,7 +4209,7 @@
         },
         "63NX2BGzAfMmzZHR": {
           "name": "ギフト・オブ・ホスピタリティ/Gift of Hospitality",
-          "description": "<p>フェイドハーンは別の同意するクリーチャーに魔法の贈り物をするか、心地よい会話を行う。そのクリーチャーは《社会》および《交渉》判定に+2のステータス・ボーナスを得る。クリーチャーは一度に1つ以上の贈り物を受けることはできず、フェイドハーンも一度に1つ以上の贈り物を授けることはできない。</p>\n<p>対象が敵対的なアクションをとった場合、あるいはフェイドハーンが(1アクションで)受取人との関係を絶った場合、贈り物は終了する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.dVxUCuu1ZjfWkKtx]{効果: 歓待の贈り物}</p>"
+          "description": "<p>フェイドハーンは別の同意するクリーチャーに魔法の贈り物をするか、心地よい会話を行う。そのクリーチャーは《社会》および《交渉》判定に+2のステータスボーナスを得る。クリーチャーは一度に1つ以上の贈り物を受けることはできず、フェイドハーンも一度に1つ以上の贈り物を授けることはできない。</p>\n<p>対象が敵対的なアクションをとった場合、あるいはフェイドハーンが(1アクションで)受取人との関係を絶った場合、贈り物は終了する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.dVxUCuu1ZjfWkKtx]{効果: 歓待の贈り物}</p>"
         },
         "ZXotvZV2fYBkhfUy": {
           "name": "串刺し/Skewer",
@@ -4245,7 +4245,7 @@
         },
         "MpNlJrdPvv9bECNE": {
           "name": "シンフル・バイト",
-          "description": "<p>シンスポーンの顎による攻撃を受けたクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p><hr /><p><strong>クリティカル成功</strong>効果なし</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> sickened 2状態に加え、1分の間、移動速度に–10フィートのステータス・ペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.9Qyu0HN5j6DO8Izc]{効果: Sinful Bite}</p>"
+          "description": "<p>シンスポーンの顎による攻撃を受けたクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p><hr /><p><strong>クリティカル成功</strong>効果なし</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> sickened 2状態に加え、1分の間、移動速度に–10フィートのステータスペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.9Qyu0HN5j6DO8Izc]{効果: Sinful Bite}</p>"
         }
       },
       "name": "スロースポーン/Slothspawn",
@@ -4295,7 +4295,7 @@
         },
         "GhnXpFtWM1vyvu8V": {
           "name": "構造体の装甲(硬度9)/Construct Armor (Hardness 9)",
-          "description": "<p>通常の物体と同様に、アニメーテッド・アーマーは硬度を持つ。この硬度は、それが受けるあらゆるダメージを、その硬度に等しい値だけ減少させる。アニメーテッド・アーマーのヒット・ポイントが半分未満に減少したとき、あるいはクリティカルヒットによってダメージを受けた直後に、そのコンストラクト・アーマーは破壊され、そのアーマー・クラスは13に低下する。</p>"
+          "description": "<p>通常の物体と同様に、アニメーテッド・アーマーは硬度を持つ。この硬度は、それが受けるあらゆるダメージを、その硬度に等しい値だけ減少させる。アニメーテッド・アーマーのヒットポイントが半分未満に減少したとき、あるいはクリティカルヒットによってダメージを受けた直後に、そのコンストラクト・アーマーは破壊され、そのアーマークラスは13に低下する。</p>"
         }
       },
       "name": "アニメーテッド・アーマー/Animated Armor",
@@ -4631,7 +4631,7 @@
         },
         "qd9QFtwsgr9c7yLU": {
           "name": "ウォーター・ヒーリング/Water Healing",
-          "description": "<p>ナイアドが絆を結んでいる水域に浸かっている10分ごとに、彼女は@Damage[7[healing]]{7 ヒット・ポイント}を回復する。</p>"
+          "description": "<p>ナイアドが絆を結んでいる水域に浸かっている10分ごとに、彼女は@Damage[7[healing]]{7 ヒットポイント}を回復する。</p>"
         }
       },
       "name": "ナイアド/Naiad",
@@ -4675,7 +4675,7 @@
         },
         "b9sqjjGGkWII8xxu": {
           "name": "ミミック・フォーム/Mimic Form",
-          "description": "<p>チェンジ・シェイプと同様だが、アズレッツィは中型以下のクリーチャーの姿を取ることができる。彼らは目視できる特定のクリーチャーを模倣できるが、その場合@Check[perception|dc:25]判定に成功しなければならず、失敗すると試みは中断される。アズレッツィは判定なしで同じクリーチャーに再び変身できるが、一度に維持できる特定の外見の詳細は1つだけである。アズレッツィはフリー・アクションとしてこの効果を〈解除〉し、本来の姿に戻ることができる。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+          "description": "<p>チェンジ・シェイプと同様だが、アズレッツィは中型以下のクリーチャーの姿を取ることができる。彼らは目視できる特定のクリーチャーを模倣できるが、その場合@Check[perception|dc:25]判定に成功しなければならず、失敗すると試みは中断される。アズレッツィは判定なしで同じクリーチャーに再び変身できるが、一度に維持できる特定の外見の詳細は1つだけである。アズレッツィはフリーアクションとしてこの効果を〈解除〉し、本来の姿に戻ることができる。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
         },
         "voMMMHUogUu7LSeF": {
           "name": "モッキング・タッチ/Mocking Touch",
@@ -4731,7 +4731,7 @@
         },
         "eiF3caXCeUyEeCyp": {
           "name": "アバンダン・アーマー",
-          "description": "<p>アダマンティンドラゴンのヒット・ポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
+          "description": "<p>アダマンティンドラゴンのヒットポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
         },
         "2Fy5iLD2TzN5Y4ks": {
           "name": "フライトフル・プレゼンス",
@@ -4819,7 +4819,7 @@
         },
         "m4v6mQ47uFgY7Am8": {
           "name": "コイルズ・オブ・ナレッジ/Coils of Knowledge",
-          "description": "<p>ナーガの拘束は物理的なものというより霊的なものである。スマラナヴァの尾で攻撃を受けたクリーチャーは、@Check[will|dc:25]セーヴィング・スローに成功しなければ、その尾によって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態となる。この状態は、そのクリーチャーが@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}するか、ナーガが〈扱う〉アクションで解放するか、ナーガが死亡するまで続く。</p>\n<p>捕らえられたクリーチャーは〈エスケープ〉に–4のステータス・ペナルティを受けるが、通常の選択肢の代わりに《オカルト学》または《宗教》の判定を行って〈エスケープ〉を行うことを選択できる。その場合、このペナルティは受けない。</p>"
+          "description": "<p>ナーガの拘束は物理的なものというより霊的なものである。スマラナヴァの尾で攻撃を受けたクリーチャーは、@Check[will|dc:25]セーヴィング・スローに成功しなければ、その尾によって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態となる。この状態は、そのクリーチャーが@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}するか、ナーガが〈扱う〉アクションで解放するか、ナーガが死亡するまで続く。</p>\n<p>捕らえられたクリーチャーは〈エスケープ〉に–4のステータスペナルティを受けるが、通常の選択肢の代わりに《オカルト学》または《宗教》の判定を行って〈エスケープ〉を行うことを選択できる。その場合、このペナルティは受けない。</p>"
         },
         "J96Da1WLPtixjqAJ": {
           "name": "絞め付け",
@@ -4873,7 +4873,7 @@
         },
         "TeMGPTAgB6CQgUrI": {
           "name": "オーラ・オブ・ディスラプション/Aura of Disruption",
-          "description": "<p>120フィート。</p>\n<p>そのドラゴンは魔法を糧とする破壊的なエネルギーを放射している。オーラ内で呪文が打ち消されるか妨害されるたびに、そのドラゴンは消費済みの自発的呪文スロットを1つ回復し、1分持続する35の一時的ヒット・ポイントを得る。</p>"
+          "description": "<p>120フィート。</p>\n<p>そのドラゴンは魔法を糧とする破壊的なエネルギーを放射している。オーラ内で呪文が打ち消されるか妨害されるたびに、そのドラゴンは消費済みの自発的呪文スロットを1つ回復し、1分持続する35の一時的ヒットポイントを得る。</p>"
         },
         "fLPSxVkoQyjEcOhg": {
           "name": "キャプチャー・スペル",
@@ -4932,11 +4932,11 @@
         },
         "Kpl3lLjfHM0hWhT5": {
           "name": "ファイナル・スパイト/Final Spite",
-          "description": "<p><strong>トリガー</strong>ワイトのヒット・ポイントが0になった時。</p>\n<hr />\n<p><strong>効果</strong>ワイトは破壊される前に〈ストライク〉を行う。この〈ストライク〉はcorrupting spiteを与えることができるが、fueled by spiteは適用されない。</p>"
+          "description": "<p><strong>トリガー</strong>ワイトのヒットポイントが0になった時。</p>\n<hr />\n<p><strong>効果</strong>ワイトは破壊される前に〈ストライク〉を行う。この〈ストライク〉はcorrupting spiteを与えることができるが、fueled by spiteは適用されない。</p>"
         },
         "42Ed2uef57l5TBHw": {
           "name": "フューエルド・バイ・スパイト/Fueled by Spite",
-          "description": "<p>ワイトが与えたcorrupting spiteの呪いによってクリーチャーがヒット・ポイントを失うたびに、そのワイトは3の一時的ヒット・ポイントを得る。</p>"
+          "description": "<p>ワイトが与えたcorrupting spiteの呪いによってクリーチャーがヒットポイントを失うたびに、そのワイトは3の一時的ヒットポイントを得る。</p>"
         },
         "anRs7G7U6p0N15yh": {
           "name": "ヴォイド・ヒーリング"
@@ -5024,7 +5024,7 @@
         },
         "hn5GBufYeA5C1oOg": {
           "name": "ドリンク・ブラッド/Drink Blood",
-          "description": "<p><strong>必要条件</strong> @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態のクリーチャー、または同意するクリーチャーがヴァンパイアのリーチ内にいる。</p>\n\n<hr />\n<p><strong>効果</strong>ヴァンパイアはそのクリーチャーに牙を突き立て、血を吸う。対象が掴まれている場合、これは対象の頑健 DCに対する@Check[athletics|defense:fortitude]判定を必要とし、その他の状態の場合は自動的に成功する。</p>\n<p>対象は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となり、ヴァンパイアは@Damage[5[healing]]{5 HP}を回復する。過剰に回復したHPは一時的ヒット・ポイントとして得る。すでに消耗状態にあるクリーチャーから吸血してもヴァンパイアのHPは回復しないが、対象のドレイン値は1増加し、5に達すると対象は死亡する。ヴァンパイアは容器に入れられた血を摂取して栄養を得ることもできるが、その場合、いかなるHPも回復しない。</p>\n<p>対象の消耗状態は1週間ごとに1減少する。輸血は@Check[medicine|dc:20|name:Blood Transfusion]判定と十分な血液または血液提供者を必要とし、10分経過後にドレイン値を1減少させる。</p>"
+          "description": "<p><strong>必要条件</strong> @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態のクリーチャー、または同意するクリーチャーがヴァンパイアのリーチ内にいる。</p>\n\n<hr />\n<p><strong>効果</strong>ヴァンパイアはそのクリーチャーに牙を突き立て、血を吸う。対象が掴まれている場合、これは対象の頑健 DCに対する@Check[athletics|defense:fortitude]判定を必要とし、その他の状態の場合は自動的に成功する。</p>\n<p>対象は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となり、ヴァンパイアは@Damage[5[healing]]{5 HP}を回復する。過剰に回復したHPは一時的ヒットポイントとして得る。すでに消耗状態にあるクリーチャーから吸血してもヴァンパイアのHPは回復しないが、対象のドレイン値は1増加し、5に達すると対象は死亡する。ヴァンパイアは容器に入れられた血を摂取して栄養を得ることもできるが、その場合、いかなるHPも回復しない。</p>\n<p>対象の消耗状態は1週間ごとに1減少する。輸血は@Check[medicine|dc:20|name:Blood Transfusion]判定と十分な血液または血液提供者を必要とし、10分経過後にドレイン値を1減少させる。</p>"
         },
         "1jREnmv7xdTiRRHp": {
           "name": "スニーク・アタック",
@@ -5330,7 +5330,7 @@
         },
         "TeMGPTAgB6CQgUrI": {
           "name": "オーラ・オブ・ディスラプション",
-          "description": "<p>120フィート。</p>\n<p>そのドラゴンは、魔法を糧にすることを可能にする破壊的なエネルギーを放射している。オーラ内で呪文が打ち消され、または妨害された時、そのドラゴンは消費済みの自発的呪文スロットを1つ回復し、1分持続する25の一時的ヒット・ポイントを得る。</p>"
+          "description": "<p>120フィート。</p>\n<p>そのドラゴンは、魔法を糧にすることを可能にする破壊的なエネルギーを放射している。オーラ内で呪文が打ち消され、または妨害された時、そのドラゴンは消費済みの自発的呪文スロットを1つ回復し、1分持続する25の一時的ヒットポイントを得る。</p>"
         },
         "fLPSxVkoQyjEcOhg": {
           "name": "キャプチャー・スペル",
@@ -5490,7 +5490,7 @@
         },
         "Fuv2PWZEnIbyJ99B": {
           "name": "テイク・ゼム・ダウン！/Take Them Down!",
-          "description": "<p>リンガー・タスクマスターはメイスを地面に叩きつけ、ドロースカーの名を唱えて味方を鼓舞する。リンガー・タスクマスターから@Template[emanation|distance:20]{20フィート}以内にいる、同レベル以下のすべての味方のリンガーは、リンガー・タスクマスターの次のターンの終了時まで、攻撃ロールとダメージロールに+1のステータス・ボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.u1Z7i2RyL6Sd9OVU]{効果: Take Them Down!}</p>"
+          "description": "<p>リンガー・タスクマスターはメイスを地面に叩きつけ、ドロースカーの名を唱えて味方を鼓舞する。リンガー・タスクマスターから@Template[emanation|distance:20]{20フィート}以内にいる、同レベル以下のすべての味方のリンガーは、リンガー・タスクマスターの次のターンの終了時まで、攻撃ロールとダメージロールに+1のステータスボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.u1Z7i2RyL6Sd9OVU]{効果: Take Them Down!}</p>"
         }
       },
       "name": "リンガー・タスクマスター/Hryngar Taskmaster",
@@ -5709,7 +5709,7 @@
         },
         "qY4Gqits5ZaytjDY": {
           "name": "ペイン・フレンジー/Pain Frenzy",
-          "description": "<p>クルースがクリティカルヒットでダメージを受けるたびに、それは次のターンの終了時まで、攻撃ロールとダメージ・ロールに+2のステータス・ボーナスを得る。この狂乱が続いている間、それはリアクションを使用できない。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.tJx9B2e3AET6PbJD]{効果: 苦痛の狂乱}</p>"
+          "description": "<p>クルースがクリティカルヒットでダメージを受けるたびに、それは次のターンの終了時まで、攻撃ロールとダメージ・ロールに+2のステータスボーナスを得る。この狂乱が続いている間、それはリアクションを使用できない。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.tJx9B2e3AET6PbJD]{効果: 苦痛の狂乱}</p>"
         },
         "btUdbKUPEnbC6sjL": {
           "name": "リアクティヴ・ストライク(テイル・オンリー)/Reactive Strike (Tail Only)"
@@ -5813,7 +5813,7 @@
         },
         "Eizm8JTXmxGFPtFL": {
           "name": "ヴァーダント・バースト",
-          "description": "<p>ガード・レシーが死亡したとき、その体から原始のエネルギーが爆発し、@Template[emanation|distance:30]以内にいる各植物クリーチャーの@Damage[1d8[healing]]{1d8 ヒット・ポイント}を回復させる。この範囲はガード(ひょうたん)で満たされ、移動困難地形となる。</p>\n<p>その地形がこれらのガードにとって適した環境でない場合、それらは24時間後に枯れる。</p>"
+          "description": "<p>ガード・レシーが死亡したとき、その体から原始のエネルギーが爆発し、@Template[emanation|distance:30]以内にいる各植物クリーチャーの@Damage[1d8[healing]]{1d8 ヒットポイント}を回復させる。この範囲はガード(ひょうたん)で満たされ、移動困難地形となる。</p>\n<p>その地形がこれらのガードにとって適した環境でない場合、それらは24時間後に枯れる。</p>"
         },
         "sCLiSoe59ubmpiPk": {
           "name": "チェンジ・シェイプ",
@@ -5821,7 +5821,7 @@
         },
         "20xbqCZ1qrIT5Yqx": {
           "name": "エンスネア/Ensnare",
-          "description": "<p>ゴード・レシーが拳または種による〈ストライク〉でクリーチャーにダメージを与えたとき、そのレシー(または種)からつるが飛び出し、対象の手足に巻き付く。</p>\n<p>対象は@Check[reflex|dc:17]セーヴを行わなければならない。失敗すると、対象は1ラウンドの間、その移動速度に－10フィートのステータス・ペナルティを受ける。クリティカル失敗すると、対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、移動速度へのペナルティは1分続く。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.fPhbDSTPuT01f0Kn]{効果: Ensnare}</p>"
+          "description": "<p>ゴード・レシーが拳または種による〈ストライク〉でクリーチャーにダメージを与えたとき、そのレシー(または種)からつるが飛び出し、対象の手足に巻き付く。</p>\n<p>対象は@Check[reflex|dc:17]セーヴを行わなければならない。失敗すると、対象は1ラウンドの間、その移動速度に－10フィートのステータスペナルティを受ける。クリティカル失敗すると、対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、移動速度へのペナルティは1分続く。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.fPhbDSTPuT01f0Kn]{効果: Ensnare}</p>"
         }
       },
       "name": "ヒョウタン・レシー/Gourd Leshy",
@@ -5996,7 +5996,7 @@
         },
         "yxQPTCjmsUlWSm7n": {
           "name": "リバート・フォーム/Revert Form",
-          "description": "<p><strong>必要条件</strong>ウゴソールが想定した姿になっていること。</p>\n<hr />\n<p><strong>効果</strong>ウゴソールは真の姿に戻る。次のターンの開始時まで、攻撃ロール、ダメージロール、セーヴィング・スロー、スキル判定に＋2のステータス・ボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.SA5f54t1dVah5fJm]{効果: Revert Form}</p>"
+          "description": "<p><strong>必要条件</strong>ウゴソールが想定した姿になっていること。</p>\n<hr />\n<p><strong>効果</strong>ウゴソールは真の姿に戻る。次のターンの開始時まで、攻撃ロール、ダメージロール、セーヴィング・スロー、スキル判定に＋2のステータスボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.SA5f54t1dVah5fJm]{効果: Revert Form}</p>"
         },
         "KjBveNLcC22szBCP": {
           "name": "スニーク・アタック",
@@ -6027,7 +6027,7 @@
         },
         "2OPayJrYVYfP1LZk": {
           "name": "レッド・キャップ/Red Cap",
-          "description": "<p>レッドキャップの毛糸の帽子は犠牲者の血で染められている。レッドキャップが帽子を失った場合、彼らはもはやファスト・ヒーリングの恩恵を得られず、ダメージ・ロールに–4のステータス・ペナルティを受ける。彼らは10分で新しい帽子を作成できるが、その帽子はレッドキャップがブラッド・ソークで赤く染めるまで能力を付与しない。帽子は、それを作成したレッドキャップ以外のクリーチャーには何の恩恵ももたらさない。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.s5mS7CyE0oOYlecv]{効果: 失われた赤い帽子}</p>"
+          "description": "<p>レッドキャップの毛糸の帽子は犠牲者の血で染められている。レッドキャップが帽子を失った場合、彼らはもはやファスト・ヒーリングの恩恵を得られず、ダメージ・ロールに–4のステータスペナルティを受ける。彼らは10分で新しい帽子を作成できるが、その帽子はレッドキャップがブラッド・ソークで赤く染めるまで能力を付与しない。帽子は、それを作成したレッドキャップ以外のクリーチャーには何の恩恵ももたらさない。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.s5mS7CyE0oOYlecv]{効果: 失われた赤い帽子}</p>"
         },
         "xxGqls5RMZVYvmHf": {
           "name": "ファストヒーリング10"
@@ -6038,11 +6038,11 @@
         },
         "ivsgBmmJjZW5Wr5S": {
           "name": "ブラッド・ソーク/Blood Soak",
-          "description": "<p>レッドキャップは倒した敵の血に帽子を浸す。その敵は1分以内に死亡したものでなければならず、レッドキャップはその殺害に手を貸していなければならない。レッドキャップは1分の間、ダメージ・ロールに+4のステータス・ボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wPIGBcpCqCWgrCiq]{効果: ブラッド・ソーク}</p>"
+          "description": "<p>レッドキャップは倒した敵の血に帽子を浸す。その敵は1分以内に死亡したものでなければならず、レッドキャップはその殺害に手を貸していなければならない。レッドキャップは1分の間、ダメージ・ロールに+4のステータスボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wPIGBcpCqCWgrCiq]{効果: ブラッド・ソーク}</p>"
         },
         "Q9TQFtMzhVqywWrB": {
           "name": "デッドリー・クリーヴ/Deadly Cleave",
-          "description": "<p><strong>トリガー</strong>レッドキャップがハルバードによる〈ストライク〉でクリーチャーのヒット・ポイントを0にする。</p><hr /><p><strong>効果</strong>レッドキャップは別のクリーチャーに対してハルバードによる〈ストライク〉をもう1回行う。このとき、このリアクションを誘発したハルバードによる〈ストライク〉と同じマルチアタック・ペナルティを使用する。これは通常通り、彼らのマルチアタック・ペナルティに数えられる。</p>"
+          "description": "<p><strong>トリガー</strong>レッドキャップがハルバードによる〈ストライク〉でクリーチャーのヒットポイントを0にする。</p><hr /><p><strong>効果</strong>レッドキャップは別のクリーチャーに対してハルバードによる〈ストライク〉をもう1回行う。このとき、このリアクションを誘発したハルバードによる〈ストライク〉と同じマルチアタック・ペナルティを使用する。これは通常通り、彼らのマルチアタック・ペナルティに数えられる。</p>"
         },
         "P7S7nuGr7qWkygVT": {
           "name": "踏みつけ/Stomp",
@@ -6141,7 +6141,7 @@
         },
         "AjYmWzjrt54sexgk": {
           "name": "フィード・オン・エモーション/Feed on Emotion",
-          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<hr />\n<p><strong>効果</strong>クエラントは、有害な感情効果を受けている、30フィート以内のクリーチャー1体の感情の不安を糧にする。対象は@Check[will|dc:37|options:damaging-effect,inflicts:stunned]セーヴに成功しなければ、@Damage[4d10[mental]]ダメージを受け、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n<p>対象がセーヴィング・スローに失敗した場合、クエラントは同量のヒット・ポイントを回復し、感情を喰らうために消費したアクションを回復する。クエラントは回復したアクションを再び感情を喰らうために使用することはできない。</p>"
+          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<hr />\n<p><strong>効果</strong>クエラントは、有害な感情効果を受けている、30フィート以内のクリーチャー1体の感情の不安を糧にする。対象は@Check[will|dc:37|options:damaging-effect,inflicts:stunned]セーヴに成功しなければ、@Damage[4d10[mental]]ダメージを受け、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n<p>対象がセーヴィング・スローに失敗した場合、クエラントは同量のヒットポイントを回復し、感情を喰らうために消費したアクションを回復する。クエラントは回復したアクションを再び感情を喰らうために使用することはできない。</p>"
         },
         "XIYonpEs96Js86vZ": {
           "name": "ラピッド・ストライクス/Rapid Strikes",
@@ -6195,7 +6195,7 @@
         },
         "TeMGPTAgB6CQgUrI": {
           "name": "オーラ・オブ・ディスラプション",
-          "description": "<p>120フィート。</p>\n<p>そのドラゴンは魔法を糧とする破壊的なエネルギーを放射している。オーラ内で呪文が打ち消されるか妨害されるたびに、そのドラゴンは消費済みの自発的呪文スロットを1つ回復し、1分持続する35の一時的ヒット・ポイントを得る。</p>"
+          "description": "<p>120フィート。</p>\n<p>そのドラゴンは魔法を糧とする破壊的なエネルギーを放射している。オーラ内で呪文が打ち消されるか妨害されるたびに、そのドラゴンは消費済みの自発的呪文スロットを1つ回復し、1分持続する35の一時的ヒットポイントを得る。</p>"
         },
         "fLPSxVkoQyjEcOhg": {
           "name": "キャプチャー・スペル",
@@ -6394,7 +6394,7 @@
         },
         "jjcSFQRRi1OZjeeX": {
           "name": "インスピレーション/Inspiration",
-          "description": "<p>ニンフ・クイーンは、1体の知性あるクリーチャーに自身の好意の証(通常は彼女の髪の毛だが、他の重要な物体であることもある)を与えることで、そのクリーチャーを鼓舞する。そのクリーチャーが彼女の証を携帯し、彼女と良好な関係を保っている限り、そのクリーチャーはすべての《製作》判定、《芸能》判定、意志セーヴに＋1のステータス・ボーナスを得る。</p>\n<p>もしニンフがバードに証を与え、彼女がそのバードのミューズである場合、クイーンは証によって与えられる追加の恩恵を1つ選択する：すべての《専門知識》判定に＋1のステータス・ボーナス、組成(compositions)の効果を決定する際の《芸能》判定に＋2のステータス・ボーナス、未訓練のスキル判定に＋4のステータス・ボーナス、またはフェイに対する意志セーヴに＋2のステータス・ボーナス。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.iSyyR4QVOaY6mxtg]{効果: Nymph Queen's Inspiration}</p>"
+          "description": "<p>ニンフ・クイーンは、1体の知性あるクリーチャーに自身の好意の証(通常は彼女の髪の毛だが、他の重要な物体であることもある)を与えることで、そのクリーチャーを鼓舞する。そのクリーチャーが彼女の証を携帯し、彼女と良好な関係を保っている限り、そのクリーチャーはすべての《製作》判定、《芸能》判定、意志セーヴに＋1のステータスボーナスを得る。</p>\n<p>もしニンフがバードに証を与え、彼女がそのバードのミューズである場合、クイーンは証によって与えられる追加の恩恵を1つ選択する：すべての《専門知識》判定に＋1のステータスボーナス、組成(compositions)の効果を決定する際の《芸能》判定に＋2のステータスボーナス、未訓練のスキル判定に＋4のステータスボーナス、またはフェイに対する意志セーヴに＋2のステータスボーナス。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.iSyyR4QVOaY6mxtg]{効果: Nymph Queen's Inspiration}</p>"
         }
       },
       "skillSpecialCrafting": [
@@ -6638,7 +6638,7 @@
         },
         "z1Wnid4gCPgKMoV8": {
           "name": "ウォーター・ヒーリング",
-          "description": "<p>ナイアドが自身の領域内の水域に浸かっている10分ごとに、彼女は@Damage[30[healing]]{30 ヒット・ポイント}を回復する。</p>"
+          "description": "<p>ナイアドが自身の領域内の水域に浸かっている10分ごとに、彼女は@Damage[30[healing]]{30 ヒットポイント}を回復する。</p>"
         },
         "yQ0WKMlep02TPvLi": {
           "name": "チェンジ・シェイプ",
@@ -6650,7 +6650,7 @@
         },
         "lQKrggSbzpvqq4YB": {
           "name": "インスピレーション",
-          "description": "<p>ニンフ・クイーンは、知性あるクリーチャー1体に自身の好意の証(通常は彼女の髪の房だが、他の重要な物品であることもある)を与えることで、そのクリーチャーを鼓舞する。そのクリーチャーが彼女の証を所持し、彼女との良好な関係を保っている限り、そのクリーチャーはすべての《製作》判定、《芸能》判定、および意志セーヴに+1のステータス・ボーナスを得る。</p>\n<p>もしニンフがバードに証を与え、かつ彼女がそのバードのミューズである場合、クイーンは証によって与えられる追加の恩恵を1つ選択する：すべての《専門知識》判定に+1のステータス・ボーナス、楽曲の効果を決定する際の《芸能》判定に+2のステータス・ボーナス、未訓練のスキル判定に+4のステータス・ボーナス、またはフェイに対する意志セーヴに+2のステータス・ボーナスのいずれかである。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.iSyyR4QVOaY6mxtg]{効果: ニンフ・クイーンの鼓舞}</p>"
+          "description": "<p>ニンフ・クイーンは、知性あるクリーチャー1体に自身の好意の証(通常は彼女の髪の房だが、他の重要な物品であることもある)を与えることで、そのクリーチャーを鼓舞する。そのクリーチャーが彼女の証を所持し、彼女との良好な関係を保っている限り、そのクリーチャーはすべての《製作》判定、《芸能》判定、および意志セーヴに+1のステータスボーナスを得る。</p>\n<p>もしニンフがバードに証を与え、かつ彼女がそのバードのミューズである場合、クイーンは証によって与えられる追加の恩恵を1つ選択する：すべての《専門知識》判定に+1のステータスボーナス、楽曲の効果を決定する際の《芸能》判定に+2のステータスボーナス、未訓練のスキル判定に+4のステータスボーナス、またはフェイに対する意志セーヴに+2のステータスボーナスのいずれかである。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.iSyyR4QVOaY6mxtg]{効果: ニンフ・クイーンの鼓舞}</p>"
         }
       },
       "name": "ナイアド・クイーン/Naiad Queen",
@@ -6836,7 +6836,7 @@
         },
         "RQyE6xYaEg8W7C38": {
           "name": "インビゴレーティング・パッション/Invigorating Passion",
-          "description": "<p>ガンカナは隣接する同意するクリーチャーを抱きしめるか口づけし、そのクリーチャーに活力を与える情熱を注ぎ込む。10分の間、そのクリーチャーは攻撃ロールに+1のステータス・ボーナスと10の一時的ヒット・ポイントを得る。その時間が経過した後、対象は@Check[fortitude|dc:21]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態に10分の間なる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.5syHrFGAE6lo0FUr]{効果: Invigorating Passion}</p>"
+          "description": "<p>ガンカナは隣接する同意するクリーチャーを抱きしめるか口づけし、そのクリーチャーに活力を与える情熱を注ぎ込む。10分の間、そのクリーチャーは攻撃ロールに+1のステータスボーナスと10の一時的ヒットポイントを得る。その時間が経過した後、対象は@Check[fortitude|dc:21]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態に10分の間なる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.5syHrFGAE6lo0FUr]{効果: Invigorating Passion}</p>"
         }
       },
       "name": "ガンカナー/Gancanagh",
@@ -7034,15 +7034,15 @@
         },
         "vJdzS91Cmz3WZZXD": {
           "name": "ソウル・サイフォン/Soul Siphon",
-          "description": "<p>30フィート。</p>\n<p>アストラダイモンは、最近殺された者の魂から力を引き出す。もし小型以上の生きているクリーチャーが彼らのオーラ内で死亡した場合、そのアストラダイモンは5一時的ヒット・ポイントを獲得し、1ラウンドの間、攻撃ロールとダメージ・ロールに+1のステータス・ボーナスを得る(ただし、そのクリーチャーがアストラダイモンの魂喰らい能力によって殺された場合は除く)。</p>\n<p>実体を持たないアンデッドや、肉体の外を移動している生ける霊は、アストラダイモンが彼らの魂の断片を引き寄せるため、ダエモンのオーラ内にいる間、毎ラウンド@Damage[1d8[spirit]]ダメージを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.SjrM6XVTLySToS12]{効果: ソウル・サイフォン}</p>"
+          "description": "<p>30フィート。</p>\n<p>アストラダイモンは、最近殺された者の魂から力を引き出す。もし小型以上の生きているクリーチャーが彼らのオーラ内で死亡した場合、そのアストラダイモンは5一時的ヒットポイントを獲得し、1ラウンドの間、攻撃ロールとダメージ・ロールに+1のステータスボーナスを得る(ただし、そのクリーチャーがアストラダイモンの魂喰らい能力によって殺された場合は除く)。</p>\n<p>実体を持たないアンデッドや、肉体の外を移動している生ける霊は、アストラダイモンが彼らの魂の断片を引き寄せるため、ダエモンのオーラ内にいる間、毎ラウンド@Damage[1d8[spirit]]ダメージを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.SjrM6XVTLySToS12]{効果: ソウル・サイフォン}</p>"
         },
         "KyPmodj8yfI4cI99": {
           "name": "デヴァウアー・ソウル/Devour Soul",
-          "description": "<p><strong>必要条件</strong>アストラデーモンがこのターンにまだ攻撃トレイトを持つアクションを使用していない。</p>\n<hr />\n<p><strong>効果</strong>アストラデーモンは自身が@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}している生きているクリーチャーの魂を引き出し、喰らう。</p>\n<p>そのクリーチャーは@Check[fortitude|dc:35]セーヴに成功しなければならず、失敗すると即座に死亡する。死亡した場合、アストラデーモンは10の一時的ヒット・ポイントを得て、1分の間(犠牲者が15レベル以上であれば1日の間)、攻撃ロールとダメージ・ロールに＋2のステータス・ボーナスを得る。</p>\n<p>この方法で殺害された犠牲者は、通常通り蘇生させることができる。生き残ったクリーチャーは1分の間、一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.QpG9AaYpXJzDEjZA]{効果: 魂喰らい}</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.S38CM3hyr7DnsmRR]{効果: 魂喰らい(犠牲者のレベルが15以上)}</p>"
+          "description": "<p><strong>必要条件</strong>アストラデーモンがこのターンにまだ攻撃トレイトを持つアクションを使用していない。</p>\n<hr />\n<p><strong>効果</strong>アストラデーモンは自身が@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}している生きているクリーチャーの魂を引き出し、喰らう。</p>\n<p>そのクリーチャーは@Check[fortitude|dc:35]セーヴに成功しなければならず、失敗すると即座に死亡する。死亡した場合、アストラデーモンは10の一時的ヒットポイントを得て、1分の間(犠牲者が15レベル以上であれば1日の間)、攻撃ロールとダメージ・ロールに＋2のステータスボーナスを得る。</p>\n<p>この方法で殺害された犠牲者は、通常通り蘇生させることができる。生き残ったクリーチャーは1分の間、一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.QpG9AaYpXJzDEjZA]{効果: 魂喰らい}</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.S38CM3hyr7DnsmRR]{効果: 魂喰らい(犠牲者のレベルが15以上)}</p>"
         },
         "YoEkR6sBza4UBMYy": {
           "name": "エッセンス・ドレイン/Essence Drain",
-          "description": "<p>アストラデーモンが爪、顎、または尾で攻撃を命中させた時、彼らは標的の精神的および生命的な本質を吸い取る。</p>\n<p>標的は2d10の虚無ダメージを受け、アストラデーモンは同量のヒット・ポイントを回復する。標的は@Check[fortitude|dc:37]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態および@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。標的がすでに破滅状態または消耗状態であった場合、代わりに両方の状態の値を1増加させる(最大4まで)。</p>"
+          "description": "<p>アストラデーモンが爪、顎、または尾で攻撃を命中させた時、彼らは標的の精神的および生命的な本質を吸い取る。</p>\n<p>標的は2d10の虚無ダメージを受け、アストラデーモンは同量のヒットポイントを回復する。標的は@Check[fortitude|dc:37]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態および@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。標的がすでに破滅状態または消耗状態であった場合、代わりに両方の状態の値を1増加させる(最大4まで)。</p>"
         },
         "My4dOJkuaFfSHA5r": {
           "name": "掴み"
@@ -7231,7 +7231,7 @@
         },
         "eiF3caXCeUyEeCyp": {
           "name": "アバンダン・アーマー",
-          "description": "<p>アダマンティンドラゴンのヒット・ポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
+          "description": "<p>アダマンティンドラゴンのヒットポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
         },
         "2Fy5iLD2TzN5Y4ks": {
           "name": "フライトフル・プレゼンス",
@@ -7296,7 +7296,7 @@
         },
         "FHYZijWKqxyPWq4b": {
           "name": "構造体の装甲(硬度10)/Construct Armor (Hardness 10)",
-          "description": "<p>通常の物体と同様に、巨大なアニメーテッド・スタチューは硬度を持つ。この硬度は、それが受けるあらゆるダメージをその硬度に等しい値だけ減少させる。巨大なアニメーテッド・スタチューのヒット・ポイントが半分未満に減少した時点、またはクリティカルヒットによってダメージを受けた直後に、そのコンストラクトの鎧は破壊され、そのアーマー・クラスは22に減少する。</p>"
+          "description": "<p>通常の物体と同様に、巨大なアニメーテッド・スタチューは硬度を持つ。この硬度は、それが受けるあらゆるダメージをその硬度に等しい値だけ減少させる。巨大なアニメーテッド・スタチューのヒットポイントが半分未満に減少した時点、またはクリティカルヒットによってダメージを受けた直後に、そのコンストラクトの鎧は破壊され、そのアーマークラスは22に減少する。</p>"
         },
         "v0n7ntTptPAp7TPz": {
           "name": "ブレイジャー/Brazier",
@@ -7345,7 +7345,7 @@
         },
         "S375NGCdok3X6iek": {
           "name": "インスパイアリング・プレゼンス",
-          "description": "<p>40フィート。</p>\n<p>エンピリアン・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーは、セーヴィング・スローとスキル判定に+1のステータス・ボーナスを得る。そのエンピリアン・ドラゴンは、自身のオーラやそのオーラを使用する他のアクションの恩恵を得ることはできず、またオーラやそのオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
+          "description": "<p>40フィート。</p>\n<p>エンピリアン・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーは、セーヴィング・スローとスキル判定に+1のステータスボーナスを得る。そのエンピリアン・ドラゴンは、自身のオーラやそのオーラを使用する他のアクションの恩恵を得ることはできず、またオーラやそのオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
         },
         "vUZ5gWFlcQncu9SL": {
           "name": "ダイレクト・ヘイロー",
@@ -7361,7 +7361,7 @@
         },
         "OjT0pleNnNeCjfub": {
           "name": "ヘイロー・パルス",
-          "description": "<p>ドラゴンは、自身の鼓舞する存在オーラ内にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びハロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:34]セーヴに成功しなければならず、失敗するとオーラ内にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[7d8[healing]]{7d8 ヒット・ポイント}を回復する。</li>\n</ul>"
+          "description": "<p>ドラゴンは、自身の鼓舞する存在オーラ内にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びハロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:34]セーヴに成功しなければならず、失敗するとオーラ内にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[7d8[healing]]{7d8 ヒットポイント}を回復する。</li>\n</ul>"
         },
         "kvqqiXW7WeNRoofl": {
           "name": "スピリット・ブレス",
@@ -7547,7 +7547,7 @@
         },
         "7RTjFlVzsxhjtwX4": {
           "name": "コンシューム・フレッシュ",
-          "description": "<p><strong>必要条件</strong>グールは1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>グールはその死体の一部を貪り食い、@Damage[1d6[healing]]ヒット・ポイントを回復する。</p>\n<p>グールは特定の死体からヒット・ポイントを回復できるのは1回のみである。</p>"
+          "description": "<p><strong>必要条件</strong>グールは1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>グールはその死体の一部を貪り食い、@Damage[1d6[healing]]ヒットポイントを回復する。</p>\n<p>グールは特定の死体からヒットポイントを回復できるのは1回のみである。</p>"
         },
         "jShRo5PDthe4aFDT": {
           "name": "グール・ウィスパーズ",
@@ -7844,7 +7844,7 @@
         },
         "Nl0sqXtr54YzMawN": {
           "name": "コンシューム・デス/Consume Death",
-          "description": "<p>ヴロライカイは、30フィート以内で視認できる単一の対象に、死を盗む眼差しを集中させる。対象は直ちに、死を盗む眼差しに対する頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは死を盗む眼差しによる影響を受け、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。もしそのクリーチャーがセーヴを行う前にすでに死を盗む眼差しによって消耗状態1になっていた場合、セーヴに失敗すると消耗状態の値が1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗4}状態になる。ヴロライカイは10一時的ヒット・ポイントを得て、消耗状態になったクリーチャーはヴロライカイの次のターンの開始時まで一時的な完全耐性を得る。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーの消耗状態の値は2増加する。</p>"
+          "description": "<p>ヴロライカイは、30フィート以内で視認できる単一の対象に、死を盗む眼差しを集中させる。対象は直ちに、死を盗む眼差しに対する頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは死を盗む眼差しによる影響を受け、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。もしそのクリーチャーがセーヴを行う前にすでに死を盗む眼差しによって消耗状態1になっていた場合、セーヴに失敗すると消耗状態の値が1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗4}状態になる。ヴロライカイは10一時的ヒットポイントを得て、消耗状態になったクリーチャーはヴロライカイの次のターンの開始時まで一時的な完全耐性を得る。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーの消耗状態の値は2増加する。</p>"
         },
         "ej0lyLnZuPKMNMnI": {
           "name": "フォーカスト・フレイムズ/Focused Flames",
@@ -7891,7 +7891,7 @@
         },
         "JojW4TyiF3cPdVBJ": {
           "name": "インスパイアリング・ディスプレイ/Inspiring Display",
-          "description": "<p><strong>必要条件</strong>大洞窟のメイジの直前のアクションが〈呪文の発動〉であったこと</p>\n<hr />\n<p><strong>効果</strong>大洞窟のメイジは自身の魔力的な誇示を用いて、30フィート以内の別のコボルドを鼓舞する。そのコボルドは4の一時的ヒット・ポイントを得る。これは大洞窟のメイジの次のターンの開始時まで持続する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.smk2cD6M3dsEPBCY]{効果: Inspiring Display}</p>"
+          "description": "<p><strong>必要条件</strong>大洞窟のメイジの直前のアクションが〈呪文の発動〉であったこと</p>\n<hr />\n<p><strong>効果</strong>大洞窟のメイジは自身の魔力的な誇示を用いて、30フィート以内の別のコボルドを鼓舞する。そのコボルドは4の一時的ヒットポイントを得る。これは大洞窟のメイジの次のターンの開始時まで持続する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.smk2cD6M3dsEPBCY]{効果: Inspiring Display}</p>"
         },
         "lkJGworLlLUoPpox": {
           "name": "スキャンパー",
@@ -7945,7 +7945,7 @@
         },
         "FsFg8KtMHYPQyyIC": {
           "name": "ファイア・ヒーリング/Fire Healing",
-          "description": "<p>マグマ・ワームは、自身と同等以上の大きさの火やマグマの塊に接触している限り、ファスト・ヒーリング20を得る。自身以外のものによる魔法的な火の効果によって攻撃された時、マグマ・ワームはその効果が本来与えるはずだった火炎ダメージの半分に等しいヒット・ポイントを回復する。</p>"
+          "description": "<p>マグマ・ワームは、自身と同等以上の大きさの火やマグマの塊に接触している限り、ファスト・ヒーリング20を得る。自身以外のものによる魔法的な火の効果によって攻撃された時、マグマ・ワームはその効果が本来与えるはずだった火炎ダメージの半分に等しいヒットポイントを回復する。</p>"
         },
         "tphsLfLbrYV16pth": {
           "name": "イネクソラブル/Inexorable",
@@ -8130,7 +8130,7 @@
         },
         "WsGuoYeAA0yWHOXE": {
           "name": "ポール・オブ・シャドウ/Pall of Shadow",
-          "description": "<p>シャドウ・ジャイアントが近接攻撃を命中させた際、対象は@Check[fortitude|dc:30]セーヴに成功しなければならない。失敗した場合、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となり、消耗状態である限り視覚を用いる《知覚》判定に–1のステータス・ペナルティを受ける。クリティカル失敗した場合、この状態は自然治癒せず、魔法でしか解除できない。</p>"
+          "description": "<p>シャドウ・ジャイアントが近接攻撃を命中させた際、対象は@Check[fortitude|dc:30]セーヴに成功しなければならない。失敗した場合、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となり、消耗状態である限り視覚を用いる《知覚》判定に–1のステータスペナルティを受ける。クリティカル失敗した場合、この状態は自然治癒せず、魔法でしか解除できない。</p>"
         },
         "CFQjHuIFlshnvM7H": {
           "name": "シャドウ・チェイン/Shadow Chain",
@@ -8172,7 +8172,7 @@
         },
         "kcbRLFttvvktolJn": {
           "name": "ハイドレーション/Hydration",
-          "description": "<p>アザルケティは、水に順応した皮膚に水分を補給するため、定期的に水中に潜らなければならない。水の外で最初の24時間が経過すると、皮膚がひび割れて鰓が痛み出し、頑健セーヴに–1のステータス・ペナルティを受ける。48時間後、水に戻されるまで窒息し始める。</p>",
+          "description": "<p>アザルケティは、水に順応した皮膚に水分を補給するため、定期的に水中に潜らなければならない。水の外で最初の24時間が経過すると、皮膚がひび割れて鰓が痛み出し、頑健セーヴに–1のステータスペナルティを受ける。48時間後、水に戻されるまで窒息し始める。</p>",
           "rules": [
             {
               "label": "水から出て24時間経過した"
@@ -8265,7 +8265,7 @@
         },
         "YoKSGUjwXmt7kxnq": {
           "name": "カース・オブ・デス/Curse of Death",
-          "description": "<p>クリーチャーがターン・リンノームを殺害した場合、そのクリーチャーは@Check[will|dc:46]セーヴに成功しなければならず、失敗すると、治癒呪文、《医術》スキル、休息による自然治癒といったいかなる手段によってもヒット・ポイントを回復できなくなる。これの持続時間は無制限である。</p>"
+          "description": "<p>クリーチャーがターン・リンノームを殺害した場合、そのクリーチャーは@Check[will|dc:46]セーヴに成功しなければならず、失敗すると、治癒呪文、《医術》スキル、休息による自然治癒といったいかなる手段によってもヒットポイントを回復できなくなる。これの持続時間は無制限である。</p>"
         },
         "otfDOnqRfKoRXWJC": {
           "name": "リアクティヴ・ストライク(テイル・オンリー)/Reactive Strike (Tail Only)"
@@ -8606,7 +8606,7 @@
         },
         "eiF3caXCeUyEeCyp": {
           "name": "アバンダン・アーマー",
-          "description": "<p>アダマンティンのドラゴンのヒット・ポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
+          "description": "<p>アダマンティンのドラゴンのヒットポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
         },
         "2Fy5iLD2TzN5Y4ks": {
           "name": "フライトフル・プレゼンス",
@@ -8717,7 +8717,7 @@
         },
         "F8xpT7h5a5ZviXU5": {
           "name": "フィード・オン・フィアー/Feed on Fear",
-          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<p><strong>必要条件</strong> 15フィート以内にいる敵が恐怖効果を受けているか、@UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{瀕死}状態である。</p>\n<hr />\n<p><strong>効果</strong>ウィル・オ・ウィスプはそのクリーチャーの恐怖を糧にする。それは@Damage[2d4[healing]]ヒット・ポイントを回復し、もしゴーン・ダーク状態であれば、その輝きが再点火する。</p>"
+          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<p><strong>必要条件</strong> 15フィート以内にいる敵が恐怖効果を受けているか、@UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{瀕死}状態である。</p>\n<hr />\n<p><strong>効果</strong>ウィル・オ・ウィスプはそのクリーチャーの恐怖を糧にする。それは@Damage[2d4[healing]]ヒットポイントを回復し、もしゴーン・ダーク状態であれば、その輝きが再点火する。</p>"
         },
         "USCoVo5LJNs12zB4": {
           "name": "ゴー・ダーク/Go Dark",
@@ -8804,7 +8804,7 @@
         },
         "CiirPvlIj0ZtuHce": {
           "name": "ヴェンジフル・アンガー/Vengeful Anger",
-          "description": "<p>@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態でない限り、ミットフリットは、以前に自身にダメージを与えたか、苦しめたクリーチャーに対するダメージ・ロールに+2のステータス・ボーナスを得る。</p>"
+          "description": "<p>@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態でない限り、ミットフリットは、以前に自身にダメージを与えたか、苦しめたクリーチャーに対するダメージ・ロールに+2のステータスボーナスを得る。</p>"
         }
       },
       "name": "ミットフリット/Mitflit",
@@ -8822,7 +8822,7 @@
         },
         "icLxIb3X2O6Mjd9K": {
           "name": "呪文効果: シー・ザ・アンシーン/Spell Effect: See the Unseen",
-          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される。</p>\n<p>あなたは透明なクリーチャーを、透明でないかのように見ることができる。ただし、その姿はぼやけており、彼らは@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を不信と判断するための判定に+2のステータス・ボーナスを得る。</p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される。</p>\n<p>あなたは透明なクリーチャーを、透明でないかのように見ることができる。ただし、その姿はぼやけており、彼らは@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を不信と判断するための判定に+2のステータスボーナスを得る。</p>"
         },
         "qqpgMalbjoAykhjP": {
           "name": "キーン・サイズ"
@@ -8833,7 +8833,7 @@
         },
         "SWo4EQT4exBUG1zV": {
           "name": "ステータス・サイト/Status Sight",
-          "description": "<p>グリム・リーパーは、自身が見ることのできるすべてのクリーチャーのヒット・ポイント、状態、苦難、感情を自動的に知る。</p>"
+          "description": "<p>グリム・リーパーは、自身が見ることのできるすべてのクリーチャーのヒットポイント、状態、苦難、感情を自動的に知る。</p>"
         },
         "doHZQiWCurTpCiMw": {
           "name": "コンスタント・スペルズ"
@@ -8859,7 +8859,7 @@
         },
         "W3a4Bkc73B2bUZDE": {
           "name": "エナジー・ドレイン/Energy Drain",
-          "description": "<p>グリム・リーパーが鎌で攻撃を命中させ、ダメージを与えるを与えたとき、それは@Damage[20[healing]]ヒット・ポイントを回復し、対象は@Check[fortitude|dc:43]セーヴに成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態となる。対象がすでに破滅状態である場合、その破滅値は1増加する(最大で@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅3}まで)。</p>"
+          "description": "<p>グリム・リーパーが鎌で攻撃を命中させ、ダメージを与えるを与えたとき、それは@Damage[20[healing]]ヒットポイントを回復し、対象は@Check[fortitude|dc:43]セーヴに成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態となる。対象がすでに破滅状態である場合、その破滅値は1増加する(最大で@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅3}まで)。</p>"
         },
         "Zp7ozjV5uBLnBo41": {
           "name": "ファイナル・デス/Final Death",
@@ -8968,7 +8968,7 @@
         },
         "4yvGfMCIeRQHkhLP": {
           "name": "マッドニング・ギバーズ/Maddening Gibbers",
-          "description": "<p>スウォームのスペース内にいる各ステュピファイド状態のクリーチャーは、スウォームがアウター・リフトの終わりのない合唱をわめき立てる中、 @Check[will|dc:21]セーヴィング・スローを行わなければならない。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けず、 1分の間、マッドニング・ギバーズに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>対象は影響を受けず、 1ラウンドの間、マッドニング・ギバーズに対する完全耐性を得る。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となり、 1ラウンドの間持続する。</p>\n<p><strong>クリティカル失敗</strong>対象は1ラウンドの間コンフューズド状態となり、この方法でコンフューズド状態である間はフィーンドを対象に取ることができない。</p>"
+          "description": "<p>スウォームのスペース内にいる各ステュピファイド状態のクリーチャーは、スウォームがアウターリフトの終わりのない合唱をわめき立てる中、 @Check[will|dc:21]セーヴィング・スローを行わなければならない。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けず、 1分の間、マッドニング・ギバーズに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>対象は影響を受けず、 1ラウンドの間、マッドニング・ギバーズに対する完全耐性を得る。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となり、 1ラウンドの間持続する。</p>\n<p><strong>クリティカル失敗</strong>対象は1ラウンドの間コンフューズド状態となり、この方法でコンフューズド状態である間はフィーンドを対象に取ることができない。</p>"
         },
         "1IPpNFHT1dgYNnrz": {
           "name": "ラベナス・バイツ/Ravenous Bites",
@@ -9076,7 +9076,7 @@
         },
         "MpWqSRwt012KZnGl": {
           "name": "ボンズ・オブ・アイアン/Bonds of Iron",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>このハッグは、30フィート以内にいるクリーチャー1体の周囲にコールド・アイアンの爪でできた檻を無から出現させ、対象の頑健 DCに対して《運動》判定を行って[[/act grapple]]を試みる。もし対象がコールド・アイアンに対する弱点を持っているなら、このアイアン・ハッグは当該の判定に+2の状況ボーナスを得る。</p>\n<p>成功した場合、そのクリーチャーは魔法の爪によって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態となる(クリティカル成功した場合は@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態となる)。そのクリーチャーが[[/act escape dc=24]]{Escapes}に成功した場合、檻は崩れて錆となる。</p>\n<p>どのクリーチャーも、檻を攻撃することで破壊を試みることができる。檻はAC 19、硬度10、そして40ヒット・ポイントを持つ。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>このハッグは、30フィート以内にいるクリーチャー1体の周囲にコールド・アイアンの爪でできた檻を無から出現させ、対象の頑健 DCに対して《運動》判定を行って[[/act grapple]]を試みる。もし対象がコールド・アイアンに対する弱点を持っているなら、このアイアン・ハッグは当該の判定に+2の状況ボーナスを得る。</p>\n<p>成功した場合、そのクリーチャーは魔法の爪によって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態となる(クリティカル成功した場合は@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態となる)。そのクリーチャーが[[/act escape dc=24]]{Escapes}に成功した場合、檻は崩れて錆となる。</p>\n<p>どのクリーチャーも、檻を攻撃することで破壊を試みることができる。檻はAC 19、硬度10、そして40ヒットポイントを持つ。</p>"
         },
         "2xwKWCTraWTbO2QT": {
           "name": "チェンジ・シェイプ",
@@ -9118,7 +9118,7 @@
       "items": {
         "SK4KRUJw9KX5fb8T": {
           "name": "トラッシュ・シールド/Trash Shield",
-          "description": "<p>ラーヴァル・オファルスのゴミの盾は硬度5とヒット・ポイント20を持つ。</p>"
+          "description": "<p>ラーヴァル・オファルスのゴミの盾は硬度5とヒットポイント20を持つ。</p>"
         },
         "agznCoc5GcClpjNG": {
           "name": "爪"
@@ -9284,7 +9284,7 @@
         },
         "J3DAGpBG4ZrskPZr": {
           "name": "コイルズ・オブ・ナレッジ",
-          "description": "<p>ヴィチャラムニの締め付けは物理的というより霊的なものである。ヴィチャラムニの尾による攻撃を受けたクリーチャーは、@Check[will|dc:29]セーヴに成功しなければならず、失敗するとその尾によって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態となる。この状態は、そのクリーチャーが@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}するか、ナーガが〈扱う〉アクションで解放するか、ナーガが死亡するまで続く。</p>\n<p>捕らえられたクリーチャーは〈エスケープ〉に–4のステータス・ペナルティを受けるが、通常の選択肢の代わりに《オカルト学》または《宗教》の判定を行って〈エスケープ〉することを選択できる。その場合、このペナルティは受けない。</p>"
+          "description": "<p>ヴィチャラムニの締め付けは物理的というより霊的なものである。ヴィチャラムニの尾による攻撃を受けたクリーチャーは、@Check[will|dc:29]セーヴに成功しなければならず、失敗するとその尾によって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態となる。この状態は、そのクリーチャーが@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}するか、ナーガが〈扱う〉アクションで解放するか、ナーガが死亡するまで続く。</p>\n<p>捕らえられたクリーチャーは〈エスケープ〉に–4のステータスペナルティを受けるが、通常の選択肢の代わりに《オカルト学》または《宗教》の判定を行って〈エスケープ〉することを選択できる。その場合、このペナルティは受けない。</p>"
         },
         "xvGau5hX8027JRb0": {
           "name": "グレーター・コンストリクト/Greater Constrict",
@@ -9405,11 +9405,11 @@
         },
         "snOrUVs5f8v8gtuP": {
           "name": "グレイブナイツ・カース/Graveknight's Curse",
-          "description": "<p>この呪いは、グレイブナイトの鎧を少なくとも1時間着用したすべての者に影響する。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[will|dc:33]セーヴ</p>\n<p><strong>発症</strong> 1時間</p>\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}、かつ鎧を脱ぐことができない(1日)</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅2}、移動速度への–10フィートのステータス・ペナルティ、かつ鎧を脱ぐことができない(1日)</p>\n<p><strong>第3段階</strong>死亡し、その鎧のグレイブナイトへと変身する。</p>"
+          "description": "<p>この呪いは、グレイブナイトの鎧を少なくとも1時間着用したすべての者に影響する。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[will|dc:33]セーヴ</p>\n<p><strong>発症</strong> 1時間</p>\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}、かつ鎧を脱ぐことができない(1日)</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅2}、移動速度への–10フィートのステータスペナルティ、かつ鎧を脱ぐことができない(1日)</p>\n<p><strong>第3段階</strong>死亡し、その鎧のグレイブナイトへと変身する。</p>"
         },
         "cYzNZC3Tju4useHD": {
           "name": "ファントム・マウント/Phantom Mount",
-          "description": "<p>HP 58; AC 27, 頑健+17, 反応+15, 意志+14</p>\n<hr />\n<p>グレイブナイトは超自然的な山を召喚する。これはグレイブナイトのレベルの半分に等しいランクに高められた@UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{マーベラス・マウント}として扱う。<em>マーヴェラス・マウント</em>とは異なり、その乗騎のACとセーヴィング・スローのボーナスはすべてグレイブナイトより4低く、その乗騎のヒット・ポイントはグレイブナイトの3分の1である(端数切り捨て)。</p>\n<p>その乗騎が破壊された場合、グレイブナイトはこの能力を再び使用する前に1時間待たなければならない。</p>"
+          "description": "<p>HP 58; AC 27, 頑健+17, 反応+15, 意志+14</p>\n<hr />\n<p>グレイブナイトは超自然的な山を召喚する。これはグレイブナイトのレベルの半分に等しいランクに高められた@UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{マーベラス・マウント}として扱う。<em>マーヴェラス・マウント</em>とは異なり、その乗騎のACとセーヴィング・スローのボーナスはすべてグレイブナイトより4低く、その乗騎のヒットポイントはグレイブナイトの3分の1である(端数切り捨て)。</p>\n<p>その乗騎が破壊された場合、グレイブナイトはこの能力を再び使用する前に1時間待たなければならない。</p>"
         },
         "t6KHJCiZXdNJnqxB": {
           "name": "ウェポン・マスター/Weapon Master",
@@ -9592,7 +9592,7 @@
         },
         "EM7jdqQJ7YXBOusj": {
           "name": "レイジ・フェロモンズ/Rage Pheromones",
-          "description": "<p>ヴェスカヴォア・クイーンの吐き出す〈ストライク〉がクリーチャーにダメージを与えた場合、そのクリーチャーはヴェスカヴォア・スウォームから受けるすべてのセーヴィング・スローに1分の間、－2のステータス・ペナルティを受ける。</p>"
+          "description": "<p>ヴェスカヴォア・クイーンの吐き出す〈ストライク〉がクリーチャーにダメージを与えた場合、そのクリーチャーはヴェスカヴォア・スウォームから受けるすべてのセーヴィング・スローに1分の間、－2のステータスペナルティを受ける。</p>"
         },
         "HmSLefA5KczjuY77": {
           "name": "掴み"
@@ -9625,7 +9625,7 @@
         },
         "rve8KfBmapuJodhm": {
           "name": "ボディ・シーフ/Body Thief",
-          "description": "<p>ゾーリアンは死後1日以内のクリーチャーの頭部に潜り込み、そのクリーチャーの脳を捕食して置き換える。ゾーリアンの次のターンの開始時に、その肉体は最大ヒット・ポイントで蘇生し、ゾーリアンによって制御される。ゾーリアンは意識を保っており、憑依した肉体が感知できるすべてのものを感知できる。憑依を終了させるいかなる効果も、宿主の肉体をエグジット・ボディと同じ効果で死亡させる。ゾーリアンはボディ・シーフで宿主クリーチャーの呪文を使用することはできないが、自身の生得呪文は使用できる。</p>"
+          "description": "<p>ゾーリアンは死後1日以内のクリーチャーの頭部に潜り込み、そのクリーチャーの脳を捕食して置き換える。ゾーリアンの次のターンの開始時に、その肉体は最大ヒットポイントで蘇生し、ゾーリアンによって制御される。ゾーリアンは意識を保っており、憑依した肉体が感知できるすべてのものを感知できる。憑依を終了させるいかなる効果も、宿主の肉体をエグジット・ボディと同じ効果で死亡させる。ゾーリアンはボディ・シーフで宿主クリーチャーの呪文を使用することはできないが、自身の生得呪文は使用できる。</p>"
         },
         "fvdMcDZ6SQwY04yW": {
           "name": "エグジット・ボディ/Exit Body",
@@ -9633,7 +9633,7 @@
         },
         "ojtISzFdLgIDxKCO": {
           "name": "ラビッジ/Ravage",
-          "description": "<p>ゾーリアンは、単一の@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、または@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態のクリーチャーに対して、触手によるストライクを2回行う。Ravageの後で対象のヒット・ポイントが0である場合、ゾーリアンは即死のトレイトを持つフリー・アクションを使用して対象を殺害し、Body Thiefによってその身体を乗っ取ることができる。</p>"
+          "description": "<p>ゾーリアンは、単一の@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、または@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態のクリーチャーに対して、触手によるストライクを2回行う。Ravageの後で対象のヒットポイントが0である場合、ゾーリアンは即死のトレイトを持つフリーアクションを使用して対象を殺害し、Body Thiefによってその身体を乗っ取ることができる。</p>"
         }
       },
       "name": "ゾーリアン/Xoarian",
@@ -9647,7 +9647,7 @@
         },
         "bd9A71MM15jeQARz": {
           "name": "呪文効果: シー・ザ・アンシーン/Spell Effect: See the Unseen",
-          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に＋2のステータス・ボーナスを得る。</p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に＋2のステータスボーナスを得る。</p>"
         },
         "hsDNG89JDWAbCW9D": {
           "name": "ビーク"
@@ -9712,7 +9712,7 @@
         },
         "S375NGCdok3X6iek": {
           "name": "インスパイアリング・プレゼンス",
-          "description": "<p>60フィート。</p>\n<p>エンピリアル・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーはセーヴィング・スローとスキル判定に＋1のステータス・ボーナスを得る。エンピリアル・ドラゴンは自身のオーラやオーラを使用するその他のアクションの恩恵を得ることはできず、オーラやオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
+          "description": "<p>60フィート。</p>\n<p>エンピリアル・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーはセーヴィング・スローとスキル判定に＋1のステータスボーナスを得る。エンピリアル・ドラゴンは自身のオーラやオーラを使用するその他のアクションの恩恵を得ることはできず、オーラやオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
         },
         "vUZ5gWFlcQncu9SL": {
           "name": "ダイレクト・ヘイロー",
@@ -9728,7 +9728,7 @@
         },
         "OjT0pleNnNeCjfub": {
           "name": "ヘイロー・パルス",
-          "description": "<p>そのドラゴンは、自身の鼓舞するオーラの中にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>そのドラゴンは、[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、ヘイロー・パルスを再び使用することはできない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:41]セーヴに成功しなければならず、失敗した場合はオーラの中にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[9d8[healing]]{9d8 ヒット・ポイント}を回復する。</li>\n<li><strong>制限</strong>(無力化、精神)クリーチャーはオーラの中に留まっている間、@Check[will|dc:41]セーヴに成功しなければならず、失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、そのクリーチャーはその後1分の間、制限に対する一時的な完全耐性を得る。</li>\n</ul>"
+          "description": "<p>そのドラゴンは、自身の鼓舞するオーラの中にいるクリーチャーに課す効果を1つ選択する。</p>\n<p>そのドラゴンは、[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、ヘイロー・パルスを再び使用することはできない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:41]セーヴに成功しなければならず、失敗した場合はオーラの中にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[9d8[healing]]{9d8 ヒットポイント}を回復する。</li>\n<li><strong>制限</strong>(無力化、精神)クリーチャーはオーラの中に留まっている間、@Check[will|dc:41]セーヴに成功しなければならず、失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、そのクリーチャーはその後1分の間、制限に対する一時的な完全耐性を得る。</li>\n</ul>"
         },
         "kvqqiXW7WeNRoofl": {
           "name": "スピリット・ブレス",
@@ -10164,7 +10164,7 @@
         },
         "xheziaVMnj1iAjP5": {
           "name": "コースティック・ミューカス/Caustic Mucus",
-          "description": "<p>川のドレイクは腐食性の粘液の塊を最大50フィートの射程まで吐き出し、それが@Template[burst|distance:10]内で爆発する。この炸裂範囲内のクリーチャーは@Damage[4d6[acid]|options:area-damage]ダメージを受ける(@Check[reflex|dc:19|basic|options:area-effect]セーヴ)。このセーヴに失敗したクリーチャーは、追加で@Damage[1d6[persistent,acid]]ダメージを受け、自身の移動速度に-5フィートのステータス・ペナルティを受ける。この移動速度減少は、継続酸ダメージと共に終了する。</p>\n<p>川のドレイクは、[[/gmr 1d6 #Recharge Caustic Mucus]]{1d6ラウンド}の間、コースティック・ミューカスを再び使用できない。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.TbmkcfpKIs558skY]{効果: Caustic Mucus}</p>"
+          "description": "<p>川のドレイクは腐食性の粘液の塊を最大50フィートの射程まで吐き出し、それが@Template[burst|distance:10]内で爆発する。この炸裂範囲内のクリーチャーは@Damage[4d6[acid]|options:area-damage]ダメージを受ける(@Check[reflex|dc:19|basic|options:area-effect]セーヴ)。このセーヴに失敗したクリーチャーは、追加で@Damage[1d6[persistent,acid]]ダメージを受け、自身の移動速度に-5フィートのステータスペナルティを受ける。この移動速度減少は、継続酸ダメージと共に終了する。</p>\n<p>川のドレイクは、[[/gmr 1d6 #Recharge Caustic Mucus]]{1d6ラウンド}の間、コースティック・ミューカスを再び使用できない。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.TbmkcfpKIs558skY]{効果: Caustic Mucus}</p>"
         },
         "GsSxwd5EPNBqxdWC": {
           "name": "ドラコニック・フレンジー",
@@ -10329,7 +10329,7 @@
         },
         "5YGPeCSsTq71DxAb": {
           "name": "ソウルイーター/Souleater",
-          "description": "<p>ヴィルダラヴンが顎による〈ストライク〉を使用してヒューマノイドをクリティカルヒットで殺害した場合、彼らは攻撃の一環として対象の心臓と魂を引き裂き、貪り食う。</p>\n<p>対象が死んでいる間、ヴィルダラヴンはChange Shapeを行って対象の姿になることができ、対象になりすますための《欺瞞》判定に+4のステータス・ボーナスを得る。</p>\n<p>魔法によってそのクリーチャーを復活させようとする場合、術者はヴィルダラヴンから対象の魂を引き抜くために、DC 34の打ち消し判定に成功しなければならない。さもなくば、その呪文は失敗する。</p>"
+          "description": "<p>ヴィルダラヴンが顎による〈ストライク〉を使用してヒューマノイドをクリティカルヒットで殺害した場合、彼らは攻撃の一環として対象の心臓と魂を引き裂き、貪り食う。</p>\n<p>対象が死んでいる間、ヴィルダラヴンはChange Shapeを行って対象の姿になることができ、対象になりすますための《欺瞞》判定に+4のステータスボーナスを得る。</p>\n<p>魔法によってそのクリーチャーを復活させようとする場合、術者はヴィルダラヴンから対象の魂を引き抜くために、DC 34の打ち消し判定に成功しなければならない。さもなくば、その呪文は失敗する。</p>"
         },
         "KJRA38LAe9tJK0hJ": {
           "name": "ヘラルドリー・ロア/Heraldry Lore"
@@ -10506,7 +10506,7 @@
         },
         "Lb8baU3vfeAtn1Nw": {
           "name": "カウアー/Cower",
-          "description": "<p>そのプスクは四肢で急所を守り、可能な限り小さくなる。それはACに+4の状況ボーナスを得るが、攻撃ロールに-2のペナルティを受ける。この効果は、プスクが現在のマスから移動するか、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態になるか、あるいはフリー・アクションとして効果を終了させるまで持続する。</p>"
+          "description": "<p>そのプスクは四肢で急所を守り、可能な限り小さくなる。それはACに+4の状況ボーナスを得るが、攻撃ロールに-2のペナルティを受ける。この効果は、プスクが現在のマスから移動するか、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態になるか、あるいはフリーアクションとして効果を終了させるまで持続する。</p>"
         },
         "h8caQJMnKj4F22zZ": {
           "name": "フレンジード・スラッシズ/Frenzied Slashes",
@@ -10598,7 +10598,7 @@
         },
         "S375NGCdok3X6iek": {
           "name": "インスパイアリング・プレゼンス",
-          "description": "<p>60フィート。</p>\n<p>エンピリアル・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーはセーヴィング・スローとスキル判定に＋1のステータス・ボーナスを得る。エンピリアル・ドラゴンは自身のオーラやオーラを使用するその他のアクションの恩恵を得ることはできず、オーラやオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
+          "description": "<p>60フィート。</p>\n<p>エンピリアル・ドラゴンの姿を見るだけで、他のクリーチャーは奮起する。オーラ内のクリーチャーはセーヴィング・スローとスキル判定に＋1のステータスボーナスを得る。エンピリアル・ドラゴンは自身のオーラやオーラを使用するその他のアクションの恩恵を得ることはできず、オーラやオーラを使用するアクションのいかなる恩恵からも任意のクリーチャーを除外することを選択できる。</p>"
         },
         "vUZ5gWFlcQncu9SL": {
           "name": "ダイレクト・ヘイロー",
@@ -10606,7 +10606,7 @@
         },
         "OjT0pleNnNeCjfub": {
           "name": "ヘイロー・パルス",
-          "description": "<p>ドラゴンは、自身の鼓舞する存在のオーラ内にいるクリーチャーに与える効果を1つ選択する。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びハロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:41]セーヴに成功しなければならず、失敗するとオーラ内にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[9d8[healing]]{9d8 ヒット・ポイント}を回復する。</li>\n<li><strong>制限</strong> (無力化、精神)クリーチャーは@Check[will|dc:41]セーヴに成功しなければならず、失敗するとオーラ内に留まっている間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、クリーチャーはその後1分の間、制限に対する一時的な完全耐性を得る。</li>\n</ul>"
+          "description": "<p>ドラゴンは、自身の鼓舞する存在のオーラ内にいるクリーチャーに与える効果を1つ選択する。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Halo Pulse]]{1d4ラウンド}の間、再びハロー・パルスを使用できない。</p>\n<ul>\n<li><strong>リパルション</strong>各クリーチャーは@Check[fortitude|dc:41]セーヴに成功しなければならず、失敗するとオーラ内にいなくなるまで押し出される。</li>\n<li><strong>レストレーション</strong> (治癒、生命力)各クリーチャーは@Damage[9d8[healing]]{9d8 ヒットポイント}を回復する。</li>\n<li><strong>制限</strong> (無力化、精神)クリーチャーは@Check[will|dc:41]セーヴに成功しなければならず、失敗するとオーラ内に留まっている間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる(クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる)。結果にかかわらず、クリーチャーはその後1分の間、制限に対する一時的な完全耐性を得る。</li>\n</ul>"
         },
         "kvqqiXW7WeNRoofl": {
           "name": "スピリット・ブレス",
@@ -10828,7 +10828,7 @@
         },
         "qtXj0TB36n30L7my": {
           "name": "スライ・ディスアーム/Sly Disarm",
-          "description": "<p><strong>必要条件</strong>ギマーリングの最後のアクションが爪による成功した〈ストライク〉であったこと。</p>\n<hr />\n<p><strong>効果</strong>ギマーリングは自身が攻撃したクリーチャーに対して[[/act disarm options=sly-disarm]]を行う。彼らは《運動》の判定に+4のステータス・ボーナスを得る。この試みは、ギマーリングのマルチアタック・ペナルティを適用せず、またそれに向けてカウントもしない。</p>"
+          "description": "<p><strong>必要条件</strong>ギマーリングの最後のアクションが爪による成功した〈ストライク〉であったこと。</p>\n<hr />\n<p><strong>効果</strong>ギマーリングは自身が攻撃したクリーチャーに対して[[/act disarm options=sly-disarm]]を行う。彼らは《運動》の判定に+4のステータスボーナスを得る。この試みは、ギマーリングのマルチアタック・ペナルティを適用せず、またそれに向けてカウントもしない。</p>"
         },
         "FdQL1f8wOuuy69Tz": {
           "name": "スニーク・アタック",
@@ -10910,7 +10910,7 @@
         },
         "yeHohyJSYfiTwghO": {
           "name": "バトル・クライ/Battle Cry",
-          "description": "<p>オークのコマンダーは力強く怒鳴り、自身および@Template[emanation|distance:60]{60フィート}以内にいるすべてのオークの味方に、オークのコマンダーの次のターンの開始時まで、攻撃ロールとダメージ・ロールに+1のステータス・ボーナスを与える。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Yqq4AkZ9lrm4CcID]{効果: バトル・クライ}</p>"
+          "description": "<p>オークのコマンダーは力強く怒鳴り、自身および@Template[emanation|distance:60]{60フィート}以内にいるすべてのオークの味方に、オークのコマンダーの次のターンの開始時まで、攻撃ロールとダメージ・ロールに+1のステータスボーナスを与える。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Yqq4AkZ9lrm4CcID]{効果: バトル・クライ}</p>"
         }
       },
       "name": "オーク・コマンダー/Orc Commander",
@@ -10964,7 +10964,7 @@
         },
         "KESgZ7EFPclSlLY8": {
           "name": "ドリンク・ブラッド",
-          "description": "<p><strong>必要条件</strong> @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}、または同意するクリーチャーであるクリーチャーが、ヴァンパイアのリーチ内にいる。</p>\n<hr />\n<p><strong>効果</strong>ヴァンパイアはそのクリーチャーに牙を突き立てて血を吸う。犠牲者が掴まれている場合、これには犠牲者の頑健 DCに対する@Check[athletics|defense:fortitude]判定が必要であり、その他の状態の場合は自動的に成功する。</p>\n<p>犠牲者は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となり、ヴァンパイアは@Damage[10[healing]]{10 HP}を回復し、超過した HPは一時的ヒット・ポイントとして得る。すでに消耗状態にあるクリーチャーから血を吸ってもヴァンパイアの HPは回復しないが、犠牲者のドレイン値は1増加し、ドレインが5に達すると犠牲者は死亡する。ヴァンパイアは容器に移された血を栄養として摂取することもできるが、そうしても HPは得られない。</p>\n<p>犠牲者の消耗状態は1週間ごとに1減少する。 @Check[medicine|dc:20|name:Blood Transfusion]判定と十分な血液または血液提供者を必要とする輸血を行うと、 10分後にドレインが1減少する。</p>"
+          "description": "<p><strong>必要条件</strong> @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}、または同意するクリーチャーであるクリーチャーが、ヴァンパイアのリーチ内にいる。</p>\n<hr />\n<p><strong>効果</strong>ヴァンパイアはそのクリーチャーに牙を突き立てて血を吸う。犠牲者が掴まれている場合、これには犠牲者の頑健 DCに対する@Check[athletics|defense:fortitude]判定が必要であり、その他の状態の場合は自動的に成功する。</p>\n<p>犠牲者は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となり、ヴァンパイアは@Damage[10[healing]]{10 HP}を回復し、超過した HPは一時的ヒットポイントとして得る。すでに消耗状態にあるクリーチャーから血を吸ってもヴァンパイアの HPは回復しないが、犠牲者のドレイン値は1増加し、ドレインが5に達すると犠牲者は死亡する。ヴァンパイアは容器に移された血を栄養として摂取することもできるが、そうしても HPは得られない。</p>\n<p>犠牲者の消耗状態は1週間ごとに1減少する。 @Check[medicine|dc:20|name:Blood Transfusion]判定と十分な血液または血液提供者を必要とする輸血を行うと、 10分後にドレインが1減少する。</p>"
         },
         "AVpXnwBBGoOo68pw": {
           "name": "ターン・トゥ・ミスト/Turn to Mist",
@@ -11003,7 +11003,7 @@
         },
         "eiF3caXCeUyEeCyp": {
           "name": "アバンダン・アーマー",
-          "description": "<p>アダマンティンドラゴンのヒット・ポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
+          "description": "<p>アダマンティンドラゴンのヒットポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
         },
         "2Fy5iLD2TzN5Y4ks": {
           "name": "フライトフル・プレゼンス",
@@ -11163,7 +11163,7 @@
         },
         "ZxIVdGLdVzJ1RVHi": {
           "name": "マングリング・レンド/Mangling Rend",
-          "description": "<p>メガプライマタスは同一の対象に対して2回の拳によるストライクを行う。両方が命中した場合、その攻撃は追加で@Damage[2d6[bludgeoning]]のダメージを与え、対象は@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となり、対象の次のターンの終了時まで、対象はすべての移動速度に–20フィートのステータス・ペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.5roCV7EbPx1G5xOd]{効果: Mangling Rend}</p>"
+          "description": "<p>メガプライマタスは同一の対象に対して2回の拳によるストライクを行う。両方が命中した場合、その攻撃は追加で@Damage[2d6[bludgeoning]]のダメージを与え、対象は@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となり、対象の次のターンの終了時まで、対象はすべての移動速度に–20フィートのステータスペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.5roCV7EbPx1G5xOd]{効果: Mangling Rend}</p>"
         },
         "AuM50DWRYYFugkl6": {
           "name": "テリファイイング・ディスプレイ/Terrifying Display",
@@ -11187,7 +11187,7 @@
         },
         "F0RaqdAbEfogkX2c": {
           "name": "ファン・ボルト/Fan Bolt",
-          "description": "<p>ハンターは注意深く編み込まれた海藻で鉤付きクロスボウ・ボルトを準備する。</p>\n<p>クロスボウによる〈ストライク〉が成功すると、ボルトが突き刺さり、海藻の扇が展開する。対象は自身の水泳移動速度に–10フィートのステータス・ペナルティを受ける。クリーチャーは〈扱う〉を行って@Check[athletics|dc:18]判定を行うことができ、成功すればボルトを取り除ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.seWuw1GMSm3kzCWV]{効果: Fan Bolt}</p>"
+          "description": "<p>ハンターは注意深く編み込まれた海藻で鉤付きクロスボウ・ボルトを準備する。</p>\n<p>クロスボウによる〈ストライク〉が成功すると、ボルトが突き刺さり、海藻の扇が展開する。対象は自身の水泳移動速度に–10フィートのステータスペナルティを受ける。クリーチャーは〈扱う〉を行って@Check[athletics|dc:18]判定を行うことができ、成功すればボルトを取り除ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.seWuw1GMSm3kzCWV]{効果: Fan Bolt}</p>"
         },
         "eBzYlEBFycddJLAk": {
           "name": "獲物を狩る",
@@ -11247,7 +11247,7 @@
         },
         "Z4NC0zq5T9vj6Gu8": {
           "name": "ブランド・オブ・ジ・インペニテント/Brand of the Impenitent",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>バリースは自身の告解者のオーラ内にいるクリーチャーを救いようがないと刻印する。彼らはそのクリーチャーに悔い改めるよう説得することに失敗した後にのみ、これを行える。接触されたクリーチャーはACとセーヴに–1のステータス・ペナルティを受け、すべての耐性を2減少させ、ホーリーに対する弱点2を得る。持続時間は対象の@Check[will|dc:26]セーヴに依存する。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>持続時間は1ラウンドである。</p>\n<p><strong>失敗</strong>持続時間は1日である。</p>\n<p><strong>クリティカル失敗</strong>持続時間は無制限である。</p>\n<hr />\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.BmAw66zEkifSvOtg]{効果: Brand of the Impenitent}</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>バリースは自身の告解者のオーラ内にいるクリーチャーを救いようがないと刻印する。彼らはそのクリーチャーに悔い改めるよう説得することに失敗した後にのみ、これを行える。接触されたクリーチャーはACとセーヴに–1のステータスペナルティを受け、すべての耐性を2減少させ、ホーリーに対する弱点2を得る。持続時間は対象の@Check[will|dc:26]セーヴに依存する。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>持続時間は1ラウンドである。</p>\n<p><strong>失敗</strong>持続時間は1日である。</p>\n<p><strong>クリティカル失敗</strong>持続時間は無制限である。</p>\n<hr />\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.BmAw66zEkifSvOtg]{効果: Brand of the Impenitent}</p>"
         },
         "prLWsWvW54YcYyNa": {
           "name": "ガイディング・エンジェル/Guiding Angel",
@@ -11275,7 +11275,7 @@
         },
         "2kSrspDPmUktGvBB": {
           "name": "トゥース・タグ/Tooth Tug",
-          "description": "<p><strong>必要条件</strong>トゥース・フェアリーの最後のアクションが、歯を持つクリーチャーに対するペンチによる〈ストライク〉であったこと。</p><hr /><p><strong>効果</strong>トゥース・フェアリーはそのクリーチャーの頑健 DCに対して@Check[thievery|defense:fortitude]判定を行い、クリティカル失敗以外のあらゆる結果で@Damage[2[bleed]]ダメージを与える。クリティカル成功時には、さらにその対象の歯を1本引き抜く。</p>\n<p>そのクリーチャーが歯を失った場合、魅力に基づくスキル判定に–1のステータス・ペナルティを受け、その呪文が無詠唱トレイトを持っていない限り、〈呪文の発動〉を行うには@Check[flat|dc:5]に成功しなければならない。これらの効果は1日持続するか、あるいは盗まれた歯が返却され、対象が少なくとも1ヒット・ポイントを回復するまで持続する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.4q8Of8NM9DC8kWyK]{効果: Tooth Tug}</p>"
+          "description": "<p><strong>必要条件</strong>トゥース・フェアリーの最後のアクションが、歯を持つクリーチャーに対するペンチによる〈ストライク〉であったこと。</p><hr /><p><strong>効果</strong>トゥース・フェアリーはそのクリーチャーの頑健 DCに対して@Check[thievery|defense:fortitude]判定を行い、クリティカル失敗以外のあらゆる結果で@Damage[2[bleed]]ダメージを与える。クリティカル成功時には、さらにその対象の歯を1本引き抜く。</p>\n<p>そのクリーチャーが歯を失った場合、魅力に基づくスキル判定に–1のステータスペナルティを受け、その呪文が無詠唱トレイトを持っていない限り、〈呪文の発動〉を行うには@Check[flat|dc:5]に成功しなければならない。これらの効果は1日持続するか、あるいは盗まれた歯が返却され、対象が少なくとも1ヒットポイントを回復するまで持続する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.4q8Of8NM9DC8kWyK]{効果: Tooth Tug}</p>"
         }
       },
       "name": "トゥース・フェアリー/Tooth Fairy",
@@ -11436,7 +11436,7 @@
         },
         "hEBQNhGdU6rR3bG8": {
           "name": "ディストラクティング・アロー/Distracting Arrow",
-          "description": "<p>カルナはコンポジット・ロングボウによる〈ストライク〉を行う。命中した場合、矢が対象に突き刺さり、そのクリーチャーの感覚はアルコンに集中し、他のすべてはぼやけてしまう。そのクリーチャーは、カルナ以外のあらゆる対象に対する攻撃ロールと《知覚》判定に–2のステータス・ペナルティを受ける。そのクリーチャーは矢を引き抜くために〈扱う〉を行うことができ、それにより効果は終了する。</p>"
+          "description": "<p>カルナはコンポジット・ロングボウによる〈ストライク〉を行う。命中した場合、矢が対象に突き刺さり、そのクリーチャーの感覚はアルコンに集中し、他のすべてはぼやけてしまう。そのクリーチャーは、カルナ以外のあらゆる対象に対する攻撃ロールと《知覚》判定に–2のステータスペナルティを受ける。そのクリーチャーは矢を引き抜くために〈扱う〉を行うことができ、それにより効果は終了する。</p>"
         },
         "HR0Fks1hp7OzgTVy": {
           "name": "タッチ・オブ・チャリティ/Touch of Charity",
@@ -11707,7 +11707,7 @@
         },
         "qVHhxPquRcpNmlyB": {
           "name": "デロ・メディスン",
-          "description": "<p><strong>必要条件</strong>デロはサイティレッシュの道具一式を装備しており、片手が空いていること</p>\n<hr />\n<p><strong>効果</strong>デロは損傷した肉を切除し、傷口を粗雑に縫い合わせ、自身またはリーチ内の味方の@Damage[(2d8+10)[healing]]{2d8+10 ヒット・ポイント}を回復させる。1時間の間、対象は斬撃弱点2を得て、デロの《医術》に対する完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
+          "description": "<p><strong>必要条件</strong>デロはサイティレッシュの道具一式を装備しており、片手が空いていること</p>\n<hr />\n<p><strong>効果</strong>デロは損傷した肉を切除し、傷口を粗雑に縫い合わせ、自身またはリーチ内の味方の@Damage[(2d8+10)[healing]]{2d8+10 ヒットポイント}を回復させる。1時間の間、対象は斬撃弱点2を得て、デロの《医術》に対する完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
         }
       },
       "name": "デロ・マジスター/Dero Magister",
@@ -11830,7 +11830,7 @@
         },
         "Krwsa6qyEvFeGi6R": {
           "name": "呪文効果: シー・ザ・アンシーン/Spell Effect: See the Unseen",
-          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に＋2のステータス・ボーナスを得る。</p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に＋2のステータスボーナスを得る。</p>"
         },
         "TfNCbBu8oaMSaeTO": {
           "name": "爪"
@@ -11967,7 +11967,7 @@
         },
         "DwbOG3M8gGZfp6CI": {
           "name": "プライ/Pry",
-          "description": "<p>トゥース・フェアリーは対象の歯を1本こじ開けようとする。スウォームの空間内にいる敵1体は@Damage[4d6[bludgeoning]]ダメージを受ける(@Check[reflex|dc:20|basic]セーヴ)。セーヴに失敗した場合、対象は@Damage[2[bleed]]ダメージを受け、歯を1本失う。</p>\n<p>そのクリーチャーが歯を失った場合、魅力に基づくスキル判定に－1のステータス・ペナルティを受け、その呪文が無詠唱トレイトを持っていない限り、〈呪文の発動〉を行うには@Check[flat|dc:5]に成功しなければならない。これらの効果は1日の間、あるいは盗まれた歯が返還され、対象が少なくとも1ヒット・ポイントを回復するまで持続する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.4q8Of8NM9DC8kWyK]{効果: Tooth Tug}</p>"
+          "description": "<p>トゥース・フェアリーは対象の歯を1本こじ開けようとする。スウォームの空間内にいる敵1体は@Damage[4d6[bludgeoning]]ダメージを受ける(@Check[reflex|dc:20|basic]セーヴ)。セーヴに失敗した場合、対象は@Damage[2[bleed]]ダメージを受け、歯を1本失う。</p>\n<p>そのクリーチャーが歯を失った場合、魅力に基づくスキル判定に－1のステータスペナルティを受け、その呪文が無詠唱トレイトを持っていない限り、〈呪文の発動〉を行うには@Check[flat|dc:5]に成功しなければならない。これらの効果は1日の間、あるいは盗まれた歯が返還され、対象が少なくとも1ヒットポイントを回復するまで持続する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.4q8Of8NM9DC8kWyK]{効果: Tooth Tug}</p>"
         }
       },
       "name": "トゥース・フェアリー・スウォーム/Tooth Fairy Swarm",
@@ -12055,7 +12055,7 @@
         },
         "D2ezhwANZLcMNbz9": {
           "name": "デス・フレンジー/Death Frenzy",
-          "description": "<p><strong>トリガー</strong>リーフクローのヒット・ポイントが0になる。</p>\n<hr />\n<p><strong>効果</strong>リーフクローは死ぬ前に爪による〈ストライク〉を行う。</p>"
+          "description": "<p><strong>トリガー</strong>リーフクローのヒットポイントが0になる。</p>\n<hr />\n<p><strong>効果</strong>リーフクローは死ぬ前に爪による〈ストライク〉を行う。</p>"
         },
         "eIQH5yy2l8qe0bvR": {
           "name": "絞め付け",
@@ -12122,7 +12122,7 @@
         },
         "iA3NXKVAiWzxGVaO": {
           "name": "マスク・ステンチ/Mask Stench",
-          "description": "<p>ストーカーは厳選されたハーブで悪臭を覆い隠し、自身の悪臭オーラを抑制する。スカルカーはフリー・アクションとして悪臭オーラを再開できる。</p>"
+          "description": "<p>ストーカーは厳選されたハーブで悪臭を覆い隠し、自身の悪臭オーラを抑制する。スカルカーはフリーアクションとして悪臭オーラを再開できる。</p>"
         },
         "HavBnXAT02rDNben": {
           "name": "スニーク・アタック",
@@ -12296,7 +12296,7 @@
         },
         "T7L2FMHmpDoURw0s": {
           "name": "クリンギング・サッカーズ/Clinging Suckers",
-          "description": "<p>グリンディロウが自身より大きいクリーチャーを掴むことに成功したとき、そのクリーチャーに取り付く。その@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}のクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}ではないが、もしそのクリーチャーが移動すれば、グリンディロウもそれと共に移動する。</p>\n<p>もしそのクリーチャーが中型以下であるなら、グリンディロウが取り付いている間、そのクリーチャーは自身の移動速度に-5フィートのステータス・ペナルティを受ける。グリンディロウはクリーチャーに取り付いている間、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
+          "description": "<p>グリンディロウが自身より大きいクリーチャーを掴むことに成功したとき、そのクリーチャーに取り付く。その@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}のクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}ではないが、もしそのクリーチャーが移動すれば、グリンディロウもそれと共に移動する。</p>\n<p>もしそのクリーチャーが中型以下であるなら、グリンディロウが取り付いている間、そのクリーチャーは自身の移動速度に-5フィートのステータスペナルティを受ける。グリンディロウはクリーチャーに取り付いている間、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
         },
         "ftJSskhqjZaMBNyZ": {
           "name": "ジェット",
@@ -12500,7 +12500,7 @@
         },
         "IBX7Tix58PNMLskp": {
           "name": "サイフォン・ライフ/Siphon Life",
-          "description": "<p>リッチの姿は、接触した者から生命を引き出す。リッチが素手攻撃で生きているクリーチャーにダメージを与えたとき、リッチは5の一時的ヒット・ポイントを得て、そのクリーチャーは@Check[fortitude|dc:34]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。</p>\n<p>もしリッチが自身のターンの開始時に@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態であるなら、それを掴んでいるか拘束している各クリーチャーは、頑健セーヴに成功しなければ、消耗1状態となる。もしリッチが再びクリーチャーの生命を吸い取った場合、ドレインの値は1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗4}状態となる。</p>"
+          "description": "<p>リッチの姿は、接触した者から生命を引き出す。リッチが素手攻撃で生きているクリーチャーにダメージを与えたとき、リッチは5の一時的ヒットポイントを得て、そのクリーチャーは@Check[fortitude|dc:34]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。</p>\n<p>もしリッチが自身のターンの開始時に@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態であるなら、それを掴んでいるか拘束している各クリーチャーは、頑健セーヴに成功しなければ、消耗1状態となる。もしリッチが再びクリーチャーの生命を吸い取った場合、ドレインの値は1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗4}状態となる。</p>"
         },
         "5TLoRDxeWBDh6a6e": {
           "name": "ステディ・スペルキャスティング/Steady Spellcasting",
@@ -12851,7 +12851,7 @@
         },
         "TeMGPTAgB6CQgUrI": {
           "name": "オーラ・オブ・ディスラプション",
-          "description": "<p>120フィート。</p>\n<p>このドラゴンは、魔法を糧にすることを可能にする破壊的なエネルギーを放射している。オーラ内で呪文が打ち消されるか妨害されるたびに、そのドラゴンは消費した自発的呪文スロットを1つ回復し、1分の間持続する25の一時的ヒット・ポイントを得る。</p>"
+          "description": "<p>120フィート。</p>\n<p>このドラゴンは、魔法を糧にすることを可能にする破壊的なエネルギーを放射している。オーラ内で呪文が打ち消されるか妨害されるたびに、そのドラゴンは消費した自発的呪文スロットを1つ回復し、1分の間持続する25の一時的ヒットポイントを得る。</p>"
         },
         "fLPSxVkoQyjEcOhg": {
           "name": "キャプチャー・スペル",
@@ -13149,7 +13149,7 @@
         },
         "UIgdlwmkkFjjq6Kl": {
           "name": "不安のオーラ/Unsettled Aura",
-          "description": "<p>30フィート。</p>\n<p>ゴスレグは、思考するクリーチャーの精神を動揺させる不協和音のエネルギーの野原を投影する。ゴスレグから30フィート以内にいる、思考を持たないわけではないクリーチャーはすべて、意志セーヴに－1のステータス・ペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.aOpSI5tApXF5xHCM]{効果: Unsettled Aura}</p>"
+          "description": "<p>30フィート。</p>\n<p>ゴスレグは、思考するクリーチャーの精神を動揺させる不協和音のエネルギーの野原を投影する。ゴスレグから30フィート以内にいる、思考を持たないわけではないクリーチャーはすべて、意志セーヴに－1のステータスペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.aOpSI5tApXF5xHCM]{効果: Unsettled Aura}</p>"
         },
         "4glXOsq9X4DEimqM": {
           "name": "ブロードキャスト・スタンス/Broadcast Stance",
@@ -13235,7 +13235,7 @@
         },
         "HhkalK1aMfqDSiWQ": {
           "name": "ドリンク・ブラッド",
-          "description": "<p><strong>必要条件</strong> @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}、または同意するクリーチャーであるクリーチャーが、ヴァンパイアのリーチ内にいる。</p>\n<hr />\n<p><strong>効果</strong>ヴァンパイアはそのクリーチャーに牙を突き立てて血を吸う。犠牲者が掴まれている場合、これには犠牲者の頑健 DCに対する@Check[athletics|defense:fortitude]判定が必要であり、その他の状態の場合は自動的に成功する。</p>\n<p>犠牲者は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となり、ヴァンパイアは@Damage[10[healing]]{10 HP}を回復し、超過した HPは一時的ヒット・ポイントとして得る。すでに消耗状態にあるクリーチャーから血を吸ってもヴァンパイアの HPは回復しないが、犠牲者のドレイン値は1増加し、ドレインが5に達すると犠牲者は死亡する。ヴァンパイアは容器に移された血を栄養として摂取することもできるが、そうしても HPは得られない。</p>\n<p>犠牲者の消耗状態は1週間ごとに1減少する。 @Check[medicine|dc:20|name:Blood Transfusion]判定と十分な血液または血液提供者を必要とする輸血を行うと、 10分後にドレインが1減少する。</p>"
+          "description": "<p><strong>必要条件</strong> @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}、または同意するクリーチャーであるクリーチャーが、ヴァンパイアのリーチ内にいる。</p>\n<hr />\n<p><strong>効果</strong>ヴァンパイアはそのクリーチャーに牙を突き立てて血を吸う。犠牲者が掴まれている場合、これには犠牲者の頑健 DCに対する@Check[athletics|defense:fortitude]判定が必要であり、その他の状態の場合は自動的に成功する。</p>\n<p>犠牲者は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となり、ヴァンパイアは@Damage[10[healing]]{10 HP}を回復し、超過した HPは一時的ヒットポイントとして得る。すでに消耗状態にあるクリーチャーから血を吸ってもヴァンパイアの HPは回復しないが、犠牲者のドレイン値は1増加し、ドレインが5に達すると犠牲者は死亡する。ヴァンパイアは容器に移された血を栄養として摂取することもできるが、そうしても HPは得られない。</p>\n<p>犠牲者の消耗状態は1週間ごとに1減少する。 @Check[medicine|dc:20|name:Blood Transfusion]判定と十分な血液または血液提供者を必要とする輸血を行うと、 10分後にドレインが1減少する。</p>"
         },
         "DD9mP7VmHRk4Lm97": {
           "name": "ステディ・スペルキャスティング",
@@ -13546,7 +13546,7 @@
         },
         "qwNhCiHQVyMkQrfX": {
           "name": "デロ・メディスン",
-          "description": "<p><strong>必要条件</strong>デロがサイティレッシュ・ツールキットを装備しており、片手が空いていること</p>\n<hr />\n<p><strong>効果</strong>デロは損傷した肉を切除し、傷口を粗雑に縫い合わせ、自身またはリーチ内の味方の@Damage[2d8[healing]]{2d8 ヒット・ポイント}を回復させる。1時間の間、対象は斬撃の弱点2を得て、デロの《医術》に対する完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
+          "description": "<p><strong>必要条件</strong>デロがサイティレッシュ・ツールキットを装備しており、片手が空いていること</p>\n<hr />\n<p><strong>効果</strong>デロは損傷した肉を切除し、傷口を粗雑に縫い合わせ、自身またはリーチ内の味方の@Damage[2d8[healing]]{2d8 ヒットポイント}を回復させる。1時間の間、対象は斬撃の弱点2を得て、デロの《医術》に対する完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vqKBIflXiAmCx5QQ]{効果: デロの《医術》}</p>"
         },
         "ZDJkjnIor7qxsiSU": {
           "name": "首絞め/Strangle",
@@ -13650,7 +13650,7 @@
         },
         "J8d6vqQrqGXi53bU": {
           "name": "ヴァーダント・バースト",
-          "description": "<p>リーフ・レシーが死亡すると、その体から根源的なエネルギーが爆発し、@Template[emanation|distance:30]内のすべての植物クリーチャーの@Damage[1d4[healing]]{1d4 ヒット・ポイント}を回復させる。この範囲は木の苗で満たされ、移動困難地形となる。</p>\n<p>もしその地形がこれらの木にとって適した環境でない場合、それらは24時間後に枯れる。</p>"
+          "description": "<p>リーフ・レシーが死亡すると、その体から根源的なエネルギーが爆発し、@Template[emanation|distance:30]内のすべての植物クリーチャーの@Damage[1d4[healing]]{1d4 ヒットポイント}を回復させる。この範囲は木の苗で満たされ、移動困難地形となる。</p>\n<p>もしその地形がこれらの木にとって適した環境でない場合、それらは24時間後に枯れる。</p>"
         },
         "LqM7JU0cOL7itoch": {
           "name": "チェンジ・シェイプ",
@@ -13889,7 +13889,7 @@
         },
         "NKOHZ7Ua7fqQNsAy": {
           "name": "ディスガスティング・ディマイズ/Disgusting Demise",
-          "description": "<p>グロスラットのヒット・ポイントが0になった時、その消化器官が破裂し、@Template[emanation|distance:30]内のすべてのクリーチャーに錬金術的な酸と毒を撒き散らす。範囲内の各クリーチャーは@Check[fortitude|dc:19|options:area-effect,damaging-effect]セーヴに成功しなければならず、失敗すると@Damage[2d6[acid]|options:area-damage]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗した場合はダメージが2倍になり、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる)。</p>"
+          "description": "<p>グロスラットのヒットポイントが0になった時、その消化器官が破裂し、@Template[emanation|distance:30]内のすべてのクリーチャーに錬金術的な酸と毒を撒き散らす。範囲内の各クリーチャーは@Check[fortitude|dc:19|options:area-effect,damaging-effect]セーヴに成功しなければならず、失敗すると@Damage[2d6[acid]|options:area-damage]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗した場合はダメージが2倍になり、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる)。</p>"
         },
         "3XJEBmHGHfUj7TbN": {
           "name": "ピティアス・モーン/Piteous Moan",
@@ -13929,11 +13929,11 @@
         },
         "Rb3kYVDp0MTzNbDM": {
           "name": "コンシューム・メモリーズ/Consume Memories",
-          "description": "<p>ヴィディレスが牙による〈ストライク〉で命中させた時、対象は@Check[will|dc:34]セーヴに成功しなければならず、失敗すると@Damage[3d6[mental]]ダメージを受ける。ヴィディレスは与えたダメージに等しい一時的ヒット・ポイントを得て、そのクリーチャーの記憶の一部を知る(GMの判断に従う)。</p>"
+          "description": "<p>ヴィディレスが牙による〈ストライク〉で命中させた時、対象は@Check[will|dc:34]セーヴに成功しなければならず、失敗すると@Damage[3d6[mental]]ダメージを受ける。ヴィディレスは与えたダメージに等しい一時的ヒットポイントを得て、そのクリーチャーの記憶の一部を知る(GMの判断に従う)。</p>"
         },
         "2ptgmxQgkaL3QGYF": {
           "name": "肉体変形/Shape Flesh",
-          "description": "<p><strong>必要条件</strong>ヴィディレスの最後のアクションが爪による〈ストライク〉での成功であったこと</p>\n<hr />\n<p><strong>効果</strong>ヴィディレスは対象の肉体をずさんな方法で改造する。対象は@Check[fortitude|dc:34]セーヴに成功しなければならず、失敗すると、ヴェイルド・マスターが選択した@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}、あるいは移動速度への–10のステータス・ペナルティのいずれかを永続的に受ける。</p>"
+          "description": "<p><strong>必要条件</strong>ヴィディレスの最後のアクションが爪による〈ストライク〉での成功であったこと</p>\n<hr />\n<p><strong>効果</strong>ヴィディレスは対象の肉体をずさんな方法で改造する。対象は@Check[fortitude|dc:34]セーヴに成功しなければならず、失敗すると、ヴェイルド・マスターが選択した@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}、あるいは移動速度への–10のステータスペナルティのいずれかを永続的に受ける。</p>"
         },
         "xLIK76W9FgfePVBM": {
           "name": "テンタクル・フラリー/Tentacle Flurry",
@@ -14235,7 +14235,7 @@
         },
         "yLPvFv25zZNeeAXs": {
           "name": "獲物を生かしておく/Preserve Prey",
-          "description": "<p><strong>トリガー</strong> 30フィート以内の生きているクリーチャーが0ヒット・ポイントになる。</p>\n<hr />\n<p><strong>効果</strong>ゼクイは堕落した生命力をトリガーとなったクリーチャーに流し込む。そのクリーチャーは依然として@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態になるが、瀕死状態にはならない。そのクリーチャーが気絶状態である間、残留エネルギーは+15の[[/r 1d20+15 #Counteract]]{+15}打ち消し修正値を用いて、そのクリーチャーを回復させるあらゆる生命力呪文を打ち消そうと試みる。</p>"
+          "description": "<p><strong>トリガー</strong> 30フィート以内の生きているクリーチャーが0ヒットポイントになる。</p>\n<hr />\n<p><strong>効果</strong>ゼクイは堕落した生命力をトリガーとなったクリーチャーに流し込む。そのクリーチャーは依然として@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態になるが、瀕死状態にはならない。そのクリーチャーが気絶状態である間、残留エネルギーは+15の[[/r 1d20+15 #Counteract]]{+15}打ち消し修正値を用いて、そのクリーチャーを回復させるあらゆる生命力呪文を打ち消そうと試みる。</p>"
         },
         "xzwBcprcmbh0IRzY": {
           "name": "デュアル・スタブ/Dual Stab",
@@ -14448,7 +14448,7 @@
         },
         "zqXzm6YAzfHGm8sq": {
           "name": "ゴブリン・ソング/Goblin Song",
-          "description": "<p>ウォー・チャンターは耳障りなゴブリンの歌を歌い、愚かで反復的な歌詞で敵の気を散らす。チャンターは@Template[emanation|distance:30]{30フィート}以内にいる最大2体の敵の意志DCに対して、@Check[performance|traits:auditory,concentrate,linguistic]判定を行う。これには《芸能》判定の通常のトレイトと制限が適用される。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は1分の間、《知覚》判定と意志セーヴに-1のステータス・ペナルティを受ける。 @UUID[Compendium.pf2e.feat-effects.Item.bIRIS6mnynr72RDw]{効果: ゴブリンの歌 (クリティカル成功)}</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、対象が影響を受けるのは1ラウンドのみである。 @UUID[Compendium.pf2e.feat-effects.Item.5veOBmMYQxywTudd]{効果: ゴブリンの歌 (成功)}</p>\n<p><strong>クリティカル失敗</strong>対象は1時間の間、ゴブリンの歌に対する一時的な完全耐性を得る。</p>"
+          "description": "<p>ウォー・チャンターは耳障りなゴブリンの歌を歌い、愚かで反復的な歌詞で敵の気を散らす。チャンターは@Template[emanation|distance:30]{30フィート}以内にいる最大2体の敵の意志DCに対して、@Check[performance|traits:auditory,concentrate,linguistic]判定を行う。これには《芸能》判定の通常のトレイトと制限が適用される。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は1分の間、《知覚》判定と意志セーヴに-1のステータスペナルティを受ける。 @UUID[Compendium.pf2e.feat-effects.Item.bIRIS6mnynr72RDw]{効果: ゴブリンの歌 (クリティカル成功)}</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、対象が影響を受けるのは1ラウンドのみである。 @UUID[Compendium.pf2e.feat-effects.Item.5veOBmMYQxywTudd]{効果: ゴブリンの歌 (成功)}</p>\n<p><strong>クリティカル失敗</strong>対象は1時間の間、ゴブリンの歌に対する一時的な完全耐性を得る。</p>"
         }
       },
       "name": "ゴブリン・ウォー・チャンター/Goblin War Chanter",
@@ -14550,7 +14550,7 @@
         },
         "DCMczhMalqKEgAw0": {
           "name": "シェッド・アーマー/Shed Armor",
-          "description": "<p>ウォーリーダーは自身の肉から鎧を切り離す。歪んだ四肢と奇形の顔が生えてくるにつれて、彼らは再生の奔流により即座に@Damage[60[healing]]{60 ヒット・ポイント}を回復する。</p>\n<p>鎧なしの状態では、ウォーリーダーのACは26に低下するが、新しい顔によって@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.9qV49KjZujZnSp6w]{オール・アラウンド・ヴィジョン}を得る。</p>\n<p>鎧を再び装着するには10分かかり、この能力は1時間が経過するまで再使用できない。</p>"
+          "description": "<p>ウォーリーダーは自身の肉から鎧を切り離す。歪んだ四肢と奇形の顔が生えてくるにつれて、彼らは再生の奔流により即座に@Damage[60[healing]]{60 ヒットポイント}を回復する。</p>\n<p>鎧なしの状態では、ウォーリーダーのACは26に低下するが、新しい顔によって@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.9qV49KjZujZnSp6w]{オール・アラウンド・ヴィジョン}を得る。</p>\n<p>鎧を再び装着するには10分かかり、この能力は1時間が経過するまで再使用できない。</p>"
         },
         "2j4BTwMFwpBTqc1J": {
           "name": "スウィーピング・アクシズ/Sweeping Axes",
@@ -14684,7 +14684,7 @@
         },
         "XWOy6q9q9gQmQjZq": {
           "name": "呪文効果: シー・ザ・アンシーン/Spell Effect: See the Unseen",
-          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に＋2のステータス・ボーナスを得る。</p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に＋2のステータスボーナスを得る。</p>"
         },
         "q9A4hwlPK1sYF6p1": {
           "name": "キーン・サイズ"
@@ -14695,7 +14695,7 @@
         },
         "hwUA4Pu9qRQurhWj": {
           "name": "ステータス・サイト",
-          "description": "<p>レッサー・デスは、自身が見ることのできるすべてのクリーチャーのヒット・ポイント、状態、苦難、感情を自動的に知る。</p>"
+          "description": "<p>レッサー・デスは、自身が見ることのできるすべてのクリーチャーのヒットポイント、状態、苦難、感情を自動的に知る。</p>"
         },
         "hX1EY7o7nb8MZxHG": {
           "name": "コンスタント・スペルズ"
@@ -14909,11 +14909,11 @@
         },
         "SzfxfFohnnwRyEeK": {
           "name": "グラトンズ・フィースト/Glutton's Feast",
-          "description": "<p>もしオーガ・グラットンが顎による〈ストライク〉で生きているクリーチャーにダメージを与えたなら、彼らは1分の間、1d4の一時的ヒット・ポイントを得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.ww0Wu8majCej2tVF]{効果: Glutton's Feast}</p>"
+          "description": "<p>もしオーガ・グラットンが顎による〈ストライク〉で生きているクリーチャーにダメージを与えたなら、彼らは1分の間、1d4の一時的ヒットポイントを得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.ww0Wu8majCej2tVF]{効果: Glutton's Feast}</p>"
         },
         "DvjFG8xZGQmhN7AK": {
           "name": "グラトンズ・ラッシュ/Glutton's Rush",
-          "description": "<p>オーガ・グラットンは2回ストライドを行い、顎による〈ストライク〉を1回行う。もし彼らがこの〈ストライク〉で生きているクリーチャーにダメージを与えたなら、Glutton's Feastから得る一時的ヒット・ポイントは2d4に増加する。</p>"
+          "description": "<p>オーガ・グラットンは2回ストライドを行い、顎による〈ストライク〉を1回行う。もし彼らがこの〈ストライク〉で生きているクリーチャーにダメージを与えたなら、Glutton's Feastから得る一時的ヒットポイントは2d4に増加する。</p>"
         },
         "OQICdYHqGHNlnuut": {
           "name": "スワロー・ホール",
@@ -15062,7 +15062,7 @@
         },
         "fWTtIUDtbSfOzgqv": {
           "name": "ジェネラルズ・クライ/General's Cry",
-          "description": "<p>ホブゴブリン・ジェネラルがイニシアチブをロールする際、少なくとも1体の敵を感知できるのであれば、力強い鬨の声を上げることができる。ホブゴブリン・ジェネラルはフリー・アクションとして、60フィート以内の単一の敵を[[/act demoralize]]するために〈威圧〉判定を行う。成功した場合、味方は誰でも、戦闘の最初のターンの最初のアクションとして、1アクションで自身の移動速度の最大2倍まで〈ストライド〉できる。</p>"
+          "description": "<p>ホブゴブリン・ジェネラルがイニシアチブをロールする際、少なくとも1体の敵を感知できるのであれば、力強い鬨の声を上げることができる。ホブゴブリン・ジェネラルはフリーアクションとして、60フィート以内の単一の敵を[[/act demoralize]]するために〈威圧〉判定を行う。成功した場合、味方は誰でも、戦闘の最初のターンの最初のアクションとして、1アクションで自身の移動速度の最大2倍まで〈ストライド〉できる。</p>"
         },
         "1gKtaE366xqxGDdV": {
           "name": "フォーメーション",
@@ -15390,7 +15390,7 @@
         },
         "3SNH7v25J8TbPWvC": {
           "name": "構造体の装甲(硬度2)/Construct Armor (Hardness 2)",
-          "description": "<p>通常の物体と同様に、アニメーテッド・ブルームは硬度を持つ。この硬度は、それが受けるあらゆるダメージを、その硬度に等しい値だけ減少させる。アニメーテッド・ブルームのヒット・ポイントが半分未満に減少した時、またはクリティカルヒットによってダメージを受けた直後に、そのコンストラクト・アーマーは破壊され、そのアーマー・クラスは13になる。</p>"
+          "description": "<p>通常の物体と同様に、アニメーテッド・ブルームは硬度を持つ。この硬度は、それが受けるあらゆるダメージを、その硬度に等しい値だけ減少させる。アニメーテッド・ブルームのヒットポイントが半分未満に減少した時、またはクリティカルヒットによってダメージを受けた直後に、そのコンストラクト・アーマーは破壊され、そのアーマークラスは13になる。</p>"
         },
         "zXDFVZKb5GlrVnod": {
           "name": "ダスト/Dust",
@@ -15705,7 +15705,7 @@
         },
         "ATs94SggOJoPD71u": {
           "name": "フィーンディッシュ・ヒーリング/Fiendish Healing",
-          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回。</p>\n<hr />\n<p><strong>効果</strong> そのインプは@Damage[1d6[healing]]ヒット・ポイントを回復する。</p>"
+          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回。</p>\n<hr />\n<p><strong>効果</strong> そのインプは@Damage[1d6[healing]]ヒットポイントを回復する。</p>"
         },
         "hwvMSx3qTN1uk4iN": {
           "name": "インプ・ヴェノム/Imp Venom",
@@ -15722,7 +15722,7 @@
         },
         "dkfqFFDoPeLbQKNp": {
           "name": "構造体の装甲(硬度6)/Construct Armor (Hardness 6)",
-          "description": "<p>通常の物体と同様に、アニメーテッド・スタチューは硬度を持つ。この硬度は、それが受けるあらゆるダメージを、その硬度と等しい値だけ減少させる。アニメーテッド・スタチューのヒット・ポイントが半分未満になった時、あるいはクリティカルヒットによってダメージを受けた直後に、そのコンストラクト・アーマーは破壊され、そのアーマー・クラスは15に減少する。</p>"
+          "description": "<p>通常の物体と同様に、アニメーテッド・スタチューは硬度を持つ。この硬度は、それが受けるあらゆるダメージを、その硬度と等しい値だけ減少させる。アニメーテッド・スタチューのヒットポイントが半分未満になった時、あるいはクリティカルヒットによってダメージを受けた直後に、そのコンストラクト・アーマーは破壊され、そのアーマークラスは15に減少する。</p>"
         },
         "gx4QtoqFUMcJKh9b": {
           "name": "掴み"
@@ -15889,7 +15889,7 @@
         },
         "mvKy4fox7C9GJNq4": {
           "name": "コレクト・ブレイン/Collect Brain",
-          "description": "<p>ジャー＝トールは、死亡してから1分以内の、自身のリーチ内にいるクリーチャーの脳を抽出する。その後、〈扱う〉アクションを使用して、空いている脳の小胞の1つにその脳を固定し、@Damage[20[healing]]ヒット・ポイントを回復できる。</p>"
+          "description": "<p>ジャー＝トールは、死亡してから1分以内の、自身のリーチ内にいるクリーチャーの脳を抽出する。その後、〈扱う〉アクションを使用して、空いている脳の小胞の1つにその脳を固定し、@Damage[20[healing]]ヒットポイントを回復できる。</p>"
         },
         "a8yy3kqZmWzMBKci": {
           "name": "マインド・スナッチャー・ヴェノム/Mind Snatcher Venom",
@@ -15962,7 +15962,7 @@
         },
         "eiF3caXCeUyEeCyp": {
           "name": "アバンダン・アーマー",
-          "description": "<p>アダマンティンドラゴンのヒット・ポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
+          "description": "<p>アダマンティンドラゴンのヒットポイントが半分未満になると、その耐性は10減少し、移動速度に+10の状況ボーナスを得る。</p>"
         },
         "2Fy5iLD2TzN5Y4ks": {
           "name": "フライトフル・プレゼンス",
@@ -16258,7 +16258,7 @@
         },
         "4pbTTxqHWnbnAW7T": {
           "name": "スパイダー・ミニオンズ/Spider Minions",
-          "description": "<p>モリグナは@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.4ISm82EYQeOndynw]{ジャイアント・タランチュラ}または@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.NcYbJS5PWBGdNDqh]{スパイダー・スウォーム}を召喚する。これらの蜘蛛は召喚のトレイトを持ち、10分間、または0ヒット・ポイントになるまでのいずれか早いほうまで存在する。モリグナはこれらの召喚されたクリーチャーを指示するために〈呪文の維持〉を行う必要はなく、モリグナは一度に何体でも召喚された蜘蛛を存在させることができる。モリグナはいつでも、召喚した蜘蛛の目を通して見ることができる。</p>"
+          "description": "<p>モリグナは@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.4ISm82EYQeOndynw]{ジャイアント・タランチュラ}または@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.NcYbJS5PWBGdNDqh]{スパイダー・スウォーム}を召喚する。これらの蜘蛛は召喚のトレイトを持ち、10分間、または0ヒットポイントになるまでのいずれか早いほうまで存在する。モリグナはこれらの召喚されたクリーチャーを指示するために〈呪文の維持〉を行う必要はなく、モリグナは一度に何体でも召喚された蜘蛛を存在させることができる。モリグナはいつでも、召喚した蜘蛛の目を通して見ることができる。</p>"
         },
         "qDypnfBHeFgNsDjH": {
           "name": "ラッピングズ・ラッシュ/Wrappings Lash",
@@ -16641,7 +16641,7 @@
         },
         "kcbRLFttvvktolJn": {
           "name": "ハイドレーション",
-          "description": "<p>アザルケティは、水に順応した皮膚に水分を補給するため、定期的に水中に潜らなければならない。水の外で最初の24時間が経過すると、皮膚がひび割れて鰓が痛み出し、頑健セーヴに–1のステータス・ペナルティを受ける。48時間後、水に戻されるまで窒息し始める。</p>",
+          "description": "<p>アザルケティは、水に順応した皮膚に水分を補給するため、定期的に水中に潜らなければならない。水の外で最初の24時間が経過すると、皮膚がひび割れて鰓が痛み出し、頑健セーヴに–1のステータスペナルティを受ける。48時間後、水に戻されるまで窒息し始める。</p>",
           "rules": [
             {
               "label": "水から出て24時間経過した"

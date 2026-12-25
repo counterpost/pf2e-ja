@@ -28,7 +28,7 @@
         },
         "5VeD2S9TsGfOspa9": {
           "name": "吸い上げ/Siphon",
-          "description": "<p>コロクスが顎の〈ストライク〉でクリーチャーにダメージを与えたとき、対象の肉体的な生命力を吸い取り、その自尊心と自信を吸い取る。コロクスは10の一時的ヒット・ポイントを獲得し、そのクリーチャーは@Check[will|dc:32]セーヴに成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。コロクスによってさらにダメージを与えられた場合、セーヴに失敗すると、このぼんやり状態の値は1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁4}状態となる。</p>"
+          "description": "<p>コロクスが顎の〈ストライク〉でクリーチャーにダメージを与えたとき、対象の肉体的な生命力を吸い取り、その自尊心と自信を吸い取る。コロクスは10の一時的ヒットポイントを獲得し、そのクリーチャーは@Check[will|dc:32]セーヴに成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。コロクスによってさらにダメージを与えられた場合、セーヴに失敗すると、このぼんやり状態の値は1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁4}状態となる。</p>"
         },
         "RcIcrCVQ8ltkLlSn": {
           "name": "スニーク・アタック/Sneak Attack",
@@ -272,11 +272,11 @@
         },
         "mkwN7Fgq3DRnThOV": {
           "name": "コンシューム・フレッシュ/Consume Flesh",
-          "description": "<p><strong>必要条件</strong>ガストが、過去1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>ガストは死体の一部を貪り食い、@Damage[4d6[healing]]のヒット・ポイントを回復する。</p>\n<p>ガストが任意の1つの死体からヒット・ポイントを回復できるのは1回のみである。</p>"
+          "description": "<p><strong>必要条件</strong>ガストが、過去1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>ガストは死体の一部を貪り食い、@Damage[4d6[healing]]のヒットポイントを回復する。</p>\n<p>ガストが任意の1つの死体からヒットポイントを回復できるのは1回のみである。</p>"
         },
         "IdfK6A7UpGkscuOG": {
           "name": "ガスト・フィーヴァー/Ghast Fever",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:22]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のないキャリアー(1日)</p>\n<p><strong>第2段階</strong> @Damage[3d8[void]]ダメージ、およびすべての回復から得られるヒット・ポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同じ(1日)</p>\n<p><strong>第4段階</strong> @Damage[3d8[void]]ダメージ、および回復から恩恵を得られない(1日)</p>\n<p><strong>第5段階</strong>段階4と同じ(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中に@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{ガスト}として立ち上がる</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:22]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のないキャリアー(1日)</p>\n<p><strong>第2段階</strong> @Damage[3d8[void]]ダメージ、およびすべての回復から得られるヒットポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同じ(1日)</p>\n<p><strong>第4段階</strong> @Damage[3d8[void]]ダメージ、および回復から恩恵を得られない(1日)</p>\n<p><strong>第5段階</strong>段階4と同じ(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中に@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{ガスト}として立ち上がる</p>"
         },
         "GBiarRqqq8qwyZtJ": {
           "name": "パラリシス/Paralysis",
@@ -300,7 +300,7 @@
         },
         "jBG6xbHHK21Ic2Ls": {
           "name": "ガスト・フィーヴァー",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:30]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のないキャリアー(1日)</p>\n<p><strong>第2段階</strong> @Damage[3d8[void]]ダメージ、およびすべての回復から得られるヒット・ポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同じ(1日)</p>\n<p><strong>第4段階</strong> @Damage[3d8[void]]ダメージ、および回復から恩恵を得られない(1日)</p>\n<p><strong>第5段階</strong>段階4と同じ(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中に@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{ガスト}として立ち上がる</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:30]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のないキャリアー(1日)</p>\n<p><strong>第2段階</strong> @Damage[3d8[void]]ダメージ、およびすべての回復から得られるヒットポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同じ(1日)</p>\n<p><strong>第4段階</strong> @Damage[3d8[void]]ダメージ、および回復から恩恵を得られない(1日)</p>\n<p><strong>第5段階</strong>段階4と同じ(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中に@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{ガスト}として立ち上がる</p>"
         }
       },
       "routine": "<p>(2アクション)部屋の中の害虫の雲が空気を満たし、壁や天井から降り注ぎ、下の床から群がって湧き上がる。部屋の中のすべてのクリーチャーは、ハザードの最初のアクションで群れなす噛みつきの対象となる。2番目のアクションでは、群れなす害虫が特に密集し、エリア<strong>J3c</strong>内のランダムに決定された1体のクリーチャーに対して熱心に襲いかかる。そのクリーチャーがガスト熱に罹患しており、かつ段階4以下である場合、そのクリーチャーは直ちに@Check[fortitude|dc:30]セーヴを行わなければならない。失敗すると、そのガスト熱の段階が1ステップ進行する。</p>",
@@ -320,7 +320,7 @@
         },
         "1mqppqclycua1e1x": {
           "name": "ハーントの力/Power of the Haunt",
-          "description": "<p>ガイストが、無効化も破壊もされていないハーントから100フィート以内にいる場合、ガイストはACとセーヴィング・スローに+2のステータス・ボーナスを得て、噛みつきのストライクで追加の@Damage[1d6[void]]ダメージを与える。ガイストについて〈見回す〉または〈思い出す〉ための@Check[perception|dc:20|traits:action:seek]の判定に成功したクリーチャーは、ガイストのクロークから伸びる触手が、ハーントに近づくほど太くなり、激しく動くのを目にする。</p>"
+          "description": "<p>ガイストが、無効化も破壊もされていないハーントから100フィート以内にいる場合、ガイストはACとセーヴィング・スローに+2のステータスボーナスを得て、噛みつきのストライクで追加の@Damage[1d6[void]]ダメージを与える。ガイストについて〈見回す〉または〈思い出す〉ための@Check[perception|dc:20|traits:action:seek]の判定に成功したクリーチャーは、ガイストのクロークから伸びる触手が、ハーントに近づくほど太くなり、激しく動くのを目にする。</p>"
         },
         "B2lJQF6Y6o4hnBeL": {
           "name": "ヴォイド・ヒーリング"
@@ -593,7 +593,7 @@
         },
         "EZC0vt7I7K0Cu0Vy": {
           "name": "呪われた炎を呼び寄せる口笛/Whistle Up Cursed Flames",
-          "description": "<p>ミナルグルは甲高い鋭い音で口笛を吹き、そうしながら炎と悪臭を放つ煙の突風を吐き出す。@Template[cone|distance:15]内のすべてのクリーチャーは@Check[reflex|dc:24|options:area-effect,damaging-effect,inflicts:sickened]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d6[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[6d6[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[6d6[fire]|options:area-damage]ダメージを受け、呪われる。炎によって引き起こされた火傷は残り、焦げた肉は水ぶくれのままである。呪われたクリーチャーは、絶え間ない痛みからすべての判定に－1のステータス・ペナルティを受ける。治癒によって火傷の外見が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで解消される。</p>"
+          "description": "<p>ミナルグルは甲高い鋭い音で口笛を吹き、そうしながら炎と悪臭を放つ煙の突風を吐き出す。@Template[cone|distance:15]内のすべてのクリーチャーは@Check[reflex|dc:24|options:area-effect,damaging-effect,inflicts:sickened]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d6[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[6d6[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[6d6[fire]|options:area-damage]ダメージを受け、呪われる。炎によって引き起こされた火傷は残り、焦げた肉は水ぶくれのままである。呪われたクリーチャーは、絶え間ない痛みからすべての判定に－1のステータスペナルティを受ける。治癒によって火傷の外見が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで解消される。</p>"
         }
       },
       "blurb": "女性のゴブリンのウィッチ",
@@ -643,7 +643,7 @@
         },
         "ypWp6uGnqnV1xtpi": {
           "name": "ボブ/Bob",
-          "description": "<p>シックルファング・ロングレッグスは上下に揺れ始め、脚をまるでバネのように使って体を不気味に弾ませ、揺らす。シックルファング・ロングレッグスの次のターンの開始時まで、これは自身のアーマー・クラスに＋2のステータス・ボーナスを得る。</p>"
+          "description": "<p>シックルファング・ロングレッグスは上下に揺れ始め、脚をまるでバネのように使って体を不気味に弾ませ、揺らす。シックルファング・ロングレッグスの次のターンの開始時まで、これは自身のアーマークラスに＋2のステータスボーナスを得る。</p>"
         },
         "o0zcolRXYCvgYOGA": {
           "name": "有害な噴霧/Noxious Spray",
@@ -717,7 +717,7 @@
         },
         "q9qnT4OPhxU6cbs9": {
           "name": "デビルズ・カースト・ブレス/Devil's Cursed Breath",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ジョルダスは自身の舌を噛み切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:26|options:area-effect,damaging-effect]セーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[7d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[10d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって不調1状態となり、呪われる。犠牲者の火傷が完全に消えることはなく、呪われたクリーチャーは絶え間ない痛みからすべての攻撃に－2のステータス・ペナルティを受ける。治癒によって火傷の外見が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで解消される。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.khL2A1slsnufpJp4]{効果：デビルズ・カースド・ブレス}</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ジョルダスは自身の舌を噛み切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:26|options:area-effect,damaging-effect]セーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[7d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[10d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって不調1状態となり、呪われる。犠牲者の火傷が完全に消えることはなく、呪われたクリーチャーは絶え間ない痛みからすべての攻撃に－2のステータスペナルティを受ける。治癒によって火傷の外見が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで解消される。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.khL2A1slsnufpJp4]{効果：デビルズ・カースド・ブレス}</p>"
         }
       },
       "blurb": "男性のヒューマンのバード",
@@ -937,7 +937,7 @@
         },
         "Wm8dymSLkG00xtyc": {
           "name": "恐怖を抽出する/Extract Fear",
-          "description": "<p>レッド・ビショップは30フィート以内にいる視認できる@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態のクリーチャーに片手を伸ばし、そのクリーチャーの恐怖を引き抜いて喰らうために掴み取るような動作をする。レッド・ビショップは自身のヒット・ポイントを@Damage[(7d8+8)[healing]]回復し、対象のクリーチャーは恐れている状態を失うが、他の感情も心から引き出されて無駄に消え去るため、精神的トラウマと心自体に奇妙な麻痺が生じ、@Check[will|dc:34]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@Damage[3d6[mental]]ダメージを受ける。</p>\n<p><strong>失敗</strong>対象は@Damage[6d6[mental]]ダメージを受け、自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@Damage[12d6[mental]]ダメージを受け、レストレーションなどの効果によって状態が取り除かれるまで混濁1状態となる。</p>"
+          "description": "<p>レッド・ビショップは30フィート以内にいる視認できる@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態のクリーチャーに片手を伸ばし、そのクリーチャーの恐怖を引き抜いて喰らうために掴み取るような動作をする。レッド・ビショップは自身のヒットポイントを@Damage[(7d8+8)[healing]]回復し、対象のクリーチャーは恐れている状態を失うが、他の感情も心から引き出されて無駄に消え去るため、精神的トラウマと心自体に奇妙な麻痺が生じ、@Check[will|dc:34]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@Damage[3d6[mental]]ダメージを受ける。</p>\n<p><strong>失敗</strong>対象は@Damage[6d6[mental]]ダメージを受け、自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@Damage[12d6[mental]]ダメージを受け、レストレーションなどの効果によって状態が取り除かれるまで混濁1状態となる。</p>"
         },
         "iommO8SU4yNamwC1": {
           "name": "フォーカス・ゲイズ/Focus Gaze",
@@ -974,7 +974,7 @@
         },
         "UIgdlwmkkFjjq6Kl": {
           "name": "不安のオーラ/Unsettled Aura",
-          "description": "<p>30フィート。ゴスレグは、思考するクリーチャーの心を不安にさせる不協和エネルギーのフィールドを投影する。ゴスレグから30フィート以内にいるマインドレスではないクリーチャーは、意志セーヴに-1のステータス・ペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.aOpSI5tApXF5xHCM]{効果：不穏なオーラ}</p>"
+          "description": "<p>30フィート。ゴスレグは、思考するクリーチャーの心を不安にさせる不協和エネルギーのフィールドを投影する。ゴスレグから30フィート以内にいるマインドレスではないクリーチャーは、意志セーヴに-1のステータスペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.aOpSI5tApXF5xHCM]{効果：不穏なオーラ}</p>"
         },
         "Fp4obYTKAlnrpeFi": {
           "name": "チェンジ・シェイプ",
@@ -1018,7 +1018,7 @@
         },
         "voG8n2irt09cUOF7": {
           "name": "サクリファイス・ポーン/Sacrifice Pawn",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ヴィズミヴールは味方に対してダガーによる〈ストライク〉を行い、この〈ストライク〉の結果を1段階高い成功段階に変更する。この〈ストライク〉によってその味方が死亡した場合、犠牲になった味方の生命力が傷口から赤い炎のように流れ出してヴィズミヴールの体に流れ込み、彼女のヒット・ポイントを@Damage[10d6[healing]]回復させ、1分の間彼女を@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック}状態にする。彼女はこの追加のアクションを〈ストライク〉または〈ストライド〉に使用できる。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ヴィズミヴールは味方に対してダガーによる〈ストライク〉を行い、この〈ストライク〉の結果を1段階高い成功段階に変更する。この〈ストライク〉によってその味方が死亡した場合、犠牲になった味方の生命力が傷口から赤い炎のように流れ出してヴィズミヴールの体に流れ込み、彼女のヒットポイントを@Damage[10d6[healing]]回復させ、1分の間彼女を@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック}状態にする。彼女はこの追加のアクションを〈ストライク〉または〈ストライド〉に使用できる。</p>"
         },
         "pkqZFkDwe6SFvUXX": {
           "name": "サーペントフォーク・ヴェノム",
@@ -1053,11 +1053,11 @@
         },
         "mkwN7Fgq3DRnThOV": {
           "name": "コンシューム・フレッシュ",
-          "description": "<p><strong>必要条件</strong>ガストが、過去1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>ガストは死体の一部を貪り食い、@Damage[5d6[healing]]ヒット・ポイントを回復する。</p>\n<p>ガストが特定の死体からヒット・ポイントを回復できるのは1回だけである。</p>\n<p>ガストの狂信者は、エリア<strong>J1</strong>の中央にある大きな鉢に隣接している場合、一握りのウジ虫をすくい上げて食べることもできる。</p>"
+          "description": "<p><strong>必要条件</strong>ガストが、過去1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>ガストは死体の一部を貪り食い、@Damage[5d6[healing]]ヒットポイントを回復する。</p>\n<p>ガストが特定の死体からヒットポイントを回復できるのは1回だけである。</p>\n<p>ガストの狂信者は、エリア<strong>J1</strong>の中央にある大きな鉢に隣接している場合、一握りのウジ虫をすくい上げて食べることもできる。</p>"
         },
         "IdfK6A7UpGkscuOG": {
           "name": "ガスト・フィーヴァー",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:25]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のないキャリア(1日)</p>\n<p><strong>第2段階</strong> @Damage[3d8[void]]ダメージ、およびすべての回復から得られるヒット・ポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同じ(1日)</p>\n<p><strong>第4段階</strong> @Damage[3d8[void]]ダメージ、および回復から何の恩恵も得られない(1日)</p>\n<p><strong>第5段階</strong>段階4と同じ(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中に@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{ガスト}として這い上がる</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:25]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のないキャリア(1日)</p>\n<p><strong>第2段階</strong> @Damage[3d8[void]]ダメージ、およびすべての回復から得られるヒットポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同じ(1日)</p>\n<p><strong>第4段階</strong> @Damage[3d8[void]]ダメージ、および回復から何の恩恵も得られない(1日)</p>\n<p><strong>第5段階</strong>段階4と同じ(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中に@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{ガスト}として這い上がる</p>"
         },
         "GBiarRqqq8qwyZtJ": {
           "name": "パラリシス",
@@ -1167,7 +1167,7 @@
         },
         "pHckdhGspQesS1nl": {
           "name": "ラビッジ/Ravage",
-          "description": "<p>インテレクト・デヴァウラーは、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、または@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態のクリーチャー1体に対して、自身の最も高い攻撃修正と同じ攻撃修正を使用して、爪による〈ストライク〉を2回行う。</p>\n<p>これらの〈ストライク〉は即死トレイトを得る。「貪り食い」によって対象が死亡した場合、インテレクト・デヴァウラーは対象に対して「肉体泥棒」をフリー・アクションとして使用できる。</p>"
+          "description": "<p>インテレクト・デヴァウラーは、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、または@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態のクリーチャー1体に対して、自身の最も高い攻撃修正と同じ攻撃修正を使用して、爪による〈ストライク〉を2回行う。</p>\n<p>これらの〈ストライク〉は即死トレイトを得る。「貪り食い」によって対象が死亡した場合、インテレクト・デヴァウラーは対象に対して「肉体泥棒」をフリーアクションとして使用できる。</p>"
         },
         "wHsOiFn1P7QcaaJ2": {
           "name": "ストールン・アイデンティティ/Stolen Identity",
@@ -1274,7 +1274,7 @@
         },
         "ZubWYb6PT8rbs6ap": {
           "name": "コンシューム・フレッシュ",
-          "description": "<p><strong>必要条件</strong>ガーストが、過去1時間以内に死亡したクリーチャーの死体に隣接していること。</p>\n<hr />\n<p><strong>効果</strong>ガーストは死体の一部を貪り食い、@Damage[7d6[healing]]のヒット・ポイントを回復する。</p>\n<p>任意の1体の死体からヒット・ポイントを回復できるのは1回だけである。</p>\n<p>カンカーは、自身の研究所(エリア<strong>J12</strong>)の北のアルコーブにある血の桶に隣接しているなら、そこから肉体喰らいを行うことができる。</p>"
+          "description": "<p><strong>必要条件</strong>ガーストが、過去1時間以内に死亡したクリーチャーの死体に隣接していること。</p>\n<hr />\n<p><strong>効果</strong>ガーストは死体の一部を貪り食い、@Damage[7d6[healing]]のヒットポイントを回復する。</p>\n<p>任意の1体の死体からヒットポイントを回復できるのは1回だけである。</p>\n<p>カンカーは、自身の研究所(エリア<strong>J12</strong>)の北のアルコーブにある血の桶に隣接しているなら、そこから肉体喰らいを行うことができる。</p>"
         },
         "2Rx5xfHSw4p6TGgP": {
           "name": "エクスパンデッド・スプラッシュ/Expanded Splash",
@@ -1282,7 +1282,7 @@
         },
         "0uKRwcXWl9CqbtjY": {
           "name": "ガスト・フィーヴァー",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:32]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のないキャリアー(1日)</p>\n<p><strong>第2段階</strong> @Damage[3d8[void]]ダメージを受け、すべての回復から得られるヒット・ポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同じ(1日)</p>\n<p><strong>第4段階</strong> @Damage[3d8[void]]ダメージを受け、回復から何の恩恵も得られない(1日)</p>\n<p><strong>第5段階</strong>段階4と同じ(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中にガーストとして感知する@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{Ghast}</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:32]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のないキャリアー(1日)</p>\n<p><strong>第2段階</strong> @Damage[3d8[void]]ダメージを受け、すべての回復から得られるヒットポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同じ(1日)</p>\n<p><strong>第4段階</strong> @Damage[3d8[void]]ダメージを受け、回復から何の恩恵も得られない(1日)</p>\n<p><strong>第5段階</strong>段階4と同じ(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中にガーストとして感知する@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.VC7rtYR4hLxwg7WZ]{Ghast}</p>"
         },
         "gcFxm6W1omvdDARf": {
           "name": "パラリシス",
@@ -1393,7 +1393,7 @@
         },
         "dkfqFFDoPeLbQKNp": {
           "name": "構造体の装甲（硬度7）/Construct Armor (Hardness 7)",
-          "description": "<p>通常の物体と同様に、生命を吹き込まれた像は硬度を持つ。この硬度は、自身が受けるあらゆるダメージを硬度と等しい値だけ減少させる。</p>\n<p>生命を吹き込まれた像のヒット・ポイントが半分未満に減少するか、あるいはクリティカルヒットによってダメージを受けると直ちに、そのコンストラクトの鎧が壊れ、そのアーマー・クラスは19に減少する。</p>"
+          "description": "<p>通常の物体と同様に、生命を吹き込まれた像は硬度を持つ。この硬度は、自身が受けるあらゆるダメージを硬度と等しい値だけ減少させる。</p>\n<p>生命を吹き込まれた像のヒットポイントが半分未満に減少するか、あるいはクリティカルヒットによってダメージを受けると直ちに、そのコンストラクトの鎧が壊れ、そのアーマークラスは19に減少する。</p>"
         }
       },
       "blurb": "アニメーテッド・スタチューの異能個体",
@@ -1448,11 +1448,11 @@
         },
         "7RTjFlVzsxhjtwX4": {
           "name": "コンシューム・フレッシュ",
-          "description": "<p><strong>必要条件</strong>グールが、過去1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>グールは死体の一部を貪り食い、@Damage[3d6[healing]]のヒット・ポイントを回復する。</p>\n<p>グールが特定の死体からヒット・ポイントを回復できるのは1回のみである。</p>"
+          "description": "<p><strong>必要条件</strong>グールが、過去1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>グールは死体の一部を貪り食い、@Damage[3d6[healing]]のヒットポイントを回復する。</p>\n<p>グールが特定の死体からヒットポイントを回復できるのは1回のみである。</p>"
         },
         "oa6JQCeL4B2WQMPI": {
           "name": "グール・フィーバー/Ghoul Fever",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:21]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響なしのキャリアー(1日)</p>\n<p><strong>第2段階</strong> @Damage[2d6[void]]ダメージ、およびすべての回復から得られるヒット・ポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同様(1日)</p>\n<p><strong>第4段階</strong> @Damage[2d6[void]]ダメージ、および回復から恩恵を得られない(1日)</p>\n<p><strong>第5段階</strong>段階4と同様(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中に@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.LHHgGSs0ELCR4CYK]{グール}として立ち上がる。</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:21]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響なしのキャリアー(1日)</p>\n<p><strong>第2段階</strong> @Damage[2d6[void]]ダメージ、およびすべての回復から得られるヒットポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同様(1日)</p>\n<p><strong>第4段階</strong> @Damage[2d6[void]]ダメージ、および回復から恩恵を得られない(1日)</p>\n<p><strong>第5段階</strong>段階4と同様(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中に@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.LHHgGSs0ELCR4CYK]{グール}として立ち上がる。</p>"
         },
         "9TCF9GcaMoTKkPSj": {
           "name": "パラリシス",
@@ -1501,7 +1501,7 @@
         },
         "cYzNZC3Tju4useHD": {
           "name": "ファントム・マウント/Phantom Mount",
-          "description": "<p>リプナゲットの騎乗獣は、スティックフットという名のジャイアント・ゲッコー(HP 37、AC 19、頑健+11、反応+8、意志+7)である。</p>\n<hr />\n<p>グレイブナイトは@UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{マーベラス・マウント}に準じて超自然的な騎乗獣を召喚する。この呪文の効果はグレイブナイトのレベルの半分に等しいレベルまで上昇したものとして扱う。</p>\n<p><em>ファントム・スティード</em>とは異なり、その騎乗獣のACとセーヴィング・スロー・ボーナスはすべてグレイブナイトよりも4低く、騎乗獣のヒット・ポイントはグレイブナイトの3分の1(端数切り捨て)となる。</p>\n<p>騎乗獣が破壊された場合、グレイブナイトはこの能力を再度使用するまでに1時間待たなければならない。</p>"
+          "description": "<p>リプナゲットの騎乗獣は、スティックフットという名のジャイアント・ゲッコー(HP 37、AC 19、頑健+11、反応+8、意志+7)である。</p>\n<hr />\n<p>グレイブナイトは@UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{マーベラス・マウント}に準じて超自然的な騎乗獣を召喚する。この呪文の効果はグレイブナイトのレベルの半分に等しいレベルまで上昇したものとして扱う。</p>\n<p><em>ファントム・スティード</em>とは異なり、その騎乗獣のACとセーヴィング・スロー・ボーナスはすべてグレイブナイトよりも4低く、騎乗獣のヒットポイントはグレイブナイトの3分の1(端数切り捨て)となる。</p>\n<p>騎乗獣が破壊された場合、グレイブナイトはこの能力を再度使用するまでに1時間待たなければならない。</p>"
         },
         "t6KHJCiZXdNJnqxB": {
           "name": "ウェポン・マスター/Weapon Master",
@@ -1565,11 +1565,11 @@
         },
         "AyJLn3Nhlv3NipOn": {
           "name": "呪文視覚/Spell Sight",
-          "description": "<p>ズーグの目は、@Template[emanation|distance:15]の範囲に明るい光を放つ(そしてその次の15フィートに薄暗い光を放つ)。この範囲内にあるすべての魔法効果はかすかに光る。ズーグは自身のターンの間、フリー・アクションとしてこの光を消したり、再び灯したりできる。</p>"
+          "description": "<p>ズーグの目は、@Template[emanation|distance:15]の範囲に明るい光を放つ(そしてその次の15フィートに薄暗い光を放つ)。この範囲内にあるすべての魔法効果はかすかに光る。ズーグは自身のターンの間、フリーアクションとしてこの光を消したり、再び灯したりできる。</p>"
         },
         "qtp69uvxQxclU9gE": {
           "name": "噛み砕き切り裂く/Gnash and Slash",
-          "description": "<p>スウォームのスペースにいる各敵は@Damage[2d6[piercing],2d6[slashing]]{2d6の刺突ダメージ、2d6の斬撃ダメージ}と、@Damage[1d6[persistent,bleed]]のダメージを受ける(@Check[reflex|dc:26|basic]セーヴ)。セーヴに成功すると出血ダメージは無効になる。この斬撃ダメージは、あたかもゴーストの接触のプロパティ・ルーンによって強化されているかのように、非実体クリーチャーにダメージを与えることができる。</p>"
+          "description": "<p>スウォームのスペースにいる各敵は@Damage[2d6[piercing],2d6[slashing]]{2d6の刺突ダメージ、2d6の斬撃ダメージ}と、@Damage[1d6[persistent,bleed]]のダメージを受ける(@Check[reflex|dc:26|basic]セーヴ)。セーヴに成功すると出血ダメージは無効になる。この斬撃ダメージは、あたかもゴーストの接触のプロパティルーンによって強化されているかのように、非実体クリーチャーにダメージを与えることができる。</p>"
         },
         "wg7JDTgWdHrE6TrJ": {
           "name": "圧倒的な掴み/Overwhelming Clutches",
@@ -1647,11 +1647,11 @@
         },
         "7RTjFlVzsxhjtwX4": {
           "name": "コンシューム・フレッシュ",
-          "description": "<p><strong>必要条件</strong>グールが、過去1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>グールは死体の一部をむさぼり食い、@Damage[1d6[healing]]のヒット・ポイントを回復する。</p>\n<p>特定の死体からヒット・ポイントを回復できるのは、1回限りである。</p>"
+          "description": "<p><strong>必要条件</strong>グールが、過去1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>グールは死体の一部をむさぼり食い、@Damage[1d6[healing]]のヒットポイントを回復する。</p>\n<p>特定の死体からヒットポイントを回復できるのは、1回限りである。</p>"
         },
         "oa6JQCeL4B2WQMPI": {
           "name": "グール・フィーバー",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:15]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のないキャリアー(1日)</p>\n<p><strong>第2段階</strong> @Damage[2d6[void]]ダメージを受け、すべての回復から得られるヒット・ポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同様(1日)</p>\n<p><strong>第4段階</strong> @Damage[2d6[void]]ダメージを受け、回復から何の恩恵も得られなくなる(1日)</p>\n<p><strong>第5段階</strong>段階4と同様(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中に@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.LHHgGSs0ELCR4CYK]{グール}として立ち上がる。</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:15]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のないキャリアー(1日)</p>\n<p><strong>第2段階</strong> @Damage[2d6[void]]ダメージを受け、すべての回復から得られるヒットポイントが半分になる(1日)</p>\n<p><strong>第3段階</strong>段階2と同様(1日)</p>\n<p><strong>第4段階</strong> @Damage[2d6[void]]ダメージを受け、回復から何の恩恵も得られなくなる(1日)</p>\n<p><strong>第5段階</strong>段階4と同様(1日)</p>\n<p><strong>段階6</strong>死亡し、次の真夜中に@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.LHHgGSs0ELCR4CYK]{グール}として立ち上がる。</p>"
         },
         "9TCF9GcaMoTKkPSj": {
           "name": "パラリシス",
@@ -1800,7 +1800,7 @@
         },
         "ypWp6uGnqnV1xtpi": {
           "name": "ボブ",
-          "description": "<p>ジャイアント・ロングレッグスは上下に揺れ始め、脚をまるでバネのように使って体を不気味に弾ませたり揺らしたりする。ジャイアント・ロングレッグスの次のターンの開始時まで、これは自身のアーマー・クラスに+2のステータス・ボーナスを得る。</p>"
+          "description": "<p>ジャイアント・ロングレッグスは上下に揺れ始め、脚をまるでバネのように使って体を不気味に弾ませたり揺らしたりする。ジャイアント・ロングレッグスの次のターンの開始時まで、これは自身のアーマークラスに+2のステータスボーナスを得る。</p>"
         },
         "o0zcolRXYCvgYOGA": {
           "name": "有害な噴霧",
@@ -1823,7 +1823,7 @@
         },
         "AyJLn3Nhlv3NipOn": {
           "name": "呪文視覚",
-          "description": "<p>ズーグの目は、@Template[cone|distance:15]に明るい光を放ち(そしてその先の15フィートに薄暗い光を放つ)。この範囲内にある魔法の効果はかすかに光る。ズーグは自身のターンにフリー・アクションとして、この光を消したり再び灯したりできる。</p>"
+          "description": "<p>ズーグの目は、@Template[cone|distance:15]に明るい光を放ち(そしてその先の15フィートに薄暗い光を放つ)。この範囲内にある魔法の効果はかすかに光る。ズーグは自身のターンにフリーアクションとして、この光を消したり再び灯したりできる。</p>"
         }
       },
       "name": "ズーグ/Zoog",
@@ -1845,7 +1845,7 @@
         },
         "uxi7mZBlBZgzITyC": {
           "name": "デビルズ・カースト・ブレス",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>アスメレリは自分の舌を噛み切り(@Damage[1[slashing]]のダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:24|options:area-effect,damaging-effect]のセーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d8[fire]|options:area-damage]のダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[6d8[fire]|options:area-damage]のダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[6d8[fire]|options:area-damage]のダメージを受け、火傷の激しい痛みによって不調1状態となり、さらに呪われる。犠牲者の火傷が完全に消えることはなく、呪われたクリーチャーは絶え間ない痛みによってすべての攻撃に–2のステータス・ペナルティを受ける。治癒によって火傷の見た目が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで回復する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.khL2A1slsnufpJp4]{効果:悪魔の呪いの息}</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>アスメレリは自分の舌を噛み切り(@Damage[1[slashing]]のダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:24|options:area-effect,damaging-effect]のセーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d8[fire]|options:area-damage]のダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[6d8[fire]|options:area-damage]のダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[6d8[fire]|options:area-damage]のダメージを受け、火傷の激しい痛みによって不調1状態となり、さらに呪われる。犠牲者の火傷が完全に消えることはなく、呪われたクリーチャーは絶え間ない痛みによってすべての攻撃に–2のステータスペナルティを受ける。治癒によって火傷の見た目が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで回復する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.khL2A1slsnufpJp4]{効果:悪魔の呪いの息}</p>"
         },
         "zrZA50r5Dh8VELO4": {
           "name": "リーチ・スペル/Reach Spell",
@@ -1971,7 +1971,7 @@
         },
         "aKXQLekTbiAqj1Id": {
           "name": "トループ・ムーヴメント/Troop Movement",
-          "description": "<p>都市の衛兵隊が〈ストライド〉するときはいつでも、彼らはまずフリー・アクションとして@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.OvqohW9YuahnFaiX]{フォーム・アップ}を行って20フィート×20フィートの範囲(欠けているマスを除く)に凝縮し、その後自身の移動速度まで移動する。</p>\n<p>これは巨大クリーチャーの移動とまったく同じように機能する。例えば、衛兵隊のいずれかのマスが移動困難地形に入った場合、追加の移動コストはすべての衛兵に適用される。</p>"
+          "description": "<p>都市の衛兵隊が〈ストライド〉するときはいつでも、彼らはまずフリーアクションとして@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.OvqohW9YuahnFaiX]{フォーム・アップ}を行って20フィート×20フィートの範囲(欠けているマスを除く)に凝縮し、その後自身の移動速度まで移動する。</p>\n<p>これは巨大クリーチャーの移動とまったく同じように機能する。例えば、衛兵隊のいずれかのマスが移動困難地形に入った場合、追加の移動コストはすべての衛兵に適用される。</p>"
         },
         "pePRN91wJ0Dpe7pM": {
           "name": "都市の追跡者/Urban Chasers",
