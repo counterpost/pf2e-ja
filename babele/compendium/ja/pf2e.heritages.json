@@ -544,8 +544,8 @@
       "name": "ドッケビ・ゴブリン/Dokkaebi Goblin",
       "description": "<p>祖先は幻影系の魔法を極め、それに対する先天的な理解をあなたに与えた。あなたは @UUID[Compendium.pf2e.spells-srd.Item.0zU8CPejjQFnhZFI]{フィグメント} を先天のオカルト・キャントリップとしていつでも発動できる。キャントリップはレベルの半分を切り上げた呪文等級に高められる。さらに幻影に対する 意志 セーヴに+1 の状況ボーナスを得る。</p>"
     },
-    "Grig": {
-      "name": "グリグ/Grig",
+    "Kirakor Sprite": {
+      "name": "キラコア・スプライト/Kirakor Sprite",
       "description": "<p>あなたはコオロギの後肢を持ち、芸術と音楽を愛する。コオロギの脚により、〈ハイジャンプ〉または〈ロングジャンプ〉を行うための 《運動》判定に対して+2 の状況ボーナスを得る。また @UUID[Compendium.pf2e.spells-srd.Item.atlgGNI1E1Ox3O3a]{ゴースト・サウンド} をプリミティブの先天キャントリップとして得る。</p>"
     },
     "Reflection": {
@@ -580,14 +580,9 @@
       "name": "新月のサランガイ/New Moon Sarangay",
       "description": "<p>一部の人々はあなたをドワーフ・サランガイと呼び、あなたの同類を「隠れし者」と呼ぶ。また、月が「狩りに出る」時(新月が空から消えることを指す一般的な俗語)に、あなたが出歩くと囁く者もいる。あなたのとらえどころのない祖先は竹藪の陰に住処を築き、あなたの祖先のコミュニティは慎重さと自立を重んじ、竹林の中を音もなく歩き、煙のように移動する知識を伝えてきた。あなたの祖先は暗褐色や灰色の毛皮に白い斑紋があり、V字型をした平らな三角形の角を持っていた。あなたのサイズは中型ではなく小型である。あなたは祖先の特徴からヒットポイントを8ではなく10獲得し、@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}を行う際の《運動》判定に+2の状況ボーナスを得る。</p>"
     },
-    "Nyktera": {
-      "name": "ニクテラ/Nyktera",
-      "description": "<p>あなたにはコウモリのような特徴があり、コウモリの類との親和性があり、誰にも負けない聴力を持っている。通常通りに聞くことができる限り、あなたは@Template[cone|distance:60]において、@Template[cone|distance:30]の代わりに〈見回す〉アクションを使用して@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}クリーチャーを感知できる。また、30フィート以内で聞くことができる未感知のクリーチャーを〈見回す〉アクションで探知する際、+2の状況ボーナスを得る。</p>",
-      "rules": [
-        {
-          "label": "〈見回す〉を行って未発見状態のものを探す際、あなたは30フィート以内の音を聞き取ることができる(ニクテラ)"
-        }
-      ]
+    "Nyktera Sprite": {
+      "name": "ニクテラ・スプライト/Nyktera Sprite",
+      "description": "<p>あなたにはコウモリのような特徴があり、コウモリの類との親和性があり、誰にも負けない聴力を持っている。通常通りに聞くことができる限り、あなたは@Template[cone|distance:60]において、@Template[cone|distance:30]の代わりに〈見回す〉アクションを使用して@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}クリーチャーを感知できる。また、30フィート以内で聞くことができる未感知のクリーチャーを〈見回す〉アクションで探知する際、+2の状況ボーナスを得る。</p>"
     },
     "Roaming Minotaur": {
       "name": "放浪するミノタウロス/Roaming Minotaur",
@@ -725,8 +720,8 @@
       "name": "松のレシー/Pine Leshy",
       "description": "<p>あなたは樹皮のような肉体から粘り気のある厚い樹液を分泌しており、それによって登攀や道具を保持することが容易になっている。あなたはボーナス特技として@UUID[Compendium.pf2e.feats-srd.Item.09PurtIanNUPfNRq]{コンバット・クライマー}特技を得る。また、あなたに対して@UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{〈ディスアーム〉}を行う行為に対するあなたの反応 DCに+2の状況ボーナスを得る。</p>"
     },
-    "Pixie": {
-      "name": "ピクシー/Pixie",
+    "Pixie Sprite": {
+      "name": "ピクシー・スプライト/Pixie Sprite",
       "description": "<p>他のスプライトより大きい。超小型の代わりにサイズが小型になる。</p>"
     },
     "Stronggut Shisk": {
@@ -801,8 +796,8 @@
       "name": "オブザーバント・ハーフリング/Observant Halfling",
       "description": "<p>研ぎ澄まされた感覚により危険や策略を素早く察知する。あなたはあなたの Perception DC に +1 の状況ボーナスを得るが、Perception 判定には適用されない.</p>"
     },
-    "Luminous Sprite": {
-      "name": "発光のスプライト/Luminous Sprite",
+    "Firefly Sprite": {
+      "name": "蛍のスプライト/Firefly Sprite",
       "description": "<p>あなたは魔法の光を放つ。自然に @UUID[Compendium.pf2e.equipment-srd.Item.8Jdw4yAzWYylGePS]{松明} として光を放ち、この光は evocation、light、primal のトレイトを持つ。この光は1アクション（concentrate トレイト）で消灯、再点灯、または色の変更ができる.</p>"
     },
     "Keeper Jotunborn": {
@@ -1144,8 +1139,8 @@
       "name": "待ち伏せのミノタウロス/Stalker Minotaur",
       "description": "<p>あなたは重厚な体格にもかかわらず、足音を消す毛深い蹄で歩くため、獲物を不意打ちすることができる。あなたは《隠密》が訓練済みとなり(すでに《隠密》が訓練済みであれば別のスキル)、スキル特技@UUID[Compendium.pf2e.feats-srd.Item.beyw5bdA5hkQbmaG]{テレイン・ストーカー}を得る。ただし、瓦礫を選択しなければならず、かつ《隠密》判定を行わずに@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}できる距離は5フィートではなく10フィートまでである。</p>"
     },
-    "Melixie": {
-      "name": "メリクシー/Melixie",
+    "Melixie Sprite": {
+      "name": "メリクシー・スプライト/Melixie Sprite",
       "description": "<p>あなたはミツバチやチョウ、甘いものを好む他の昆虫の特徴を持つ。節足動物 (昆虫、クモ、サソリ、カニ、類似の無脊椎動物) に質問して答えを得ることができ、また 《交渉》を使ってそれらに対して〈印象の改善〉や〈要請する〉を行える。ほとんどのミツバチ、チョウ、ガ、甲虫は@UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{無関心}か@UUID[Compendium.pf2e.conditionitems.Item.v66R7FdOf11l94im]{友好的}の初期態度であなたに接し、弁明の時間を与えるが、その他の節足動物は他の冒険者と同様に反応する。</p>"
     },
     "Tunnel Rat": {
@@ -1341,8 +1336,8 @@
         }
       ]
     },
-    "Draxie": {
-      "name": "ドラキシー/Draxie",
+    "Draxie Sprite": {
+      "name": "ドラキシー・スプライト/Draxie Sprite",
       "description": "<p>あなたは妖精竜の血族であり、第一ワールドにおける最強の妖精竜の死にまで遡る系譜を持つ。触れている相手と同じ言語を共有している限り、その相手と静かに純粋な精神で交信できる触れた相手とのテレパシーを得る.</p>"
     },
     "Ancient Scale Azarketi": {

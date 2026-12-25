@@ -525,9 +525,8 @@
       "target": "最大2体のクリーチャー",
       "time": "2"
     },
-    "Summon Draconic Legion": {
-      "name": "サモン・ドラコニック・リージョン/Summon Draconic Legion",
-      "description": "<p>あなたは強力なドラゴンの軍勢を一時的に召喚する。ドラゴンたちはあなたの場所に舞い降りながら、すべてを滅ぼす爆風を放つ。これらのドラゴンは一体となって行動し、全体で巨大サイズのクリーチャーのスペースを占める。100フィートの飛行移動速度を持つ。この呪文を発動するとき、クロマティック・ドラゴンとメタリック・ドラゴンのどちらを召喚するかを選択する。</p>\n<p><strong>到着</strong>(力術) <em>エナジー・アナイアレーション</em>ドラゴンの軍団は、重ならない2つのエネルギーの爆風、@Template[line|distance:120]と@Template[cone|distance:60]を吐き出す。いずれかの範囲内の各クリーチャーは10d8ダメージを受ける(基本反応セーヴ)。ドラゴンたちは、召喚されたドラゴンの分類に応じて、それぞれのブレスのダメージ種別を選択する。クロマティック・ドラゴンは円錐に冷気、火炎、または毒を、直線に酸または電撃を選択できる。メタリック・ドラゴンは円錐に冷気または火炎を、直線に酸、電撃、または火炎を選択できる。</p>\n<p><strong>出発</strong> <em>ドラコニック・ワールウィンド</em>ドラゴンの軍団は猛然と襲いかかり、自身のいる場所または20フィート以内のすべての敵クリーチャーに@Damage[9d8[slashing]]ダメージを与える(基本反応セーヴ)。</p>",
+    "Incarnate Draconic Legion": {
+      "name": "インカーネイト・ドラコニック・リージョン/Incarnate Draconic Legion",
       "range": "100フィート",
       "duration": "あなたの次のターン終了時まで",
       "time": "3"
@@ -6271,9 +6270,9 @@
       "duration": "1分",
       "time": "2"
     },
-    "Summon Archmage": {
-      "name": "サモン・アーチメイジ/Summon Archmage",
-      "description": "<p>あなたは古の伝説的な魔道士の霊を一時的に呼び出し、それは巨大な人型の姿(通常はエルフかヒューマン)として現れる。アーチメイジは大型クリーチャーのスペースを占有し、移動速度は60フィートである。</p>\n<p><strong>到着</strong>(力術、フォース) <em>アーチメイジズ・アンプリフィケーション</em>アーチメイジは魔法の力の激しい爆発とともに到着し、自身から100フィート以内の、自身が選んだ最大5体のクリーチャーに自動的に3d4+3のフォースダメージを与える。@UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{フォース・バラージ}と同様に、これは@UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{シールド}の呪文で防ぐことができる。アーチメイジはまた、いくつかの呪文に魔法の力を注ぎ込む。アーチメイジの影響により、有益な呪文はより長く持続する。あなたまたはあなたの味方に影響を与えている有益な呪文の残りの持続時間が減少するとき(通常は術者のターン開始時)、その呪文を受けている者がアーチメイジから100フィート以内にいる場合、持続時間は減少しない。これは、その呪文の最大持続時間が3ラウンド以上であった場合にのみ適用される。</p>\n<p><strong>出発</strong>(防御術) <em>アーチメイジズ・レビューク</em>アーチメイジはあなたの敵から魔法を吸い取る。アーチメイジから100フィート以内のあなたの敵はそれぞれ意志セーヴを試みなければならない。失敗したクリーチャーは1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となり、現在<em>サモン・アーチメイジ</em>より低いレベルの呪文の恩恵を受けている場合、アーチメイジはそのうち任意の1つを選択して終了させることができる。</p>",
+    "Incarnate Archmage": {
+      "name": "インカーネイト・アーチメイジ/Incarnate Archmage",
+      "description": "<p>あなたは古の伝説的な魔道士の霊を一時的に呼び出し、それは巨大な人型の姿(通常はエルフかヒューマン)として現れる。アーチメイジは大型クリーチャーのスペースを占有し、移動速度は60フィートである。</p>\n<p><strong>到着</strong>(力術、フォース) <em>アーチメイジズ・アンプリフィケーション</em>アーチメイジは魔法の力の激しい爆発とともに到着し、自身から100フィート以内の、自身が選んだ最大5体のクリーチャーに自動的に3d4+3のフォースダメージを与える。@UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{フォース・バラージ}と同様に、これは@UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{シールド}の呪文で防ぐことができる。アーチメイジはまた、いくつかの呪文に魔法の力を注ぎ込む。アーチメイジの影響により、有益な呪文はより長く持続する。あなたまたはあなたの味方に影響を与えている有益な呪文の残りの持続時間が減少するとき(通常は術者のターン開始時)、その呪文を受けている者がアーチメイジから100フィート以内にいる場合、持続時間は減少しない。これは、その呪文の最大持続時間が3ラウンド以上であった場合にのみ適用される。</p>\n<p><strong>出発</strong>(防御術) <em>アーチメイジズ・レビューク</em>アーチメイジはあなたの敵から魔法を吸い取る。アーチメイジから100フィート以内のあなたの敵はそれぞれ意志セーヴを試みなければならない。失敗したクリーチャーは1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となり、現在<em>インカーネイト・アーチメイジ</em>より低いレベルの呪文の恩恵を受けている場合、アーチメイジはそのうち任意の1つを選択して終了させることができる。</p>",
       "range": "100フィート",
       "duration": "あなたの次のターン終了時まで",
       "time": "3"
@@ -6391,8 +6390,8 @@
       "duration": "1分",
       "time": "2"
     },
-    "Tempest of Shades": {
-      "name": "テンペスト・オブ・シェイズ/Tempest of Shades",
+    "Incarnate Tempest of Shades": {
+      "name": "インカーネイト・テンペスト・オブ・シェイズ/Incarnate Tempest of Shades",
       "description": "<p>あなたはアンデッドの力を導き、敵と味方の双方に殺された、復讐心に燃える死者の集合体を短い間呼び出す。この集合体は、実体のない、吠え叫ぶ顔からなる大きな竜巻として現れる。それは超大型クリーチャーのスペースを占有し、60フィートの移動速度を持つ。</p>\n<p><strong>到着</strong> (負のエネルギー) <em>死の渦</em> 60フィートの放射内の各敵のクリーチャーは、以下の効果を持つ頑健セーヴを試みなければならない。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗3}状態となる。</p><hr /><p><strong>出発</strong> (感情、恐怖、精神) <em>永遠の遠吠え</em>復讐心に燃える死者が苦悶の叫びを上げる。100フィートの放射内のすべての敵は、以下の効果を持つ@Check[will|name:Tempest of Shades Depart|traits:necromancy,emotion,fear,mental]セーヴを試みなければならない。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは恐れている3状態となる。また、1ラウンドの間、または恐れている状態でなくなるまでのいずれか早い方まで、@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>",
       "range": "100フィート",
       "duration": "あなたの次のターン終了時まで",
@@ -6814,9 +6813,8 @@
       "duration": "1分",
       "time": "3"
     },
-    "Summon Deific Herald": {
-      "name": "サモン・ディーイフィック・ヘラルド/Summon Deific Herald",
-      "description": "<p>あなたの信仰は、神格の使者など、あなたの神格の直接の代理人を短時間召喚できるほどに強い。使者は超大型クリーチャーのスペースを占め、60フィートの移動速度を持つ。この呪文の効果は、あなたの神格のアラインメントによって決まる。</p>\n<ul>\n<li><strong>秩序にして善</strong> <strong>到着</strong> (心術、善、秩序) <em>オーラ・オブ・レトリビューション</em>使者から100フィート以内にいる間、あなたとあなたの味方はチャンピオンの@UUID[Compendium.pf2e.actionspf2e.Item.EAP98XaChJEbgKcK]{〈レトリビューティヴ・ストライク〉}リアクションを得る; <strong>出発</strong> <em>ホーリー・スマイト</em>使者は100フィートの放射に5ランクの@UUID[Compendium.pf2e.spells-srd.Item.hVU9msO9yGkxKZ3J]{ディバイン・ラス}(善を選択)を発動する。</li>\n<li><strong>中立にして善</strong> <strong>到着</strong> (心術、善) <em>オーラ・オブ・リデンプション</em>使者から100フィート以内にいる間、あなたとあなたの味方はチャンピオンの@UUID[Compendium.pf2e.actionspf2e.Item.tuZnRWHixLArvaIf]{〈グリンプス・オブ・リデンプション〉}リアクションを得る; <strong>出発</strong> <em>マーシフル・ヒーリング</em>使者は半径100フィートで、3アクション版の5ランクの@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}を発動する。この呪文はあなたとあなたの味方だけを対象とする。</li>\n<li><strong>混沌にして善</strong> <strong>到着</strong> (混沌、心術、善) <em>オーラ・オブ・リベレーション</em>使者から100フィート以内にいる間、あなたとあなたの味方はチャンピオンの@UUID[Compendium.pf2e.actionspf2e.Item.IX1VlVCL5sFTptEE]{〈リベレーティング・ステップ〉}リアクションを得る; <strong>出発</strong> <em>レイディエイティング・フリーダム</em>使者は、あなたと100フィート以内のすべての味方に@UUID[Compendium.pf2e.spells-srd.Item.aqRYNoSvxsVfqglH]{アンフェタード・ムーブメント}の影響を与える。持続時間は3ラウンドに短縮される。</li>\n<li><strong>秩序にして中立</strong> <strong>到着</strong> (防御術、秩序) <em>ディファイ・カオス</em>使者がいる間、あなたと使者から100フィート以内の各味方はスピリットダメージへの耐性20を得る; <strong>出発</strong> <em>オーダーズ・ラス</em>使者は100フィートの放射に5ランクの@UUID[Compendium.pf2e.spells-srd.Item.hVU9msO9yGkxKZ3J]{ディバイン・ラス}(秩序を選択)を発動する。</li>\n<li><strong>中立</strong> <strong>到着</strong> (変成術) <em>クイックニング・リップル</em>使者がいる間、あなたと使者から100フィート以内の各味方は@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック}状態となり、追加のアクションを〈ステップ〉、〈ストライド〉、または〈ストライク〉に使用できる; <strong>出発</strong> <em>サッピング・ビーム</em>使者は100フィートの直線に6ランクの@UUID[Compendium.pf2e.spells-srd.Item.eexkxcqnkXazsGfK]{エナベーション}を発動する。</li>\n<li><strong>混沌にして中立</strong> <strong>到着</strong> (防御術、混沌) <em>ディファイ・ロー</em>使者がいる間、あなたと使者から100フィート以内の各味方はスピリットダメージへの耐性20を得る; <strong>出発</strong> <em>カオス・ハンマー</em>使者は100フィートの放射に5ランクの@UUID[Compendium.pf2e.spells-srd.Item.hVU9msO9yGkxKZ3J]{ディバイン・ラス}(混沌を選択)を発動する。</li>\n<li><strong>秩序にして悪</strong> <strong>到着</strong> <em>オーラ・オブ・アイアン</em>使者から100フィート以内にいる間、あなたとあなたの味方はチャンピオンの@UUID[Compendium.pf2e.actionspf2e.Item.M8RCbthRhB4bxO9t]{〈アイアン・コマンド〉}リアクションを得る; <strong>出発</strong> <em>アンホーリー・ブライト</em>使者は100フィートの放射に5ランクの@UUID[Compendium.pf2e.spells-srd.Item.hVU9msO9yGkxKZ3J]{ディバイン・ラス}(悪を選択)を発動する。</li>\n<li><strong>中立にして悪</strong> <strong>到着</strong> <em>オーラ・オブ・セルフィッシュネス</em>使者から100フィート以内にいる間、あなたとあなたの味方はチャンピオンの@UUID[Compendium.pf2e.actionspf2e.Item.enQieRrITuEQZxx2]{〈セルフィッシュ・シールド〉}リアクションを得る; <strong>出発</strong> <em>インフィニット・ディスペア</em>使者は100フィートの円錐に5ランクの@UUID[Compendium.pf2e.spells-srd.Item.GaRQlC9Yw1BGKHfN]{ウェーブ・オブ・ディスペア}を発動する。</li>\n<li><strong>混沌にして悪</strong> <strong>到着</strong> <em>オーラ・オブ・ヴェンジャンス</em>使者から100フィート以内にいる間、あなたとあなたの味方はチャンピオンの@UUID[Compendium.pf2e.actionspf2e.Item.r5Uth6yvCoE4tr9z]{〈デストラクティヴ・ヴェンジェンス〉}リアクションを得る; <strong>出発</strong> <em>ウェポン・ハリケーン</em>使者は100フィートの円錐に5ランクの@UUID[Compendium.pf2e.spells-srd.Item.8M03UxGXjYyDFAoy]{ウェポン・ストーム}を発動し、ダイスのサイズにd12を使用する。</li>\n</ul>",
+    "Incarnate Deific Herald": {
+      "name": "インカーネイト・ディーイフィック・ヘラルド/Incarnate Deific Herald",
       "range": "100フィート",
       "duration": "あなたの次のターン終了時まで",
       "time": "3",
@@ -9767,12 +9765,9 @@
       "duration": "1分",
       "time": "2"
     },
-    "Cascade Countermeasure": {
-      "name": "カスケード・カウンターメジャー/Cascade Countermeasure",
-      "description": "<p>あなたは素早くあなたの@UUID[Compendium.pf2e.actionspf2e.Item.HbejhIywqIufrmVM]{〈アーケイン・カスケード〉}を調整して魔法的保護を提供する。あなたは呪文からのダメージに対して耐性5を得る。通常通り、再びアーケイン Cascadeを使用すると姿勢を終了し、呪文は終わる。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.SAkdopdD8IzOeqs1]{呪文 効果: カスケード・カウンターメジャー}</p>\n<hr />\n<p><strong>高位化 (+3)</strong>その耐性は5増加する。</p>",
-      "duration": "そのアーケインCascadeの構えが終了するまで",
-      "time": "1",
-      "requirements": "あなたはアーケイン・カスケードの恩恵を受けている"
+    "Conjurer's Countermeasure": {
+      "name": "コンジャラーズ・カウンターメジャー/Conjurer's Countermeasure",
+      "time": "1"
     },
     "Gray Shadow": {
       "name": "グレイ・シャドウ/Gray Shadow",
@@ -11793,9 +11788,8 @@
       "cost": "合計で呪文ランク×50 gp相当の希少な香辛料と調味料",
       "primarycheck": "《製作》 (マスター), 《オカルト学》 (エキスパート), 《宗教》 (エキスパート)"
     },
-    "Summon Kaiju": {
-      "name": "サモン・カイジュウ/Summon Kaiju",
-      "description": "<p>あなたは、固有の名と伝説的な名声を持つ、巨大で暴れ回るモンスターである怪獣を短時間呼び出す。その怪獣は人里離れたねぐらから姿を現し、あなたの敵を殲滅する。召喚された怪獣は、巨大のクリーチャーの接敵面を占める。あなたがこの呪文を発動する際、以下の怪獣から召喚するものを1体選ぶ。</p>\n<ul>\n<li><strong>星のタイタン、アグマザー</strong>移動速度100フィート、登攀50フィート；<strong>到着</strong>(死霊術, 負のエネルギー)<em>虚無の放出</em>100フィートの放射内にいる各敵は、@Damage[16d8[void]]のダメージに対する基本頑健セーヴを行う；<strong>出発</strong>(変成術)<em>重力反発</em>50フィートの放射内にいる各敵は、100フィート押し離される。ただし、頑健セーヴに成功した場合は押し離されない。</li>\n<li><strong>永遠の嵐アギラ</strong>移動速度80フィート、飛行200フィート；<strong>到着</strong>(電撃, 力術)<em>千の嵐のブレス</em>アギラはそれぞれの頭から1本ずつ、合計2本の1,200フィートの直線状に電撃を放つ。この直線同士を重ねることはできない。いずれかの直線上にいる各クリーチャーは、@Damage[6d12[electricity]]のダメージに対する基本反応セーヴを行う。失敗の場合、そのクリーチャーはさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となり、1ラウンド持続する(クリティカル失敗の場合、持続時間は1分となる)；<strong>出発</strong>(力術, 音波)<em>轟雷の爆発</em>100フィートの放射内にいる各クリーチャーは、@Damage[6d10[sonic]]のダメージに対する基本反応セーヴを行い、セーヴに失敗した場合はさらに倒されて@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</li>\n<li><strong>地底の業火ベズラヴニス</strong>移動速度100フィート、穴掘り100フィート；<strong>到着</strong>(地, 力術)<em>大地の中心からの穴掘り</em>ベズラヴニスは自身が召喚された場所の地面から爆発的に飛び出す。50フィートの放射内にいるすべてのクリーチャーは、@Damage[8d12[bludgeoning]]のダメージに対する基本反応セーヴを行う。これは建造物を崩壊させる可能性があり、その崩壊の効果には@UUID[Compendium.pf2e.spells-srd.Item.x7SPrsRxGb2Vy2nu]{アースクウェイク}の呪文のものを用いる。ただし、亀裂に落ちる可能性はない；<strong>出発</strong><em>蜘蛛糸の暴風</em>ベズラヴニスは蜘蛛糸の暴風とともに去る。50フィートの放射内にいるすべてのクリーチャーは反応セーヴを行わなければならず、成功しなければ〈エスケープ〉するまで自身の各移動速度に–20フィートの状況ペナルティを受ける(代わりに、〈エスケープ〉するまで@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる、クリティカル失敗の場合)。〈エスケープ〉のDCは、あなたの呪文DCに等しい。</li>\n<li><strong>最後の王モガル</strong>移動速度100フィート、水泳100フィート；<strong>到着</strong>(聴覚, 心術, 精神)<em>王の旋律による恍惚</em>モガルは歌の爆発とともに姿を現す。その歌は彼を召喚したものであり、彼の声が聞こえる60フィート以内のすべての敵は意志セーヴを行わなければならず、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン3}状態となるのは失敗の場合である；<strong>出発</strong>(力術, 火炎)<em>火山のブレス</em>モガルは120フィートの円錐形に灼熱のブレスを放つ。範囲内の各クリーチャーは@Damage[10d6[fire]]のダメージを受け、これには基本反応セーヴを用いる。失敗の場合、そのクリーチャーはさらに@Damage[4d6[persistent,fire]]のダメージを受ける。</li>\n<li><strong>形なき貪食者ヴォルゴゼン</strong>移動速度50フィート、登攀50フィート、水泳100フィート；<strong>到着</strong>(死霊術)<em>魔法汚染</em>ヴォルゴゼンの忌まわしい存在が、彼女の周囲の魔法を汚染する。60フィートの放射内にいるあなたの敵のうち、効果を呪文から受けているものは、それぞれ頑健セーヴを行わなければならない。失敗の場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。あなたの敵が呪文をヴォルゴゼンから60フィート以内で発動するたび、その敵は頑健セーヴを行わなければならず、同じ効果を受ける。ただし、その敵がすでに不調状態である場合を除く；<strong>出発</strong>(酸, 力術)<em>純粋なる硫酸の光線</em>1,200フィートの直線内の各クリーチャーは、@Damage[10d6[acid]]のダメージと@Damage[10d6[bludgeoning]]のダメージを受け、これには基本頑健セーヴを用いる。</li>\n<li><strong>月の幼虫ヤルスーン</strong>移動速度60フィート、穴掘り100フィート、飛行100フィート、水泳100フィート；<strong>到着</strong>(冷気, 力術)<em>極寒の光線斉射</em>ヤルスーンは無数の光線を放ち、ヤルスーンから200フィート以内にいるあなたの敵それぞれを対象とする。これらの光線は@Damage[10d6[cold]]のダメージを与え、これには基本反応セーヴを用いる；<strong>出発</strong>(冷気, 召喚術, 水)<em>凍傷の霧</em>凍える霧がヤルスーンを中心とする100フィートの爆発に噴き出し、1分の間持続する。この霧は、効果が@UUID[Compendium.pf2e.spells-srd.Item.9XHmC2JgTUIQ1CCm]{ミスト}と同じであることに加え、自分のターン終了時に範囲内にいるすべてのクリーチャーは@Damage[5d6[cold]]のダメージを受け、これには基本頑健セーヴを用いる。</li>\n<li><strong>有翼の剃刀エベシュラ</strong>移動速度75フィート、飛行100フィート；<strong>到着</strong>(召喚術、テレポーテーション)次元界の牽引：@Template[emanation|distance:100]内の各敵は中心に向かって50フィート引き寄せられる。ただし、頑健セーヴに成功した場合は引き寄せられない。失敗して中心に到達したクリーチャーは@Damage[10d6[bludgeoning]]のダメージを受ける；<strong>出発</strong>(電撃、力術)嵐の放電：@Template[line|distance:240]内の各敵は@Damage[12d8[electricity]]のダメージを受け、基本反応セーヴで軽減する。</li>\n</ul>",
+    "Incarnate Kaiju": {
+      "name": "インカーネイト・カイジュウ/Incarnate Kaiju",
       "range": "500フィート",
       "duration": "あなたの次のターン終了時まで",
       "time": "3"
