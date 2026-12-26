@@ -75,6 +75,45 @@
       "ShiningAmmunition": {
         "Text": "この弾薬は、20フィートの半径に明るい光を(そしてそこからさらに20フィートに薄暗い光を)10分の間放つ。これが対象に命中した場合、対象に張り付き、対象は同じ半径に光を放つようになる。@UUID[Compendium.pf2e.equipment-effects.Item.Sf6UO6vgCeicggOK]{効果：シャイニング・アミュニション}",
         "Title": "シャイニング・矢弾"
+      },
+      "DaybreakAmmunition": {
+        "Title": "デイブレイク・アミュニション"
+      },
+      "DisruptionAmmunition": {
+        "Greater": {
+          "Title": "ディスラプション・アミュニション（グレーター）"
+        },
+        "Major": {
+          "Title": "ディスラプション・アミュニション（メジャー）"
+        },
+        "Normal": {
+          "Title": "ディスラプション・アミュニション"
+        }
+      },
+      "EscalationAmmunition": {
+        "Title": "エスカレーション・アミュニション"
+      },
+      "GravebaneAmmunition": {
+        "Greater": {
+          "Title": "グレイブベイン・アミュニション（グレーター）"
+        },
+        "Normal": {
+          "Title": "グレイブベイン・アミュニション"
+        }
+      },
+      "MagekillerBullet": {
+        "Title": "メイジキラー・バレット"
+      },
+      "ShatterpointAmmunition": {
+        "Greater": {
+          "Title": "シャッターポイント・アミュニション（グレーター）"
+        },
+        "Major": {
+          "Title": "シャッターポイント・アミュニション（メジャー）"
+        },
+        "Normal": {
+          "Title": "シャッターポイント・アミュニション"
+        }
       }
     },
     "AttackEffects": {
@@ -97,7 +136,8 @@
           "Chuul": "チュール",
           "Gogiteth": "ゴギテス",
           "Gug": "ガグ",
-          "Otyugh": "オティウグ"
+          "Otyugh": "オティウグ",
+          "Ofalth": "オファルス"
         },
         "GugSqueezeNote": "あなたの多重関節により、あなたはまるで中型クリーチャーであるかのように狭いスペースを通り抜けることができる。"
       },
@@ -293,12 +333,12 @@
         "Kaiju": "怪獣"
       },
       "Note": {
-        "Grab": "あなたは命中した直後に1アクションを消費して、対象に@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{掴み}を行うことができる",
+        "Grab": "あなたは命中した直後に1アクションを消費して、対象に@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{掴み}を行うことができる。",
         "GrabbingTrunk": {
           "Text": "あなたの鼻が命中した、2サイズ以上小さいクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}となる。あなたの鼻に掴まれているクリーチャーに対する@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉}の判定に成功した場合、あなたはそのクリーチャーをあなたの鼻のリーチ内にある別のスペースに再配置できる。",
           "Title": "掴み鼻"
         },
-        "Shove": "あなたは命中した直後に1アクションを消費して、成功した@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}の効果で対象を5フィート押し出すことができる"
+        "Shove": "あなたは命中した直後に1アクションを消費して、成功した@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}の効果で対象を5フィート押し出すことができる。"
       },
       "OozeForm": {
         "ChoiceSet": {
@@ -312,6 +352,11 @@
       "WormForm": {
         "Hybrid": "ハイブリッド",
         "PurpleWorm": "パープル・ワーム"
+      },
+      "PlantForm": {
+        "ChoiceSet": {
+          "Arboreal": "アーボリアル"
+        }
       }
     },
     "BombNotes": {
@@ -1161,7 +1206,8 @@
               "Wolf": "ウルフ",
               "WolfDire": "ダイア・ウルフ",
               "Wasp": "ワスプ",
-              "WormCave": "ケイブ・ワーム"
+              "WormCave": "ケイブ・ワーム",
+              "Snake": "スネーク"
             },
             "Tiny": "超小型の動物"
           },
@@ -1288,7 +1334,12 @@
           "Vidileth": "ヴィディレス",
           "Vilderavn": "ヴィルデラヴン",
           "Yaoguai": "ヤオグアイ",
-          "Zombie": "ゾンビ"
+          "Zombie": "ゾンビ",
+          "Fey": {
+            "Ujdavipr": {
+              "Scout": "スカウト"
+            }
+          }
         },
         "Label": "現在の形態"
       },
@@ -1621,7 +1672,8 @@
       "FlotsamTerror": {
         "Attacks": {
           "FloatsamLabel": "漂流物",
-          "SharpEdgeLabel": "鋭い刃"
+          "SharpEdgeLabel": "鋭い刃",
+          "FlotsamLabel": "フロットサム"
         }
       },
       "Flynkett": {
@@ -2323,6 +2375,11 @@
             "NewLabel": "骨の棍棒",
             "Shattered": "粉砕",
             "ShatteredLabel": "粉砕された骨の棍棒"
+          }
+        },
+        "Kagekuma": {
+          "Bundle": {
+            "ManifestLabel": "マニフェスト"
           }
         }
       },
@@ -3312,6 +3369,11 @@
         "Unkillable": {
           "Name": "不死身"
         }
+      },
+      "Shivver": {
+        "Gibbering": {
+          "Name": "ギバリング"
+        }
       }
     },
     "OracleCurses": {
@@ -3354,7 +3416,7 @@
         "Moderate": "中度"
       },
       "Life": {
-        "DescriptionMajor": "あなたが呪文スロットを使用して、発動に2アクション以上かかる5レベル以上の呪文を発動するたびに、あなたは発動した呪文よりも4レベル低い、3アクションの@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}呪文の効果を伴う生命エネルギーを@Template[burst|distance:30]内に放出する。この回復は、あなたが@UUID[Compendium.pf2e.actionspf2e.aBQ8ajvEBByv45yz]{呪文を発動：呪文}し終えた直後に発生する。あなたはこの回復から恩恵を得られない。代わりに、あなたはヒール呪文でロールされたヒットポイントの2倍の値を失う。",
+        "DescriptionMajor": "あなたが呪文スロットを使用して、発動に2アクション以上かかる5ランク以上の呪文を発動するたびに、あなたは発動した呪文よりも4ランク低い、3アクションの@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}呪文の効果を伴う生命エネルギーを@Template[burst|distance:30]内に放出する。この回復は、あなたが@UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{呪文を発動：呪文}し終えた直後に発生する。あなたはこの回復から恩恵を得られない。代わりに、あなたはヒール呪文でロールされたヒットポイントの2倍の値を失う。",
         "DescriptionModerate": "あなたがキャントリップ以外の呪文の発動を完了するたびに、あなたは呪文の対象1体、またはあなたに最も近いクリーチャーのいずれか選択した方に、@Damage[@item.level[healing]]のヒットポイントを回復させる。あなたはこの方法であなた自身を回復させることはできない。この回復は、回復、死霊術、生命力系統、およびその呪文の系統系統を持つ。",
         "ToggleLabel": "ヒールのすべての対象が生存クリーチャーである"
       },
@@ -3704,6 +3766,13 @@
             "label": "トークンUUID"
           }
         }
+      },
+      "BaseSpeed": {
+        "FIELDS": {
+          "force": {
+            "label": "強制"
+          }
+        }
       }
     },
     "RuleEditor": {
@@ -4028,7 +4097,171 @@
       "Architecture": "建築《専門知識》",
       "Demon": "デーモン《専門知識》",
       "Herbalism": "薬草学《専門知識》",
-      "Warfare": "兵法《専門知識》"
+      "Warfare": "兵法《専門知識》",
+      "Absalom": "アブサロム《専門知識》",
+      "Abyssal": "アビサル《専門知識》",
+      "Academia": "アカデミア《専門知識》",
+      "Accounting": "アカウンティング《専門知識》",
+      "Acting": "アクティング《専門知識》",
+      "Acupuncture": "アキュパンクチャー《専門知識》",
+      "Alchemical": "アルケミカル《専門知識》",
+      "Alcohol": "アルコール《専門知識》",
+      "Alkenstar": "アルケンスター《専門知識》",
+      "Anatomy": "アナトミー《専門知識》",
+      "AncientOsirion": "エンシェント・オシーリオン《専門知識》",
+      "Animal": "アニマル《専門知識》",
+      "Art": "アート《専門知識》",
+      "AspisConsortium": "アスピス・コンソーシアム《専門知識》",
+      "Assassin": "アサシン《専門知識》",
+      "Astrology": "アストロロジー《専門知識》",
+      "Astronomy": "アストロノミー《専門知識》",
+      "Axis": "アクシス《専門知識》",
+      "Azlant": "アズラント《専門知識》",
+      "Azlanti": "アズラント《専門知識》",
+      "Badlands": "バッドランズ《専門知識》",
+      "Banditry": "バンディトリー《専門知識》",
+      "Belkzen": "ベルクゼン《専門知識》",
+      "Boneyard": "ボーンヤード《専門知識》",
+      "Breachill": "ブリーチヒル《専門知識》",
+      "Brigh": "ブライ《専門知識》",
+      "Business": "ビジネス《専門知識》",
+      "Cartography": "カートグラフィー《専門知識》",
+      "Cave": "洞窟《専門知識》",
+      "Cheliax": "チェリアックス《専門知識》",
+      "Circus": "サーカス《専門知識》",
+      "Clockwork": "クロックワーク《専門知識》",
+      "Clown": "クラウン《専門知識》",
+      "Cooking": "クッキング《専門知識》",
+      "CrimsonReclaimers": "クリムゾン・リクレイマーズ《専門知識》",
+      "Crowd": "クラウド《専門知識》",
+      "Cryptography": "クリプトグラフィー《専門知識》",
+      "Curse": "カース《専門知識》",
+      "Dahak": "ダーハク《専門知識》",
+      "Desert": "砂漠《専門知識》",
+      "Devil": "デビル《専門知識》",
+      "Dragon": "ドラゴン《専門知識》",
+      "Dreamlands": "ドリームランズ《専門知識》",
+      "Drift": "ドリフト《専門知識》",
+      "Droskar": "ドロースカー《専門知識》",
+      "Dwarf": "ドワーフ《専門知識》",
+      "DwarvenPantheon": "ドワーブン・パンテオン《専門知識》",
+      "Elf": "エルフ《専門知識》",
+      "Engineering": "エンジニアリング《専門知識》",
+      "Eoxian": "イオックス《専門知識》",
+      "Farming": "ファーミング《専門知識》",
+      "Fey": "フェイ《専門知識》",
+      "Fiend": "フィーンド《専門知識》",
+      "Firearm": "ファイアアーム《専門知識》",
+      "Firebrand": "ファイアブランド《専門知識》",
+      "Fireworks": "ファイアワークス《専門知識》",
+      "FirstWorld": "ファーストワールド《専門知識》",
+      "Fleshforged": "フレッシュフォージド《専門知識》",
+      "Fleshwarp": "フレッシュワープ《専門知識》",
+      "Forest": "森林《専門知識》",
+      "FortuneTelling": "フォーチュンテリング《専門知識》",
+      "Funeral": "フューネラル《専門知識》",
+      "Fungus": "菌類《専門知識》",
+      "Games": "ゲームズ《専門知識》",
+      "Gem": "ジェム《専門知識》",
+      "Genealogy": "ジーニアロジー《専門知識》",
+      "Genie": "ジーニー《専門知識》",
+      "Goblin": "ゴブリン《専門知識》",
+      "Goka": "ゴカ《専門知識》",
+      "Gorum": "ゴルム《専門知識》",
+      "Government": "ガバメント《専門知識》",
+      "GreenFaith": "グリーン・フェイス《専門知識》",
+      "Guild": "ギルド《専門知識》",
+      "Hag": "ハッグ《専門知識》",
+      "Harrow": "ハロー《専門知識》",
+      "Hazard": "ハザード《専門知識》",
+      "Hell": "地獄《専門知識》",
+      "Hellknight": "ヘルナイト《専門知識》",
+      "Heraldry": "ヘラルドリー《専門知識》",
+      "Herding": "ハーディング《専門知識》",
+      "HeroGod": "ヒーローゴッド《専門知識》",
+      "Highhelm": "ハイヘルム《専門知識》",
+      "Hillcross": "ヒルクロス《専門知識》",
+      "Hunting": "ハンティング《専門知識》",
+      "Insect": "昆虫《専門知識》",
+      "Isger": "イズガー《専門知識》",
+      "Island": "島《専門知識》",
+      "Kaiju": "怪獣《専門知識》",
+      "Kalistrade": "カリストレード《専門知識》",
+      "Kintargo": "キンターゴ《専門知識》",
+      "Kobold": "コボルド《専門知識》",
+      "Labor": "レイバー《専門知識》",
+      "Legal": "リーガル《専門知識》",
+      "LegendaryBeast": "レジェンダリー・ビースト《専門知識》",
+      "Library": "ライブラリー《専門知識》",
+      "LifeScience": "生命科学《専門知識》",
+      "Lizardfolk": "リザードフォーク《専門知識》",
+      "Magaambya": "マガアンビア《専門知識》",
+      "MagicalTerrain": "マジカル・テレイン《専門知識》",
+      "Magitech": "マジテック《専門知識》",
+      "ManaWastes": "マナ・ウェイスト《専門知識》",
+      "Mercantile": "マーカンタイル《専門知識》",
+      "Mercenary": "マーセナリー《専門知識》",
+      "Mining": "マイニング《専門知識》",
+      "Music": "音楽《専門知識》",
+      "Mzali": "ムザリ《専門知識》",
+      "Nantambu": "ナタンブ《専門知識》",
+      "Necromancy": "ネクロマンシー《専門知識》",
+      "Ocean": "オーシャン《専門知識》",
+      "Ooze": "ウーズ《専門知識》",
+      "Orc": "オーク《専門知識》",
+      "OrcPantheon": "オーク・パンテオン《専門知識》",
+      "Otari": "オタリ《専門知識》",
+      "PathfinderSociety": "パスファインダー協会《専門知識》",
+      "Piloting": "パイロッティング《専門知識》",
+      "Plains": "プレインズ《専門知識》",
+      "PlanarRift": "プレーナー・リフト《専門知識》",
+      "Plant": "植物《専門知識》",
+      "Poetry": "ポエトリー《専門知識》",
+      "Politics": "ポリティクス《専門知識》",
+      "Portal": "ポータル《専門知識》",
+      "Quah": "クアー《専門知識》",
+      "Razmir": "ラズミア《専門知識》",
+      "Revolution": "レボリューション《専門知識》",
+      "Robot": "ロボット《専門知識》",
+      "Rope": "ロープ《専門知識》",
+      "Roseguard": "ローズガード《専門知識》",
+      "Sailing": "セイリング《専門知識》",
+      "Sandpoint": "サンドポイント《専門知識》",
+      "SarkorianHistory": "サルコリスの歴史《専門知識》",
+      "Scam": "スキャム《専門知識》",
+      "Scouting": "スカウティング《専門知識》",
+      "Scribing": "スクライビング《専門知識》",
+      "Sericulture": "セリカルチャー《専門知識》",
+      "ShadowPlane": "シャドウ界《専門知識》",
+      "Shelyn": "シェリン《専門知識》",
+      "ShiningSentinels": "シャイニング・センチネルズ《専門知識》",
+      "Shory": "ショーリー《専門知識》",
+      "Spirit": "スピリット《専門知識》",
+      "Sports": "スポーツ《専門知識》",
+      "Stabling": "ステイブリング《専門知識》",
+      "Star": "星《専門知識》",
+      "Surgery": "サージェリー《専門知識》",
+      "Swamp": "スワンプ《専門知識》",
+      "Tanning": "タンニング《専門知識》",
+      "Tea": "茶《専門知識》",
+      "Thassilon": "サーシロン《専門知識》",
+      "ThassilonianHistory": "サーシロンの歴史《専門知識》",
+      "Theater": "シアター《専門知識》",
+      "Travel": "旅《専門知識》",
+      "Treerazer": "ツリーレイザー《専門知識》",
+      "Undead": "アンデッド《専門知識》",
+      "Underworld": "アンダーワールド《専門知識》",
+      "Urgathoa": "ウルガソーア《専門知識》",
+      "Vampire": "ヴァンパイア《専門知識》",
+      "Vehicle": "ビークル《専門知識》",
+      "Weather": "ウェザー《専門知識》",
+      "Westcrown": "ウェストクラウン《専門知識》",
+      "Wilderness": "荒野《専門知識》",
+      "WildMimic": "ワイルド・ミミック《専門知識》",
+      "Wisp": "ウィスプ《専門知識》",
+      "XinEdasseril": "シン＝エダセリル《専門知識》",
+      "Zevgavizeb": "ゼヴガヴィゼブ《専門知識》",
+      "Zombie": "ゾンビ《専門知識》"
     },
     "SpecificRule": {
       "Acrobat": {
@@ -4330,7 +4563,8 @@
           "LesserAugmentation": "下級強化",
           "MagicalResistance": "魔法耐性",
           "RainOfBolts": "ボルトの雨",
-          "ReinforcedChassis": "強化フレーム"
+          "ReinforcedChassis": "強化フレーム",
+          "ResilientChassis": "レジリエント・シャシー"
         },
         "Enhancement": {
           "ArcaneLocomotionClimbSpeed": "登攀速度を得る",
@@ -4553,7 +4787,8 @@
         "Arms": "腕",
         "Head": "頭",
         "Legs": "脚",
-        "Torso": "胴体"
+        "Torso": "胴体",
+        "Bones": "骨"
       },
       "BonusLabel": {
         "NegativeOne": "-1",
@@ -4807,7 +5042,7 @@
           "Description": "あなたの「解放の〈ステップ〉」による味方の移動は、困難な地形、超困難な地形、狭い足場、および平坦でない地面の影響を受けない。あなたが「高揚したリアクション」の恩恵を持っている場合、これは〈ステップ〉を行う全員に適用される。"
         },
         "WeightOfGuilt": {
-          "Description": "あなたの「贖罪の瞥見」を無視する者の心は罪悪感で曇る。トリガーとなったクリーチャーを衰弱2状態にする代わりに、同じ持続時間の間、それを@UUID[Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg]{混濁 2}にすることができる。"
+          "Description": "あなたの「贖罪の瞥見」を無視する者の心は罪悪感で曇る。トリガーとなったクリーチャーを衰弱2状態にする代わりに、同じ持続時間の間、それを@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態にすることができる。"
         }
       },
       "ChangeShape": {
@@ -4993,18 +5228,18 @@
             "Master": "プライマル魔法があなたの命令に応える。あなたの呪文攻撃修正と呪文DCの習熟ランクはマスターに上昇する。"
           },
           "magus": {
-            "Expert": "あなたの魔法に対する根本的な理解が向上し、あなたの呪文に抵抗するのがより困難になる。あなたのアーケイン呪文攻撃ロールと呪文難易度の習熟ランクはエキスパートに上昇する。",
-            "Master": "あなたは達人級の技量で呪文を強化する。あなたのアーケイン呪文攻撃ロールと呪文難易度の習熟ランクはマスターに上昇する。"
+            "Expert": "あなたの魔法に対する根本的な理解が向上し、あなたの呪文に抵抗するのがより困難になる。あなたの呪文攻撃修正値と呪文DCの習熟ランクはエキスパートに上昇する。",
+            "Master": "あなたは達人級の技量で呪文を強化する。あなたの呪文攻撃修正値と呪文DCの習熟ランクはマスターに上昇する。"
           },
           "oracle": {
-            "Expert": "あなたの神聖な力の複雑さは、時を経てより明確になった。あなたのディバイン呪文攻撃ロールと呪文難易度の習熟ランクはエキスパートに上昇する。",
-            "Legendary": "あなたは、他の追随を許さないレベルで神格の力を操ることができる。神格呪文攻撃ロールと呪文DCのあなたの習熟ランクはレジェンダリーに上昇する。",
-            "Master": "あなたは、自身の秘奥に秘められた深く複雑な神格の力を真に理解している。神格呪文攻撃ロールと呪文DCのあなたの習熟ランクはマスターに上昇する。"
+            "Expert": "あなたの神聖な力の複雑さは、時を経てより明確になった。あなたの呪文攻撃修正値と呪文DCの習熟ランクはエキスパートに上昇する。",
+            "Legendary": "あなたは、他の追随を許さないレベルで神格の力を操ることができる。呪文攻撃修正値と呪文DCのあなたの習熟ランクはレジェンダリーに上昇する。",
+            "Master": "あなたは、自身の神秘に秘められた深く複雑な神格の力を真に理解している。呪文攻撃修正値と呪文DCのあなたの習熟ランクはマスターに上昇する。"
           },
           "psychic": {
-            "Expert": "自己省察はあなたにあなた自身へのより深い知識をもたらし、それとともにサイキックな力を与えた。オカルト呪文攻撃ロールと呪文DCのあなたの習熟ランクはエキスパートに上昇する。",
-            "Legendary": "訓練が頂点に達するにつれ、あなたは自分自身の精神だけでなく、すべてのサイキックな力の源である集団的気絶をも理解するようになる。オカルト呪文攻撃ロールと呪文DCのあなたの習熟ランクはレジェンダリーに上昇する。",
-            "Master": "あなたは自分自身の精神の最も深い隅々へとアクセスできるようになった。オカルト呪文攻撃ロールと呪文DCのあなたの習熟ランクはマスターに上昇する。"
+            "Expert": "自己省察はあなたにあなた自身へのより深い知識をもたらし、それとともにサイキックな力を与えた。呪文攻撃修正値と呪文DCのあなたの習熟ランクはエキスパートに上昇する。",
+            "Legendary": "訓練が頂点に達するにつれ、あなたは自分自身の精神だけでなく、すべてのサイキックな力の源である集合的無意識をも理解するようになる。呪文攻撃修正値と呪文DCのあなたの習熟ランクはレジェンダリーに上昇する。",
+            "Master": "あなたは自分自身の精神の最も深い隅々へとアクセスできるようになった。呪文攻撃修正値と呪文DCのあなたの習熟ランクはマスターに上昇する。"
           },
           "sorcerer": {
             "Expert": "あなたの生得的な魔法は、あなたの命令に容易かつ強力に反応する。あなたの血脈の系統の呪文に対する、呪文攻撃修正値と呪文DCのあなたの習熟ランクはエキスパートに上昇する。",
@@ -5012,8 +5247,8 @@
             "Master": "あなたは血脈に流れる魔法を完全に制御できるようになった。あなたの血脈の系統の呪文に対する、呪文攻撃修正値と呪文DCのあなたの習熟ランクはマスターに上昇する。"
           },
           "summoner": {
-            "Expert": "あなたのアイドロンとの繋がりが深まるにつれ、あなたの呪文の威力は増大する。あなたのアイドロンの系統の呪文に対する、呪文攻撃修正値と呪文DCのあなたの習熟ランクはエキスパートに上昇する。",
-            "Master": "あなたのアイドロンとの繋がりは、関連する呪文を完全に制御できるほどに強力になっている。あなたのアイドロンの系統の呪文に対する、呪文攻撃修正値と呪文DCのあなたの習熟ランクはマスターに上昇する。"
+            "Expert": "あなたのアイドロンとの繋がりが深まるにつれ、あなたの呪文の威力は増大する。呪文攻撃修正値と呪文DCのあなたの習熟ランクはエキスパートに上昇する。",
+            "Master": "あなたのアイドロンとの繋がりは、関連する呪文を完全に制御できるほどに強力になっている。呪文攻撃修正値と呪文DCのあなたの習熟ランクはマスターに上昇する。"
           },
           "witch": {
             "Expert": "あなたはパトロンから授かった力をより良く制御することを学んだ。呪文攻撃修正値と呪文DCのあなたの習熟ランクはエキスパートに上昇する。",
@@ -5101,6 +5336,9 @@
           },
           "wizard": {
             "Description": "純粋な経験を積むことで、あなたは武器の技術を向上させた。単純武器と素手攻撃の習熟ランクがエキスパートに上昇する。"
+          },
+          "runesmith": {
+            "Description": "あなたは武器の複雑さを学ぶことにあなた自身を捧げてきた。単純武器、軍用武器、および素手攻撃のあなたの習熟ランクはエキスパートに上昇する。"
           }
         }
       },
@@ -5845,7 +6083,7 @@
           "VsArcaneSpells": "{item}(対アーケイン呪文)"
         },
         "RootBoots": {
-          "GripGround": "ルート・ブーツ――大地の把持",
+          "GripGround": "ルート・ブーツ――根を張る",
           "WoodenSurfaceLabel": "ルート・ブーツ――木製の表面"
         },
         "SashOfBooks": {
@@ -5922,6 +6160,18 @@
         },
         "ZuhrasGloves": {
           "WallOfMetalLabel": "「金属の壁」が有効"
+        },
+        "CommandersSignet": {
+          "General": {
+            "Label": "ジェネラルズ・シグネット"
+          }
+        },
+        "Variety": {
+          "Greater": "グレーター",
+          "Lesser": "レッサー",
+          "Major": "メジャー",
+          "Moderate": "モデレート",
+          "Normal": "通常"
         }
       },
       "EternalLegend": {
@@ -6124,7 +6374,7 @@
             "Label": "ヘヴン・レインズ・アン・エンディング"
           },
           "Label": "インフィニット・ブレイド・セレスティアル・アロー",
-          "Note": "あなたが武器イコンで敵に〈ストライク〉を成功させるたび、複製された飛び道具が命中し、対象に隣接する最大2体の敵は@Damage[@item.system.damage.dice@item.system.damage.die[spirit]|options:exemplar-spirit-damage]ダメージを受ける。"
+          "Note": "あなたが武器イコンで敵に〈ストライク〉を成功させるたび、複製された飛び道具が命中し、対象に隣接する最大2体の敵は@Damage[@item.system.damage.dice@item.system.damage.die[spirit]|options:damage:tag:exemplar]ダメージを受ける。"
         },
         "MatedBirdsInPairedFlight": {
           "Pair": "2つの異なるイコン。",
@@ -6378,7 +6628,7 @@
           "MageslayerClaw": "メイジスレイヤー・クロウ",
           "Note": {
             "Title": "メイジスレイヤー",
-            "Text": "あなたがメイジスレイヤー・クロウで〈ストライク〉を行ったクリーチャーは、あなたのクラスDCまたは呪文DCの高い方に対して@Check[will|against:class-spell]セーヴィング・スローを行わなければならない。失敗すると、そのクリーチャーは1分の間@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる)。"
+            "Text": "あなたがメイジスレイヤー・クロウで〈ストライク〉を行ったクリーチャーは、あなたのクラスDCまたは呪文DCの高い方に対して@Check[will|against:class-spell|options:inflicts:stupefied]セーヴィング・スローを行わなければならない。失敗すると、そのクリーチャーは1分の間@UUID[Compendium.sf2e.conditions.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる(クリティカル失敗の場合は@UUID[Compendium.sf2e.conditions.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる)。"
           }
         }
       },
@@ -6437,8 +6687,8 @@
         "TerrainAttunement": {
           "Aquatic": "あなたは自身の陸上移動速度に等しい水泳移動速度を得る。あなたが地表にいる場合、一時的な水の波があなたの動きに追従し、あなたが水泳移動速度を持っているなら、それを陸上移動速度として使用できるようになる。この効果は1ラウンド持続する。",
           "Arctic": "敵は@Check[fortitude]セーヴィング・スローを行わなければならない。敵は2ラウンドの間、速度に－5フィートのステータスペナルティを受ける(クリティカル失敗の場合は－10フィート)。",
-          "Desert": "敵は@Check[fortitude]セーヴィング・スローを行わなければならない。失敗すると、敵は水またはその他の飲料水を飲むまで@UUID[Compendium.pf2e.conditionitems.HL2l2VRSaQHu9lUw]{疲労}状態となる。",
-          "Forest": "枝やつるが伸びて敵の行く手を阻む。敵は@Check[reflex]セーヴィング・スローを行わなければならない。失敗すると、敵は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.i3OJZU2nk64Df3xm]{ぎこちない1}状態となる(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.i3OJZU2nk64Df3xm]{ぎこちない2}状態となる)。",
+          "Desert": "敵は@Check[fortitude]セーヴィング・スローを行わなければならない。失敗すると、敵は水またはその他の飲料水を飲むまで@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。",
+          "Forest": "枝やつるが伸びて敵の行く手を阻む。敵は@Check[reflex]セーヴィング・スローを行わなければならない。失敗すると、敵は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となる(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態となる)。",
           "Gravelands": "あなたはsaving throws against the spells and abilities of haunts and undead creatures for 1ラウンドに+1のステータスボーナスを得る。",
           "Label": "地形同調",
           "Mountain": "あなたは1ラウンドの間、呪文レベルに等しい物理ダメージ(アダマンティンを除く)に対する耐性を得る。",
@@ -6667,6 +6917,20 @@
       "Hellknight": {
         "RevealBeasts": {
           "Note": "あなたが動物、ビースト、菌類、または植物に対して〈思い出す〉ための判定にクリティカル成功するたび、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている 1}状態となる。"
+        },
+        "Order": {
+          "Chain": "オーダー・オブ・ザ・チェイン",
+          "Gate": "オーダー・オブ・ザ・ゲート",
+          "Godclaw": "オーダー・オブ・ザ・ゴッドクロー",
+          "Nail": "オーダー・オブ・ザ・ネイル",
+          "Pyre": "オーダー・オブ・ザ・パイア",
+          "Rack": "オーダー・オブ・ザ・ラック",
+          "Scourge": "オーダー・オブ・ザ・スカージ",
+          "Glyph": "オーダー・オブ・ザ・グリフ",
+          "Pike": "オーダー・オブ・ザ・パイク",
+          "Scar": "オーダー・オブ・ザ・スカー",
+          "Torrent": "オーダー・オブ・ザ・トーレント",
+          "Wall": "オーダー・オブ・ザ・ウォール"
         }
       },
       "HeroPointDeck": {
@@ -6856,7 +7120,7 @@
       "ItemStrike": "{item}〈ストライク〉",
       "Izalgun": {
         "IntimidatingAthlete": {
-          "Note": "あなたは30フィート以内のクリーチャー1体に対して、[[/act demoralize skill=athletics]]{《運動》}または《威圧》の判定を行って[[/act demoralize]]することができる。"
+          "Note": "あなたは30フィート以内のクリーチャー1体に対して、《運動》([[/act demoralize skill=athletics]])または《威圧》([[/act demoralize skill=intimidation]])の判定を行って@UUID[Compendium.sf2e.actions.Item.2u915NdUyQan6uKF]{〈怯ませる〉}を行うことができる。"
         }
       },
       "Jotunborn": {
@@ -8364,7 +8628,8 @@
         "Copper": "銅",
         "Gold": "金",
         "Iron": "鉄",
-        "Steel": "鋼鉄"
+        "Steel": "鋼鉄",
+        "Platinum": "プラチナ"
       },
       "SpellEffectPrismaticShield": {
         "RollOptionLabel": "プリズマティック・シールド ―― 大型の遠隔武器の～により対象指定となったとき"
@@ -8436,7 +8701,7 @@
       "SpellTrickster": {
         "AgileHand": {
           "CriticalFailureNote": "クリティカル失敗した場合、呪文は終了し、あなたは24時間の間この改造を再び使用することはできない。",
-          "Description": "あなたがテレキネティック・ハンドを発動するとき、その対象を盗賊用具に変更するように改造できる。あなたがこの方法で呪文を発動したとき、その道具は装置や鍵に向かって最大20フィートまで移動する。その後のあなたのターンにこの呪文を〈維持〉した後、あなたは呪文の射程内で@UUID[Compendium.pf2e.actionspf2e.cYdz2grcOcRt4jk6]{〈装置無力化〉}または@UUID[Compendium.pf2e.actionspf2e.2EE4aF4SZpYf0R6H]{〈解錠〉}を行うためにその道具を使って《盗賊術》判定を行うことができるが、あなたの《盗賊術》の判定に－2のペナルティを受ける。クリティカル失敗した場合、呪文は終了し、あなたは24時間の間この改造を再び使用することはできない。",
+          "Description": "あなたがテレキネティック・ハンドを発動するとき、その対象を盗賊用具に変更するように改造できる。あなたがこの方法で呪文を発動したとき、その道具は装置や鍵に向かって最大20フィートまで移動する。その後のあなたのターンにこの呪文を〈維持〉した後、あなたは呪文の射程内で@UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{〈装置無力化〉}または@UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{〈解錠〉}を行うためにその道具を使って《盗賊術》判定を行うことができるが、あなたの《盗賊術》の判定に－2のペナルティを受ける。クリティカル失敗した場合、呪文は終了し、あなたは24時間の間この改造を再び使用することはできない。",
           "PenaltyLabel": "《盗賊術》(「器用な手先」使用時)"
         },
         "AnimateNet": {
@@ -8681,7 +8946,12 @@
           "LuminousSprite": "ルミナス・スパーク",
           "Melixie": "スティング・ショット",
           "Nyktera": "ウルトラソニック・パルス",
-          "Pixie": "ピクシー・ダスト"
+          "Pixie": "ピクシー・ダスト",
+          "Firefly": "ルミナス・スパーク",
+          "Murxie": "ルミナス・スパーク"
+        },
+        "DarklandsLight": {
+          "Light": "ダークランズ・ライト"
         }
       },
       "Staff": {
@@ -8775,6 +9045,13 @@
       "Summoner": {
         "OstentatiousArrival": {
           "Label": "華々しい登場：クリーチャー、トレイト"
+        },
+        "Eidolon": {
+          "Dragon": {
+            "DragonBreath": {
+              "Label": "ドラゴン・ブレス"
+            }
+          }
         }
       },
       "Surki": {
@@ -9427,6 +9704,26 @@
       },
       "Zombie": {
         "Deteriorated": "劣化"
+      },
+      "Emotion": {
+        "Note": "あなたが感情効果に対するセーヴィング・スローで成功をロールした場合、代わりにクリティカル成功を得る。"
+      },
+      "SpellEffectMirrorImage": {
+        "Title": "ミラー・イメージ"
+      },
+      "Spellshifter": {
+        "AnalyzeMagic": {
+          "RollOptionLabel": "アナライズ・マジック"
+        },
+        "DismantleSpell": {
+          "RollOptionLabel": "ディスマントル・スペル"
+        },
+        "ElementalSubstitution": {
+          "RollOptionLabel": "エレメンタル・サブスティチューション"
+        },
+        "RedirectMagic": {
+          "RollOptionLabel": "リダイレクト・マジック"
+        }
       }
     },
     "Terrain": {
@@ -9445,7 +9742,8 @@
       "Swamp": "沼地",
       "Underground": "地下",
       "Undergrowth": "下生え",
-      "ZeroGravity": "無重力"
+      "ZeroGravity": "無重力",
+      "LowGravity": "低重力"
     },
     "UI": {
       "RuleElements": {
@@ -9816,6 +10114,9 @@
               "CriticalNoteTactical": "〈ストライク〉にクリティカルヒットした際、対象は音を出せなくなる。対象は音波攻撃を使えず、聴覚トレイトを持つアクションも使えない。これはまた、呪文発動に伴う呪文の詠唱や音声のために、対象が呪文を発動することを防ぐ(無詠唱呪文を除く)。対象は@Check[will|dc:27]セーヴに成功することで、このサイレンサーの効果に抵抗できる。"
             }
           }
+        },
+        "RevealingFlashlight": {
+          "Lit": "懐中電灯(点灯)"
         }
       },
       "Hellknight": {
@@ -10262,6 +10563,11 @@
           "Larger": "サイズが1段階大きくなる",
           "Smaller": "サイズが1段階小さくなる",
           "AdditionalLimbs": "追加の四肢のペア"
+        }
+      },
+      "Nanocyte": {
+        "AlterationArray": {
+          "StrikeLabel": "ナナイト"
         }
       }
     }
