@@ -158,7 +158,8 @@
           "Tooltip": {
             "ConfirmSelection": "選択を確認する",
             "ViewSheet": "シートを表示"
-          }
+          },
+          "SearchResults": "一致する{items}：{count}"
         },
         "Attribute": {
           "Apex": "エイペックス能力値",
@@ -249,7 +250,8 @@
           "MissingResource": "あなたには製作を完了するための資源が不足している。",
           "PrepareHint": "準備したいアイテムを選択する(残り{remaining})",
           "RemainingSlots": "空きスロット(残り{remaining})",
-          "Search": "設計図を検索"
+          "Search": "設計図を検索",
+          "SearchResults": "一致する製法: {count}"
         },
         "CreateFeat": "特技を作成",
         "EmptyLabel": "空",
@@ -508,7 +510,16 @@
           "yaksha": "ヤクシャ語",
           "yithian": "イース語",
           "ysoki": "イソキ語",
-          "maraquoi": "マラクォイ"
+          "maraquoi": "マラクォイ",
+          "atraxid": "アトラクシド語",
+          "binnaquid": "ビナクウィッド語",
+          "dorjosh": "ドルジョシュ語",
+          "gnarefuroid": "ナーレフロイド語",
+          "krethiskarian": "クレシスカリア語",
+          "kuxoran": "ククソラン語",
+          "lazelan": "ラゼラン語",
+          "vulkari": "ヴルカリ語",
+          "xofirthian": "ゾフィルシアン語"
         },
         "Sense": {
           "Acuity": {
@@ -563,7 +574,13 @@
           "Hint": "呪文を準備するには、準備ボタンを使用するか、アクター・シートのスロットにドラッグする。",
           "HintFlexible": "呪文を準備するには、ここでそれを有効にする。キャントリップを準備するには、準備ボタンを使用するか、アクター・シートのスロットにドラッグする。",
           "Search": "呪文を検索",
-          "Title": "{actor}：呪文準備"
+          "Title": "{actor}：呪文準備",
+          "CantripPrepared": "キャントリップは1回だけ準備すればよい",
+          "EmptyGroup": "修得済みの呪文なし",
+          "NoFreeSlots": "適切なランクの空きスロットがない",
+          "NotPrepared": "未準備",
+          "Prepare": "呪文を準備",
+          "RemovePreparation": "準備を削除"
         },
         "Spellcasting": {
           "Cantrips": "キャントリップ",
@@ -671,7 +688,8 @@
             "Hint": "このNPCが死亡した際に、プレイヤーが戦利品を回収可能にするかどうかを設定する。グローバルデフォルトは{settings}で設定できる。",
             "Label": "略奪可能？",
             "Lootable": "戦利品化可能",
-            "NotLootable": "戦利品化不可"
+            "NotLootable": "戦利品化不可",
+            "AutomationSettings": "自動化設定"
           },
           "Title": "NPCの設定"
         },
@@ -710,7 +728,9 @@
           "Predicate": "プレディケート",
           "Special": "特殊",
           "Title": "スキルエディター({actor})",
-          "AddLore": "《専門知識》を追加"
+          "AddLore": "《専門知識》を追加",
+          "LoreAlreadyExists": "この名前の《専門知識》はすでに存在する",
+          "RemoveSpecial": "特殊を削除"
         },
         "Thresholds": "閾値"
       },
@@ -1023,7 +1043,9 @@
       "FlatCheckNoModifiers": "フラットチェックには、修正値、ボーナス、ペナルティは一切加えない。",
       "RollOptions": "ロール・オプション",
       "Select": "ロールを調査",
-      "Title": "ロール・インスペクター"
+      "Title": "ロール・インスペクター",
+      "Search": "ロール・オプションを検索",
+      "SearchResults": "一致するロール・オプション：{count}"
     },
     "Check": {
       "DC": {
@@ -1115,7 +1137,20 @@
         "Traditions": "系統",
         "WeaponFilters": "武器フィルター",
         "SearchPlaceholder": "テキストを検索",
-        "WarnPackNotLoaded": "コンペンディウム「{pack}」を読み込めなかった。"
+        "WarnPackNotLoaded": "コンペンディウム「{pack}」を読み込めなかった。",
+        "Aria": {
+          "ExcludeTrait": "{trait}を除外",
+          "LevelFrom": "最低レベル",
+          "LevelTo": "最大レベル",
+          "RangeMax": "最大{label}",
+          "RangeMin": "最小{label}",
+          "RemoveTrait": "{trait}を削除"
+        },
+        "Spells": {
+          "Defense": {
+            "BasicOnly": "基本セーヴのみ"
+          }
+        }
       },
       "Hint": "上のタブを使用してコンペンディウムを選択する。",
       "RollTable": {
@@ -1132,7 +1167,8 @@
         "PacksLabel": "パック",
         "Saved": "設定が保存された",
         "SourcesLabel": "出典",
-        "Title": "コンペンディウム・ブラウザーの設定"
+        "Title": "コンペンディウム・ブラウザーの設定",
+        "ToggleVisibleSources": "表示中のすべての出典を切り替え"
       },
       "TabAbilities": "能力",
       "TabBestiary": "ベストリアリー",
@@ -1158,7 +1194,9 @@
       "Schema": "スキーマ",
       "Size": "サイズ",
       "Title": "移行ステータス",
-      "UpToDate": "最新"
+      "UpToDate": "最新",
+      "FailedDocuments": "失敗したドキュメント",
+      "OutOfDate": "最新ではない"
     },
     "Condition": {
       "ActiveLabel": "有効",
@@ -1639,12 +1677,15 @@
           }
         },
         "Budget": "予算：{spent}/{max} XP(パーティーのレベル{partyLevel})",
-        "Threat": "脅威度：<threat>{threat}</threat>"
+        "Threat": "脅威度：<threat>{threat}</threat>",
+        "PartySize": "パーティーの人数：{size}"
       },
       "NoActiveEncounter": "アクティブなエンカウントはない。",
       "NoTokenInScene": "{actor}はシーン内にトークンを持っていない。",
       "RevealName": "名前を表示",
-      "XP": "XP"
+      "XP": "XP",
+      "CalculateXP": "XPを計算",
+      "PartyInformation": "パーティー情報"
     },
     "Environment": {
       "Type": {
@@ -1686,7 +1727,8 @@
       "RuleElementSyntax": "ルール要素の定義における構文エラー：{message}",
       "ModuleTooOld": "{module}はメンテナンスされておらず、ゲームに安定性の問題をもたらす可能性がある。",
       "WeaponNoDamage": "この武器はダメージを与えない。",
-      "WeaponQuantityZero": "あなたはこれらの武器をこれ以上装備していない。"
+      "WeaponQuantityZero": "あなたはこれらの武器をこれ以上装備していない。",
+      "NoOppositionTokenSelected": "敵対者とハザードのいずれか、または両方からトークンを少なくとも1個選択する。すべてのPCトークンを追加で選択してもよい。"
     },
     "Ethnicity": "民族",
     "ExpendSpellTitle": "呪文を消費する",
@@ -1809,7 +1851,8 @@
       "DistanceNoNumber": "@Templateのエラー：距離{distance}は数値ではありません",
       "TypeMissing": "形状の指定は必須です。",
       "TypeUnsupported": "@Templateのエラー：種別{type}はサポートされていません",
-      "WidthNoNumber": "@Templateのエラー：幅{width}は数値ではありません"
+      "WidthNoNumber": "@Templateのエラー：幅{width}は数値ではありません",
+      "DistanceInvalid": "@Templateでエラー：距離{distance}は無効"
     },
     "InvestedLabel": "装着",
     "Item": {
@@ -2001,19 +2044,19 @@
           "armored-coat": "アーマード・コート",
           "bastion-plate": "バスチョン・プレート",
           "breastplate": "ブレストプレート",
-          "buckle-armor": "バックル・鎧",
+          "buckle-armor": "バックル・アーマー",
           "carbon-skin": "カーボン・スキン",
           "ceramic-plate": "セラミック・プレート",
           "chain-mail": "チェイン・メイル",
           "chain-shirt": "チェイン・シャツ",
-          "coral-armor": "コーラル・鎧",
+          "coral-armor": "コーラル・アーマー",
           "defiance-series": "ディファイアンス・シリーズ",
           "defrex-hide": "デフレクス・ハイド",
           "estex-suit": "エステックス・スーツ",
           "explorers-clothing": "冒険者の衣服",
           "flight-suit": "フライト・スーツ",
           "fortress-plate": "フォートレス・プレート",
-          "freebooter-armor": "フリーブーター・鎧",
+          "freebooter-armor": "フリーブーター・アーマー",
           "full-plate": "フル・プレート",
           "gi": "ギ",
           "half-plate": "ハーフ・プレート",
@@ -2021,37 +2064,57 @@
           "hellknight-breastplate": "ヘルナイト・ブレストプレート",
           "hellknight-half-plate": "ヘルナイト・ハーフ・プレート",
           "hellknight-plate": "ヘルナイト・プレート",
-          "hidden-soldier-armor": "隠れている・ソルジャー・鎧",
+          "hidden-soldier-armor": "ヒドゥン・ソルジャー・アーマー",
           "hide-armor": "ハイド・アーマー",
           "kilted-breastplate": "キルト・ブレストプレート",
           "kyokor-plating": "キョコールの装甲板",
           "lamellar-breastplate": "ラメラー・ブレストプレート",
-          "lattice-armor": "ラティス・鎧",
+          "lattice-armor": "ラティス・アーマー",
           "leaf-weave": "リーフ・ウィーヴ",
-          "leather-armor": "レザー・鎧",
+          "leather-armor": "レザー・アーマー",
           "leather-lamellar": "レザー・ラメラー",
           "mantis-shell": "マンティス・シェル",
-          "microcord-armor": "マイクロコード・鎧",
+          "microcord-armor": "マイクロコード・アーマー",
           "niyahaat": "ニヤハアート",
           "o-yoroi": "大鎧",
-          "padded-armor": "パデッド・鎧",
+          "padded-armor": "パデッド・アーマー",
           "power-suit": "パワー・スーツ",
-          "quilted-armor": "キルテッド・鎧",
-          "rattan-armor": "ラタン・鎧",
+          "quilted-armor": "キルテッド・アーマー",
+          "rattan-armor": "ラタン・アーマー",
           "sankeit": "サンケイト",
           "scale-mail": "スケイル・メイル",
           "scroll-robes": "スクロール・ローブ",
           "second-skin": "セカンド・スキン",
-          "shotalashu-armor": "ショタラシュ・鎧",
-          "skyfire-armor": "スカイファイア・鎧",
+          "shotalashu-armor": "ショタラシュ・アーマー",
+          "skyfire-armor": "スカイファイア・アーマー",
           "splint-mail": "スプリント・メイル",
-          "studded-leather-armor": "スタデッド・レザー・鎧",
+          "studded-leather-armor": "スタッデッド・レザー・アーマー",
           "subterfuge-suit": "サブタフュージ・スーツ",
           "swarmsuit": "スウォームスーツ",
           "tempweave": "テンプウィーヴ",
           "thinplate": "シンプレート",
           "veskarium-imperial-plate": "ヴェスカリウム・インペリアル・プレート",
-          "wooden-breastplate": "ウッデン・ブレストプレート"
+          "wooden-breastplate": "ウッデン・ブレストプレート",
+          "aeon-guard-battle-dress": "イーオン・ガード・バトル・ドレス",
+          "aquavarius-armor": "アクアヴァリアス・アーマー",
+          "archon-armor": "アルコン・アーマー",
+          "bonecowl-armor": "ボーンカウル・アーマー",
+          "carapace-armor": "カラペイス・アーマー",
+          "carvesong": "カーブソング",
+          "clandestine-suit": "クランデスティン・スーツ",
+          "drifters-jacket": "ドリフターズ・ジャケット",
+          "evolutionary-armor": "エボリューショナリー・アーマー",
+          "lucidity-shawl": "ルシディティ・ショール",
+          "mageplate": "メイジプレート",
+          "med-shell": "MEDシェル",
+          "myrmidon-siegebreaker-plate": "ミュルミドン・シージブレイカー・プレート",
+          "nanosuit": "ナノスーツ",
+          "rescue-suit": "レスキュー・スーツ",
+          "retrieval-harness": "リトリーバル・ハーネス",
+          "rocketeer-armor": "ロケッティア・アーマー",
+          "sensory-amplification-suit": "センサリー・アンプリフィケーション・スーツ",
+          "stormbreaker-armor": "ストームブレイカー・アーマー",
+          "veskarium-brigandine": "ヴェスカリウム・ブリガンダイン"
         },
         "Category": {
           "heavy-barding": "重バーディング",
@@ -2675,7 +2738,8 @@
           "TakenAfterLevel1": "{item}はレベル1で選択しなければならないが、{actor}はレベル{actorLevel}である。",
           "TakenMoreThanMax": "{item}は{maxTakable}回しか取得できないが、{actor}はそれを{timesTaken}回選択している。",
           "TakenMoreThanOnce": "{item}は1回しか選択できないが、{actor}はそれを重複して選択している。"
-        }
+        },
+        "PublicationSource": "出典：{publication}"
       },
       "GMNotes": {
         "Add": "GMノートを追加",
@@ -2910,27 +2974,37 @@
           "buckler": "バックラー",
           "carbon-shield": "カーボン製盾",
           "casters-targe": "キャスターズ・タージ",
-          "compact-shield": "コンパクト・盾",
+          "compact-shield": "コンパクト・シールド",
           "dart-shield": "ダート・シールド",
           "deflecting-field": "ディフレクティング・フィールド",
-          "fiendsbane-shield": "フィーンズベイン・盾",
-          "fortress-shield": "フォートレス・盾",
+          "fiendsbane-shield": "フィーンズベイン・シールド",
+          "fortress-shield": "フォートレス・シールド",
           "gauntlet-buckler": "ガントレット・バックラー",
-          "harnessed-shield": "ハーネス・盾",
+          "harnessed-shield": "ハーネスト・シールド",
           "heavy-rondache": "ヘヴィ・ロンダッシュ",
           "hide-shield": "ハイド・シールド",
-          "irising-shield": "アイリシング・盾",
+          "irising-shield": "アイリシング・シールド",
           "klar": "クラー",
-          "meteor-shield": "メテオ・盾",
+          "meteor-shield": "メテオ・シールド",
           "mobile-bulwark": "モバイル・ブルワーク",
-          "phase-shield": "フェイズ・盾",
+          "phase-shield": "フェイズ・シールド",
           "razor-disc": "レイザー・ディスク",
-          "riot-shield": "ライオット・盾",
-          "salvo-shield": "サルヴォ・盾",
+          "riot-shield": "ライオット・シールド",
+          "salvo-shield": "サルボ・シールド",
           "steel-shield": "鉄製盾",
-          "swordstealer-shield": "ソードスティーラー・盾",
-          "tower-shield": "タワー・盾",
-          "wooden-shield": "木製盾"
+          "swordstealer-shield": "ソードスティーラー・シールド",
+          "tower-shield": "タワー・シールド",
+          "wooden-shield": "木製盾",
+          "amphitheatarge": "アンフィシアターグ",
+          "beauty-barrier": "ビューティー・バリア",
+          "doshkalani": "ドシュカラニ",
+          "magnetic-edge": "マグネティック・エッジ",
+          "mediblocker": "メディブロッカー",
+          "overlord-buckle": "オーバーロード・バックル",
+          "shelter-wall": "シェルター・ウォール",
+          "spliced-geneshield": "スプライスト・ジーンシールド",
+          "vaccikite": "ヴァッキカイト",
+          "watchful-timepiece": "ウォッチフル・タイムピース"
         },
         "Rune": {
           "Reinforcing": {
@@ -3294,10 +3368,18 @@
           "Title": "システム・トラブルシューティング"
         },
         "Complete": "完了",
-        "Status": "状態"
+        "Status": "状態",
+        "Download": "ダウンロード",
+        "Incomplete": "未完了",
+        "RemigrateFailed": "エラーにより再移行が中断された。詳細はコンソール(F12)で確認できる。",
+        "ReportDownloaded": "マイグレーションレポートをダウンロードした。",
+        "UnmigratedDocuments": "未移行のドキュメント",
+        "UnmigratedDocumentsHint": "ドキュメントをクリックして開く。警告アイコンが付いたドキュメントにカーソルを合わせると、移行に失敗した理由を確認できる。",
+        "UnmigratedDocumentsHintRemigrate": "ドキュメントをクリックすると開く。再移行すると、ドキュメントの移行に失敗した原因の詳細を収集できる。"
       },
       "Troubleshooting": "トラブルシューティング",
-      "WorldNotReady": "ゲーム・ワールドの準備ができていない。数秒後に再試行すること。"
+      "WorldNotReady": "ゲーム・ワールドの準備ができていない。数秒後に再試行すること。",
+      "StillOutdated": "マイグレーションは完了したが、{count}件のドキュメントは古いスキーマのまま"
     },
     "ModeOfBeing": {
       "Living": "生者"
@@ -3374,7 +3456,8 @@
           "Tremorsense": "<p>「振動感知」により、モンスターは移動によって引き起こされる固体の表面を通じた振動を感じることができる。これは射程が限定された(能力に記載されている)不明瞭な感覚である。振動感知は、モンスターが対象と同じ表面におり、かつ対象がその表面に沿って移動している(または表面を掘り進んでいる)場合にのみ機能する。</p>",
           "TroopDefenses": "<p>トループは多くの個体で構成されており、戦闘グリッド上の4つの「セグメント」で表される。各セグメントは一辺が10フィートで、高さはトループの個々の構成員と同じである。セグメントは隣接し続けなければならない。各セグメントは、その辺の少なくとも5フィートを別のセグメントと共有していなければならない。斜めに隣接しているだけでは不十分である！挟撃や遮蔽などの測定は、任意のセグメントの中心を使用して行うことができる。</p>\n<p>トループは、そのHPの項目に2つのヒットポイントの閾値を持っており、閾値を下回るたびにセグメントを失う。通常、高い方の閾値はトループの最大ヒットポイントの3分の2であり、低い方の閾値は最大値の3分の1である。トループが一度高い方の閾値を下回ると、セグメントを1つ失い、残り3つのセグメント(12マス)となり、最初の閾値がトループの新しい最大ヒットポイントに設定される。トループが低い方の閾値を下回るとこれが繰り返され、残り2つのセグメント(8マス)となる。ヒットポイントが0になると、トループは完全に解散し、生き残った数少ない構成員は降伏するか、@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態になるか、あるいは簡単に処理される。どの結果になるかはGMが判断する。通常、トループにセグメントを失わせたクリーチャーがどのセグメントを取り除くかを決定するが、特定のクリーチャーに原因がない場合はGMが決定する。失われたセグメントと最大ヒットポイントを回復するには、トループはダウンタイムを費やして負傷者に長期治療を施すか、倒れた者の代わりに新しい構成員を募集する必要がある。</p>\n<p>トループは通常、単一のクリーチャーを対象とするダメージを与えない効果、たとえば@UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]{チャーム}呪文や@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{〈怯ませる〉}アクションなどに対して完全耐性を持つ。5体以上のクリーチャーを対象にできる能力はセグメント1つ全体を対象にでき、10体以上を対象にできる場合は2つのセグメント、20体以上を対象にできる場合はトループ全体に対象が増える。特定の範囲内のすべてのクリーチャーに影響を与える能力は、範囲内のすべてのセグメントに影響を与える(判定やセーヴはセグメントごとに個別に行うこと)。例として、第8ランクの<em>チャーム</em>呪文(対象10体)は2つのセグメントに影響を与えることができ、あなたから30フィート以内のすべてのクリーチャーを〈士気をくじく〉能力は、その範囲内に完全に収まっているすべてのセグメントに影響を与える。セグメントの行動を妨げたり、逃亡させたり、あるいは1ラウンド以上にわたってトループの一部として機能できなくしたりするような、ダメージを与えない能力は、そのセグメントを完全に取り除く。トループは、次の閾値に達するのに必要な分のHPを失う。能力がダメージを与えると同時にダメージを与えない効果も持つ場合、ダメージを適用してから残りの効果を適用する。</p>",
           "TroopMovement": "<p>トループが移動するたび、あなたはそれのセグメントの1つを移動させ、他のセグメントはその後ろに続く。移動の終了時に、どのセグメントも移動したセグメントより遠くに移動しない限り、あなたは移動させたセグメントに隣接するように、他のセグメントを適切と思われるようにグループ化できる。トループをまったく移動させないことを選択した場合、あなたは代わりに、1つのセグメントがその場に留まっている限り、すべてのセグメントの位置を再形成できる。</p>",
-          "Wavesense": "<p>この感覚により、モンスターは液体中を移動するものが起こす波動を感じ取れる。波動感知は、能力に記載された限られた射程を持つ不精密感覚である。モンスターと対象が同じ液体の中におり、対象がその液体中を移動している場合にのみ機能する。</p>"
+          "Wavesense": "<p>この感覚により、モンスターは液体中を移動するものが起こす波動を感じ取れる。波動感知は、能力に記載された限られた射程を持つ不精密感覚である。モンスターと対象が同じ液体の中におり、対象がその液体中を移動している場合にのみ機能する。</p>",
+          "WindUp": "<p>クロックワークが行動するには、他のクリーチャーが専用の鍵でゼンマイ巻きを行わなければならない。これには1分かかる。ゼンマイを巻かれたクロックワークは、記載された時間、通常は24時間の間、稼働し続ける。その時間が過ぎると、クロックワークは周囲を認識しなくなり、再びゼンマイを巻かれるまで行動できない。一部のクロックワークの能力は、残りの稼働時間の一部を消費する必要がある。これらのクロックワークは残りの稼働時間を超えて消費することはできず、残りの稼働時間が0になると即座に停止する。クロックワークが最後にいつゼンマイを巻かれたか不明な場合、クロックワークの管理者の大半は、通常は午前8時などの決まった時刻に、管理するすべてのクロックワークのゼンマイを巻いているものとする。</p>\n<p>クリーチャーはクロックワークのゼンマイを緩めるために@UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{〈装置無力化〉}を行うことができる(DCはゼンマイ巻きの項目に記載されている)。成功するたびに、そのクロックワークの稼働時間は1時間減少する(クリティカル成功の場合は2時間)。これは、そのクロックワークが待機モードでも行うことができる。</p>\n<p>ゼンマイ巻きの項目に待機の記載があるクロックワークは、以下のアクションを持つ。</p>\n<p><strong>待機開始</strong> <span class='pf2-icon'>3</span>そのクロックワークは待機モードに入る。待機中、そのクロックワークの稼働時間は減少しないが、周囲を感知することはできる(《知覚》に–2の状況ペナルティを受ける)。そのクロックワークは行動できないが、例外が1つある。そのクロックワークはクリーチャーを知覚したとき、リアクションとして待機を解除できる(必要に応じてイニシアチブをロールする)。</p>"
         }
       },
       "ActionsList": {
@@ -4144,8 +4227,17 @@
           "timeConvention": {
             "hint": "24時間表記または12時間表記の時計を表示する。",
             "label": "時間表記"
+          },
+          "dawnTime": {
+            "hint": "明け方の薄明が始まる時刻",
+            "label": "夜明けの時刻"
+          },
+          "duskTime": {
+            "hint": "夕方の薄明が終わる時刻",
+            "label": "夕暮れの時刻"
           }
-        }
+        },
+        "TheSun": "太陽"
       },
       "WorldSchemaVersion": {
         "Hint": "システム内のドキュメントのスキーマ・バージョンを記録する(何を行っているかを理解している場合を除き、これを変更しないこと)。",
@@ -4285,11 +4377,15 @@
       "AutoHeightenLabel": "自動段階上昇ランク",
       "Title": "スペルキャスティングの設定",
       "Groups": {
-        "Preparation": "準備"
+        "Preparation": "準備",
+        "Casting": "呪文発動"
       },
       "Preview": {
-        "Value": "{attack} / DC {dc}"
-      }
+        "Value": "{attack} / DC {dc}",
+        "Label": "呪文攻撃 / DC"
+      },
+      "AttributeSetBy": "{statistic}で決まる。",
+      "ProficiencyHint": "ほとんどの呪文はスペルキャスティングの習熟度を使用する。あなたは、その能力が指定している場合にのみクラスDCを選択する。"
     },
     "SpellcastingTypeLabel": "スペルキャスティングタイプ",
     "SpellsActionHeader": "アクション",
@@ -4449,7 +4545,8 @@
         "NoItems": "取引は終了したが、アイテムは交換されなかった。"
       },
       "Title": "{trader}との取引",
-      "You": "あなた"
+      "You": "あなた",
+      "SearchResults": "一致するアイテム：{count}"
     },
     "TrainedSkillsLabel": "訓練済みスキル",
     "TraitAberration": "異形",
@@ -4968,7 +5065,7 @@
     "TraitDescriptionInjection": "この武器には致傷型の毒を充填できる。この武器による攻撃が成功した直後に、あなたは1回の〈扱う〉アクションによって、充填された毒を対象に注入できる。この武器に新しい物質を再充填するには3回の〈扱う〉アクションが必要であり、両手を使用する。",
     "TraitDescriptionInjury": "致傷型の毒は、武器または弾薬に塗布することで起動し、その毒を塗ったアイテムを使用して行われる最初の〈ストライク〉の対象に影響を与える。その〈ストライク〉が成功し、刺突または斬撃ダメージを与えた場合、対象はその毒に対するセーヴィング・スローを行わなければならない。〈ストライク〉が失敗した場合、対象は影響を受けないが、毒は武器に残り、あなたは再試行できる。クリティカル失敗した場合、または他の何らかの理由で〈ストライク〉が斬撃または刺突ダメージを与えるのに失敗した場合、毒は消費されるが、対象は影響を受けない。",
     "TraitDescriptionInscribed": "この鎧や盾は、巻物を《製作》するのと同じ方法で魔法のシンボルを銘刻できるように処理されている。銘刻された衣装は、そこに銘刻された巻物を1つ保持できる。巻物を起動するには片手が空いている必要があるが、それを取り出すために〈扱う〉を行う必要はない。また、魔法を起動して、現在鎧に含まれている巻物を消去することもできる。現在巻物が銘刻されている場合、または鎧が壊れている場合は、鎧に新しい巻物を銘刻することはできない。",
-    "TraitDescriptionInstalled": "一部の盾は手に持つのではなく、鎧や武器のアップグレードとして取り付ける。鎧のアップグレードとして取り付けた盾は、通常どおり〈盾を構える〉ことができる。盾はパリィ・トレイトを持つ武器にのみ取り付けられる。盾のアップグレードを取り付けたパリィ武器を使用してACへのボーナスを得ると、盾のアップグレードが慣性減衰障壁を発生させ、自動的に〈盾を構える〉。その武器を他の目的に使用すると、盾を構えている状態ではなくなり、ACへのボーナスも失われる。アップグレードとして取り付けた盾を、それ以外の方法で構えることはできない。",
+    "TraitDescriptionInstalled": "<p>盾の中には、手で保持するのではなく、鎧や武器のアップグレードとして組み込むものもある。あなたは鎧のアップグレードとして組み込まれた盾で、通常どおり〈盾を構える〉を行うことができる。盾はパリィのトレイトを持つ武器にのみ組み込むことができる。あなたが盾のアップグレードを組み込んだパリィ武器を使用して、あなたのACにボーナスを得ると、その盾のアップグレードは慣性を減衰させる障壁を放出し、あなたは自動的に〈盾を構える〉を行う。あなたがその武器をそれ以外の目的で使用すると、その盾はもはや掲げられていない状態となり、あなたはあなたのACへのボーナスを失う。あなたはアップグレードとして組み込まれた盾で、これ以外の方法によって〈盾を構える〉を行うことはできない。</p>\n<p>組み込み式の武器を使用するには、別の道具と組み合わせなければならない。このトレイトには、その武器を組み込まなければならないアイテムの種類が記載されている。あなたがその武器で攻撃を行うには、それが組み込まれているアイテムを構えているか着用していなければならない。通常、1つのアイテムに組み込むことができる武器は1つだけである。組み込み式の武器に武器のアップグレードを組み込むことはできない。組み込み式武器は通常の武器のアップグレードとして機能する。ただし、武器と同様に、武器の改良表を使用して、より高いグレードに改良できるという点が異なる。これらは、組み込まれた武器のグレードを超えて改良することはできない。組み込み式武器は常に設置のトレイトを持つ。</p>",
     "TraitDescriptionIntegrated": "この盾はその構造に武器を含めるように作成されており、これは取り付け武器のように機能するが、盾から取り外すことはできない。",
     "TraitDescriptionIntelligent": "このトレイトを持つアイテムは知性があり、独自の意志と個性、そしてほとんどのアイテムが持たないいくつかのデータを持っている。知性アイテムは通常の方法では作成できず、常に希有または固有である。",
     "TraitDescriptionInventor": "これはインベンター・クラスの能力であることを示す。",
@@ -5421,18 +5518,18 @@
     "TraitInjury": "致傷型",
     "TraitInscribed": "銘刻",
     "TraitInstalled": "設置",
-    "TraitInstalledInADatapad": "データパッドにインストールされている",
-    "TraitInstalledInAGrenadeLauncherOrTwoHandedWeaponWithAnUndermoundedGrenadeLauncher": "グレネード・ランチャー、またはアンダーマウント・グレネード・ランチャー付きの「両手持ちの武器」にインストールされている",
-    "TraitInstalledInArmor": "鎧にインストールされている",
-    "TraitInstalledInArmorWithTheEnergyShieldingUpgrade": "「エネルギー・シールディング」アップグレード付きの鎧にインストールされている",
-    "TraitInstalledInArmorWithTheExposedTrait": "露出トレイトを持つ鎧にインストールされている",
-    "TraitInstalledInAWeapon": "武器にインストールされている",
-    "TraitInstalledInAWeaponSight": "武器用サイトにインストールされている",
-    "TraitInstalledInAWeaponWithTheKickbackTrait": "反動トレイトを持つ武器にインストールされている",
+    "TraitInstalledInADatapad": "データパッドに設置",
+    "TraitInstalledInAGrenadeLauncherOrTwoHandedWeaponWithAnUndermoundedGrenadeLauncher": "グレネード・ランチャー、またはアンダーマウント・グレネード・ランチャー付きの両手持ちの武器に設置",
+    "TraitInstalledInArmor": "鎧に設置",
+    "TraitInstalledInArmorWithTheEnergyShieldingUpgrade": "エネルギー・シールディング・アップグレード付きの鎧に設置",
+    "TraitInstalledInArmorWithTheExposedTrait": "露出トレイトを持つ鎧に設置",
+    "TraitInstalledInAWeapon": "武器に設置",
+    "TraitInstalledInAWeaponSight": "武器用サイトに設置",
+    "TraitInstalledInAWeaponWithTheKickbackTrait": "反動トレイトを持つ武器に設置",
     "TraitInstalledInOneHandedWeaponGrip": "片手武器グリップに設置",
-    "TraitInstalledInRangedWeaponWithoutALoudener": "「ラウデナー」なしの遠隔武器にインストールされている",
+    "TraitInstalledInRangedWeaponWithoutALoudener": "ラウデナーなしの遠隔武器に設置",
     "TraitInstalledInTwoHandedWeapon": "両手持ちの武器に設置",
-    "TraitInstalledOnAWeaponWithoutASilencer": "「サイレンサー」なしの武器にインストールされている",
+    "TraitInstalledOnAWeaponWithoutASilencer": "サイレンサーなしの武器に設置",
     "TraitIntegrated1d6B": "内蔵1d6[殴打]",
     "TraitIntegrated1d6P": "内蔵1d6[刺突]",
     "TraitIntegrated1d6S": "内蔵1d6[斬撃]",
@@ -5574,7 +5671,7 @@
     "TraitPrimal": "プライマル",
     "TraitPrismeni": "プリズメニ",
     "TraitProcessed": "加工品",
-    "TraitProfessionalComputers": "専門職(コンピュータ)",
+    "TraitProfessionalComputers": "プロフェッショナル(コンピュータ)",
     "TraitProfessionalCrafting": "プロフェッショナル(《製作》)",
     "TraitProfessionalDeception": "プロフェッショナル(《欺瞞》)",
     "TraitProfessionalPerformance": "プロフェッショナル (《芸能》)",
@@ -6048,7 +6145,7 @@
         "dagger": "ダガー",
         "dagger-pistol": "ダガー・ピストル",
         "daikyu": "大弓",
-        "dancers-spear": "ダンサーズ・槍",
+        "dancers-spear": "ダンサーズ・スピア",
         "dandpatta": "ダンドパッタ",
         "dart": "ダーツ",
         "disintegration-lash": "ディスインテグレーション・ラッシュ",
@@ -6059,13 +6156,13 @@
         "double-barreled-pistol": "ダブルバレル・ピストル",
         "dragon-mouth-pistol": "ドラゴンマウス・ピストル",
         "dueling-pistol": "デュエリング・ピストル",
-        "dueling-spear": "デュエリング・槍",
+        "dueling-spear": "デュエリング・スピア",
         "dueling-sword": "デュエリング・剣",
         "dwarven-dorn-dergar": "ドワーフ・ドーン＝デルガー",
         "dwarven-scattergun": "ドワーフ・スキャッターガン",
         "dwarven-war-axe": "ドワーフ・ウォー・斧",
         "earthbreaker": "アースブレイカー",
-        "elven-branched-spear": "エルフブランチド・槍",
+        "elven-branched-spear": "エルブン・ブランチド・スピア",
         "elven-curve-blade": "エルフカーヴ・ブレード",
         "explosive-dogslicer": "エクスプローシヴ・ドッグスライサー",
         "exquisite-sword-cane": "エクスクィジット・剣・ケイン",
@@ -6104,7 +6201,7 @@
         "glaive": "グレイヴ",
         "gnome-amalgam-musket": "ノーム・アマルガム・マスケット",
         "gnome-flickmace": "ノームフリックメイス",
-        "gnome-hooked-hammer": "ノーム・フックト・槌",
+        "gnome-hooked-hammer": "ノーム・フックト・ハンマー",
         "greataxe": "グレートアックス",
         "greatclub": "グレートクラブ",
         "greatpick": "グレートピック",
@@ -6131,7 +6228,7 @@
         "hook-sword": "フック・剣",
         "horsechopper": "ホースチョッパー",
         "injection-rifle": "インジェクション・ライフル",
-        "injection-spear": "インジェクション・槍",
+        "injection-spear": "インジェクション・スピア",
         "ivory-chompers": "アイヴォリー・チョンパーズ",
         "javelin": "ジャヴェリン",
         "jaws": "顎",
@@ -6157,13 +6254,13 @@
         "laser-rifle": "レーザー・ライフル",
         "launcher": "ランチャー",
         "leiomano": "レイオマノ",
-        "light-hammer": "ライト・槌",
+        "light-hammer": "ライト・ハンマー",
         "light-mace": "ライト・メイス",
         "light-pick": "ライト・ピック",
         "lion-scythe": "ライオン・サイズ",
         "liuyedao": "柳葉刀",
         "long-air-repeater": "ロング・エア・リピーター",
-        "long-hammer": "ロング・槌",
+        "long-hammer": "ロング・ハンマー",
         "longbow": "ロングボウ",
         "longspear": "ロングスピア",
         "longsword": "ロングソード",
@@ -6177,7 +6274,7 @@
         "mambele": "マンベレ",
         "maul": "モール",
         "maul-spade": "モール＝スペード",
-        "meteor-hammer": "メテオ・槌",
+        "meteor-hammer": "メテオ・ハンマー",
         "mikazuki": "ミカヅキ",
         "mithral-tree": "ドーンシルヴァー・ツリー",
         "monkeys-fist": "モンキーズ・フィスト",
@@ -6265,7 +6362,7 @@
         "sickle": "シックル",
         "sickle-saber": "シックル＝セイバー",
         "singing-coil": "シンギング・コイル",
-        "singing-spear": "シンギング・槍",
+        "singing-spear": "シンギング・スピア",
         "skyfire-sword": "スカイファイア・剣",
         "slide-pistol": "スライド・ピストル",
         "sling": "投石具",
@@ -6333,7 +6430,48 @@
         "zero-knife": "ゼロ・ナイフ",
         "zero-pistol": "ゼロ・ピストル",
         "zhuazhi-bang": "抓子棒",
-        "zulfikar": "ズルフィカール"
+        "zulfikar": "ズルフィカール",
+        "adhesive-dispenser": "アドヒーシブ・ディスペンサー",
+        "aeon-storm": "イーオン・ストーム",
+        "assassins-garrote": "アサシンズ・ギャロット",
+        "atomic-spear": "アトミック・スピア",
+        "ball-lightning-cannon": "ボール・ライトニング・キャノン",
+        "binary-blaster": "バイナリー・ブラスター",
+        "biotic-equalizer": "バイオティック・イコライザー",
+        "boom-shot": "ブーム・ショット",
+        "chordpocalypse": "コードポカリプス",
+        "crimson-claw": "クリムゾン・クロー",
+        "cryo-carbine": "クライオ・カービン",
+        "degeneration-derringer": "ディジェネレーション・デリンジャー",
+        "dirge-pistol": "ダージ・ピストル",
+        "disc-thrower": "ディスク・スローワー",
+        "disintegration-rifle": "ディスインテグレーション・ライフル",
+        "electroflail": "エレクトロフレイル",
+        "fractal-hook": "フラクタル・フック",
+        "frostmaw": "フロストモー",
+        "frytech-rifle": "フライテック・ライフル",
+        "grapnel-pick": "グラップネル・ピック",
+        "honor-enforcer": "オナー・エンフォーサー",
+        "injection-shotgun": "インジェクション・ショットガン",
+        "ionized-slag-lobber": "イオナイズド・スラグ・ロバー",
+        "laserdisc": "レーザーディスク",
+        "liquidator": "リクイデーター",
+        "maglock-spine": "マグロック・スパイン",
+        "mass-distributed-hammer": "マスディストリビューテッド・ハンマー",
+        "molten-edge": "モルテン・エッジ",
+        "monowhip": "モノウィップ",
+        "phoboverge": "フォボバージ",
+        "plasma-spike": "プラズマ・パイク",
+        "psyche-pistol": "サイキ・ピストル",
+        "runic-pick": "ルーニック・ピック",
+        "skitterstaff": "スキッタースタッフ",
+        "skyfire-volt-caster": "スカイファイア・ヴォルト・キャスター",
+        "spellcarver": "スペルカーバー",
+        "subliminator": "サブリミネーター",
+        "syringe-skewer": "シリンジ・スキュアー",
+        "unseen-saw": "アンシーン・ソー",
+        "voltaic-rifle": "ヴォルテイック・ライフル",
+        "waspslicer": "ワスプスライサー"
       }
     },
     "WeaponAbilityLabel": "武器アビリティ",
@@ -6797,7 +6935,16 @@
         "Name": "ディフレクティング"
       },
       "energyVulnerability": {
-        "Name": "エナジー・ヴァルネラビリティ"
+        "Name": "エナジー・ヴァルネラビリティ",
+        "Note": {
+          "criticalSuccess": "クリティカルヒットの場合、対象はあなたの次のターン終了時まで、選択したエネルギー種別に対する弱点5を得る。この弱点は、対象がすでに持つ、そのエネルギー種別に対するいかなる弱点とも累積せず、そのエネルギー種別に対する完全耐性または耐性を持つクリーチャーには影響しない。@UUID[Compendium.pf2e.equipment-effects.Item.HVPeVb3WOGpKAI6A]{効果: エナジー・ヴァルネラビリティ}"
+        }
+      },
+      "greaterEnergyVulnerability": {
+        "Name": "グレーター・エナジー・ヴァルネラビリティ",
+        "Note": {
+          "criticalSuccess": "クリティカルヒットの場合、対象はあなたの次のターン終了時まで、選択したエネルギー種別に対する弱点10を得る。この弱点は、対象がすでに持つ、そのエネルギー種別に対するいかなる弱点とも累積せず、そのエネルギー種別に対する完全耐性または耐性を持つクリーチャーには影響しない。@UUID[Compendium.pf2e.equipment-effects.Item.HVPeVb3WOGpKAI6A]{効果: エナジー・ヴァルネラビリティ}"
+        }
       }
     },
     "WeaponRange10": "10フィート",
@@ -7133,7 +7280,19 @@
         "summary": "あなたは死の淵から引き戻されたが、完全には回復していない。"
       },
       "suppressed": {
-        "name": "抑圧"
+        "name": "抑圧",
+        "rules": "<p>あなたは大量の銃火や特に危険な攻撃の影響を受け、自分の安全のために効率を落として行動せざるを得なくなっている。あなたは攻撃ロールに–1の状況ペナルティを受け、あなたのすべての移動速度に–10フィートのステータスペナルティを受ける。</p>",
+        "summary": "あなたは降り注ぐ射撃によって、自分の安全のために行動の効率を落とさざるを得なくなる。"
+      },
+      "glitching": {
+        "name": "誤作動",
+        "rules": "<p>誤作動状態のクリーチャー、ハザード、またはテックのトレイトを持つ物体は、機能を低下させる効果と一時的な動作停止の両方に見舞われる。誤作動状態には常に値がある。あなたが誤作動状態の装備品を所持しており、その装備品に関わる何らかのアクションを行う場合、あなたは何が起きるかを決めるためにフラットチェックを行わなければならない。あなたが誤作動状態である場合、あなたは自分の各ターンの開始時にこの@Check[flat|dc:resolve(5 + @item.badge.value)|showDC:all]を行わなければならない。このフラットチェックのDCは、5にあなたの状態値またはそのアイテムの状態値を加えた値に等しい。</p><hr /><p><strong>クリティカル成功</strong>あなたの誤作動状態の値を1減少させる。</p>\n<p><strong>成功</strong>あなたは通常どおり行動するか、あなたの装備品を通常どおり使用する。</p>\n<p><strong>失敗</strong>あなたは、あなたのすべての判定とDCに、あなたの誤作動状態の値またはあなたが使用しようとしているアイテムの誤作動状態の値に等しいアイテムペナルティを受ける。これにはセーヴィング・スロー、攻撃修正値、あなたが使用する能力、効果、呪文のDCが含まれる。</p>\n<p><strong>クリティカル失敗</strong>あなたが使用しようとした誤作動状態の物体は機能せず、あなたはそれを使用するために行ったアクションを失う。誤作動状態のクリーチャーには、失敗と同じ効果が適用され、さらに@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン 1}状態となる。誤作動状態のハザードには、失敗と同じ効果が適用される。</p>",
+        "summary": "あなたのテクノロジーは誤作動しており、動作が停止するかもしれない。"
+      },
+      "untethered": {
+        "name": "無係留",
+        "rules": "<p>あなたは無重力(またはそれに類する)環境におり、移動手段を持たず、支えのないまま浮かんでいる。あなたは、現在の環境で使用できると明記されていない限り、移動アクションを行うことができない。あなたのターンの終了時に、あなたは最後に移動した方向へ5フィート移動する。あなたはプッシュ・オフ・アクションを行い、方向と移動距離を変えることができる。あなたがその環境での移動手段を得ると、あなたはこの状態を失う。通常、無重力下で無係留状態にあるクリーチャーは、無係留状態である間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない 1}および@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]の状態にもなる。</p>",
+        "summary": "あなたは無重力の中で、何の支えもなく浮かんでいる。"
       }
     },
     "identification": {
@@ -7184,8 +7343,10 @@
       },
       "Breakdown": {
         "Adjustment": "{adjustment} {value}",
-        "Base": "{level}レベル DC {dc}"
-      }
+        "Base": "{level}レベル DC {dc}",
+        "OffTradition": "系統外{value}"
+      },
+      "Difficulty": "難易度"
     },
     "loot": {
       "AllowConversion": "硬貨の種類の変換を許可する",
@@ -7233,7 +7394,8 @@
       "TakeMessage": "{taker}は{container}から{quantity}×{item}を取った。",
       "TakeSubtitle": "アイテムを取る",
       "TransferMessage": "{transferrer}は{quantity}×{item}を{fromContainer}から{toContainer}へ移動させた。",
-      "TransferSubtitle": "アイテムを転送"
+      "TransferSubtitle": "アイテムを転送",
+      "LootNPCsTitle": "NPCから戦利品を得る"
     },
     "ui": {
       "armorEquipped": "あなたの装備品の着用状態を切り替える",
@@ -7289,7 +7451,131 @@
     "TraitNecromancer": "ネクロマンサー",
     "TraitRunesmith": "ルーンスミス",
     "TraitShroud": "シュラウド",
-    "TraitThrall": "スロール"
+    "TraitThrall": "スロール",
+    "TraitAtraxid": "アトラクシド",
+    "TraitBinnaquid": "ビナクウィッド",
+    "TraitGnarefuroid": "ナーレフロイド",
+    "ArmorPropertyRuneGreaterConvincing": "グレーター・コンビンシング",
+    "ArmorPropertyRuneGreaterMoonweave": "グレーター・ムーンウィーブ",
+    "ArmorPropertyRuneGreaterSunweave": "グレーター・サンウィーブ",
+    "ArmorPropertyRuneMajorConvincing": "メジャー・コンビンシング",
+    "ArmorPropertyRuneMajorMoonweave": "メジャー・ムーンウィーブ",
+    "ArmorPropertyRuneMajorSunweave": "メジャー・サンウィーブ",
+    "ConditionTypeGlitching": "誤作動",
+    "ConditionTypeUntethered": "無係留",
+    "List": {
+      "SortAscending": "昇順で並べ替え済み",
+      "SortDescending": "降順で並べ替え済み"
+    },
+    "ModifierDecrease": "修正値を減少",
+    "ModifierIncrease": "修正値を増加",
+    "PreciousMaterialThroneglass": "スローングラス",
+    "PreciousMaterialThroneglassDescription": "スローングラスは、10,000年前のアースフォールの激変のさなかに生み出された、極めて希少な資源である。落下する星々の衝撃が、アズラントの重要な建物、特に帝国宮殿の建築に組み込まれていた緑色の板ガラスのうち、砕け散った一部を強化したことで生まれた。素材としてのスローングラスは鋼鉄と同じ強度を持つが、それを武器に加工する古代の技法はとうの昔に失われている。低グレードのスローングラスは、その貴重素材としての外観と内在的な価値を除き、それで作られた武器に追加の恩恵をもたらさない。一方、標準グレードおよび高グレードのスローングラスは、精神の力を保持し、打撃を通じて解き放つことができる。標準グレードまたは高グレードのスローングラス製武器を構えているクリーチャーが、精神効果に対するセーヴィング・スローに成功すると、その武器はそのエネルギーの一部を蓄え、後の攻撃に備えて保持する。標準グレードの武器は、このエネルギーを1ラウンド保持でき、その後エネルギーは無害に消散する。一方、高グレードの武器は、このエネルギーを1分保持できる。あなたが次に、エネルギーを蓄えたスローングラス製武器でクリーチャーに〈ストライク〉を行った際、命中を受けたクリーチャーは意志セーヴ(標準グレードのスローングラスならDC24、高グレードのスローングラスならDC35)を行わなければならず、成功しなければ1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁 1}状態となる(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁 2}状態となる)。",
+    "SpellList": {
+      "Search": "呪文を検索",
+      "SearchResults": "一致する呪文：{count}"
+    },
+    "StackGroupCoins": "硬貨",
+    "TraitAdaptive": "適応",
+    "TraitAppliedToATechItemOf5BulkOrLess": "バルク5以下のテック・アイテムに適用",
+    "TraitBattlement": "胸壁",
+    "TraitBattlement1d4AcidTwin": "胸壁1d4酸(ツイン)",
+    "TraitBattlement1d4PInjection": "胸壁1d4刺突(注入)",
+    "TraitBattlement1d8PUnwieldy": "胸壁1d8刺突(扱いにくい)",
+    "TraitBlocking": "防御",
+    "TraitBlockingFire": "防御(火炎)",
+    "TraitBlockingPoison": "防御(毒)",
+    "TraitBlockingSonic": "防御(音波)",
+    "TraitCovert": "隠匿",
+    "TraitCyborg": "サイボーグ",
+    "TraitDeflectingMeleeTech": "偏向：近接テック",
+    "TraitDeflectingRangedFire": "偏向：遠隔火炎",
+    "TraitDeflectingSonic": "偏向：音波",
+    "TraitDelayed": "遅延",
+    "TraitDescriptionAdaptive": "この鎧は、あなたの制御下にある翼やひれなどの移動用の肢を一時的に新たに生やすことができる。あなたは、手作業のトレイトを持つ3アクションのアクティビティとして、登攀移動速度または水泳移動速度のいずれかを選び、1分の間、その移動速度を15フィートとして得ることができる。その鎧がレジリエントのトレイトを持つ場合、あなたは代わりに穴掘り移動速度または飛行移動速度を15フィートとして得ることができる。",
+    "TraitDescriptionAncestry": "あなたがアンセストリー特技を得る際、その前提条件を満たしており、かつあなたのアンセストリーで選択できる標準化されたアンセストリー特技の一覧に記載されているなら、あなたは通常のアンセストリー特技の代わりに、標準化されたアンセストリー特技を選択できる。これらの特技にはアンコモンのトレイトが付いている。これは、あるアンセストリーの項目で、その標準化されたアンセストリー特技がそのアンセストリーで選択できるものとして明記されている場合にのみ選択できることを示している。アンセストリーのトレイトは、あなたのキャラクターのアンセストリーが何であれ、それを表す。",
+    "TraitDescriptionBattlement": "この盾には、取り外すことができない武器が組み込まれている。その武器のダメージは、“胸壁d6斬撃”などのようにトレイトと並べて記載され、トレイトがあれば括弧内に記載される。盾の説明に特記がない限り、このような武器は盾の武器種に属する軍用武器であり、これで攻撃するには盾を持っている手を使う必要がある。盾が破損状態でも、あなたは組み込まれた武器で通常どおり戦うことができるが、盾が破壊されると武器も破壊される。組み込まれた武器は、他の武器と同様に強化でき、武器用のアップグレードを取り付けることもできるが、初期のアップグレード・スロットは0個である。",
+    "TraitDescriptionBlocking": "この盾は、物理ダメージ以外も防ぐことができる。あなたは〈シールド・ブロック〉のリアクションを使用して、攻撃による物理ダメージに加え、記載された種別のダメージや、記載されたトレイトを持つ効果を防ぐことができる。",
+    "TraitDescriptionBypassing": "バイパスのトレイトを持つ効果は、宇宙船にダメージを与える際、シールドポイントを無視し、代わりに船体ポイントに直接影響を及ぼす。",
+    "TraitDescriptionCovert": "この鎧は、使用していないときは容易に隠すことができる。あなたは〈物品の隠蔽〉を使用し、鎧を軽バルクであるかのように扱って身に隠すことができ、着用したままでもそうすることができる。ただし、隠れている状態の間、その鎧はあなたのACにアイテムボーナスを与えない。鎧は、〈扱う〉アクションで隠し場所から取り出すことができる。",
+    "TraitDescriptionCyborg": "このトレイトを持つクリーチャーは、サイボーグのアンセストリーの一員である。サイボーグは、いずれかのアンセストリーに属し、テクノロジーによって自らの肉体を大幅に改造した個体である。このトレイトを持つ能力を使用または選択できるのは、サイボーグのみである。",
+    "TraitDescriptionDelayed": "あなたがこの武器で範囲射撃を行う際、あなたはその影響範囲を即座に指定するが、範囲射撃のすべての効果はあなたの次のターンの開始時に解決する。これには、ソルジャーのクラス特徴である主要対象と、範囲射撃の使用によるリアクションの誘発も含まれる。あなたを感知でき、かつあなたの武器を識別できる他のクリーチャーは、遅延した効果を予測できる。",
+    "TraitDescriptionDragonet": "ドラゴネットは、翼、短剣のような歯、魔法のブレスを備えた小型のドラゴンである。ドラゴネットは非常に強い独立心と高い誇りを持つことができ、ときには庇護欲や強欲さを見せ、生活の中で上質なものを楽しむ。",
+    "TraitDescriptionEntuColony": "このトレイトを持つクリーチャーは、エントゥ・コロニーのアンセストリーの一員である。それらはテレパシー能力を持つファンガルの群体であり、感情を糧とし、同意した宿主に知性を与える。このトレイトを持つ能力は、エントゥ・コロニーのみが使用または選択できる。",
+    "TraitDescriptionFadrim": "このトレイトを持つクリーチャーは、ファドリムのバーサタイル・ヘリテージを持つ。ファドリムはファーストワールドの魔法の影響を受けており、フェイのような身体的特徴や魔法を持つ。このトレイトを持つ能力は、ファドリムだけが使用または選択できる。",
+    "TraitDescriptionFaun": "このトレイトを持つクリーチャーは、ファウンのアンセストリーの一員である。ファウンは、芸術と気ままな楽しみを追い求める、遊び好きでヤギに似た人々である。彼らは通常、低光量視野を持つ。このトレイトを持つ能力は、ファウンのアンセストリーの者だけが使用または選択できる。",
+    "TraitDescriptionFortifying": "この盾は、直接攻撃以外からの保護にも使用できる防御機構を備えている。強化のトレイトを持つ盾は、掲げられている間、記載されたトレイトを持つ効果に対するセーヴィング・スローに+1の状況ボーナスを与える。",
+    "TraitDescriptionGnarefuroid": "このトレイトを持つクリーチャーは、ナーレフロイドのアンセストリーに属する。ナーレフロイドはステーションの外壁にしがみついて繁栄する、異形のごみ収集者である。このトレイトを持つ能力は、ナーレフロイドだけが使用または選択できる。",
+    "TraitDescriptionImplacable": "この鎧には慣性緩衝装置やその他の対策機構が組み込まれており、あなたはひるみにくくなり、アクション不能の間にもアクションの自由をわずかに取り戻せる。あなたのターン中、スタン状態または麻痺状態のためにあなたがアクションを行えなくなる最初の1回に限り、あなたは代わりに〈ステップ〉または〈遮蔽をとる〉を行うことができる。",
+    "TraitDescriptionImpossible": "すべての不可能呪文は不可能のトレイトを持ち、これはクリーチャーがその生涯で1度しか発動できない呪文であることを示す。不可能のトレイトを持つ呪文を発動した後、同じクリーチャーは、不可能のトレイトを持ついかなる呪文も二度と発動できない。その呪文を発動してから1時間後、術者はその呪文のレソロジック・マークの項目に詳述された代償を受け始める。その項目には、その刻印の効果を治癒する方法も記載されている。このトレイトを持つ呪文は、打ち消しを行うこともより難しい。その呪文に対するあらゆる打ち消し判定の結果は、ロールで得られた成功段階より1段階悪くなり、その呪文を自動的に打ち消しするはずのあらゆる効果は失敗する。スペルシェイプの効果は不可能呪文に適用できない。",
+    "TraitDescriptionInvocation": "インボケーション・アクションにより、ルーンスミスは自らのルーンの真の名を唱え、そのルーンに力をみなぎらせることができる。インボケーションには、あなたが力強い声ではっきりと話せることが必要となる。また、別の能力によって変更されない限り、あなたが対象となる単数または複数のルーンから30フィート以内にいることも必要となる。これらのアクションには〈インボーク・ルーン〉アクションが含まれ、このアクションはルーンのインボケーションを引き起こした後、そのルーンを消失させる。通常、〈インボーク・ルーン〉を使用すると、あなたは2つのルーンを呼び起こすことができる。ただし、〈インボーク・ルーン〉アクションを含む他の能力は、多くの場合、その数や、あなたが呼び起こすことができる特定のルーンを変更する。",
+    "TraitDescriptionJunk": "がらくたのトレイトを持つ呪文は、どのような環境でも見つかる廃材やゴミ、その他のがれきを使用する。がらくたの呪文の発動にはローカスを必要としないが、術者が捨てられた廃材や自然に生じた残骸を常に利用できることを前提としている。術者が身につけている物にも周囲の環境にも利用できる物がまったくない場合、術者はがらくたの呪文を発動できないことがある。",
+    "TraitDescriptionLivingHologram": "このトレイトを持つクリーチャーは、リビング・ホログラムのアンセストリーの一員である。リビング・ホログラムは、ハードライトの肉体に宿るローグAIである。このトレイトを持つ能力は、リビング・ホログラムだけが使用または選択できる。",
+    "TraitDescriptionMechanic": "これはメカニック・クラスに由来する能力を示す。",
+    "TraitDescriptionMobilizing": "この鎧は、戦闘開始時に戦術的に位置を変えるため、圧縮空気または燃料の爆発を放出する。あなたはイニシアチブをロールするたびに、フリーアクションとして最大15フィートまで〈飛行〉できる。",
+    "TraitDescriptionNaari": "ナアリはイフリートの血を引く次元の末裔である。",
+    "TraitDescriptionNecromancer": "これはネクロマンサークラスに由来する能力であることを示す。",
+    "TraitDescriptionNuar": "このトレイトを持つクリーチャーは、ヌアーのアンセストリーの一員である。ヌアーは起源が謎に包まれた、ウシに似たヒューマノイドである。このトレイトを持つ能力は、ヌアーのみが使用または選択できる。",
+    "TraitDescriptionObstructive": "この鎧は、大きな肩当てや強力な運動エネルギー場を備えているか、その他の理由で極めて頑丈かつかさばる。あなたは軽遮蔽ではなく、通常遮蔽を提供する。",
+    "TraitDescriptionRangedInjection": "この武器の飛翔体には液体を充填できる。通常は致傷型毒、血清、または呪文アンプを用いる。武器に記載されたダメージは、その武器で標準の物質を用いた場合のものだ。1個の矢弾に新たな物質を充填するには、6回の〈扱う〉アクションが必要であり、両手を使用する。武器による攻撃が成功した直後、対象には充填されていた内容物が注入される。",
+    "TraitDescriptionRunesmith": "これはルーンスミスクラスの能力を示す。",
+    "TraitDescriptionSafeguard": "この鎧は、危険な環境において着用者をはるかに長く生存させるように設計されている。この鎧による環境に対する防護は、この鎧のアイテムレベルの4倍に等しい日数(最低4日)にわたって持続する。",
+    "TraitDescriptionShieldBrace": "この鎧には、片腕に盾を組み込むためのスロットがある。このスロットへの盾の取り付けや取り外しには、10分の作業を要する。その盾はコンパクトまたは格納式のトレイトを持っていなければならず、あなたの鎧に取り付けられている間、設置のトレイトを得る。この方法で取り付けられた盾はあなたの手をふさがないため、その手が空いているか、軽量の物体を持っているなら、あなたはそれを使って〈盾を構える〉を行うことができる。コンパクトの盾とは異なり、その手が軽量の武器を構えている場合でも、あなたはこの方法で取り付けた盾を使って〈盾を構える〉を行うことができる。",
+    "TraitDescriptionShroud": "<p>不気味な意匠が施された死装束は、着用者が死の瞬間に自分に何が起こるかについて、わずかながら意思を反映できるようにする。</p><p>あなたは死装束を装着する際、死に対する心の準備をし、近親者を指定する。指定するのは知性を持つクリーチャーであり、あなたはその名前、またはあなたとの関係を正確に述べることで指定する(親、長子、配偶者のきょうだいなど)。あなたがその死装束を着用している限り、あなたが指定した近親者は、あなたの瀕死状態の値と、あなたが生きているか死んでいるかを知る。これは、あなたとその近親者が異なる次元界にいる場合でも変わらない。あなたは日課の準備を行う際に、指定した近親者を変更できる。</p>",
+    "TraitDescriptionSpellmail": "この鎧には、防御魔法を強化する、磁性を帯びた神秘の金属の微粒子が織り込まれている。あなたがダメージを与える〈呪文の発動〉を行うと、あなたはあなたの次のターン開始時まで、そのダメージ種別に対する、1＋その鎧のレジリエントトレイトの値に等しい耐性を得る。スペルメイルのトレイトを持つ鎧は、自動的に魔法のトレイトを持つ。",
+    "TraitDescriptionSpellServer": "呪文サーバーには、その説明に記載された複数の呪文チップが恒久的に組み込まれており、これらのチップにはキャントリップを格納できるが、オーバークロックはできない。日課の準備の間、あなたは呪文サーバーを準備して、あなたの最も高いレベルの呪文スロットに等しい回数のチャージを無償で追加できる。呪文サーバーから〈呪文の発動〉を行うには、あなたはその呪文のランク以上の呪文スロットか、呪文サーバーのチャージをその呪文のランクに等しい回数分消費しなければならない。この方法でキャントリップを発動する場合、あなたは呪文スロットもチャージも消費する必要はない。",
+    "TraitDescriptionSRO": "このトレイトを持つクリーチャーは、SROのアンセストリーに属する。センティエント・ロボティック・オーガニズムは、魂と自由意志を備えた機械である。このトレイトを持つ能力は、SROだけが使用または選択できる。",
+    "TraitDescriptionStandardized": "この鎧は、誰でも素早く着用できるように設計されている。この鎧を着用することは、手作業のトレイトを持つ3アクションのアクティビティである。",
+    "TraitDescriptionStarship": "宇宙船は、クリーチャーや貨物を遠く離れた場所へ輸送できる、宇宙航行が可能な巨大な物体である。宇宙船のトレイトを持つクリーチャーは、宇宙空間で生存できるように適応した巨大なクリーチャーである。このトレイトを持つハザードは、宇宙船の遭遇中に作動する。宇宙船のトレイトを持つアクション、呪文、その他の能力は、戦術的な宇宙船戦闘で、センサー・マップ上の脅威に対して使用することを想定している。宇宙船のトレイトを持つクリーチャーや物体にダメージやその他の影響を与えることができるのは、通常、宇宙船のトレイトを持つアクション、クリーチャー、アイテムのみである。",
+    "TraitDescriptionStation": "ステーションのトレイトを持つアクションは、戦闘ステーションを操縦している間にのみ行うことができる。その大半は、特定の戦闘ステーションによって与えられる。",
+    "TraitDescriptionTechnomancer": "これはテクノマンサー・クラスに由来する能力を示す。",
+    "TraitDescriptionThrall": "あなたがネクロマンサーとして作り出すことができる精神を持たないアンデッドは、スロールと呼ばれる。スロールを作り出す呪文や能力は、スロールのトレイトを持つ。",
+    "TraitDescriptionVerthani": "このトレイトを持つクリーチャーは、ヴァーサニのアンセストリーの一員である。ヴァーサニは、技術、とりわけサイバネティックな身体強化を利用してきた長い歴史を持つヒューマノイドである。このトレイトを持つ能力は、ヴァーサニだけが使用または選択できる。",
+    "TraitDescriptionVulkarisu": "ヴルカリスは、キツネとリスを掛け合わせたような外見を持つ、知性ある2足歩行のヒューマノイドである。",
+    "TraitDescriptionWeaponized": "この鎧には、片腕に武器を組み込むためのスロットがある。このスロットへの武器の取り付けや取り外しには、10分の作業が必要となる。その武器は軽バルク以下でなければならず、武器用のアップグレードを備えることはできず、そのレベルはこの鎧以下でなければならない。このスロットに収納された武器は、空き手のトレイトを得る。",
+    "TraitFortifying": "強化",
+    "TraitFortifyingDisease": "強化(病気)",
+    "TraitFortifyingMental": "強化(精神)",
+    "TraitFortifyingRadiation": "強化(放射線)",
+    "TraitHardor": "ハードア",
+    "TraitHefty3": "重盾3",
+    "TraitInstalledInACommUnit": "通信ユニットに設置",
+    "TraitInstalledInARangedWeapon": "遠隔武器に設置",
+    "TraitInstalledInAWeaponThatDealsAcidOrFireDamage": "酸ダメージまたは火炎ダメージを与える武器に設置",
+    "TraitInstalledInAWeaponThatDealsColdDamage": "冷気ダメージを与える武器に設置",
+    "TraitInstalledInAWeaponThatUsesABattery": "バッテリーを使用する武器に設置",
+    "TraitInstalledInAWeaponThatUsesProjectiles": "投射物を使用する武器に設置",
+    "TraitInstalledInAnAreaWeapon": "範囲武器に設置",
+    "TraitInstalledInAnAreaWeaponThatDealsAcidColdFireOrVoidDamage": "酸ダメージ、冷気ダメージ、火炎ダメージ、または虚無ダメージを与える範囲武器に設置",
+    "TraitInstalledInAtechVehicle": "テック車両に設置",
+    "TraitInstalledOnAtechLock": "テック錠に設置",
+    "TraitInstalledInLightOrMediumArmor": "軽鎧または中型鎧に設置",
+    "TraitInstalledTwoHandedMeleeWeapon": "設置(両手用近接武器)",
+    "TraitInstalledTwoHandedWeapon": "設置(両手用武器)",
+    "TraitJunk": "がらくた",
+    "TraitLivingHologram": "リビング・ホログラム",
+    "TraitMecenaic": "メセナイック",
+    "TraitMinibot": "ミニボット",
+    "TraitMobilizing": "動員",
+    "TraitNuar": "ヌアー",
+    "TraitObstructive": "妨害",
+    "TraitOrd": "オード",
+    "TraitPhasorq": "ファソーク",
+    "TraitProfessionalIntimidation": "プロフェッショナル(《威圧》)",
+    "TraitRangedInjection": "遠隔注入",
+    "TraitSafeguard": "防護",
+    "TraitShieldBrace": "シールド・ブレイス",
+    "TraitSpellmail": "スペルメイル",
+    "TraitSpellServer": "呪文サーバー",
+    "TraitSRO": "SRO",
+    "TraitStandardized": "標準化",
+    "TraitStarship": "宇宙船",
+    "TraitStation": "ステーション",
+    "TraitTechnomancer": "テクノマンサー",
+    "TraitVerthani": "ヴァーサニ",
+    "TraitVulkarisu": "ヴルカリス",
+    "TraitWeaponized": "武器化",
+    "TraitWornWhileSleeping": "睡眠中に着用"
   },
   "SIDEBAR": {
     "TabCombat": "エンカウントトラッカー"

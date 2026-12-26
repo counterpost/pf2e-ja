@@ -77,42 +77,53 @@
         "Title": "シャイニング・矢弾"
       },
       "DaybreakAmmunition": {
-        "Title": "デイブレイク・アミュニション"
+        "Title": "デイブレイク・アミュニション",
+        "Text": "起動済みのデイブレイク矢弾が対象に命中すると、その飛び道具は1ラウンドの間、対象を中心とする@Template[type:emanation|distance:10]の範囲に明るい光のオーラを放つ。範囲内の各クリーチャーは@Check[fortitude|dc:18]セーヴを行わなければならない。暗視を持つクリーチャーは、このセーヴに–2の状況ペナルティを受ける。"
       },
       "DisruptionAmmunition": {
         "Greater": {
-          "Title": "ディスラプション・アミュニション（グレーター）"
+          "Title": "ディスラプション・アミュニション（グレーター）",
+          "Text": "起動済みのディスラプション矢弾が対象に命中すると、その矢弾は、対象が維持している有効な呪文効果1つに対して、+20の打ち消し判定修正値で打ち消しを行う(打ち消しランク6)。"
         },
         "Major": {
-          "Title": "ディスラプション・アミュニション（メジャー）"
+          "Title": "ディスラプション・アミュニション（メジャー）",
+          "Text": "起動済みのディスラプション矢弾が対象に命中すると、その矢弾は、対象が維持している有効な呪文効果1つに対し、+28の修正値を持つ打ち消し判定を用いて打ち消しを行う(打ち消しランク9)。"
         },
         "Normal": {
-          "Title": "ディスラプション・アミュニション"
+          "Title": "ディスラプション・アミュニション",
+          "Text": "起動されたディスラプション矢弾が対象に命中すると、その矢弾は、対象が維持している有効な呪文効果1つに対し、+11の打ち消し判定修正値(打ち消しランク3)で打ち消しを行う。"
         }
       },
       "EscalationAmmunition": {
-        "Title": "エスカレーション・アミュニション"
+        "Title": "エスカレーション・アミュニション",
+        "Text": "命中した場合、対象は@Check[fortitude|dc:30|name:Escalation Ammunition]セーヴを行わなければならない。失敗の場合、対象は、その後1分以内に呪文または魔法効果に対して次に行うセーヴィング・スローを2回ロールし、悪い方の結果を採用する。@UUID[Compendium.pf2e.equipment-effects.Item.qMqygrD5lJyd5UYM]{効果: エスカレーション・アミュニション}"
       },
       "GravebaneAmmunition": {
         "Greater": {
-          "Title": "グレイブベイン・アミュニション（グレーター）"
+          "Title": "グレイブベイン・アミュニション（グレーター）",
+          "Text": "対象は生命ダメージを受けた場合、@Check[fortitude|dc:27|options:inflicts:enfeebled]セーヴを行わなければならず、成功しなければあなたの次のターン開始時まで@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱 1}状態(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱 2}状態)となる。"
         },
         "Normal": {
-          "Title": "グレイブベイン・アミュニション"
+          "Title": "グレイブベイン・アミュニション",
+          "Text": "対象は、生命ダメージを受けた場合、@Check[fortitude|dc:19|options:inflicts:enfeebled]セーヴに成功しなければ、あなたの次のターン開始時まで@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱 1}状態となる(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱 2}状態となる)。"
         }
       },
       "MagekillerBullet": {
-        "Title": "メイジキラー・バレット"
+        "Title": "メイジキラー・バレット",
+        "Text": "以後1週間、影響を受けた対象が呪文を発動するたびに、その対象は@Check[flat|dc:11]を行わなければならない。失敗の場合、その対象は@Damage[2d12[force]]のダメージを受ける。"
       },
       "ShatterpointAmmunition": {
         "Greater": {
-          "Title": "シャッターポイント・アミュニション（グレーター）"
+          "Title": "シャッターポイント・アミュニション（グレーター）",
+          "Text": "対象の硬度が8以下なら、矢弾が与えるダメージはそれを無視する。さらに、対象は@Damage[2d8[persistent,sonic]]のダメージを受ける。"
         },
         "Major": {
-          "Title": "シャッターポイント・アミュニション（メジャー）"
+          "Title": "シャッターポイント・アミュニション（メジャー）",
+          "Text": "矢弾が与えるダメージは、対象の硬度が12以下なら、それを無視する。加えて、対象は@Damage[3d8[persistent,sonic]]のダメージを受ける。"
         },
         "Normal": {
-          "Title": "シャッターポイント・アミュニション"
+          "Title": "シャッターポイント・アミュニション",
+          "Text": "対象の硬度が4以下の場合、矢弾が与えるダメージはそれを無視する。さらに、対象は@Damage[1d8[persistent,sonic]]のダメージを受ける。"
         }
       }
     },
@@ -244,7 +255,11 @@
         "Wave": "波",
         "Web": "蜘蛛の巣",
         "Wing": "翼",
-        "Wrap": "巻きつき"
+        "Wrap": "巻きつき",
+        "IceShell": "氷の殻",
+        "LurkerClaw": "ラーカーの爪",
+        "PricklyVine": "棘のある蔓",
+        "VoidFrond": "虚無の葉"
       },
       "CosmicForm": {
         "Moon": "月",
@@ -355,7 +370,10 @@
       },
       "PlantForm": {
         "ChoiceSet": {
-          "Arboreal": "アーボリアル"
+          "Arboreal": "アーボリアル",
+          "Flytrap": "フライトラップ",
+          "Moonflower": "ムーンフラワー",
+          "VoidPalm": "ヴォイド・パーム"
         }
       }
     },
@@ -883,6 +901,14 @@
       "TargetNumber": {
         "Multiple": "複数の対象",
         "Single": "単一の対象"
+      },
+      "CoinFlip": {
+        "Heads": "表",
+        "Tails": "裏"
+      },
+      "Time": {
+        "Daytime": "昼間",
+        "Nighttime": "夜間"
       }
     },
     "HazardAbility": {
@@ -956,7 +982,19 @@
         "Treerazer": "ツリーレイザー",
         "UnholyBludgeoningPiercingSlashing": "アンホーリーの殴打、刺突、および斬撃ダメージ",
         "VoidZonKuthonFollowers": "ゾン＝クーソンの信者からの虚無",
-        "WispVulnerabilities": "ウィスプの弱点"
+        "WispVulnerabilities": "ウィスプの弱点",
+        "AuditorySpellsActions": "聴覚のトレイトを持つ呪文とアクション",
+        "FatiguedFromStarvationOrThirst": "疲労状態(飢餓または渇きの効果による)",
+        "NonMagicalPhysical": "魔法でない物理ダメージ",
+        "PersistentAcid": "持続酸",
+        "PersistentFire": "持続火炎",
+        "PersistentWassailing": "持続する酒宴",
+        "PositiveEmotions": "肯定的な感情",
+        "SkeletonCrew": "スケルトン・クルー",
+        "SpiritFromFiends": "フィーンドからのスピリットダメージ",
+        "Starvation": "飢餓",
+        "Thirst": "渇き",
+        "UnholyCreaturesEffects": "アンホーリーのクリーチャーおよび効果からのダメージ"
       }
     },
     "Mutagens": {
@@ -969,6 +1007,21 @@
       },
       "SereneMutagen": {
         "PenaltyLabel": "セリーン・ミュータジェン — 攻撃的な呪文の発動"
+      },
+      "MartialMayhemMutagen": {
+        "Major": {
+          "CriticalSuccessNote": "あなたが近接攻撃ロールにクリティカル成功すると、対象はさらにあなたの次のターン開始時まで@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない 1}状態となる。"
+        },
+        "FailureNote": "あなたが近接攻撃ロールに失敗した場合、あなたはあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない 1}状態となる。",
+        "SuccessNote": "あなたが近接攻撃ロールに成功すると、対象は、あなたの次のターン開始前にあなたがその対象に対して行う次の攻撃ロールに対して、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。"
+      },
+      "MegaphoneMutagen": {
+        "RangeNote": {
+          "Greater": "聴覚のトレイトを持つあなたのアクションと呪文の射程が20フィート増加する。",
+          "Lesser": "あなたの聴覚のトレイトを持つアクションと呪文の射程が10フィート増加する。",
+          "Major": "あなたの聴覚のトレイトを持つアクションと呪文の射程が40フィート増加する。",
+          "Moderate": "あなたの聴覚のトレイトを持つアクションと呪文の射程が15フィート増加する。"
+        }
       }
     },
     "NPCAbility": {
@@ -1078,7 +1131,7 @@
           "Name": "ブラックフロスト・ブレス"
         },
         "IceClimb": {
-          "Name": "氷の〈登攀〉"
+          "Name": "アイス・クライム"
         },
         "MindburningGaze": {
           "Name": "マインドバーニング・ゲイズ"
@@ -1207,7 +1260,11 @@
               "WolfDire": "ダイア・ウルフ",
               "Wasp": "ワスプ",
               "WormCave": "ケイブ・ワーム",
-              "Snake": "スネーク"
+              "Snake": "スネーク",
+              "BatSmall": "小型のバット",
+              "InsectSmall": "小型の昆虫",
+              "Squirrel": "スクワレル",
+              "SquirrelFlyingGiant": "フライング・ジャイアント・スクワレル"
             },
             "Tiny": "超小型の動物"
           },
@@ -1339,7 +1396,8 @@
             "Ujdavipr": {
               "Scout": "スカウト"
             }
-          }
+          },
+          "Selkie": "セルキー"
         },
         "Label": "現在の形態"
       },
@@ -1520,7 +1578,7 @@
         "TerrorizingSwing": "そのクリーチャーが@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態であり、かつダメージを受ける場合、追加で2d10のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態にノックダウンされる。"
       },
       "DeadFaine": {
-        "TargetFeintOrTraitorousBetrayal": "〈フェイント〉または「裏切りの背信」により対象が体勢を崩している"
+        "TargetFeintOrTraitorousBetrayal": "〈フェイント〉またはトレータラス・ビトレイアルにより対象が無防備状態である"
       },
       "DemonInfuseWeapons": "悪ダメージの代わりに混沌ダメージを与える",
       "DespairDragon": {
@@ -1857,7 +1915,7 @@
           "Name": "グレイブナイトの盾"
         },
         "PhantomMount": {
-          "Name": "幻影の〈騎乗〉"
+          "Name": "ファントム・マウント"
         },
         "PortentousGlare": {
           "Name": "不吉なにらみつけ"
@@ -2078,7 +2136,7 @@
           "Name": "生命吸収"
         },
         "StealSoul": {
-          "Name": "魂の〈盗み〉"
+          "Name": "スティール・ソウル"
         },
         "UnholyTouch": {
           "Name": "邪悪なる接触"
@@ -2288,7 +2346,8 @@
           "Name": "ミシック機動力"
         },
         "MythicPower": {
-          "Name": "ミシックパワー"
+          "Name": "ミシックパワー",
+          "Addendum": "そのクリーチャーは3ポイントのミシックポイントのプールを持ち、それらのミシックポイントを消費してこのアクションを使用できる。"
         },
         "MythicResilience": {
           "Name": "ミシック執念"
@@ -2379,7 +2438,9 @@
         },
         "Kagekuma": {
           "Bundle": {
-            "ManifestLabel": "マニフェスト"
+            "ManifestLabel": "マニフェスト",
+            "Label": "束",
+            "ShedLabel": "脱ぎ捨て"
           }
         }
       },
@@ -2490,7 +2551,7 @@
           "Name": "フィーンドの突き"
         },
         "MonitorEscape": {
-          "Name": "モニターの〈エスケープ〉"
+          "Name": "モニター・エスケープ"
         }
       },
       "PlanarScion": {
@@ -2824,7 +2885,8 @@
         "InspireEnvoyEffectAC": "ACへのボーナス",
         "InspireEnvoyEffectAttack": "攻撃へのボーナス",
         "InspireEnvoyEffectChoice": "付与された効果",
-        "InspireEnvoyEffectPercWillCha": "意志セーヴ、《知覚》、および魅力基準のスキル判定へのボーナス"
+        "InspireEnvoyEffectPercWillCha": "意志セーヴ、《知覚》、および魅力基準のスキル判定へのボーナス",
+        "InspireEnvoyArchdragon": "ソブリン・アークドラゴン"
       },
       "SpawnOfRovagug": {
         "AbsoluteRegeneration": {
@@ -2842,7 +2904,7 @@
           "Name": "伝染性胞子"
         },
         "FungalArmor": {
-          "Name": "ファンガル・鎧"
+          "Name": "ファンガル・アーマー"
         },
         "PotentPoison": {
           "Name": "強力な毒"
@@ -2865,7 +2927,7 @@
           "Name": "共鳴する恐怖"
         },
         "VanishingLeap": {
-          "Name": "消失の〈跳躍〉"
+          "Name": "ヴァニッシング・リープ"
         }
       },
       "StargutHydra": {
@@ -3113,7 +3175,7 @@
           "Name": "精神縛り"
         },
         "MistEscape": {
-          "Name": "霧の〈エスケープ〉"
+          "Name": "ミスト・エスケープ"
         },
         "MortalShield": {
           "Name": "定命の者の盾"
@@ -3146,7 +3208,7 @@
           "Name": "死後硬直"
         },
         "ShadowEscape": {
-          "Name": "シャドウの〈エスケープ〉"
+          "Name": "シャドウ・エスケープ"
         },
         "ShadowForm": {
           "Name": "シャドウの形態"
@@ -3373,6 +3435,96 @@
       "Shivver": {
         "Gibbering": {
           "Name": "ギバリング"
+        },
+        "Horned": {
+          "Name": "有角"
+        }
+      },
+      "AugstenArudora": {
+        "BullyTheBully": {
+          "BullyingCommand": "アウグステンはブリー・ザ・ブリーにより、ブリーイング・コマンドを使用できない。"
+        }
+      },
+      "BastardhallPhantom": {
+        "SupportRank": {
+          "Prompt": "支援ランクを選択する。",
+          "RequirementAddendum": {
+            "RankOne": "この能力には支援ランク1が必要である。"
+          },
+          "Label": "支援ランク"
+        }
+      },
+      "CaydserrisArudora": {
+        "FearfulClaw": "フィアフル・クロー"
+      },
+      "Deravon": {
+        "HelmDependent": {
+          "Note": "この能力はデラヴォンズ・ヘルムを装備していなければ使用できない",
+          "RollOptionLabel": "デラヴォンズ・ヘルムを装備中"
+        }
+      },
+      "Kappa": {
+        "HeadBowl": {
+          "Spilled": "頭の皿の水がこぼれた"
+        }
+      },
+      "Loblobi": {
+        "UnflappableSelfImportance": {
+          "Flattery": "アンフラッパブル・セルフインポータンス — お世辞"
+        }
+      },
+      "Poludnica": {
+        "NoondayDemon": {
+          "CompleteDarkness": "完全な暗闇の中"
+        },
+        "SunstrokeHaze": {
+          "Zenith": "太陽が天頂にある"
+        }
+      },
+      "SanctumKnight": {
+        "AeonStar": {
+          "Black": {
+            "Label": "ブラック・イーオン・スター",
+            "RollOptionLabel": "ブラック・イーオン・スターを使用済み"
+          },
+          "Gold": {
+            "Label": "ゴールド・イーオン・スター",
+            "RollOptionLabel": "ゴールド・イーオン・スターを使用済み"
+          },
+          "Green": {
+            "Label": "グリーン・イーオン・スター",
+            "RollOptionLabel": "グリーン・イーオン・スターを使用済み"
+          },
+          "White": {
+            "Label": "ホワイト・イーオン・スター",
+            "RollOptionLabel": "ホワイト・イーオン・スターを使用済み"
+          }
+        }
+      },
+      "SedacthyWarband": {
+        "FrenziedFeast": {
+          "Label": "フレンジード・フィースト — ダメージを与えた敵の数"
+        }
+      },
+      "Selkie": {
+        "SealskinCoat": {
+          "RollOptionLabel": "シールスキン・コートが破壊されている"
+        }
+      },
+      "Shulgurk": {
+        "AnadiPoison": {
+          "Label": "アナディの毒",
+          "Text": "<p><strong>セーヴィング・スロー</strong>@Check[fortitude|dc:17]</p><p><strong>最大持続時間</strong>4ラウンド</p><p><strong>第1段階</strong>@Damage[1d6[poison]]ダメージと@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態(1ラウンド)</p><p><strong>第2段階</strong>@Damage[1d6[poison]]ダメージ、無防備状態、および@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない 1}状態(1ラウンド)</p>"
+        }
+      },
+      "VatNeedler": {
+        "GenerateBomb": {
+          "Note": "対象と飛散の半径内にいるすべてのクリーチャーは、@Check[fortitude|dc:26|options:area-effect,inflicts:sickened]セーヴを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調 1}状態となる(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調 2}状態となる)。飛散のみを受けるクリーチャーは、その頑健セーヴに+2の状況ボーナスを得る。"
+        }
+      },
+      "Voldrak": {
+        "FrightfulPresence": {
+          "ToggleLabel": "フライトフル・プレゼンス — 水中"
         }
       }
     },
@@ -3770,7 +3922,8 @@
       "BaseSpeed": {
         "FIELDS": {
           "force": {
-            "label": "強制"
+            "label": "強制",
+            "hint": "この移動速度を、他の値より高い場合にのみ適用するのではなく、他の値に優先して適用するかどうか。0を含む、より低い値も使用できる。"
           }
         }
       }
@@ -4091,7 +4244,12 @@
       "WaterOrMud": "水または泥の中",
       "Weave": "織物を行う時",
       "Wilderness": "荒野の中",
-      "Woodworking": "木工"
+      "Woodworking": "木工",
+      "DifficultTerrainOrUnevenSurface": "移動困難地形または不安定な足場",
+      "DownhillSurface": "下り斜面",
+      "Land": "陸上",
+      "Natural": "自然地形内",
+      "NormalSurface": "通常の表面"
     },
     "SpecificLore": {
       "Architecture": "建築《専門知識》",
@@ -4261,7 +4419,44 @@
       "Wisp": "ウィスプ《専門知識》",
       "XinEdasseril": "シン＝エダセリル《専門知識》",
       "Zevgavizeb": "ゼヴガヴィゼブ《専門知識》",
-      "Zombie": "ゾンビ《専門知識》"
+      "Zombie": "ゾンビ《専門知識》",
+      "AbsalomStation": "アブサロム・ステーション《専門知識》",
+      "Akiton": "アキトン《専門知識》",
+      "Algollthu": "アルゴルス《専門知識》",
+      "Aroden": "エイローデン《専門知識》",
+      "Aucturn": "オークターン《専門知識》",
+      "Augmentation": "身体改造《専門知識》",
+      "Corporate": "企業《専門知識》",
+      "Deskari": "デスカリ《専門知識》",
+      "Devourer": "デヴァウラー《専門知識》",
+      "Diaspora": "ディアスポラ《専門知識》",
+      "Fashion": "ファッション《専門知識》",
+      "FirstOnes": "始祖《専門知識》",
+      "GhostLevels": "ゴースト・レベル《専門知識》",
+      "Gladatorial": "剣闘士《専門知識》",
+      "History": "歴史《専門知識》",
+      "Infosphere": "インフォスフィア《専門知識》",
+      "Junker": "ジャンカー《専門知識》",
+      "Liavara": "リアヴァラ《専門知識》",
+      "Lissala": "リッサーラ《専門知識》",
+      "Loremaster": "ロアマスター《専門知識》",
+      "Market": "市場《専門知識》",
+      "Media": "メディア《専門知識》",
+      "PhysicalScience": "物理科学《専門知識》",
+      "Piracy": "海賊《専門知識》",
+      "PlaneOfAir": "風の元素界《専門知識》",
+      "PlaneOfEarth": "地の元素界《専門知識》",
+      "PlaneOfFire": "火の元素界《専門知識》",
+      "PlaneOfMetal": "金属の元素界《専門知識》",
+      "PlaneOfWater": "水の元素界《専門知識》",
+      "PlaneOfWood": "木の元素界《専門知識》",
+      "Salvage": "サルベージ《専門知識》",
+      "SalvationsEnd": "サルヴェイションズ・エンド《専門知識》",
+      "StarfinderSociety": "スターファインダー協会《専門知識》",
+      "StarstoneReactor": "スターストーン反応炉《専門知識》",
+      "Technology": "テクノロジー《専門知識》",
+      "Vesk8": "ヴェスク-8《専門知識》",
+      "Vidgame": "ビデオゲーム《専門知識》"
     },
     "SpecificRule": {
       "Acrobat": {
@@ -4286,7 +4481,7 @@
           }
         },
         "RecallKnowledge": {
-          "SuccessBetterAdditionalInformation": "あなたがa 判定 to Recall Knowledgeに成功したとき、you gain additional information or context. When you critically succeed at a Recall Knowledge 判定, at the GM's discretion you might gain even more additional information or context than normal。"
+          "SuccessBetterAdditionalInformation": "あなたが〈思い出す〉ための判定に成功したとき、あなたは追加の情報または背景を得る。あなたが〈思い出す〉判定にクリティカル成功したとき、GMの裁量で、あなたは通常よりさらに多くの追加の情報または背景を得ることがある。"
         },
         "Squeeze": {
           "CriticalFailureSuccessBetter": "あなたが〈無理矢理入り込む〉ための判定でクリティカル失敗をロールしたとき、あなたは代わりに失敗を得る。また、あなたが成功をロールしたとき、あなたは代わりにクリティカル成功を得る。"
@@ -4397,7 +4592,7 @@
       },
       "AldoriDuelist": {
         "AldoriSwordlord": {
-          "Note": "|||あなたがアルドリ・デュエリング・ソードでクリーチャーへの〈ストライク〉に成功するたび、あなたは1ラウンドの間持続する5一時的ヒットポイント(クリティカル成功の場合は10一時的ヒットポイント)を得る。@UUID[Compendium.pf2e.feat-effects.Item.eJyyBqrXLOE4R9JI]{効果：アルドリ・ソードロード(一時的ヒットポイント)}。|||"
+          "Note": "あなたがアルドリ・デュエリング・ソードでクリーチャーへの〈ストライク〉に成功するたび、あなたは1ラウンドの間持続する5の一時的ヒットポイント(クリティカル成功の場合は10の一時的ヒットポイント)を得る。@UUID[Compendium.pf2e.feat-effects.Item.eJyyBqrXLOE4R9JI]{効果：アルドリ・ソードロード(一時的ヒットポイント)}。"
         },
         "DuelistsEdge": {
           "Note": "あなたは即座にアルドリ・デュエリング・ソードを抜くために〈扱う〉を行うことができる。"
@@ -4460,8 +4655,9 @@
       },
       "AnimalSkin": {
         "BracersOfArmor": "動物・スキン(ブレイサーズ・オヴ・鎧着用)",
-        "ExplorersClothing": "動物・スキン(冒険者衣服相当)",
-        "MageArmor": "動物・スキン(メイジ・鎧適用)"
+        "ExplorersClothing": "アニマル・スキン(エクスプローラーズ・クロージング着用時)",
+        "MageArmor": "アニマル・スキン(メイジ・アーマー使用時)",
+        "BandsOfForce": "アニマル・スキン(バンズ・オブ・フォース着用時)"
       },
       "Animist": {
         "ChanneledProtection": {
@@ -4788,7 +4984,11 @@
         "Head": "頭",
         "Legs": "脚",
         "Torso": "胴体",
-        "Bones": "骨"
+        "Bones": "骨",
+        "Joints": "関節",
+        "Muscles": "筋肉",
+        "Prompt": "身体部位を選択する。",
+        "Wrists": "手首"
       },
       "BonusLabel": {
         "NegativeOne": "-1",
@@ -4960,6 +5160,9 @@
       "Centaur": {
         "MentorOfLegends": {
           "Description": "通常の効果に加えて、この呪文はあなたのレベルの半分に等しい一時的ヒットポイントも与える。あなたはこの呪文をあなた自身に発動することはできない。"
+        },
+        "StarshotArrow": {
+          "Note": "命中した場合、対象は[[/r 2d4 #Starshot Arrow Duration]]{2d4ラウンド}の間、各移動速度に–10フィートの状況ペナルティを受ける。ただし、その〈ストライク〉がクリティカルヒットであった場合は、代わりに移動不能状態となる。対象は〈扱う〉アクションを費やすことで、絡みを解いて脱出できる。@UUID[Compendium.pf2e.feat-effects.Item.DlCxZAOFmppft3Lh]{効果: スターショット・アロー}"
         }
       },
       "Champion": {
@@ -5173,7 +5376,7 @@
         },
         "PerceptionMastery": {
           "barbarian": {
-            "Description": "|||あなたの本能が、それぞれの感覚をさらに研ぎ澄ます。あなたの《知覚》の習熟ランクはマスターに上昇する。|||"
+            "Description": "あなたの本能が、それぞれの感覚をさらに研ぎ澄ます。あなたの《知覚》の習熟ランクはマスターに上昇する。"
           },
           "bard": {
             "Description": "あなたは鋭い意識と細部への注意力を身に付けた。あなたの《知覚》の習熟ランクはマスターに上昇する。"
@@ -5339,6 +5542,15 @@
           },
           "runesmith": {
             "Description": "あなたは武器の複雑さを学ぶことにあなた自身を捧げてきた。単純武器、軍用武器、および素手攻撃のあなたの習熟ランクはエキスパートに上昇する。"
+          },
+          "necromancer": {
+            "Description": "あなたは、あなたの武器の扱いを細部まで学ぶことにあなた自身を捧げてきた。あなたの単純武器と素手攻撃に対する習熟ランクはエキスパートに上昇する。"
+          }
+        },
+        "MediumArmorExpertise": {
+          "GeneralDescription": "あなたは攻撃からあなた自身をよりうまく守る方法を学んだ。軽装鎧、中装鎧、および鎧なし防御に対するあなたの習熟ランクがエキスパートに上昇する。",
+          "inventor": {
+            "Description": "あなたが中装または重装の鎧発明品を有している場合、あなたは自身の鎧発明品でクリティカル・スペシャライゼーションの効果を利用できるようになる。"
           }
         }
       },
@@ -5406,6 +5618,16 @@
         },
         "SharedReplenishment": {
           "Note": "あなたは「戦の補給」による一時的ヒットポイントを、あなた自身が獲得する代わりに、10フィート以内にいる味方に与えることができる。"
+        },
+        "SacredDefense": {
+          "ReligionDCThirty": "DC30《宗教》",
+          "ReligionDCForty": "DC40《宗教》"
+        },
+        "SelectiveEnergy": {
+          "ItemAlterationNote": "あなたは範囲内の最大5体のクリーチャーを指定できる。それらのクリーチャーはその呪文の対象とならない。"
+        },
+        "VoidSiphon": {
+          "Note": "あなたが発動した<em>ハーム</em>呪文に対するセーヴにクリティカル失敗した生きているクリーチャーは、すべて@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗 1}状態となる。"
         }
       },
       "Commander": {
@@ -5439,8 +5661,8 @@
         "Sickened": {
           "AllowEatOrDrink": "あなたは「不調」状態のときでも飲食を行うことができる。",
           "Reduce": {
-            "criticalSuccess": "あなたがa 頑健セーヴ to reduce your @UUID[Compendium.pf2e.conditionitems.アイテム.fesd1n5eVhpCSS18]{不調} valueにクリティカル成功したとき、you reduce it by 3。",
-            "success": "あなたがa 頑健セーヴ to reduce your @UUID[Compendium.pf2e.conditionitems.アイテム.fesd1n5eVhpCSS18]{不調} valueに成功したとき、you reduce it by 2。"
+            "criticalSuccess": "あなたの@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態の値を減らすための頑健セーヴにあなたがクリティカル成功したとき、あなたはその値を3減少させる。",
+            "success": "あなたの@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態の値を減らすための頑健セーヴにあなたが成功したとき、あなたはその値を2減少させる。"
           }
         }
       },
@@ -5458,7 +5680,7 @@
       "Copaxi": {
         "AggressiveAntlersStrike": "枝角",
         "RepurposeMysticPower": {
-          "Note": "|||あなたが呪文または魔法効果に対するセーヴィング・スローに成功するたびに、あなたは呪文のランクの2倍に等しい一時的ヒットポイントを獲得する。それが呪文でない場合は、その魔法効果のレベルに等しい一時的ヒットポイントを獲得する。この一時的ヒットポイントはあなたの次のターン終了時まで持続する。|||"
+          "Note": "あなたが呪文または魔法効果に対するセーヴィング・スローに成功するたびに、あなたは呪文のランクの2倍に等しい一時的ヒットポイントを獲得する。それが呪文でない場合は、その魔法効果のレベルに等しい一時的ヒットポイントを獲得する。この一時的ヒットポイントはあなたの次のターン終了時まで持続する。"
         }
       },
       "Convergent": {
@@ -5619,8 +5841,9 @@
         "Prompt": "ドラゴンを選択する。",
         "ScalesOfTheDragon": {
           "BracersOfArmor": "竜の鱗 w/ 鎧の腕輪",
-          "ExplorersClothing": "竜の鱗 w/ 冒険者の衣服",
-          "MageArmor": "竜の鱗 w/ 魔道士の鎧"
+          "ExplorersClothing": "スケールズ・オブ・ザ・ドラゴン(エクスプローラーズ・クロージング着用時)",
+          "MageArmor": "スケールズ・オブ・ザ・ドラゴン(メイジ・アーマー使用時)",
+          "BandsOfForce": "スケールズ・オブ・ザ・ドラゴン(バンズ・オブ・フォース着用時)"
         }
       },
       "Dragonblood": {
@@ -5656,8 +5879,9 @@
         },
         "ScalyHide": {
           "BracersOfArmor": "鱗の〈隠れる〉(Bracers of鎧着用時)",
-          "ExplorersClothing": "鱗の〈隠れる〉(Explorer's Clothing着用時)",
-          "MageArmor": "鱗の〈隠れる〉(Mage鎧使用時)"
+          "ExplorersClothing": "スケーリー・ハイド(エクスプローラーズ・クロージング着用時)",
+          "MageArmor": "スケーリー・ハイド(メイジ・アーマー使用時)",
+          "BandsOfForce": "スケーリー・ハイド(バンズ・オブ・フォース着用時)"
         }
       },
       "Dragonet": {
@@ -5847,7 +6071,7 @@
           "RollOptionLabel": "錬金術爆弾による〈ストライク〉の失敗"
         },
         "AmphisbaenaHandwraps": {
-          "TwinVenomStrikeLabel": "アンフィスバエナ・ハンドラップ — ツイン・ヴェノム・〈ストライク〉"
+          "TwinVenomStrikeLabel": "アンフィスバエナ・ハンドラップ — ツイン・ヴェノム・ストライク"
         },
         "ArachnidHarness": {
           "ClimbWithAllLimbs": "すべての四肢を用いた〈登攀〉"
@@ -6015,7 +6239,7 @@
           "WyrmhideLabel": "竜皮"
         },
         "GlacierHammer": {
-          "ToggleLabel": "グレイシャー・槌 — つららの生成"
+          "ToggleLabel": "グレイシャー・ハンマー — つららの生成"
         },
         "GoldenGreaves": {
           "ToggleLabel": "ゴールデン・グリーヴズ — 頑健および反応の DCを増加する"
@@ -6104,7 +6328,7 @@
           "TranscendentShot": "スクリーミング・ピニオン――超越射撃"
         },
         "SerpentDagger": {
-          "Note": "あなたがan attack roll with the <em>serpent dagger</em>にクリティカル成功したとき、the target becomes @UUID[Compendium.pf2e.conditionitems.アイテム.fesd1n5eVhpCSS18]{不調 1} unless it succeeds at a @判定[fortitude|dc:19] save。"
+          "Note": "あなたが<em>サーペント・ダガー</em>による攻撃ロールにクリティカル成功したとき、対象は@Check[fortitude|dc:19]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調 1}状態となる。"
         },
         "ShardOfSelfDestruction": {
           "Note": "あなたも@Damage[1d6[bleed]]ダメージを受ける。"
@@ -6163,7 +6387,8 @@
         },
         "CommandersSignet": {
           "General": {
-            "Label": "ジェネラルズ・シグネット"
+            "Label": "ジェネラルズ・シグネット",
+            "EffectLabel": "効果: ジェネラルズ・シグネット"
           }
         },
         "Variety": {
@@ -6172,6 +6397,80 @@
           "Major": "メジャー",
           "Moderate": "モデレート",
           "Normal": "通常"
+        },
+        "AssassinsGarrote": {
+          "TrainedGrapple": "あなたが訓練済みであるアサシンズ・ギャロットを使ってクリーチャーに組み付いている場合、そのクリーチャーは掴まれている状態である限り窒息し始める。",
+          "TrainedDamage": "アサシンズ・ギャロットによって掴まれている状態のクリーチャーは、あなたがアサシンズ・ギャロットでそのクリーチャーにダメージを与えるたびに、1ラウンド分の空気を失う(あなたがクリティカルヒットを出した場合にそのクリーチャーが失う空気に加えて)。"
+        },
+        "BallLightningCannon": {
+          "TrainedAreaFireDamage": "〈範囲射撃〉は、爆発内で反応セーヴに失敗した(またはクリティカル失敗した)各クリーチャーから、10フィート以内にいて、その範囲射撃によるダメージをまったく受けない最も近いクリーチャーへと弧を描いて飛び、そのクリーチャーに@Damage[(@item.system.damage.dice)[electricity]]のダメージを与える。"
+        },
+        "BioticEqualizer": {
+          "TrainedStrike": "あなたが単体のクリーチャーに対して遠隔〈ストライク〉を行う場合、消費量は1である。"
+        },
+        "BonebloomRose": {
+          "ToggleLabel": "ボーンブルーム・ローズ — 一時的ヒットポイントが1以上残っている"
+        },
+        "CarverCutter": {
+          "ChopDown": {
+            "Label": "カーバーカッター — チョップ・ダウン",
+            "Note": "命中した場合、そのクリーチャーは1分の間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない 1}状態となる。"
+          }
+        },
+        "Chair": {
+          "ToggleLabel": "車椅子に座っている"
+        },
+        "ChimerasClaw": {
+          "CatHead": "叫ぶ猫の頭",
+          "DragonHead": "ホーンド・ドラゴンの頭",
+          "GoatHead": "鼻を鳴らすヤギの頭"
+        },
+        "Electroflail": {
+          "TrainedCriticalTrip": "あなたがエレクトロフレイルに訓練済みである場合、あなたが〈足払い〉でクリティカルヒットした際、あなたは、あなたの対象が構えているテックアイテム1つ(対象がテックトレイトを持つ場合は、その対象自身)に、あなたの武器ダイス数の2倍に等しい値の@UUID[Compendium.sf2e.conditions.Item.6A2QDy8wRGCVQsSd]{誤作動}状態を付与する。",
+          "TrainedCriticalHit": "あなたは、あなたの対象が構えているテックアイテム1つ(その対象がテックトレイトを持つ場合は、対象自身)に、あなたの武器ダイス数の2倍に等しい値の@UUID[Compendium.sf2e.conditions.Item.6A2QDy8wRGCVQsSd]{誤作動}状態を付与する。"
+        },
+        "Fearcutter": {
+          "Note": "あなたが<em>フィアカッター</em>でアンホーリートレイトを持つクリーチャーにクリティカルヒットしたとき、対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている 1}状態となる。"
+        },
+        "Fetters": {
+          "Note": "あなたは手作業アクションを使用するたびに@Check[flat|dc:11|name:Fetters|showDC:all]に成功しなければならず、そうでなければそのアクションは失敗する。"
+        },
+        "FiendishTeleportation": {
+          "RollOptionLabel": "フィーンディッシュ・テレポーテーション — あなたの移動によって誘発されたリアクションに対する防御"
+        },
+        "FractalHook": {
+          "TrainedStrike": "あなたが継続ダメージを受けているクリーチャーに〈ストライク〉を行った場合、そのクリーチャーはフラットチェックで20(または、特に適切な種類の援助を受けている場合は15)を出さない限り、継続ダメージから回復しない。この効果はあなたの次のターン終了時まで持続する。"
+        },
+        "IrisOfTheSky": {
+          "RollOptionLabel": "アイリス・オブ・ザ・スカイ - シアー・ザ・スカイ"
+        },
+        "KinburisSandalsOfBounding": {
+          "LightFootedBoundLabel": "キンブリズ・サンダルズ・オブ・バウンディング — ライトフッテッド・バウンド"
+        },
+        "KnuckleSheller": {
+          "UntrainedAttack": "あなたは1の殴打ダメージを受け、あなたのヒットポイントが最大値まで回復するまで、その手を再び使用できない。"
+        },
+        "Manacles": {
+          "WristsNote": "あなたは手作業アクションを使用するたびに@Check[flat|dc:5|name:Manacles|showDC:all]を行わなければならず、それに成功しなければ、そのアクションは失敗する。"
+        },
+        "PlasmaPike": {
+          "FulminatingPike": "フルミネイティング・パイク"
+        },
+        "ResoluteMindWrap": {
+          "ShieldThoughts": {
+            "Label": "レゾリュート・マインド・ラップ — シールド・ソーツ",
+            "Text": "あなたがこのセーヴィング・スローに成功した場合、<em>レゾリュート・マインド・ラップ</em>が与える精神ダメージに対する耐性は、1分の間10に増加する。@UUID[Compendium.pf2e.equipment-effects.Item.sbxGrVdEsYZ5KiCj]{効果: シールド・ソーツ}"
+          }
+        },
+        "SpiderGun": {
+          "CriticalSpecialization": "<em>スパイダー・ガン</em>は、クリティカル・スペシャライゼーション効果を加えない。"
+        },
+        "SuperchargedDynafan": {
+          "Title": "スーパーチャージド・ダイナファン",
+          "TrainedStrike": "この武器は、1分持続するチャージを1得る(最大3)。"
+        },
+        "VoidCutlass": {
+          "ToggleLabel": "ヴォイド・カトラス — 対象は虚無ダメージに対する完全耐性を持つ"
         }
       },
       "EternalLegend": {
@@ -6230,7 +6529,7 @@
             "GrievousToggle": "天下無双 — グリーヴァス・ルーンのクリティカル・スペシャライゼーション効果を得る"
           },
           "PlundererOfTheHivesRiches": {
-            "CriticalSpecialization": "あなたがa Strikeにクリティカル成功したとき、the taste of honey fills your mouth as you plunder part of your foe's vitality for yourself, gaining temporary ヒットポイント equal to half the creature's level that last for 1分。",
+            "CriticalSpecialization": "あなたが〈ストライク〉にクリティカル成功したとき、あなたが敵の生命力の一部を自分のものとして奪い取るにつれて、あなたの口に蜂蜜の味が広がる。あなたは、そのクリーチャーのレベルの半分に等しい一時的ヒットポイントを得る。この一時的ヒットポイントは1分の間持続する。",
             "Description": "あなたがスパーク・トランセンデンスを行ったとき、羽音を立てる昆虫の群れがあなたの周囲の空気を満たし、あなたの次のターン開始時まであなたに@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}を与える。"
           },
           "RestlessAsTheTide": {
@@ -6345,7 +6644,7 @@
           "SkinHardAsHorn": {
             "CrashAgainstMe": {
               "Label": "クラッシュ・アゲインスト・ミー",
-              "Note": "あなたの持つ耐性と同じダメージ種別のダメージを与える武器を使用してあなたを攻撃しているクリーチャーが、あなたへの攻撃をミスするか、あるいは命中させたもののあなたの耐性によってダメージが0になった場合、その武器はあなたの皮膚に激しく跳ね返る。この痛烈な反響により、攻撃してきた敵は「体勢を崩した」状態になり、その敵の次のターンの開始時まで、その武器による攻撃ロールに－2の状況ペナルティを受ける。@UUID[Compendium.pf2e.feat-effects.Item.sEWwGSuXxcTl020D]{効果: クラッシュ・アゲインスト・ミー(金属音)}"
+              "Note": "あなたの持つ耐性と同じダメージ種別のダメージを与える武器を使用してあなたを攻撃しているクリーチャーが、あなたへの攻撃をミスするか、あるいは命中させたもののあなたの耐性によってダメージが0になった場合、その武器はあなたの皮膚に激しく跳ね返る。この痛烈な反響により、攻撃してきた敵は無防備状態になり、その敵の次のターンの開始時まで、その武器による攻撃ロールに－2の状況ペナルティを受ける。@UUID[Compendium.pf2e.feat-effects.Item.sEWwGSuXxcTl020D]{効果: クラッシュ・アゲインスト・ミー(金属音)}"
             },
             "Label": "角のごとき硬皮"
           },
@@ -6489,7 +6788,7 @@
           "RollOptionLabel": "元素強化構え — 対人造：ダメージ"
         },
         "KnowItAll": {
-          "Bard": "あなたがa 判定 to Recall Knowledgeに成功したとき、you gain additional information or context. When you critically succeed at a 判定 to Recall Knowledge, you get additional information or context or can ask an additional follow-up question (the GM chooses which)。",
+          "Bard": "あなたが〈思い出す〉ための判定に成功したとき、あなたは追加の情報または背景を得る。あなたが〈思い出す〉ための判定にクリティカル成功したとき、あなたは追加の情報または背景を得るか、追加の質問を1つすることができる(どちらになるかはGMが選択する)。",
           "Thaumaturge": "世にあるあらゆる噂や物語を聞いたことがあるため、あなたはそもそも何かについて聞いたことがあるなら、おそらくそれについて詳しく聞いたことがあるはずだと知っている。あなたが〈思い出す〉ための判定に成功したとき、あなたはそのトピックに関する追加の情報や背景を得る。あなたが〈思い出す〉ための判定にクリティカル成功したとき、GMの裁量により、通常よりもさらに多くの追加情報や背景を得られる場合がある。"
         },
         "LegendaryCodebreaker": {
@@ -6549,7 +6848,7 @@
           "Note": "あなたは@Damage[(ternary(gte(@actor.level,18),2,1))@item.system.damage.die[@item.system.damage.damageType]]ダメージを与える。"
         },
         "DazingBlow": {
-          "Note": "その〈ストライク〉が命中したなら、the creature must attempt a @判定[fortitude|against:class|traits:incapacitation] save against your class DC; this is an incapacitation effect.</p> <hr /> <p><strong>クリティカル成功</strong> The creature is unaffected.</p> <p><strong>成功</strong> The creature is @UUID[Compendium.pf2e.conditionitems.アイテム.dfCMdR4wnpbYNTix]{スタン 1}.</p> <p><strong>失敗</strong> The creature is @UUID[Compendium.pf2e.conditionitems.アイテム.dfCMdR4wnpbYNTix]{スタン 2}.</p> <p><strong>クリティカル失敗</strong> The creature is @UUID[Compendium.pf2e.conditionitems.アイテム.dfCMdR4wnpbYNTix]{スタン 3}。"
+          "Note": "その〈ストライク〉が命中したなら、そのクリーチャーはあなたのクラスDCに対する@Check[fortitude|against:class|traits:incapacitation]セーヴを行わなければならない。これは無力化の効果である。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン 1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン 2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン 3}状態となる。"
         },
         "DoubleSlice": {
           "SecondAttackLabel": "二刀流の2回目の攻撃"
@@ -6630,6 +6929,9 @@
             "Title": "メイジスレイヤー",
             "Text": "あなたがメイジスレイヤー・クロウで〈ストライク〉を行ったクリーチャーは、あなたのクラスDCまたは呪文DCの高い方に対して@Check[will|against:class-spell|options:inflicts:stupefied]セーヴィング・スローを行わなければならない。失敗すると、そのクリーチャーは1分の間@UUID[Compendium.sf2e.conditions.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる(クリティカル失敗の場合は@UUID[Compendium.sf2e.conditions.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる)。"
           }
+        },
+        "FormianBiotoxin": {
+          "Text": "あなたの顎による〈ストライク〉がクリティカルヒットした場合、対象は、あなたのクラスDCと呪文DCのうち高い方に対する@Check[fortitude|against:class-spell|options:inflicts:enfeebled]セーヴに成功しなければならず、失敗すると1ラウンド(クリティカル失敗の場合は1分)の間、@UUID[Compendium.sf2e.conditions.Item.MIRkyAjyBeXivMa7]{衰弱 1}状態となる。"
         }
       },
       "FortificationLikeEffect": {
@@ -6652,7 +6954,7 @@
       },
       "GameHunterDedication": {
         "TargetHuntedPrey": "対象はあなたの手配獲物である(動物、ビースト、またはドラゴンのみ)",
-        "SuccessAttack": "あなたが、自身の「狩りの獲物」が体勢を崩している間に、その獲物に対して〈ストライク〉を成功させたとき、その獲物はあなたのクラスDCに対して@Check[fortitude|against:class]セーヴィング・スローを行わなければならない。失敗すると、その獲物のすべての速度は1ラウンドの間それぞれ10フィート減少する。クリティカル失敗の場合、この効果の持続時間は1分となる。その後、その獲物は10分の間、この効果に対する一時的な完全耐性を得る。@UUID[Compendium.pf2e.feat-effects.Item.eTosCwuCMf09fYYH]{効果：ゲーム・ハンター(失敗)} @UUID[Compendium.pf2e.feat-effects.Item.lfbDqyKUMssoxUTZ]{効果：ゲーム・ハンター(クリティカル失敗)}"
+        "SuccessAttack": "あなたが、自身の手配の獲物が無防備状態である間に、その獲物に対して〈ストライク〉を成功させたとき、その獲物はあなたのクラスDCに対して@Check[fortitude|against:class]セーヴを行わなければならない。失敗すると、その獲物のすべての移動速度は1ラウンドの間それぞれ10フィート減少する。クリティカル失敗の場合、この効果の持続時間は1分となる。その後、その獲物は10分の間、この効果に対する一時的な完全耐性を得る。@UUID[Compendium.pf2e.feat-effects.Item.eTosCwuCMf09fYYH]{効果：ゲーム・ハンター(失敗)} @UUID[Compendium.pf2e.feat-effects.Item.lfbDqyKUMssoxUTZ]{効果：ゲーム・ハンター(クリティカル失敗)}"
       },
       "Ganzi": {
         "Irrepressible": {
@@ -6689,10 +6991,10 @@
           "Arctic": "敵は@Check[fortitude]セーヴィング・スローを行わなければならない。敵は2ラウンドの間、速度に－5フィートのステータスペナルティを受ける(クリティカル失敗の場合は－10フィート)。",
           "Desert": "敵は@Check[fortitude]セーヴィング・スローを行わなければならない。失敗すると、敵は水またはその他の飲料水を飲むまで@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。",
           "Forest": "枝やつるが伸びて敵の行く手を阻む。敵は@Check[reflex]セーヴィング・スローを行わなければならない。失敗すると、敵は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となる(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態となる)。",
-          "Gravelands": "あなたはsaving throws against the spells and abilities of haunts and undead creatures for 1ラウンドに+1のステータスボーナスを得る。",
+          "Gravelands": "あなたは1ラウンドの間、ホーントおよびアンデッド・クリーチャーの呪文と能力に対するセーヴィング・スローに+1のステータスボーナスを得る。",
           "Label": "地形同調",
           "Mountain": "あなたは1ラウンドの間、呪文レベルに等しい物理ダメージ(アダマンティンを除く)に対する耐性を得る。",
-          "Plains": "あなたはthe spell level for 1ラウンドに等しい一時的ヒットポイントを得る。",
+          "Plains": "あなたは1ラウンドの間、呪文レベルに等しい一時的ヒットポイントを得る。",
           "Sky": "あなたは10フィートまで〈飛行〉できる。ターン終了時にあなたが空中にいて、かつ飛行移動速度を持っていない場合、あなたは落下する。",
           "Swamp": "影響を受けた敵は、@Check[fortitude|basic]セーヴで@Damage[(max(1,floor(@item.level/2)))[persistent,poison]]ダメージを受ける。",
           "Underground": "1ラウンドの間、あなたは暗視と、15フィートまでの不正確な振動感知を得る。"
@@ -6849,6 +7151,9 @@
         "Way": {
           "Prompt": "道を選択する。",
           "Spellshot": "スペルショットの道(アーキタイプ)"
+        },
+        "Siegebreaker": {
+          "DamageNote": "この〈ストライク〉は、対象の硬度(ある場合)を10ポイント無視する。ただし、対象が〈シールド・ブロック〉を使用する場合は、代わりにその盾の硬度を10ポイント無視する。"
         }
       },
       "HalfElf": {
@@ -6861,7 +7166,7 @@
         "IncredibleLuck": {
           "Base": "あなたはハーフリングの幸運を1日1回ではなく、1時間に1回使用できる。",
           "GuidingLuck": "あなたが「導きの幸運」を持っている場合でも、あなたが《知覚》の判定または攻撃ロールに失敗したときにハーフリングの幸運を使用できるのは1日1回だけである(ただし、ハーフリングの幸運を使用したのと同じ時間内に使用することはできる)。",
-          "SharedLuck": "あなたがShared Luckを持つ場合、you can still use ハーフリング Luck on an ally instead of yourself only once per day。"
+          "SharedLuck": "あなたがシェアード・ラックを持つ場合でも、あなたがハーフリング・ラックを自分の代わりに味方に対して使用できるのは、1日に1回だけである。"
         },
         "Innocuous": {
           "Note": "あなたが〈注意をそらす〉ための《欺瞞》の判定に失敗した場合、判定でクリティカル失敗しない限り、人型クリーチャーはあなたが自分をだまそうとしていたことに気づかない。"
@@ -6931,7 +7236,8 @@
           "Scar": "オーダー・オブ・ザ・スカー",
           "Torrent": "オーダー・オブ・ザ・トーレント",
           "Wall": "オーダー・オブ・ザ・ウォール"
-        }
+        },
+        "Prompt": "ヘルナイトの騎士団を選択する。"
       },
       "HeroPointDeck": {
         "AncestralMight": {
@@ -6956,7 +7262,7 @@
           "Note": "あなたが敵を〈怯ませる〉ことに成功したとき、その敵が恐れている状態であり、かつあなたとの戦闘を継続している限り、その敵は自身の各ターンの開始時に@Damage[(ternary(gte(@actor.system.skills.intimidation.rank,4),3,ternary(gte(@actor.system.skills.intimidation.rank,3),2,1))d4)[mental]]{1d4の精神ダメージ}を受ける。あなたが《威圧》にマスターの習熟度を持っている場合、このダメージは2d4に増加し、伝説の習熟度を持っている場合、このダメージは3d4に増加する。"
         },
         "CantorianReinforcement": {
-          "Note": "あなたがa セーヴィング・スロー against a disease or poisonに成功したとき、you reduce the stage by 2 (or 1 for a virulent disease or poison), and when you critically succeed, you reduce the stage by 3 (or 2 for a virulent disease or poison)。"
+          "Note": "あなたが病気または毒に対するセーヴィング・スローに成功したとき、あなたはその段階を2(難治の病気または毒の場合は1)減少させる。クリティカル成功したときは、段階を3(難治の病気または毒の場合は2)減少させる。"
         },
         "WarConditioning": {
           "Prompt": "移動の種類を選択する。"
@@ -7121,6 +7427,9 @@
       "Izalgun": {
         "IntimidatingAthlete": {
           "Note": "あなたは30フィート以内のクリーチャー1体に対して、《運動》([[/act demoralize skill=athletics]])または《威圧》([[/act demoralize skill=intimidation]])の判定を行って@UUID[Compendium.sf2e.actions.Item.2u915NdUyQan6uKF]{〈怯ませる〉}を行うことができる。"
+        },
+        "SolidStance": {
+          "ToggleLabel": "ソリッド・スタンス — このターンに移動していない"
         }
       },
       "Jotunborn": {
@@ -7272,6 +7581,9 @@
         },
         "Glowsilk": {
           "LabelFungus": "グロウシルク・ラシュンタ(菌類)"
+        },
+        "DiplomaticRetreat": {
+          "ToggleLabel": "ディプロマティック・リトリートの対象 — DC"
         }
       },
       "LepidstadtSurgeon": {
@@ -7291,7 +7603,7 @@
           "Note": "クリティカルヒットの際、種莢が破裂し、絡み合う植物が飛び出して、対象の移動速度に1ラウンドの間、－10フィートの状況ペナルティを与える。@UUID[Compendium.pf2e.feat-effects.Item.wQDHpOKY3GZqvS2v]{効果: シードポッド}"
         },
         "ThornedSeedpod": {
-          "Note": "あなたがa seedpod Strikeにクリティカル成功したとき、vines twist and stab your foe, dealing @ダメージ[1d4[persistent,刺突]] damage。"
+          "Note": "あなたがシードポッドの〈ストライク〉にクリティカル成功したとき、蔓がねじれながらあなたの敵を突き刺し、@Damage[1d4[persistent,piercing]]のダメージを与える。"
         }
       },
       "Lich": {
@@ -7303,7 +7615,7 @@
       "LitCandle": "キャンドルが点灯している",
       "LitCandlecap": "キャンドルキャップが点灯している",
       "LitFirePoi": "ファイアー・ポイが点灯している",
-      "LitFulminatingSpear": "フルミネイティング・槍が点灯している",
+      "LitFulminatingSpear": "フルミネイティング・スピアが点灯している",
       "LitItem": "{item}が点灯している",
       "LitTorch": "トーチが点灯している",
       "Lizardfolk": {
@@ -7355,6 +7667,12 @@
         },
         "UnsheathingTheSwordLight": {
           "Note": "光で作られたあなたの剣の無数の複製があなたの周囲に降り注ぎ、あなたと〈呪文撃〉の対象を除く、対象から@Template[type:emanation|distance:10]以内の各クリーチャーに@Damage[(2*{item|flags.pf2e.rulesSelections.unsheathingTheSwordLight})[@item.system.damage.damageType]|options:area-damage,damage:material:cold-iron,damage:material:silver]ダメージを与える。"
+        },
+        "StarlitSpan": {
+          "Note": "あなたが@UUID[Compendium.pf2e.actionspf2e.Item.HbejhIywqIufrmVM]{アーケイン・カスケード}の構えをとっている間、あなたの遠隔攻撃は、あなたの味方があなたの対象に与える軽遮蔽をすべて無視する。"
+        },
+        "StudiousSpells": {
+          "Addendum": "あなたが研鑽呪文を発動したとき、あなたはこのターンの次のアクションとして、@UUID[Compendium.pf2e.actionspf2e.Item.HbejhIywqIufrmVM]{アーケイン・カスケード}をフリーアクションで使用できる。"
         }
       },
       "MantleOfTheUnwaveringHeart": {
@@ -7513,7 +7831,17 @@
         "SimpleFirearmsCrossbows": "単純火器＆クロスボウ",
         "SimpleMartialBows": "単純＆軍用ボウ",
         "SimpleMartialTwoHandedMeleeWeapons": "単純＆軍用両手用近接武器",
-        "VikingWeapons": "ヴァイキング武器"
+        "VikingWeapons": "ヴァイキング武器",
+        "AdvancedInjectionWeaponsAndKnives": "高度な注入武器およびナイフ",
+        "AdvancedBugbearWeapons": "バグベアの高度な武器",
+        "Grenades": "グレネード",
+        "MartialBugbearWeapons": "バグベアの軍用武器",
+        "MartialFadrimWeapons": "ファドリムの軍用武器",
+        "MartialInjectionWeaponsAndKnives": "軍用の注入武器およびナイフ",
+        "MartialTechWeapons": "軍用テック武器",
+        "PeacekeeperHeavy": "ピースキーパーの重鎧",
+        "PeacekeeperMedium": "ピースキーパーの中型鎧",
+        "PeakeeperWeapons": "ピースキーパーの武器"
       },
       "MechanicalSymbiosis": {
         "CriticalFailureNote": "あなたは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン 2}状態となる",
@@ -7589,8 +7917,9 @@
       },
       "MountainStance": {
         "BracersOfArmor": "山流の構え(ブレイサーズ・オヴ・鎧着用時)",
-        "ExplorersClothing": "山流の構え(冒険者の衣服着用時)",
-        "MageArmor": "山流の構え(メイジ・鎧使用時)"
+        "ExplorersClothing": "マウンテン・スタンス(エクスプローラーズ・クロージング着用時)",
+        "MageArmor": "マウンテン・スタンス(メイジ・アーマー使用時)",
+        "BandsOfForce": "マウンテン・スタンス(バンズ・オブ・フォース着用時)"
       },
       "Moyishuu": {
         "Soulfeel": {
@@ -7598,6 +7927,9 @@
           "Joy": "歓喜",
           "Sorrow": "哀愁",
           "Wonder": "驚異"
+        },
+        "SonicSync": {
+          "Note": "あなたはフリーアクションとして、あなたのソウルフィールを別の感情に変えることができる。"
         }
       },
       "Multitalented": {
@@ -7884,7 +8216,14 @@
         "Weapon": "武器を選択する。",
         "WeaponDamageDice": "武器ダメージ・ダイスの数を選択する。",
         "WeaponGroup": "武器種を選択する。",
-        "WeaponOrUnarmed": "武器または素手〈ストライク〉を選択する。"
+        "WeaponOrUnarmed": "武器または素手〈ストライク〉を選択する。",
+        "BonusOrPenalty": "ボーナスまたはペナルティを選択する。",
+        "CountOfCriticalSuccesses": "クリティカル成功の数は？",
+        "CountOfSuccesses": "成功数は？",
+        "DifficultyClass": "DCを選択する。",
+        "Grade": "グレードを選択",
+        "Grenade": "グレネードを選択",
+        "Lore": "《専門知識》を選択する。"
       },
       "Psychic": {
         "Amp": {
@@ -7955,7 +8294,7 @@
           },
           "ImaginaryWeapon": {
             "Base": "あなたは複数のフォース武器を形成し、複数の敵を攻撃する。あなたは2体のクリーチャーを対象とし、それぞれに対して攻撃を行うことができる。これらの攻撃はそれぞれあなたのマルチアタック・ペナルティを増加させるが、すべての呪文攻撃ロールを行うまでは、あなたのマルチアタック・ペナルティは増加しない。",
-            "Heightened": "ダメージが2d6 instead of 1d6増加する。"
+            "Heightened": "ダメージは1d6ではなく2d6増加する。"
           },
           "InertialBarrier": "あなた、またはこの呪文の対象1体は、2＋この呪文のランクに等しい物理ダメージに対する耐性をあなたの次のターン開始時まで得る。",
           "MentalBalm": "あなた、または30フィート以内にいる味方1人は、感情効果に対する意志セーヴィング・スローに+2のステータスボーナスを1分獲得する。また、増幅されたサイの初級呪文により、あなた自身または選択した味方に恐れている状態を与えている効果1つ、あるいは持続時間が1時間以下の「ぼんやり」状態を与えている効果1つに対して、打ち消しを行うことができる。あなたがその効果の打ち消しに成功した場合、あなたはその効果の他の部分ではなく、恐れている状態とぼんやり状態のみを取り除く。",
@@ -7970,11 +8309,11 @@
           },
           "PhaseBolt": {
             "Base": "あなたの矢は完全に位相を外し、対象に突き刺さるまで不可視かつ実体のない状態になる。これにより、まるでその場にテレポートしたかのような印象を与える。対象は攻撃に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になる。さらに、その矢は呪文のランクの半分に等しい値の、刺突ダメージに対する硬度または耐性を無視する。クリティカル成功の場合、対象はあなたの次のターン開始時まで、テレポーテーション効果の影響を受けなくなる。",
-            "Heightened": "bolt'sダメージが2d4 instead of 1d4増加する。"
+            "Heightened": "ボルトのダメージは1d4ではなく2d4増加する。"
           },
           "RedistributePotential": {
             "Base": "あなたははるかに大きな規模でエネルギーの流れに影響を与えることができる。5フィートのマス目2つの代わりに、あなたは2つの@Template[burst|distance:10]{10フィートの爆発}を作り出す。これらは依然として互いに隣接していなければならず、重複してもよい。両方の範囲にいるクリーチャーは、依然としてあなたが選択したどちらか一方の効果のみを受ける。呪文のダメージは6d6に増加する。状態の持続時間は1分となる。",
-            "Heightened": "ダメージを2d6 instead of 1d4増加させる。"
+            "Heightened": "ダメージを1d4ではなく2d6増加させる。"
           },
           "RemovePresence": "この呪文の対象1体、またはその範囲内のクリーチャー1体を選択する。その敵がセーヴィング・スローに失敗するか、呪文が命中した場合、あなたは敵から感知されなくなり(undetected)、1分の間、またはあなたが敵対的アクションを使用するまで、その感覚から消失する。これは@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態に似ているが、シー・ザ・アンシーンのような効果ではあなたは暴かれない。あなたは視覚ではなく、対象の精神に影響を与えているからである。_トゥルー・サイト_は、打ち消しの判定に成功すれば、依然としてこの幻術を見破ることができる。",
           "ShatterMind": "あなたは呪文の範囲を@Template[cone|distance:30]または@Template[cone|distance:60]に拡大し、呪文のダメージ・ダイスをd10に変更する。失敗したクリーチャーはあなたの次のターン開始時まで@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態になり(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態になる)。",
@@ -8035,7 +8374,7 @@
           "TelekineticProjectile": "テレキネティック・プロジェクタイル",
           "TelekineticRend": "テレキネティック・レンド",
           "ThermalStasis": "サーマル・ステイシス",
-          "WarpStep": "ワープ・〈ステップ〉"
+          "WarpStep": "ワープ・ステップ"
         },
         "SpellModification": {
           "Daze": "あなたは極めて遠い距離からデイズをかけることができる。射程は120フィートに増加する。",
@@ -8082,7 +8421,7 @@
             "Label": "連撃"
           },
           "Outwit": {
-            "Description": "あなたはAC against your prey's attacks and a +2 circumstance bonus to Deception checks, Intimidation checks, Stealth checks, and any checks to Recall Knowledge about the preyに+1の状況ボーナスを得る。",
+            "Description": "あなたは、あなたの獲物の攻撃に対するACに+1の状況ボーナスを得る。また、その獲物に対する《欺瞞》判定、《威圧》判定、《隠密》判定、およびその獲物について〈思い出す〉ためのあらゆる判定に+2の状況ボーナスを得る。",
             "Label": "知略"
           },
           "Precision": {
@@ -8096,9 +8435,9 @@
           "HuntPreyAddendum": "あなたが〈獲物を狩る〉を行う際、あなたの動物の仲間は、単にあなたの元のハンターズ・エッジの恩恵を得るだけでなく、あなたのハンターズ・エッジに関連するマスターフル・ハンターの恩恵を得る。"
         },
         "MasterfulHunter": {
-          "Flurry": "あなたがmaster proficiency with your weaponを持つ場合、your マルチアタック・ペナルティ for attacks against your hunted prey is –2 (–1 with an agile weapon) on your second attack of the turn, and –4 (–2 with an agile weapon) on your third and subsequent attacks of the turn。",
+          "Flurry": "あなたがあなたの武器にマスター習熟度を持つ場合、あなたの手配の獲物に対する攻撃のマルチアタック・ペナルティは、そのターンの2回目の攻撃では–2(アジャイル武器の場合は–1)になり、そのターンの3回目以降の攻撃では–4(アジャイル武器の場合は–2)になる。",
           "Label": "マスターフル・ハンター",
-          "Outwit": "あなたがmaster proficiency in Deceptionを持つ場合、Intimidation, Stealth, or the skill you use to Recall Knowledge about your prey, increase the circumstance bonus against the prey with that skill from +2 to +4. If you have master proficiency with your armor, increase the circumstance bonus to AC against the prey from +1 to +2。",
+          "Outwit": "あなたが《欺瞞》、《威圧》、《隠密》、またはあなたの獲物について〈思い出す〉ために使用するスキルにマスター習熟度を持つ場合、そのスキルによる獲物に対する状況ボーナスは+2から+4に増加する。あなたがあなたの鎧にマスター習熟度を持つ場合、獲物に対するACへの状況ボーナスは+1から+2に増加する。",
           "Precision": "1ラウンドの中であなたが手配の獲物に2回目に命中させたとき、さらに1d8の急所ダメージを与える。19レベルの時点で、手配の獲物に対する1ラウンド中の2回目の命中では2d8の急所ダメージを与え、手配の獲物に対する1ラウンド中の3回目の命中では1d8の急所ダメージを与える。"
         },
         "SharedPrey": {
@@ -8112,7 +8451,7 @@
           "HuntPreyAddendum": "あなたが〈獲物を狩る〉を使用する際、3体のクリーチャーを獲物として指定するか、2体のクリーチャーを獲物として指定してその効果を1人の味方と共有する(獲物の共有と同様に)か、または1体のクリーチャーを獲物として指定してその効果を2人の味方と共有することができる。"
         },
         "Vindicator": {
-          "BenefitsAddendum": "あなたはyour spell attack rolls against your hunted prey, and they take a –1 status penalty to their saving throws against divine spells you castに+1のステータスボーナスを得る。",
+          "BenefitsAddendum": "あなたは手配の獲物に対する呪文攻撃ロールに+1のステータスボーナスを得る。また、手配の獲物は、あなたが発動するディバイン呪文に対するセーヴィング・スローに–1のステータスペナルティを受ける。",
           "SpellPenaltyAddendum": "あなたの狩りの獲物は、あなたが発動する神格呪文に対するセーヴィング・スローにステータスペナルティを受ける。",
           "Edge": "ヴィンディケイション・エッジ",
           "Interrogate": "同じ宗教の信者、または偽っているアンデッド／ウェアクリーチャーに対して"
@@ -8248,7 +8587,7 @@
             "Note": "対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}となる。"
           },
           "Title": "急所攻撃の<span class=\"action-glyph\">D</span>",
-          "Trigger": "<strong>トリガー</strong>あなたの〈ストライク〉が、体勢を崩している(off-guard)クリーチャーに命中し、ダメージを与える。",
+          "Trigger": "<strong>トリガー</strong>あなたの〈ストライク〉が、無防備状態のクリーチャーに命中し、ダメージを与える。",
           "Weakness": {
             "Label": "弱点(悪意ある急所攻撃)",
             "Note": "対象は、あなたが選択した殴打、刺突、または斬撃ダメージに対する弱点5を得る。@UUID[Compendium.pf2e.feat-effects.Item.Rgt9hH3W1oh9dvku]{効果:ヴィシャス・デビリテーションズ}"
@@ -8259,7 +8598,7 @@
           }
         },
         "DistractingFeint": {
-          "Text": "クリーチャーがあなたの〈フェイント〉によって体勢を崩している(off-guard)間、そのクリーチャーは《知覚》判定と反応セーヴに-2の状況ペナルティも受ける。@UUID[Compendium.pf2e.feat-effects.Item.7hRgBo0fRQBxMK7g]{効果:ディストラクティング・フェイント}"
+          "Text": "クリーチャーがあなたの〈フェイント〉によって無防備状態である間、そのクリーチャーは《知覚》判定と反応セーヴに-2の状況ペナルティも受ける。@UUID[Compendium.pf2e.feat-effects.Item.7hRgBo0fRQBxMK7g]{効果:ディストラクティング・フェイント}"
         },
         "EldritchTrickster": {
           "Prompt": "呪文発動マルチクラス・アーキタイプを1つ選択する。"
@@ -8395,6 +8734,13 @@
         "Fluffy": {
           "SummerCoat": "夏毛",
           "WinterCoat": "冬毛"
+        },
+        "Cannonball": {
+          "AttackLabel": "キャノンボール",
+          "ChoiceLabel": "発生源のハードライト・ハンドラップのグレードを選択する。"
+        },
+        "ClingingBite": {
+          "GrabAlteration": "あなたは、顎によるクリティカルヒットに成功した後(通常の命中時ではなく)、またはあなたがクリーチャーを@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態か@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態にしているときに限り、掴みを使用できる。"
         }
       },
       "SmokingSword": {
@@ -8426,13 +8772,13 @@
             "Draconic": "あなたまたは1体の対象が、1ラウンドの間、ACに+1のステータスボーナスを得る。",
             "Elemental": "あなたが1ラウンドの間、《威圧》判定に+2のステータスボーナスを得るか、あるいは対象が@Damage[@item.level[@actor.flags.system.elementalBloodline.damageType]]ダメージを受けるかのどちらか。呪文がすでにその種別のダメージを与える場合、弱点や耐性を決定する前に、それを呪文の即時ダメージと合算する。",
             "ExplosionOfPower": "@Template[emanation|distance:5]内の各クリーチャーは@Damage[(@item.level)d6|options:explosion-of-power]ダメージを受ける(@Check[reflex|basic|against:spell]セーヴィング・スロー)。",
-            "Fey": "|||Either you gain a +2 status bonus to Performance checks for 1 round, or you can become @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難} for 1 round. Such obvious concealment can't be used to @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{隠れる}|||",
+            "Fey": "あなたは1ラウンドの間、《芸能》判定に+2のステータスボーナスを得るか、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となることができる。このような明らかな視認困難状態は、@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}ために使用することはできない。",
             "Genie": "あなたの呪文発動は現実を歪め、敵の気を散らす。あなたが1ラウンドの間《欺瞞》判定に＋1のステータスボーナスを得るか、あるいは対象が1ラウンドの間《知覚》に－1のステータスペナルティを受ける。",
             "Hag": "あなたの次のターンの終了前に、あなたに最初にダメージを与えるクリーチャーに対して、あなたは@Damage[(4*@item.level)[mental]]ダメージを与える(@Check[will|basic|against:spell]セーヴィング・スロー)。その間にどのクリーチャーからもダメージを受けなかった場合、あなたは次のターンの開始時にその悪意を消費し、呪文のランクに等しい値の一時的ヒットポイントを得る。この一時的ヒットポイントはあなたのその次のターンの開始時まで持続する。",
-            "Harrow": "|||You become enveloped in possibility, represented as multiple versions of yourself from your possible futures overlaid on each other. You gain @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難} for 1 round, but can't use the concealment to @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{隠れる}.|||",
+            "Harrow": "あなたは可能性に包み込まれる。これは、あなたの起こり得る未来から来た複数のあなた自身の姿が、互いに重なり合う形で表れる。あなたは1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となるが、この視認困難状態を@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}ために使用することはできない。",
             "Imperial": "あなたの次のターンの開始時まで、あなたはACまたはセーヴィング・スローのいずれか選択した方に＋1のステータスボーナスを得る。",
             "Nymph": "ニンフの優雅さがあなたの動きを際立たせ、敵の気をそらす。これにより、あなたは1ラウンドの間、《交渉》判定に＋1のステータスボーナスを得るか、または対象1体の意志セーヴに1ラウンドの間、－1のステータスペナルティを課す。",
-            "Phoenix": "生と死の原初の炎が、あなたまたは1体の対象を駆け巡る。あなたか呪文の対象のいずれかが1ラウンドの間、呪文のランクに等しい一時的ヒットポイントを得るか、あるいは呪文 of the spellが@Damage[@item.level[fire]]ダメージを受ける(呪文がすでに初期の火炎ダメージを与える場合、弱点と耐性を判定する前に、これを呪文の即時ダメージと合算すること)のどちらかを選択する。",
+            "Phoenix": "生と死の原初の炎が、あなたまたは1体の対象を駆け巡る。あなたか呪文の対象のいずれかが1ラウンドの間、呪文のランクに等しい一時的ヒットポイントを得るか、あるいは呪文の対象が@Damage[@item.level[fire]]ダメージを受ける(呪文がすでに初期の火炎ダメージを与える場合、弱点と耐性を判定する前に、これを呪文の即時ダメージと合算すること)のどちらかを選択する。",
             "PropellingSorcery": "あなたは魔法を外へと放ち、一瞬の動きへと変える。あなたがフリーアクションとして〈ステップ〉を行うか、あるいは対象をあなたの選択した方向に5フィート移動させる。",
             "Psychopomp": "生と死の境界があなたにとって曖昧になる。あなたが1ラウンドの間頑健セーヴィング・スローに＋2のステータスボーナスを得るか、あるいは対象が生存しているなら@Damage[@item.level[void]]、アンデッドなら@Damage[@item.level[vitality]]を受ける。呪文がすでにその種別のダメージを与える場合、弱点と耐性を判定する前に、それを呪文の即時ダメージと合算すること。",
             "ReflectHarm": "あなたの次のターンの開始前に、あなたが呪文から最初にダメージを受けたとき、トリガーとなった呪文を発動したクリーチャーに対して呪文攻撃ロールを行う。命中した場合、そのクリーチャーはあなたが今受けたものと同じ量かつ同じ種別のダメージを受ける。クリティカルヒット(大成功)の場合、そのクリーチャーは2倍のダメージを受ける。",
@@ -8452,7 +8798,7 @@
             "Angelic": "ディバインオーラ",
             "Demonic": "罪の堕落",
             "Diabolic": "タング・オヴ・フレイム",
-            "Draconic": "鱗の〈隠れる〉",
+            "Draconic": "スケーリー・ハイド",
             "Elemental": "エレメンタルの憤怒",
             "Fey": "クローク・オヴ・リボンズ",
             "Genie": "ジーニーの血脈",
@@ -8516,7 +8862,8 @@
         "Tailoring": "仕立て",
         "Textiles": "織物",
         "Weaving": "機織り",
-        "Woodworking": "木工"
+        "Woodworking": "木工",
+        "Architecture": "建築"
       },
       "SpectralDagger": {
         "InstrumentOfDeath": {
@@ -8524,7 +8871,7 @@
           "Weakness": "精神ダメージに対する弱点"
         },
         "SoulBleed": {
-          "Note": "あなたはthe spirit damage dealt by the attack that last until the beginning of your next turnに等しい一時的ヒットポイントを得る。"
+          "Note": "あなたは、その攻撃が与えたスピリットダメージに等しい一時的ヒットポイントを得る。この一時的ヒットポイントは、あなたの次のターン開始時まで持続する。"
         }
       },
       "SpellEffectAnimalFeature": {
@@ -8705,7 +9052,7 @@
           "PenaltyLabel": "《盗賊術》(「器用な手先」使用時)"
         },
         "AnimateNet": {
-          "Description": "あなたが_アニメイト・ロープ_を発動する際、その対象を1個 of @UUID[Compendium.pf2e.equipment-srd.Item.T8EopYZLT137CsdW]{網}に変更できる。そうした場合、その呪文の標準の効果を以下のように置き換える：あなたはネットを活性化させ、そのネットから20フィート以内にいる中型以下のクリーチャー1体に投げつけさせる。対象の反応DCに対して呪文攻撃ロールを行う。成功すると、対象は@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になり、〈エスケープ〉するまで移動速度に-10フィートの状況ペナルティを受ける。クリティカル成功の場合、さらに〈エスケープ〉するまで@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}になる。〈エスケープ〉のDCは、呪文が持続している限り、あなたの呪文DCに等しい。呪文が終了すると、〈エスケープ〉のDCはネットの通常のDC(通常は16)に戻り、対象に隣接するクリーチャーは〈扱う〉アクションを行ってネットを取り除くことができる。"
+          "Description": "あなたが_アニメイト・ロープ_を発動する際、その対象を1個の@UUID[Compendium.pf2e.equipment-srd.Item.T8EopYZLT137CsdW]{網}に変更できる。そうした場合、その呪文の標準の効果を以下のように置き換える：あなたはネットを活性化させ、そのネットから20フィート以内にいる中型以下のクリーチャー1体に投げつけさせる。対象の反応DCに対して呪文攻撃ロールを行う。成功すると、対象は@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態になり、〈エスケープ〉するまで移動速度に-10フィートの状況ペナルティを受ける。クリティカル成功の場合、さらに〈エスケープ〉するまで@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}になる。〈エスケープ〉のDCは、呪文が持続している限り、あなたの呪文DCに等しい。呪文が終了すると、〈エスケープ〉のDCはネットの通常のDC(通常は16)に戻り、対象に隣接するクリーチャーは〈扱う〉アクションを行ってネットを取り除くことができる。"
         },
         "BarrierShield": {
           "Description": "あなたがシールドを発動する際、呪文を修正して、@UUID[Compendium.pf2e.other-effects.Item.I9lfZUiCwMiGogVi]{遮蔽}を得るために使用できるが、シールド・ブロックには使用できない頑丈な障壁を作り出すことができる。このように呪文が修正されている場合、あなたは@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{シールド・ブロック}のリアクションを使用できないが、あなた(およびあなたのみ)は1アクションを費やして@UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{〈遮蔽をとる〉}を行い、それから通常遮蔽を得ることができる。"
@@ -8775,7 +9122,7 @@
           "Description": "あなたが_シギル_を発動する際、その呪文を改造して標準効果に以下を加えることができる：対象は、あなたや他の者が追跡できるような魔法の痕跡を残す。あなたや他のクリーチャーは、対象を@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{〈追跡〉}することを試みることができ、その際、《生存術》判定の代わりに《秘術》、《自然》、《オカルト学》、《宗教》のいずれかの判定(あなたの_シギル_呪文の魔法の系統に一致するもの)を使用する。《生存術》による〈追跡〉と同様に、これは対象が訪れたことのある場所で行われ、その痕跡をたどるものでなければならない。離れた場所から対象を見つけられるようになるわけではない。このように改造された_シギル_でマークできる対象は、一度に1体のみである。2体目の対象にこの能力を再び使用した場合、1体目の対象にかかっていた_シギル_呪文は終了し、マークは消え去る。"
         },
         "UneasyRest": {
-          "Description": "|||あなたが_スリープ_を発動する際、その呪文を改造して標準効果に以下を加えることができる：あなたの呪文の対象は、うなされるような夢を見る。セーヴィング・スローに失敗またはクリティカル失敗した対象が目を覚ましたとき、その対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。|||"
+          "Description": "あなたが_スリープ_を発動する際、その呪文を変更して標準効果に以下を加えることができる：あなたの呪文の対象は、うなされるような夢を見る。セーヴィング・スローに失敗またはクリティカル失敗した対象が目を覚ましたとき、その対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。"
         },
         "VolatileGrease": {
           "CriticalSuccess": "対象はunaffectedとなる。",
@@ -8915,7 +9262,11 @@
           "Option": "ハンドレッドモス・カレス—パリッド・ヒーリング",
           "Title": "パリッド・ヒーリング",
           "Text": "あなたは自分自身に@Damage[1d10]の虚無ダメージを与える。このダメージはすべての耐性と完全耐性を無視し、あなたが虚無の効果で回復する場合でもこのダメージを受ける。あなたの次のアクションが、このサイズによる〈ストライク〉か、〔病気〕または〔虚無〕トレイトを持つ〈呪文の発動〉であるなら、その〈ストライク〉または呪文は、あなたが受けたダメージに等しい追加の虚無ダメージを与える。"
-        }
+        },
+        "OverburdeningSpell": "あなたが次に使用するアクションが、単体のクリーチャーを対象とする〈呪文の発動〉である場合、対象がその呪文の影響を受けない場合を除き、対象は1ラウンドの間、自身の各移動速度に–15フィートのステータスペナルティを受ける(このペナルティは、登攀移動速度、飛行移動速度、および水泳移動速度に対しては2倍となる)。@UUID[Compendium.pf2e.feat-effects.Item.RT4mBRa3UlnALH3O]{効果: オーバーバーデニング・スペル}",
+        "ReachOfTheDead": "あなたは60フィート以内にいるあなたのスロールのうち1体から、その呪文を発動する。そのスロールがあなたの呪文の起点となる。射程と遮蔽は、あなたの接敵面ではなく、その接敵面から算出する。その後、そのスロールは破壊される。",
+        "SkeletalExtension": "あなたが次に行うアクションが、スロールを破壊するグレイブ呪文を発動するものであるなら、そのターンの終了まで、あなたの間合いが10フィート増加し、あなたは〈ステップ〉するたびに15フィート移動できる。@UUID[Compendium.pf2e.feat-effects.Item.CM7kDXU9Mf06oT4A]{効果: スケルタル・エクステンション}",
+        "VampiricSpell": "あなたは、1体のクリーチャーがこの呪文から受ける即時ダメージの半分に等しい一時的ヒットポイントを得る。この一時的ヒットポイントは、その呪文から最も多くのダメージを受けたクリーチャーを用いて算出する。この一時的ヒットポイントは1分持続する。"
       },
       "SpiritPower": {
         "Love": {
@@ -8940,15 +9291,18 @@
           "Dijiang": "プライモーディアル・パルス",
           "Draxie": "ユーフォリック・スパーク",
           "Gandharva": "セレスティアル・ソング",
-          "Grig": "不協和音",
+          "Grig": "ディソナント・ノート",
           "Kanchil": "パズリング・ボルト",
-          "Leungli": "サージング・飛散",
+          "Leungli": "サージング・スプラッシュ",
           "LuminousSprite": "ルミナス・スパーク",
           "Melixie": "スティング・ショット",
           "Nyktera": "ウルトラソニック・パルス",
           "Pixie": "ピクシー・ダスト",
           "Firefly": "ルミナス・スパーク",
-          "Murxie": "ルミナス・スパーク"
+          "Murxie": "ルミナス・スパーク",
+          "Kaztili": "クルーエル・ワード",
+          "Kirakor": "サワー・ノート",
+          "Veredram": "ソーニー・バーブ"
         },
         "DarklandsLight": {
           "Light": "ダークランズ・ライト"
@@ -9027,7 +9381,7 @@
         }
       },
       "StormHammer": {
-        "Electrify": "ストーム・槌 ―― エレクトリファイ"
+        "Electrify": "ストーム・ハンマー — エレクトリファイ"
       },
       "SubstituteRoll": {
         "Assurance": "確実性",
@@ -9049,7 +9403,17 @@
         "Eidolon": {
           "Dragon": {
             "DragonBreath": {
-              "Label": "ドラゴン・ブレス"
+              "Label": "ドラゴン・ブレス",
+              "Description": {
+                "Cone": {
+                  "Base": "あなたのアイドロンは破壊的なエネルギーを吐き出し、@Damage[(ceil(@actor.level / 2))d6[untyped]|options:area-damage]のダメージを@Template[type:cone|distance:30]内のすべてのクリーチャーに与える。それらのクリーチャーは、あなたの呪文DCに対して@Check[reflex|basic|options:area-effect]セーヴを行う。その後、あなたのアイドロンは[[/r 1d4 #Recharge Dragon Breath]]{1d4ラウンド}の間、ドラゴン・ブレスを再び使用することができない。3レベルと以降2レベルごとに、このダメージは1d6増加する。",
+                  "Double": "あなたのアイドロンは破壊的なエネルギーを吐き出し、@Damage[(ceil(@actor.level / 2)*2)d6[untyped]|options:area-damage]のダメージを@Template[type:cone|distance:60]内のすべてのクリーチャーに与える。その範囲内のすべてのクリーチャーは、あなたの呪文DCに対する@Check[reflex|basic|options:area-effect]セーヴを行う。その後、あなたのアイドロンはドラゴン・ブレスを[[/r 1d4 #Recharge Dragon Breath]]{1d4ラウンド}の間、再び使用できない。3レベル時と、以降2レベルごとに、このダメージが1d6増加する。"
+                },
+                "Line": {
+                  "Base": "あなたのアイドロンは破壊的なエネルギーを吐き出し、@Template[type:line|distance:60]内のすべてのクリーチャーに@Damage[(ceil(@actor.level / 2))d6[untyped]|options:area-damage]のダメージを与える。そのクリーチャーは、あなたの呪文DCに対する@Check[reflex|basic|options:area-effect]セーヴを行う。その後、あなたのアイドロンは[[/r 1d4 #Recharge Dragon Breath]]{1d4ラウンド}の間、ドラゴン・ブレスを再び使用できない。3レベル時と、以降2レベルごとに、このダメージは1d6増加する。",
+                  "Double": "あなたのアイドロンは破壊的なエネルギーの爆風を吐き出し、@Damage[(ceil(@actor.level / 2)*2)d6[untyped]|options:area-damage]のダメージを@Template[type:line|distance:120]内のすべてのクリーチャーに与える。この効果に対しては、あなたの呪文DCに対する@Check[reflex|basic|options:area-effect]セーヴを行う。その後、あなたのアイドロンは[[/r 1d4 #Recharge Dragon Breath]]{1d4ラウンド}の間、ドラゴン・ブレスを再び使用することができない。3レベル時と、以降2レベルごとに、ダメージが1d6増加する。"
+                }
+              }
             }
           }
         }
@@ -9108,7 +9472,8 @@
           "Targeting": "標的",
           "TwirlingThrow": "回転投擲",
           "TwirlingThrowNote": "攻撃後、武器はあなたの手に戻る",
-          "Unbalancing": "アンバランシング"
+          "Unbalancing": "アンバランシング",
+          "LethalDamage": "フィニッシャー — リーサル・フィニッシャーのダメージ"
         },
         "GoadingFeint": {
           "Note": "〈フェイント〉成功時、対象はあなたに対する攻撃ロールに-2の状況ペナルティを受ける。これは、あなたが〈フェイント〉したときに得られる他のいかなる効果の代わりともなる。 @UUID[Compendium.pf2e.feat-effects.Item.rflbFzV44Fd6aBLE]{効果：ゴーディング・フェイント}"
@@ -9358,6 +9723,10 @@
         "ForkTongued": {
           "CriticalNote": "クリティカルヒット時、対象は武器ダメージ・ダイスの数に等しい継続毒ダメージを受ける。",
           "VenomousJaws": "有毒の顎"
+        },
+        "VenomousCocktail": {
+          "ChoiceLabel": "1回分の毒またはあなたの武器のグレードを選択する。",
+          "PoisonDose": "毒1服分"
         }
       },
       "VirtuosicPerformer": {
@@ -9380,7 +9749,7 @@
         }
       },
       "VitalityManipulationStance": {
-        "Note": "|||あなたが〈朦朧化の拳〉を使用する際、朦朧状態に対するセーヴを行う代わりに、対象にあなたのクラスDCに対する@Check[fortitude|against:class]セーヴを行わせることを選択できる。この選択は、対象がセーヴをロールする前に行わなければならない。</p><hr><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p><p><strong>成功</strong> 対象の筋肉が一時的に弱くなる。1ラウンドの間、対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱 2}状態となり、対象が手作業トレイトを持つアクションを行おうとするたび、5＋自身の「弱体化」値に等しいDCの難易度判定(フラットチェック)に成功しなければ、そのアクションは妨害される。</p><p><strong>失敗</strong> 成功と同様だが、持続時間は1分となる。</p><p><strong>クリティカル失敗</strong> 成功と同様だが、持続時間は1分となり、難易度判定はDC 11となり、対象は持続時間中、すべての移動速度に-10フィートのステータスペナルティを受ける。</p>|||",
+        "Note": "あなたがスタニング・フィストを使用する際、スタン状態に対するセーヴを行う代わりに、対象にあなたのクラスDCに対する@Check[fortitude|against:class]セーヴを行わせることを選択できる。この選択は、対象がセーヴをロールする前に行わなければならない。</p><hr><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p><p><strong>成功</strong> 対象の筋肉が一時的に弱くなる。1ラウンドの間、対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱 2}状態となり、対象が手作業トレイトを持つアクションを行おうとするたび、5＋自身の衰弱状態の値に等しいDCのフラットチェックに成功しなければ、そのアクションは妨害される。</p><p><strong>失敗</strong> 成功と同様だが、持続時間は1分となる。</p><p><strong>クリティカル失敗</strong> 成功と同様だが、持続時間は1分となり、フラットチェックはDC 11となり、対象は持続時間中、すべての移動速度に–10フィートのステータスペナルティを受ける。</p>",
         "StrikeLabel": "生命力炸裂"
       },
       "WanderingChef": {
@@ -9390,7 +9759,7 @@
         }
       },
       "WardMedic": {
-        "Note": "あなたがTreat 病気 or Treat Woundsを行ったとき、treat up to two targets. If you're a master in Medicine, you can treat up to four targets, and if you're legendary, you can treat up to eight targetsできる。"
+        "Note": "あなたが〈病気の手当て〉または〈傷の手当て〉を使用するとき、あなたは最大2体の対象を手当てできる。あなたの《医術》がマスターなら最大4体の対象を、レジェンダリーなら最大8体の対象を手当てできる。"
       },
       "WardenHuman": {
         "Fortitude": "頑健セーヴがエキスパート",
@@ -9709,20 +10078,177 @@
         "Note": "あなたが感情効果に対するセーヴィング・スローで成功をロールした場合、代わりにクリティカル成功を得る。"
       },
       "SpellEffectMirrorImage": {
-        "Title": "ミラー・イメージ"
+        "Title": "ミラー・イメージ",
+        "DegreeOfSuccess": {
+          "CriticalSuccess": "攻撃ロールがクリティカル成功で、鏡像の1つに命中する場合、鏡像の1つが破壊され、その攻撃ロールは対象に対する成功となる。",
+          "Failure": "攻撃ロールが対象のACに命中せず、かつクリティカル失敗でもない場合、その攻撃は鏡像1つを破壊するが、追加の効果はない(その攻撃が通常は失敗時にも効果を及ぼす場合でも)。",
+          "Success": "鏡像に攻撃が命中した場合、その鏡像は破壊される。"
+        },
+        "Images": {
+          "One": "鏡像が1つ残っている場合、対象に命中する確率は2分の1となる([[/r 1d6 #Mirror Image]]で1–3)。",
+          "Three": "3つの鏡像すべてが残っている場合、対象に命中する確率は4分の1となる([[/r 1d4 #Mirror Image]]で1が出た場合)。",
+          "Two": "鏡像が2つ残っている場合、対象に命中する確率は3分の1となる([[/r 1d6 #Mirror Image]]で1–2)。"
+        }
       },
       "Spellshifter": {
         "AnalyzeMagic": {
-          "RollOptionLabel": "アナライズ・マジック"
+          "RollOptionLabel": "アナライズ・マジック",
+          "CriticalSuccess": "あなたは、その呪文または効果の魔法系統に適したスキルを用いて〈魔法の識別〉のスキル判定にクリティカル成功したかのように、それについての情報を得る。",
+          "Success": "あなたは、その魔法系統に適したスキルを用いて〈魔法の識別〉のためのスキル判定に成功したかのように、その呪文または効果についての情報を得る。",
+          "Text": "あなたは呪文または魔法効果を特定したなら、その固有の魔法の痕跡を調べることで、それが何をするものなのかを即座に正確に理解できる。",
+          "Title": "スペルシフト—アナライズ・マジック"
         },
         "DismantleSpell": {
-          "RollOptionLabel": "ディスマントル・スペル"
+          "RollOptionLabel": "ディスマントル・スペル",
+          "CriticalSuccess": "その呪文のランクが、あなたのレベルを半分にして端数を切り上げた値に1を加えた値以下であれば、その呪文は無効化される。",
+          "Success": "その呪文の効果はあなたの次のターン開始時まで抑制される。その呪文にラウンド単位で数える持続時間がある場合、その持続時間は1ラウンド延長される。その呪文に持続時間がない場合、その呪文は、あなたの次のターン開始時にちょうど発動されたかのように、同じクリーチャーまたは範囲を対象とする。",
+          "Text": "あなたは呪文に対する打ち消しを行うか、少なくともその効果を一時的に抑制する。",
+          "Title": "スペルシフト—ディスマントル・スペル"
         },
         "ElementalSubstitution": {
-          "RollOptionLabel": "エレメンタル・サブスティチューション"
+          "RollOptionLabel": "エレメンタル・サブスティチューション",
+          "CriticalSuccess": "対象となった呪文が酸、冷気、電撃、火炎、または音波ダメージを与える場合、あなたはそのダメージ種別を、酸、冷気、電撃、火炎、または音波ダメージのうち、あなたが選んだ1つに変更する。その効果に持続時間がある場合、その効果は1分の間、変更後の種別のダメージを与え、その後は通常に戻る。",
+          "Success": "クリティカル成功と同様だが、効果に持続時間がある場合、その効果はあなたの次のターン開始時まで新たな種別のダメージを与え、その後は通常に戻る。",
+          "Text": "生の元素のエネルギーは、これまでに考案された中でも特に代表的な破壊呪文のいくつかを駆動する燃料であり、あなたは、そのエネルギーが物質世界へと流れ込む魔法経路を再調整する方法を発見した。",
+          "Title": "スペルシフト—エレメンタル・サブスティチューション"
         },
         "RedirectMagic": {
-          "RollOptionLabel": "リダイレクト・マジック"
+          "RollOptionLabel": "リダイレクト・マジック",
+          "CriticalSuccess": "あなたはその呪文の対象1つを、あなたから30フィート以内にある別の適格な対象に変更する(その呪文の通常の射程の外であってもよい)。あなたはこのスペルシフトを使用して、同じ呪文で同じクリーチャーに2回効果を及ぼすことはできない。その呪文が最初にセーヴィング・スローを行わせるものであった場合、新たな対象はそれを行わなければならない。その結果は、その呪文の元の対象の結果とは異なる可能性がある。その呪文のDCは、元の術者の呪文DCではなく、あなたの《秘術》DCとなる。",
+          "Success": "クリティカル成功と同様だが、対象が必要なセーヴィング・スローのいずれかに成功した場合、その対象は影響を受けず、呪文の対象は変更されない。",
+          "Text": "あなたは意志の力だけで、呪文のエネルギーを、その術者が意図した対象からそらすことができる。",
+          "Title": "スペルシフト—リダイレクト・マジック"
+        },
+        "ShiftBurden": {
+          "CriticalSuccess": "呪文が維持可能なら、あなたは呪文を自分で発動したかのように、フリーアクションとして呪文を〈維持〉できる。呪文の持続時間の残りの間、あなたは自分が術者であるかのように呪文を〈維持〉できる。",
+          "RollOptionLabel": "シフト・バーデン",
+          "Success": "呪文が維持可能なら、あなたは呪文を自分が発動したかのように、フリーアクションとして呪文を〈維持〉できる。",
+          "Text": "あなたは呪文の負担を分かち合い、術者と制御を共有できる。このスペルシフトで呪文を維持することによりクリーチャーがセーヴィング・スローを行う場合、その際のDCには、あなたのクラスDCとあなたの呪文DCのうち高い方を用いる。その呪文が呪文攻撃ロールを必要とする場合、あなたはその呪文の通常の呪文攻撃修正値の代わりに、あなたの《秘術》修正値を用いて攻撃を行う。",
+          "Title": "スペルシフト—シフト・バーデン"
+        },
+        "RollOptionLabel": "スペルシフト"
+      },
+      "Asleep": {
+        "Label": "睡眠中"
+      },
+      "BastionOfBlasphemies": {
+        "Background": {
+          "ArtCollector": {
+            "Prompt": "あなたは以前にこの美術品を選んだことがあるか？"
+          },
+          "BloodedByTheDead": {
+            "BolsterTheBlood": {
+              "Label": "血の強化"
+            },
+            "BolsterTheFury": {
+              "Label": "怒りの強化"
+            },
+            "BolsterTheMind": {
+              "Label": "精神の強化",
+              "Note": "あなたは、あなたに対して使用される無力化トレイトを持つ精神効果の効果を決定する際、あなたのレベルを実際より2高いものとして扱う。"
+            }
+          },
+          "CurseMarked": {
+            "ToggleLabel": "呪いの印を持つ者 — 呪われた"
+          }
+        }
+      },
+      "BloodRedBludgeon": {
+        "TearTeethLabel": "歯を引き抜く"
+      },
+      "Faun": {
+        "AdaptablePerformer": {
+          "Note": "あなたは、あなたのレベルの半分に等しい一時的ヒットポイントを得る。この一時的ヒットポイントは1ラウンドの間持続する。@UUID[Compendium.pf2e.feat-effects.Item.k3AdapPerfHp9mQx]{効果: アダプタブル・パフォーマー}"
+        }
+      },
+      "Necromancer": {
+        "FatalMethod": {
+          "Prompt": "フェイタル・メソッドを選択する。",
+          "Puppeteer": {
+            "ThrallProliferation": {
+              "Addendum": "1ラウンドに1回、あなたが_クリエイト・スロール_を発動したとき、あなたは射程内に追加で1体のスロールを作り出すことができる。",
+              "Label": "スロール・プロリファレーション"
+            }
+          },
+          "Reaper": {
+            "ThrallTeamwork": {
+              "Addendum": "あなたは、_クリエイト・スロール_を発動した後、1ラウンドにつき1回、あなたのスロールの少なくとも1体に隣接し、かつあなたの近接間合い内にいるクリーチャーに対して、フリーアクションとして近接〈ストライク〉を行うことができる。",
+              "Label": "スロール・チームワーク"
+            }
+          }
+        },
+        "GrimFascination": {
+          "Prompt": "グリム・ファシネーションを選択する。",
+          "ThrallEnhancement": {
+            "Label": "スロール・エンハンスメント"
+          }
+        },
+        "OsteoArmaments": {
+          "Prompt": "あなたは隣接するスロールを破壊したか？"
+        },
+        "PoisonDrinker": {
+          "Note": "あなたはリアクションを消費することで、毒のレベル(毒が呪文によって引き起こされた場合は、その呪文のランクの2倍)に等しいヒットポイントを回復し、十分な食事1食分に相当する栄養を得ることができる。"
+        }
+      },
+      "Nymph": {
+        "Asterid": {
+          "Light": "アステリッド・ニンフのライト"
+        }
+      },
+      "Runesmith": {
+        "GenerationalRuneSinger": {
+          "Description": "あなたは歌によって、60フィートの射程で任意にルーンを描くことができる。そうする場合、あなたは職人道具を必要とせずに2アクション版を1アクションとして使用し、このアクションは手作業のトレイトを持たない。あなたは明瞭な声で歌うことができなければならない。"
+        },
+        "ProdigalRuneSinger": {
+          "Description": "あなたは各ラウンドに1回、歌だけでルーンを描くことができる。そうする場合、あなたは職人用道具を必要とせずに2アクション版を1アクションとして使用し、このアクションは手作業のトレイトを持たない。あなたは明瞭な声で歌うことができなければならない。"
+        },
+        "RuneSinger": {
+          "Description": "10分につき1回、あなたは歌だけでルーンを描くことができる。そうする際、あなたは職人道具を必要とせず、2アクション版を1アクションとして使用する。このアクションは手作業のトレイトを持たない。あなたは明瞭な声で歌うことができなければならない。"
+        },
+        "SeekTheHiddenGlyphs": {
+          "SearchLabel": "シーク・ザ・ヒドゥン・グリフス(魔法の罠を捜索中)"
+        },
+        "TargetBearsRune": "対象にあなたのルーンが刻まれている",
+        "TracingTrance": {
+          "Note": "あなたはこのターン、インボケーション・アクションを使用できない。"
+        }
+      },
+      "SpellEffectBindHeroicSpirit": {
+        "CriticalHitNote": "あなたがクリーチャーに行う〈ストライク〉がクリティカルヒットとなるたび、あなたはその〈ストライク〉の対象に隣接するマスにスロールを作り出すことができる。"
+      },
+      "SpellEffectFishingSpot": {
+        "AggressivePerch": "アグレッシブ・パーチ",
+        "BurblingBarbel": "バーブリング・バーベル",
+        "DashingDace": "ダッシング・デイス",
+        "Ghoulfish": "グールフィッシュ",
+        "MusicalTrout": "ミュージカル・トラウト",
+        "PrimordialBass": "プライモーディアル・バス",
+        "Prompt": "魚を選択する。",
+        "ScholarSalmon": "スカラー・サーモン",
+        "Vigocarp": "ヴィゴカープ"
+      },
+      "SpellEffectForceFling": {
+        "RollOptionLabel": "フォース・フリング — 対象は、あなたがこのターンにまだ攻撃していないクリーチャーである"
+      },
+      "SpellEffectOverstuff": {
+        "Addendum": "あなたがこの状態を終了させるために1アクションを費やすなら、あなたは自動的に成功する。"
+      },
+      "SpellEffectSynesthesia": {
+        "Note": "あなたは精神集中アクションを使用するたびに@Check[flat|dc:5|name:Synesthesia|showDC:all]に成功しなければならない。そうでなければ、そのアクションは失敗し、無駄になる。"
+      },
+      "SpellEffectThrallCharge": {
+        "Prompt": {
+          "DestroyThrall": "〈ストライク〉の一環としてスロールを破壊する？"
+        }
+      },
+      "TeaCeremony": {
+        "Label": "茶会"
+      },
+      "Vaultlines": {
+        "Background": {
+          "FleshwarpResearcher": {
+            "ToggleLabel": "フレッシュワープの研究者 — フレッシュワープのトレイトを持つクリーチャーを治療中"
+          }
         }
       }
     },
@@ -9778,7 +10304,7 @@
         },
         "TokenMark": {
           "TargetToken": "トークンの上にマウスを乗せてTキーを押すことで、トークンを対象する。キャンセルするには〈エスケープ〉を押す。",
-          "Timeout": "効果 creation cancelled due to lack of target."
+          "Timeout": "対象がないため、効果の作成は取り消された。"
         }
       }
     }
@@ -9873,6 +10399,22 @@
           "Storm": "嵐",
           "Water": "水"
         }
+      },
+      "Feskagazar": {
+        "DeliverInjection": {
+          "AxonPeeler": {
+            "Note": "@Check[fortitude|dc:21]。失敗した場合、対象は@UUID[Compendium.sf2e.conditions.Item.i3OJZU2nk64Df3xm]{ぎこちない 1}状態となる。",
+            "RollOptionLabel": "アクソン・ピーラー"
+          },
+          "BloodBoiler": {
+            "Note": "@Check[fortitude|dc:21]。失敗の場合、対象は@UUID[Compendium.sf2e.conditions.Item.fesd1n5eVhpCSS18]{不調 1}状態となる。",
+            "RollOptionLabel": "ブラッド・ボイラー"
+          },
+          "CryoSting": {
+            "Note": "@Check[fortitude|dc:21]。失敗の場合、対象は@Damage[1d6[persistent,bludgeoning]]のダメージを受ける。",
+            "RollOptionLabel": "クライオ・スティング"
+          }
+        }
       }
     },
     "SpecificRule": {
@@ -9881,7 +10423,7 @@
           "HellforgedPlates": "地獄鍛えのプレート"
         },
         "MachineSaboteur": {
-          "Note": "対象は@UUID[Compendium.sf2e.conditions.Item.6A2QDy8wRGCVQsSd]{グリッチング 1}となる。"
+          "Note": "対象は@UUID[Compendium.sf2e.conditions.Item.6A2QDy8wRGCVQsSd]{誤作動 1}となる。"
         }
       },
       "Astrazoan": {
@@ -10008,7 +10550,7 @@
         },
         "SmoothDiversions": {
           "Failure": "クリーチャーは、あなたが〈注意をそらす〉にクリティカル失敗した場合にのみ、あなたが騙そうとしていたことに気づく。そうでない場合、そのクリーチャーはあなたの注意逸らしが通常のブラバードの一部であると見なす。",
-          "Success": "あなたがan attempt to @UUID[Compendium.pf2e.actionspf2e.アイテム.GkmbTGfg8KcgynOA]{Create a Diversion}に成功したとき、you can immediately @UUID[Compendium.pf2e.actionspf2e.アイテム.VMozDqMMuK5kpoX4]{Sneak} or Step as a フリーアクション。"
+          "Success": "あなたが@UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{〈注意をそらす〉}に成功したとき、あなたは即座に、フリーアクションとして@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}または〈ステップ〉を行うことができる。"
         },
         "TakeEmAlive": {
           "ToggleLabel": "生け捕り — 〈ストライク〉のダメージに魅力修正値を加算する"
@@ -10112,11 +10654,48 @@
             "Silencer": {
               "LabelTactical": "タクティカル・サイレンサー",
               "CriticalNoteTactical": "〈ストライク〉にクリティカルヒットした際、対象は音を出せなくなる。対象は音波攻撃を使えず、聴覚トレイトを持つアクションも使えない。これはまた、呪文発動に伴う呪文の詠唱や音声のために、対象が呪文を発動することを防ぐ(無詠唱呪文を除く)。対象は@Check[will|dc:27]セーヴに成功することで、このサイレンサーの効果に抵抗できる。"
+            },
+            "AcidModule": {
+              "LabelCommercial": "コマーシャル・アシッド・モジュール",
+              "LabelTactical": "タクティカル・アシッド・モジュール",
+              "CriticalNoteCommercial": "クリティカルヒットの場合、対象は@Check[fortitude|dc:24]セーヴに成功しない限り、さらにあなたの次のターン終了時まで、ACに–1のステータスペナルティを受ける。",
+              "CriticalNoteTactical": "クリティカルヒットの場合、対象は@Check[fortitude|dc:34]セーヴに成功しない限り、さらにあなたの次のターン終了時までACに–1のステータスペナルティを受ける。"
+            },
+            "BoomRipple": {
+              "LabelCommercial": "コマーシャル・ブーム・リップル",
+              "LabelTactical": "タクティカル・ブーム・リップル",
+              "CriticalNoteCommercial": "あなたがこの武器でクリティカルヒットしたとき、あなたは〈ストライク〉の対象が占めるマスの角のうち、あなたが選んだ1つを起点とする@Template[type:burst|distance:10]の範囲に衝撃波を発生させる。ただし、あなたが主要対象のクラス特徴を使用してクリティカルヒットした場合、衝撃波は代わりにあなたの範囲射撃の範囲を使用する。範囲内のクリーチャーは@Damage[2d6[bludgeoning]|options:area-damage]のダメージを受ける(@Check[reflex|dc:20|basic|options:area-effect,forced-movement]セーヴ)。セーヴにクリティカル失敗したクリーチャーは、範囲の中心から遠ざかる方向へ10フィート押し戻される。これは強制移動である。",
+              "CriticalNoteTactical": "あなたがこの武器でクリティカルヒットしたとき、あなたは〈ストライク〉の対象が占めるマスの角のうち、あなたが選んだ角を起点として、@Template[type:burst|distance:20]の衝撃波を発生させる。ただし、あなたが主要対象のクラス特徴を使用してクリティカルヒットした場合、衝撃波は代わりにあなたの範囲射撃の範囲を使用する。範囲内のクリーチャーは@Damage[4d6[bludgeoning]|options:area-damage]のダメージを受ける(@Check[reflex|dc:30|basic|options:area-effect,forced-movement]セーヴ)。セーヴにクリティカル失敗したクリーチャーは、範囲の中心から遠ざかる方向に10フィート押し戻される。これは強制移動である。"
+            },
+            "RadiationModule": {
+              "LabelCommercial": "コマーシャル・ラディエーション・モジュール",
+              "LabelTactical": "タクティカル・ラディエーション・モジュール",
+              "CriticalNoteCommercial": "クリティカルヒットの場合、対象は重度の放射線障害に対する@Check[fortitude|dc:22]セーヴを行わなければならない。",
+              "CriticalNoteTactical": "クリティカルヒットの際、対象は重度の放射線障害に対する@Check[fortitude|dc:32]セーヴを行わなければならない。"
             }
           }
         },
         "RevealingFlashlight": {
           "Lit": "懐中電灯(点灯)"
+        },
+        "Grenade": {
+          "Electromag": "エレクトロマグ・グレネード",
+          "Flash": "フラッシュ・グレネード",
+          "Frag": "フラグ・グレネード",
+          "Glitterbomb": "グリッターボム",
+          "Incendiary": "インセンディアリー・グレネード",
+          "Smoke": "スモーク・グレネード"
+        },
+        "Necrograft": {
+          "BoneBlade": "ボーン・ブレード"
+        },
+        "StunStick": {
+          "AdvancedNote": "命中した場合、あなたは殴打ダメージの代わりに電撃ダメージを与え、対象は@Check[fortitude|dc:20]セーヴに成功しなければ、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン 1}状態となる。これは無力化の効果である。",
+          "EliteNote": "命中すると、あなたは殴打ダメージの代わりに電撃ダメージを与え、対象は@Check[fortitude|dc:31]セーヴに成功しなければ、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン 1}状態となる。これは無力化の効果である。",
+          "ShortSharpShock": "ショート、シャープ・ショック",
+          "SuperiorNote": "命中した場合、あなたは殴打ダメージの代わりに電撃ダメージを与える。対象は@Check[fortitude|dc:28]セーヴに成功しなければ、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン 1}状態となる。これは無力化の効果である。",
+          "UltimateNote": "命中した場合、あなたは殴打ダメージの代わりに電撃ダメージを与え、対象は@Check[fortitude|dc:36]セーヴに成功しなければ、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン 1}状態となる。これは無力化効果である。",
+          "ParagonNote": "命中時、あなたは殴打ダメージの代わりに電撃ダメージを与え、対象は@Check[fortitude|dc:40]セーヴに成功しなければ、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン 1}状態となる。これは無力化の効果である。"
         }
       },
       "Hellknight": {
@@ -10396,7 +10975,7 @@
           "Label": "ソーラー・フレア"
         },
         "SolarShield": {
-          "Label": "ソーラー・盾"
+          "Label": "ソーラー・シールド"
         },
         "SolarShot": {
           "Label": "ソーラー・ショット"
@@ -10453,6 +11032,9 @@
         },
         "SuppressingFire": {
           "Note": "あなたが範囲トレイトを持つ武器で攻撃を行う場合、あなたの攻撃に対するセーヴィング・スローに失敗した影響範囲内の敵は、あなたの次のターン開始時まで@UUID[Compendium.sf2e.conditions.Item.enA7BxAjBb7ns1iF]{制圧}状態となる。"
+        },
+        "WhirlingSwipe": {
+          "DCUpgradeLabel": "バックスイングまたは薙ぎ払いの武器"
         }
       },
       "Spellshape": {
@@ -10569,6 +11151,31 @@
         "AlterationArray": {
           "StrikeLabel": "ナナイト"
         }
+      },
+      "Gnarefuroid": {
+        "HullborneGnarefuroid": {
+          "Carapace": "ハルボーン・ナーレフロイドの甲殻"
+        }
+      },
+      "Mechanic": {
+        "Exocortex": {
+          "Prompt": "エグゾコーテックスを選択する。"
+        }
+      },
+      "Nuar": {
+        "ThoughtPiercingHorns": {
+          "Note": "クリティカルヒットの場合、対象はさらに、あなたの次のターン開始時まで@UUID[Compendium.sf2e.conditions.Item.e1XGnhKNSQIm5IXg]{混濁 2}状態となる。"
+        }
+      },
+      "Technomancer": {
+        "ProgrammingLanguages": {
+          "Prompt": "プログラミング言語を選択する。"
+        }
+      }
+    },
+    "BattleForm": {
+      "Note": {
+        "Grab": "あなたは命中させた直後にアクションを1回費やし、対象を@UUID[Compendium.sf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{掴み}を行うことができる。"
       }
     }
   }
