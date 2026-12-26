@@ -205,7 +205,7 @@
         },
         "SRv8Gjga6DHY4U8G": {
           "name": "コラプト・ウォーター/Corrupt Water",
-          "description": "<p><strong>使用制限</strong> 1日に1回</p>\n<hr />\n<p><strong>効果</strong>ドラゴンは、90フィート以内にある10立方フィートの液体を永久に汚染する。その液体は飲めなくなり、水中で呼吸する生物が生存できなくなる。</p>\n<p>これにより、液体の魔法アイテムや錬金術アイテムのレベルがドラゴンのレベルより低い場合、それらは破壊される(クリーチャーは、自身が所持している液体を守るために@Check[will|dc:31]セーヴを行うことができる)。これはクリーチャーの体内にある液体には影響しない。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ドラゴンは、90フィート以内にある10立方フィートの液体を永久に汚染する。その液体は飲めなくなり、水中で呼吸する生物が生存できなくなる。</p>\n<p>これにより、液体の魔法アイテムや錬金術アイテムのレベルがドラゴンのレベルより低い場合、それらは破壊される(クリーチャーは、自身が所持している液体を守るために@Check[will|dc:31]セーヴを行うことができる)。これはクリーチャーの体内にある液体には影響しない。</p>"
         },
         "hxUuVqQu31iQwmv1": {
           "name": "ドラコニック・フレンジー/Draconic Frenzy",
@@ -493,7 +493,7 @@
           "description": "<p><strong>トリガー</strong>アザトースの信者ではない者が5フィート以内に近づくか、アザトースの信者ではない者がこの部屋にいるジラディニを攻撃する</p>\n<hr />\n<p><strong>効果</strong>球体の上に1ダースの目がまばたきながら開き、トリガーとなったクリーチャーを睨みつける。対象は@Check[will|dc:22]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}(クリティカル失敗なら@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2})となる。その後、この罠はイニシアチブをロールする。</p>"
         }
       },
-      "routine": "<p>(2アクション；死霊術、オカルト)目が口のように開き、鞭打つように絡み合う繊維を押し出し、エリア<strong>F19</strong>内、または部屋への入り口から10フィート以内にいる標的1体を攻撃する。この繊維は、単一の標的に対して1ラウンドにつき1回。を超えて攻撃することはできない。繊維の標的となったクリーチャーは、@Check[fortitude|traits:necromancy,occult|dc:22]セーヴを行わなければならない。このハザードによる毒ダメージで死亡したクリーチャーの体は溶けて山となり、その後裂けて開き、ギバリング・ムーサーが滑り出てくる。このクリーチャーは目に入ったアザトースの信者以外の者を攻撃するか、さもなければエリア<strong>F20</strong>へと滑り去り、湖の水の中で水しぶきを上げて旋回する。</p>\n<hr>\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[2d6[poison]]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[(2d6+7)[poison]]ダメージを受け、肉体と筋肉が弛緩してたるむため、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@Damage[(4d6+14)[poison]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。</p>",
+      "routine": "<p>(2アクション；死霊術、オカルト)目が口のように開き、鞭打つように絡み合う繊維を押し出し、エリア<strong>F19</strong>内、または部屋への入り口から10フィート以内にいる標的1体を攻撃する。この繊維は、単一の標的に対して1ラウンドにつき1回を超えて攻撃することはできない。繊維の標的となったクリーチャーは、@Check[fortitude|traits:necromancy,occult|dc:22]セーヴを行わなければならない。このハザードによる毒ダメージで死亡したクリーチャーの体は溶けて山となり、その後裂けて開き、ギバリング・ムーサーが滑り出てくる。このクリーチャーは目に入ったアザトースの信者以外の者を攻撃するか、さもなければエリア<strong>F20</strong>へと滑り去り、湖の水の中で水しぶきを上げて旋回する。</p>\n<hr>\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[2d6[poison]]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[(2d6+7)[poison]]ダメージを受け、肉体と筋肉が弛緩してたるむため、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@Damage[(4d6+14)[poison]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。</p>",
       "stealth": "<p>(訓練済み)</p>",
       "name": "フレッシュ・フォー・ザ・ホロウ・スター/Flesh for the Hollow Star",
       "description": "<p>アザトースの肉と革の彫刻は、その表面全体に目が開く前に、うねり、かき混ぜられているように見える。その目はやがて口へと開き、ざらざらした繊維の長い鞭のような触手を伸ばして、歪んだ肉で祝福を授ける。</p>",
@@ -1602,7 +1602,7 @@
         },
         "UQoNtmlZuh2NnKd0": {
           "name": "貴族の策略/Noble's Ruse",
-          "description": "<p><strong>使用制限</strong> 1ラウンドに1回</p>\n<hr />\n<p><strong>効果</strong>貴族は@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{フェイント}を行う。成功すると、貴族は対象にストライクを行う。</p>"
+          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<hr />\n<p><strong>効果</strong>貴族は@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{フェイント}を行う。成功すると、貴族は対象にストライクを行う。</p>"
         },
         "EHw3qV7vYGDQdfPB": {
           "name": "スニーク・アタック",
