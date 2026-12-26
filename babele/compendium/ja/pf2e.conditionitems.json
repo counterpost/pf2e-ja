@@ -91,7 +91,7 @@
     },
     "Hidden": {
       "name": "隠れている/Hidden",
-      "description": "<p>自分が生物に対して隠れている間、その生物はあなたがいるスペースは知っているが正確にどこにいるかは分からない。通常は《隠密》を使って@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}することで隠れる。@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉ing}不正確な感覚しか使えない生物に対して行う場合、それは@UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{視認されている}の代わりに隠れたままでいる。あなたが隠れている相手の生物はあなたにとって@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}であり、攻撃、呪文、その他の効果であなたを狙うときに@Check[flat|showDC:all|dc:11]に成功しなければあなたに影響を及ぼせない。範囲効果はこのフラットチェックの対象にならない.</p>\n<p>生物はあなたを観察しようとしてseekアクションを使えるかもしれない.</p>"
+      "description": "<p>自分が生物に対して隠れている間、その生物はあなたがいるスペースは知っているが正確にどこにいるかは分からない。通常は《隠密》を使って@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}することで隠れる。@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を、不明瞭な感覚しか使えないクリーチャーが行う場合、それは@UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{視認されている}の代わりに隠れたままでいる。あなたが隠れている相手の生物はあなたにとって@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}であり、攻撃、呪文、その他の効果であなたを狙うときに@Check[flat|showDC:all|dc:11]に成功しなければあなたに影響を及ぼせない。範囲効果はこのフラットチェックの対象にならない.</p>\n<p>生物はあなたを観察しようとしてseekアクションを使えるかもしれない.</p>"
     },
     "Prone": {
       "name": "伏せている/Prone",
@@ -143,7 +143,7 @@
     },
     "Undetected": {
       "name": "未探知/Undetected",
-      "description": "<p>あなたがクリーチャーから「未感知」であるとき、そのクリーチャーはあなたをまったく見ることができず、あなたがどのマスを占有しているかも分からず、あなたを目標に指定することもできない。ただし、範囲を目標とする能力の影響は依然として受ける。あなたがクリーチャーから未感知であるとき、そのクリーチャーはあなたに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<p>あなたを未探知状態にしているクリーチャーは、あなたを目標に指定するために、あなたがどのスクエアにいるかを推測することができる。そのクリーチャーはスクエアを選択し、攻撃を試みなければならない。これは@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}クリーチャーを目標にするのと同様に機能する(@Check[flat|showDC:all|dc:11|traits:secret]を必要とする)が、難易度判定と攻撃ロールはGMが秘密裏にロールし、難易度判定の失敗、攻撃ロールの失敗、または間違ったスクエアの選択のどれによって攻撃がミスしたかは明かされない。彼らはあなたを見つけようとするために@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を行うことができる。</p>"
+      "description": "<p>あなたがクリーチャーから「未感知」であるとき、そのクリーチャーはあなたをまったく見ることができず、あなたがどのマスを占有しているかも分からず、あなたを目標に指定することもできない。ただし、範囲を目標とする能力の影響は依然として受ける。あなたがクリーチャーから未感知であるとき、そのクリーチャーはあなたに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<p>あなたを未探知状態にしているクリーチャーは、あなたを目標に指定するために、あなたがどのマスにいるかを推測することができる。そのクリーチャーはマスを選択し、攻撃を試みなければならない。これは@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}クリーチャーを目標にするのと同様に機能する(@Check[flat|showDC:all|dc:11|traits:secret]を必要とする)が、難易度判定と攻撃ロールはGMが秘密裏にロールし、難易度判定の失敗、攻撃ロールの失敗、または間違ったマスの選択のどれによって攻撃がミスしたかは明かされない。彼らはあなたを見つけようとするために@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を行うことができる。</p>"
     },
     "Blinded": {
       "name": "盲目/Blinded",
@@ -171,7 +171,7 @@
     },
     "Cursebound": {
       "name": "カースバウンド/Cursebound",
-      "description": "<p>神託の呪いが、神秘の力を使いすぎた罰としてあなたにまとわりついている。カースバウンドは神託の呪いを持つ生物にのみ影響する状態で、カースバウンドには常に値が含まれる。あなたの具体的な神託の呪いは、カースバウンドの値に応じて固有の負のエネルギーの効果を課す。カースバウンド状態はリフォーカスでのみ解除できる。</p>"
+      "description": "<p>オラクルの呪いが、神秘の力を使いすぎた罰としてあなたにまとわりついている。カースバウンドはオラクルの呪いを持つ生物にのみ影響する状態で、カースバウンドには常に値が含まれる。あなたの具体的なオラクルの呪いは、カースバウンドの値に応じて固有の不利な効果を課す。カースバウンド状態はリフォーカスでのみ解除できる。</p>"
     }
   },
   "mapping": {
