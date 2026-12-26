@@ -14,7 +14,7 @@
     "Furious Strike": {
       "name": "フューリアス・ストライク/Furious Strike",
       "description": "<p>あなたのアイドロンは近接〈ストライク〉を行う。これを行うとマルチアタック・ペナルティの計算では2回攻撃とみなされる。この〈ストライク〉が命中した場合、アイドロンは武器ダメージの追加ダイスを1つ得て、ダメージロールに+1の状況ボーナスを得る.</p>\n<p>もしあなたが少なくとも第10レベルなら、これを追加ダイス2つかつ+2の状況ボーナスに増やす。さらに少なくとも第18レベルなら、追加ダイス3つかつ+3の状況ボーナスに増やす.</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Restore the Moment": {
       "name": "リストア・ザ・モーメント/Restore the Moment",
@@ -108,8 +108,8 @@
     },
     "Act Together": {
       "name": "アクト・トゥギャザー/Act Together",
-      "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<p>あなたとあなたのアイドロンは1つとして行動する。あなたかあなたのアイドロンのいずれかが「共に活動する」と同じ数のアクションを使用してアクションまたは活動を行い、もう一方が1アクションを行う。</p>\n<p>例えば、あなたが「共に活動する」ために2アクションを費やした場合、あなたは@UUID[Compendium.pf2e.spells-srd.Item.y6rAdMK6EFlV6U0t]{ブリーズ・ファイア}(2アクション)を発動し、あなたのアイドロンは〈ストライク〉(1アクション)を行うことができる。あるいは、あなたのアイドロンがそのブレス武器(2アクション)を使用し、あなたが〈ストライド〉(1アクション)を行うこともできる。</p>\n<p>これにより、移動中にそれぞれが別々の探索アクション(例えば@UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]{〈気配を消す〉}など)を使用できるようになる。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "description": "<p><span class=\"action-glyph\">1</span>～<span class=\"action-glyph\">3</span></p>\n<p><strong>使用制限</strong>1ラウンドにつき1回</p><hr /><p>あなたとあなたのアイドロンは一体となって行動する。あなたかあなたのアイドロンのいずれかが、〈アクト・トゥギャザー〉と同じ数のアクションを使用してアクションまたはアクティビティを行い、もう一方が1アクションを行う。</p>\n<p>例えば、あなたが〈アクト・トゥギャザー〉に2アクションを費やしたなら、あなたが@UUID[Compendium.pf2e.spells-srd.Item.y6rAdMK6EFlV6U0t]{ブリーズ・ファイア}(2アクション)を発動し、あなたのアイドロンが〈ストライク〉(1アクション)を行うことができる。または、あなたのアイドロンが自身の@UUID[Compendium.pf2e.actionspf2e.Item.Vr3w3t028ZKDg0mO]{ドラゴン・ブレス}(2アクション)を使用し、あなたが〈ストライド〉(1アクション)を行うことができる。</p>",
+      "source": "Pathfinder Impossible Magic"
     },
     "Once Bitten": {
       "name": "ワンス・ビトゥン/Once Bitten",
@@ -119,7 +119,7 @@
     "For Talmandor! For Freedom!": {
       "name": "フォー・タルマンドール！フォー・フリーダム！/For Talmandor! For Freedom!",
       "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたは自身のバナーを高く掲げ、あなたと味方が真に何のために戦っているのかを思い出させ、彼らに揺るぎない信念を与える。この戦術を使用する際、あなた自身とあなたのバナーのオーラ内にいる各スクワッドメイトについて、あなたはそのクリーチャーに影響を及ぼしている1つの効果を打ち消し(対抗)しようと試みることができる。あなたの打ち消し(対抗)修正値は、あなたのウォーフェアの《専門知識》修正値である。その効果は、精神のトレイトを持っているか、あるいはクラムジー、コントロール、@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}(逃走)、フライトンド、@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}(掴み)、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}(移動不能)、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}(麻痺)、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}(拘束)、スロー、またはスタン状態を課すものでなければならない。</p>",
-      "source": "Pathfinder Adventure Path: Hell's Destiny"
+      "source": "Pathfinder #223: Hell's Destiny"
     },
     "Demoralize": {
       "name": "怯ませる/Demoralize",
@@ -174,7 +174,7 @@
     "Share Senses": {
       "name": "感覚の共有/Share Senses",
       "description": "<p><strong>必要条件</strong> あなたのアイドロンが顕現している。</p><hr /><p>あなたは自身の感覚をあなたのアイドロンに投影し、それを通して知覚できるようにする。これを行うと、あなたは自身の肉体からのすべての感覚情報を失うが、最大1分の間、あなたのアイドロンの肉体を通して感覚を得ることができる。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo]{〈解除〉}することでこの効果を終了できる。</p><hr /><p><strong>特殊</strong> このアクションは、あなたのアイドロンの系統(アーケイン、ディバイン、心術、プライマル)と一致するトレイトを持つ。あなたのアイドロンもこの能力を使用できる。アイドロンがこれを使用する場合、それは自身の感覚をあなたの肉体に投影する。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Drink Blood": {
       "name": "ドリンク・ブラッド/Drink Blood",
@@ -238,7 +238,7 @@
     "Wait For It...": {
       "name": "ウェイト・フォー・イット.../Wait For It...",
       "description": "<p>あなたのチームは、行動する理想的な瞬間を待っている間であっても、直感的に警戒を怠らない。あなたのコマンダーのバナーのオーラ内にいる最大2人の分隊員に合図を送る。これらの分隊員がアクションを〈待機する〉または〈準備する〉間、彼らはACとセーヴィング・スローに+1の状況ボーナスを得る。分隊員のボーナスはあなたの次のターン終了時まで、彼らが待機(Delay)をやめるまで、あるいは分隊員が準備した指定のアクションを使用した現在のクリーチャーのターンの終了時までの、いずれか早い方まで持続する。さらに、あなたは分隊員の1人に、あなたのドリルによるリアクション(drilled reactions)クラス特徴から追加のリアクションを付与することができるが、これは彼らが準備した指定のアクションを実行するためにのみ使用できる。</p>",
-      "source": "Pathfinder Adventure Path: Hell's Destiny"
+      "source": "Pathfinder #223: Hell's Destiny"
     },
     "Grow": {
       "name": "グロー/Grow",
@@ -248,7 +248,7 @@
     "Defend Life": {
       "name": "ディフェンド・ライフ/Defend Life",
       "description": "<p><strong>トリガー</strong>対象がダメージを受ける</p>\n<p><strong>必要条件</strong>あなたが対象から1マイル以内にいる</p>\n<hr />\n<p><strong>効果</strong>対象が受けるはずのダメージ量を計算した後(弱点、耐性、その他を適用する)、あなたは同量のヒットポイントを失い、対象はそのダメージを一切受けない。あなたはこの方法で失うヒットポイントの量を軽減することはできない。ただし、対象はヴァイパーの牙による〈ストライク〉の毒のように、ダメージに伴うあらゆる効果は依然として受ける。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Brandish the Gorgon's Gaze": {
       "name": "ブランディッシュ・ザ・ゴーゴンズ・ゲイズ/Brandish the Gorgon's Gaze",
@@ -288,7 +288,7 @@
     "Thundering Roar": {
       "name": "サンダリング・ロアー/Thundering Roar",
       "description": "<p>対象が強烈な声を放つ。半径@Template[type:emanation|distance:10]内の各敵は@Damage[4d8[sonic]|options:area-damage]ダメージを受け、あなたの呪文DCに対する@Check[will|basic|against:spell|options:area-effect]セーヴを行う。意志セーヴに失敗した生物はさらに@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}される。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Convocation of Greed": {
       "name": "コンボケーション・オブ・グリード/Convocation of Greed",
@@ -431,7 +431,7 @@
     "Affix a Fulu": {
       "name": "アフィックス・ア・フールー/Affix a Fulu",
       "description": "<p>あなたは鎧、武器、盾、クリーチャー、または自分と同じマスにある構造物に符を取り付けるする。クリーチャーは自分自身や射程内にある無人の物体から1アクションで符を取り外せる.</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Automaton Aim": {
       "name": "オートマトン・エイム/Automaton Aim",
@@ -731,7 +731,7 @@
     "Beast's Charge": {
       "name": "ビースツ・チャージ/Beast's Charge",
       "description": "<p>あなたアイドロンは前方に突進し、その勢いを利用して攻撃の威力を高める。あなたアイドロンは2回移動し、その後攻撃を行う。もしアイドロンが開始位置から少なくとも20フィート離れるまで移動し、かつ完全に直線状に移動したなら、この攻撃ロールに+1の状況ボーナスを得る。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Thermal Eruption": {
       "name": "サーマル・イラプション/Thermal Eruption",
@@ -973,7 +973,7 @@
     "Shadows in the Moonlight": {
       "name": "シャドウズ・イン・ザ・ムーンライト/Shadows in the Moonlight",
       "description": "<p>あなたの命令はチームが気づかれるのを避ける助けとなる。あなたのバナーのオーラ内にいるすべての分隊員に合図を送る。あなたの次のターン終了時まで、あなたと各味方は、[[/act hide]]または[[/act sneak]]を行うための判定において、そのエキスパートに従っているとみなされ、あなたが着用しているあらゆる鎧のノイズトレイトを無視できる。もしこの戦術を使用するために2アクションを費やすなら、あなたのバナーのオーラ内にいる最大2人の分隊員も、フリーアクションとして〈隠れる〉または〈忍び歩き〉を行うことができる。</p><hr /><p><strong>特殊</strong> もしこの戦術を準備しているなら、〈隠れる〉や〈忍び歩き〉を行う判定において、《隠密》の代わりにWarfare 《専門知識》を使用できる。</p>",
-      "source": "Pathfinder Adventure Path: Hell's Destiny"
+      "source": "Pathfinder #223: Hell's Destiny"
     },
     "Upstage": {
       "name": "アップステージ/Upstage",
@@ -1112,7 +1112,7 @@
     "Seek and Destroy": {
       "name": "シーク・アンド・デストロイ/Seek and Destroy",
       "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたはチームに隠れた敵を発見し、新たに発見した弱点を突くよう指示する。コマンダーのバナーのオーラ内にいる最大2人の分隊員に合図を送る。彼らは直ちに フリーアクション として [[/act seek]] を行うことができる。その後、それぞれが リアクション を消費して、敵を〈指し示す〉、観測している敵に向かって〈ストライド〉する、あるいは観測している敵に対して〈ストライク〉を行うことができる。分隊員はそれぞれ、次のあなたのターンの終了までに、〈見回す〉ための《知覚》 判定の成功によって彼らが視認されている状態にしたクリーチャーに対して、次に成功した〈ストライク〉であなたのレベルの半分に等しい追加の精密ダメージを与える。</p>",
-      "source": "Pathfinder Adventure Path: Hell's Destiny"
+      "source": "Pathfinder #223: Hell's Destiny"
     },
     "Harvest Heartsliver": {
       "name": "ハーベスト・ハートスリバー/Harvest Heartsliver",
@@ -1141,9 +1141,9 @@
     },
     "Arcane Cascade": {
       "name": "アーケイン・カスケード/Arcane Cascade",
-      "description": "<p><strong>必要条件</strong>あなたはこのターンの直前のアクションで〈呪文の発動〉を行うか、@UUID[Compendium.pf2e.actionspf2e.Item.QDW9H8XLIjuW2fE4]{〈スペルストライク〉}を行った。この要件を満たす必要があるのはこの構えに入る時のみであり、構えを維持するために満たし続ける必要はない。</p><hr /><p>あなたは呪文の魔力の一部をそらし、特殊な型、呼吸法、あるいは足さばきを用いて、それを自身の肉体と武器の間に循環させ続ける。この構えの最中、あなたの　近接ストライクは1の追加のフォースダメージを与える。このダメージは、あなたがウェポン・スペシャライゼーションを持っているなら2に、高度なウェポン・スペシャライゼーションを持っているなら3に増加する。このダメージの恩恵を受けるあらゆる〈ストライク〉は、アーケインのトレイトを得て、魔法的なものとなる。</p>\n<p>この構えに入る直前の呪文がダメージを与えられるものだった場合、この構えによるダメージは、代わりにその呪文が与えうるものと同じタイプとなる(その呪文が複数のタイプのダメージを与えうる場合は、あなたが選択した1つのタイプとなる)。</p>",
+      "description": "<p>あなたは特殊な型、呼吸法、または足運びを用いて、あなたの身体と武器にアーケインの力を循環させる。あなたがこの構えをとっている間、あなたの近接ストライクはアーケインのトレイトを得て(これにより魔法となる)、追加で1のフォースダメージを与え、あなたは呪文によるダメージに対する耐性1を得る。あなたがクラス特徴の@UUID[Compendium.pf2e.classfeatures.Item.9EqIasqfI8YIM3Pt]{ウェポン・スペシャライゼーション}を持つ場合、このダメージと耐性は2に増加し、あなたが@UUID[Compendium.pf2e.classfeatures.Item.Z7HX6TeFsaup7Dx9]{グレーター・ウェポン・スペシャライゼーション}を持つ場合、これらは3に増加する。</p>\n<p>あなたが〈呪文の発動〉を行い、その後同じターン中にアーケインカスケードの構えに入る場合、あなたはこの構えによるダメージを、力場の代わりに、その呪文が与えうる任意の1種類のダメージ種別に変更できる。</p>",
       "selfEffect": "構え: 秘術の奔流アーケイン",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Aid": {
       "name": "援護/Aid",
@@ -1163,7 +1163,7 @@
     "Fight with Fear": {
       "name": "ファイト・ウィズ・フィアー/Fight with Fear",
       "description": "<p><strong>誘発</strong> あなたの視界にいるクリーチャーがあなたに対して精神効果を使おうとするとき</p>\n<hr />\n<p><strong>効果</strong> 誘発したクリーチャーは意志セーヴを行わなければならず、その結果は以下の通りである。</p>\n<hr />\n<p><strong>成功</strong> クリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong> クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となり、あなたは誘発した精神効果に対する自分のセーヴまたはその他の防御に+2のステータスボーナスを得る。</p>\n<p><strong>クリティカル失敗</strong> クリーチャーは2の恐れている状態になり、あなたは誘発した精神効果の影響を受けない。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Spin Tale": {
       "name": "スピン・テール/Spin Tale",
@@ -1243,8 +1243,8 @@
     },
     "Visions of Sin": {
       "name": "ビジョンズ・オブ・シン/Visions of Sin",
-      "description": "<p><strong>使用制限</strong> 10分に1回10分</p>\n<p>あなたのアイドロンは、30フィート以内の対象クリーチャーの精神にその罪のイメージを召喚し、対象を苦しめ混乱させる。対象は、以下の効果を伴うあなたの呪文のDCに対して、意志セーヴを行わなければならない。この効果はあなたの次のターン終了時まで持続するが、あなたのアイドロンは集中トレイトを持つ1アクションを使用して、効果を(呪文を維持するのと同様に)あなたの次のターン終了時まで延長することができる。最大持続時間は1分である。</p>\n<p>対象が悪である場合、そのセーヴに－2の状況ペナルティを受ける。成功したかどうかにかかわらず、対象は1日の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象はリアクションを使用できない。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となり、リアクションを使用できない。</p>\n<p><strong>クリティカル失敗</strong> 失敗と同様の効果に加え、対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。混乱状態は延長できないが、その他の効果は延長できる。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "description": "<p><strong>使用制限</strong>10分に1回</p><hr /><p><strong>効果</strong>あなたのアイドロンは、30フィート以内にいる対象のクリーチャーの精神にその罪の光景を呼び起こし、対象を苦しめ、惑わせる。対象はあなたの呪文DCに対して意志セーヴを行わなければならず、以下の効果を受ける。効果はあなたの次のターン終了時まで持続するが、あなたのアイドロンは効果を〈維持〉することで、持続時間を最大1分まで延長できる。対象がアンホーリーなら、そのセーヴに–2の状況ペナルティを受ける。成功したかどうかにかかわらず、対象は1日の間、一時的な完全耐性となる。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象はリアクションを使用できない。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ 1}状態となり、リアクションを使用できない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、さらに対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。混乱状態の持続時間は延長できないが、他の効果の持続時間は延長できる。</p>",
+      "source": "Pathfinder Impossible Magic"
     },
     "Palm an Object": {
       "name": "隠し持つ/Palm an Object",
@@ -1355,7 +1355,7 @@
     "Drain Life": {
       "name": "ドレイン・ライフ/Drain Life",
       "description": "<p>あなたのアイドロンは生きているクリーチャーを攻撃し、そのクリーチャーの生命力の一部を吸収して、あなたとの共有リンクを養う。あなたのアイドロンは生きている敵に対して〈ストライク〉を行う。その〈ストライク〉が命中し、ダメージを与えた場合、対象はあなたの呪文DCに対する@Check[fortitude|options:damaging-effect,inflicts:drained]セーヴを行わなければならず、効果は以下の通りとなる。クリティカルヒットの場合、その敵は出目よりも1段階悪い結果を使用する。</p><hr /><p><strong>クリティカル成功</strong> 効果なし。</p>\n<p><strong>成功</strong> あなたのアイドロンは少量の生命力を吸収する。その敵はあなたのレベルの半分に等しい虚無ダメージを追加で受ける。</p>\n<p><strong>失敗</strong> あなたのアイドロンは満足するのに十分な生命力を吸収する。その敵はあなたのレベルの半分に等しい虚無ダメージを追加で受け、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。あなたのアイドロンは敵のレベルに等しい一時的ヒットポイントを得る。これは1分持続する。</p>\n<p><strong>クリティカル失敗</strong> あなたのアイドロンは莫大な生命力を吸収し、エネルギーで完全に満たされる。効果は「失敗」と同様だが、その敵は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となり、一時的ヒットポイントは敵のレベルの2倍に等しい。</p>",
-      "source": "Pathfinder Book of the Dead"
+      "source": "Pathfinder Impossible Magic"
     },
     "Reloading Strike": {
       "name": "リローディング・ストライク/Reloading Strike",
@@ -1453,8 +1453,8 @@
     },
     "Primal Roar": {
       "name": "プライマル・ロアー/Primal Roar",
-      "description": "<p>あなたのアイドロンは、あなたのアイドロンの姿にふさわしい、プライマルな咆哮やその他の恐ろしい音を放つ。あなたのアイドロンは、その咆哮を聞くことができる各敵に対して[[/act demoralize]]を行うために《威圧》判定を行う。これらの〈怯ませる〉試みは、言語を共有していないことによるペナルティを受けない。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "description": "<p>あなたのアイドロンは、あなたのアイドロンの姿にふさわしいプライマルの咆哮や、その他の恐ろしい音を放つ。あなたのアイドロンは、その咆哮を聞くことができる各敵に対して[[/act demoralize]]を行い、1回の《威圧》判定の結果を各対象の意志DCと比較する。この判定は、言語を共有していないことによるペナルティを一切受けない。</p>",
+      "source": "Pathfinder Impossible Magic"
     },
     "Conjure Bullet": {
       "name": "コンジュア・バレット/Conjure Bullet",
@@ -1484,7 +1484,7 @@
     "Manifest Soulforged Armament": {
       "name": "マニフェスト・ソウルフォージド・アーマメント/Manifest Soulforged Armament",
       "description": "<p><strong>必要条件</strong> ソウルフォージド武器またはソウルフォージド盾を召喚する場合、それを構えるための手が空いていること。ソウルフォージド鎧を召喚する場合、鎧を何も着用していないこと</p><hr /><p><strong>効果</strong> あなたに結び付けられたソウルフォージド武具を即座に構えるか、着用する。ソウルフォージド武具は、この効果を〈解除〉するまで顕現したままである.</p>\n<p>この能力を使うとき、1日につき1回、その武具のエッセンス形態を顕現できる。あなたはその武具のエッセンス・パワーを、それが解除されるまで得る。1分後、エッセンス形態の武具は自動的に解除される.</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Unwavering Resilience": {
       "name": "アンウェーバリング・レジリエンス/Unwavering Resilience",
@@ -1530,7 +1530,7 @@
     "Dutiful Retaliation": {
       "name": "デューティフル・リタリエーション/Dutiful Retaliation",
       "description": "<p><strong>誘発</strong> あなたから15フィート以内の敵が〈ストライク〉であなたに命中してダメージを与えたとき。</p>\n<p><strong>必要条件</strong> あなたのアイドロンがあなたから15フィート以内にいること。</p><hr /><p><strong>効果</strong>あなたのアイドロンは本能的に幽体のエネルギーを閃かせ、あなたを傷つけようとした敵に反撃できるようになる。アイドロンは誘発した敵に対して、たとえその敵がアイドロンのリーチ内でなくても、近接の素手による〈ストライク〉を行う。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Shields Up!": {
       "name": "シールズ・アップ！/Shields Up!",
@@ -1673,8 +1673,8 @@
     },
     "Manifest Eidolon": {
       "name": "マニフェスト・アイドロン/Manifest Eidolon",
-      "description": "<p>あなたのアイドロンがあなたに隣接する開けた空間に出現し、その後1回のアクションを行える。もしあなたのアイドロンがすでに顕現していたなら、代わりにそれを非顕現状態にする。</p>\n<p>あなたのアイドロンが顕現することを可能にする導管は、あなたとの間の絆でもある。あなたのアイドロンは常にあなたから100フィート以内に留まらなければならず、自発的にその限界を超えて移動することはできない。もし強制的にこの距離を超えて移動させられた場合、あるいはあなたが0 ヒットポイントまで減少した場合、あなたのアイドロンの物理的な姿は霧散する。つまり、あなたのアイドロンは非顕現状態となり、再度顕現させるには「アイドロン顕現」を使用する必要がある。</p>\n<hr />\n<p><strong>特殊</strong> このアクティビティは、あなたのアイドロンの系統(アーケイン、ディバイン、心術、または自然)と一致するトレイトを持つ。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "description": "<p>あなたのアイドロンはあなたに隣接する何もない場所に出現し、その後1アクションを行うことができる。あなたのアイドロンがすでに顕現していた場合、代わりにあなたはその顕現を解除する。あなたのアイドロンが顕現するための経路は、あなたとアイドロンをつなぐ綱でもある。あなたのアイドロンは常にあなたから100フィート以内に留まらなければならず、自らの意志でその範囲を越えることはできない。アイドロンが強制的にこの距離を越えた場合、あなたのヒットポイントが0に減少した場合、またはあなたのアイドロンが死亡した場合、あなたのアイドロンの肉体の顕現は解除される。あなたがアイドロンを再び顕現させるには、アイドロンの顕現を使用する必要がある。</p><hr /><p><strong>特殊</strong>このアクティビティは、あなたのアイドロンの系統に対応するトレイトを持つ(アーケイン、ディバイン、オカルト、またはプライマル)。</p>",
+      "source": "Pathfinder Impossible Magic"
     },
     "Wish for Luck": {
       "name": "ウィッシュ・フォー・ラック/Wish for Luck",
@@ -1725,8 +1725,8 @@
     },
     "Seething Frenzy": {
       "name": "シーズィング・フレンジー/Seething Frenzy",
-      "description": "<p>あなたのアイドロンの怒りが沸騰し、無謀で制御不能な熱狂状態となる。熱狂状態の間、あなたのアイドロンは<em>boost eidolon</em>の効果を受け、あなたのレベルに等しい一時的ヒットポイントを得るが、ACに-2のペナルティを受ける。あなたのアイドロンは、熱狂状態の間に自発的に熱狂状態を終了させることや、別の熱狂状態を開始することはできない。</p>\n<p>熱狂状態は1分間持続し、その後、1分間{@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}}状態となり、さらに1分間は別の熱狂状態を開始することができない。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "description": "<p>あなたのアイドロンの怒りが爆発し、無謀で制御不能な狂乱へと変わる。狂乱している間、あなたのアイドロンは@UUID[Compendium.pf2e.spells-srd.Item.HStu2Yhw3iQER9tY]{ブースト・アイドロン}の効果を受け、あなたのレベルに等しい一時的ヒットポイントを得るが、ACに–1のペナルティを受ける。あなたのアイドロンは狂乱中、自発的に狂乱を終了することも、別の狂乱を開始することもできない。狂乱とそれに伴う一時的ヒットポイントは、1分が経過するか、あなたのアイドロンが顕現しなくなるかの、いずれか早い時点まで持続する。その終了後、あなたのアイドロンは1分の間、別の狂乱を開始できない。</p>\n<p>あなたのアイドロンが〈シーズィング・フレンジー〉中に〈フューリアス・ストライク〉を行う場合、ブースト・アイドロンによるステータスボーナスはダメージダイス1個につき3となる。〈フューリアス・ストライク〉による追加のダメージダイスは、能力によって追加される武器ダイスの通常の扱いと同様に、<em>ブースト・アイドロン</em>のボーナスの計算には依然として数えない。</p>",
+      "source": "Pathfinder Impossible Magic"
     },
     "Create Familiar Fulu": {
       "name": "クリエイト・ファミリア・フールー/Create Familiar Fulu",
@@ -1961,8 +1961,8 @@
     },
     "Spellstrike": {
       "name": "スペルストライク/Spellstrike",
-      "description": "<p><strong>使用制限</strong> 再充填されるまで(下記参照)</p><hr /><p>あなたは呪文をパンチや剣の突きに注ぎ込み、複合攻撃を繰り出す。あなたは発動に1アクションまたは　2アクションを要し、呪文攻撃ロールまたはセーヴィング・スローを必要とする呪文を発動する。あなたは呪文を通常通り発動する代わりに、その効果を攻撃に注ぎ込む。武器または素手攻撃による近接〈ストライク〉を行う。これはあなたのマルチアタック・ペナルティにおいて2回の攻撃として数えられるが、スペルストライクを完了するまでペナルティを適用しない。呪文エネルギーの注入により、あなたの〈ストライク〉はアーケインのトレイトを得て、魔法的なものとなる。もしその呪文が呪文攻撃ロールを必要とするなら、〈ストライク〉と呪文の両方の効果を決定するために、あなたの〈ストライク〉の結果を使用する。もし呪文がセーヴを必要とするなら、〈ストライク〉の対象は通常通りセーヴィング・スローを行う。ただし、あなたの〈ストライク〉がクリティカル失敗だった場合、対象は影響を受けない。</p>\n<p>スペルストライクを使用した後は、集中トレイトを持つ1アクションとしてスペルストライクを再充填するまで、再度スペルストライクを行うことはできない。また、発動に少なくとも1アクションを要するコンフラックス呪文を発動した際にもスペルストライクは再充填される。他の種類のフォーカス呪文を発動してもスペルストライクは再充填されない。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "description": "<p><strong>使用制限</strong>再チャージするまで(下記参照)</p><hr /><p>あなたはパンチや剣の突きに呪文を込め、両者を組み合わせた攻撃を繰り出す。あなたは発動に1アクションまたは2アクションを要し、呪文攻撃ロールまたはセーヴィング・スローを必要とする呪文を発動する。あなたはその呪文を通常どおりに作用させる代わりに、その効果を攻撃に込める。あなたは武器または素手攻撃で近接の〈ストライク〉を行う。これはあなたのマルチアタック・ペナルティに関して2回の攻撃として数えるが、あなたはスペルストライクを完了するまで、そのペナルティを適用しない。呪文のエネルギーを注ぎ込むことで、あなたの〈ストライク〉はアーケインのトレイトを得て、魔法のものとなる。その呪文が呪文攻撃ロールを必要とする場合、あなたは自分の〈ストライク〉の結果を用いて、〈ストライク〉とその呪文の両方の効果を決定する。その呪文がセーヴを必要とする場合、〈ストライク〉の対象は、あなたの攻撃ロールの結果にかかわらず、通常どおりセーヴィング・スローを行う。ただし、あなたの〈ストライク〉がクリティカル失敗だった場合、あなたの呪文は妨害される。耐性と弱点を適用する際には、〈ストライク〉と呪文のダメージを合算する。</p>\n<p>あなたがスペルストライクを使用した後、あなたは1アクションでスペルストライクを再チャージするまで、再び使用することはできない。このアクションは精神集中のトレイトを持つ。あなたが発動に1アクション以上を要するコンフラックス呪文を発動したときにも、あなたのスペルストライクは再チャージされる。別の種別のフォーカス呪文を発動しても、あなたのスペルストライクは再チャージされない。</p>",
+      "source": "Pathfinder Impossible Magic"
     },
     "Maneuver in Flight": {
       "name": "飛行機動/Maneuver in Flight",
@@ -2102,7 +2102,7 @@
     "Divert Lightning": {
       "name": "ダイバート・ライトニング/Divert Lightning",
       "description": "<p><strong>必要条件</strong>あなたが電撃に対する完全耐性を持たないこと。</p>\n<p><strong>トリガー</strong>あなたから30フィート以内にいるクリーチャーが、電撃の効果の対象となるか、電撃の効果範囲内にいる。</p>\n<hr />\n<p><strong>効果</strong>あなたは対象をかばうために、避雷針のように電撃をあなた自身に引き寄せる。もしトリガーとなった効果が対象指定型であったなら、それはトリガーとなったクリーチャーの代わりにあなたを対象とする。もしそれが範囲効果であったなら、それは　トリガーとなったクリーチャーのスペースから跳躍し、代わりにあなたのスペースを満たす。これは、その電撃の対象となっている、またはその範囲内にいる他のクリーチャーから電撃を逸らすものではない。あなたは自動的にその効果に命中するか、またはその効果に対するセーヴィング・スローに自動的に失敗する。その後、あなたは[[/r 1d4 #rounds]]{1d4 rounds}の間、Divert Lightningを使用できなくなる。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Summon Sloth": {
       "name": "サモン・スロース/Summon Sloth",
@@ -2249,8 +2249,8 @@
     },
     "Field of Roots": {
       "name": "フィールド・オブ・ルーツ/Field of Roots",
-      "description": "<p>あなたのアイドロンは根を地下に伸ばし、近くのすべての敵を絡め取り、ダメージを与える可能性がある。あなたのアイドロンのリーチ内にいるすべての敵は、その敵のあなたのアイドロンの最もダメージの高い〈ストライク〉と同じ種類および量のダメージを受ける。これは、あなたの呪文のDCに対するその敵の反応セーヴによって決定される。セーヴによる継続的な効果は、その敵が「脱出」するか、あなたのアイドロンのリーチから離れるまで続く。</p>\n<p>「Field of Roots」を使用したあと、あなたのアイドロンは、地面から離れるために「手作業」のトレイトを持つ1アクションを行うまで、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。これを行うと、敵に対する「Field of Roots」の残りの効果もすべて終了する。</p><hr /><p><strong>クリティカル成功</strong> その敵は影響を受けない。</p>\n<p><strong>成功</strong> その敵はダメージを受けないが、移動速度に-10フィートの状況ペナルティを受ける。</p>\n<p><strong>失敗</strong> その敵は半分のダメージを受けるし、移動速度に-10フィートの状況ペナルティを受け、さらに各ターンの終了時に再び半分のダメージを受けるする。</p>\n<p><strong>クリティカル失敗</strong> その敵は移動不能状態(immobilized)となり、全てのダメージを受けるし、各ターンの終了時に再び全てのダメージを受けるする。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "description": "<p>あなたのアイドロンは地中に根を伸ばして付近のすべての敵に絡みつき、ダメージを与えることがある。あなたのアイドロンの間合い内にいるすべての敵は、あなたの呪文DCに対する@Check[reflex|options:area-effect,damaging-effect]セーヴの結果に応じて、あなたのアイドロンの最も大きなダメージを与える〈ストライク〉と同じ種別および量のダメージを受ける。このセーヴによる継続的な効果は、その敵が脱出するか、あなたのアイドロンの間合いの外に出るまで持続する。〈フィールド・オブ・ルーツ〉の使用後、あなたのアイドロンは、地面から離れるための〈扱う〉アクションを行うまで、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。このアクションにより、〈フィールド・オブ・ルーツ〉が敵に及ぼしている残りの効果もすべて終了する。</p><hr /><p><strong>クリティカル成功</strong>敵は影響を受けない。</p>\n<p><strong>成功</strong>敵はダメージを受けないが、すべての移動速度に–10フィートの状況ペナルティを受ける。</p>\n<p><strong>失敗</strong>敵は半分のダメージを受け、すべての移動速度に–10フィートの状況ペナルティを受ける。さらに、敵は自身の各ターンの終了時に、再び半分のダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>敵は移動不能状態となり、全量のダメージを受ける。さらに、敵は自身の各ターンの終了時に、再び全量のダメージを受ける。</p>",
+      "source": "Pathfinder Impossible Magic"
     },
     "Inured to Death": {
       "name": "イニュアード・トゥ・デス/Inured to Death",
@@ -2325,7 +2325,7 @@
     "Draconic Frenzy": {
       "name": "ドラコニック・フレンジー/Draconic Frenzy",
       "description": "<p>あなたのアイドロンは、自身の主要な素手攻撃で1回の〈ストライク〉を行い、自身の副次的な素手攻撃で2回のストライクを行う(順序は問わない)。これらの攻撃のいずれかが敵に対してクリティカルヒットした場合、あなたのアイドロンは即座に自身のドラゴン・ブレスを再び使用できるようになる。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Chassis Deflection": {
       "name": "シャシー・ディフレクション/Chassis Deflection",
@@ -2401,7 +2401,7 @@
     },
     "Accept Echo": {
       "name": "アクセプト・エコー/Accept Echo",
-      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong>あなたはエコーを自身の身体に宿らせ、自身の周囲に輝くオーラ、光る淡緑色の虹彩、共鳴する声、そして自身の身体の周囲に霊のシルエットを得る。これらはすべて、他者からはっきりと見える。この状態の間、あなたは選んだ武器に訓練済みになり、選んだスキルにエキスパートとなる。さらに、この状態の間、エコーはあなたの身体を使って話し、宇宙と相互作用することができ、また憑依効果に対するすべてのセーヴに+4のステータスボーナスを得る。これは、憑依している霊が他の憑依からあなたを守るためである。</p>\n<p>この状態は10分持続し、その後エコーは完全に消滅する　次に日課の準備を行うまで。あなたはこの効果を〈解除〉できる。</p>\n<p>7レベルであなたは選んだスキルのマスターとなり、13レベルで選んだ武器のエキスパートとなり、15レベルで選んだスキルのレジェンダリーとなる。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong>あなたはエコーを自身の身体に宿らせ、自身の周囲に輝くオーラ、光る淡緑色の虹彩、共鳴する声、そして自身の身体の周囲に霊のシルエットを得る。これらはすべて、他者からはっきりと見える。この状態の間、あなたは選んだ武器に訓練済みになり、選んだスキルにエキスパートとなる。さらに、この状態の間、エコーはあなたの身体を使って話し、ユニバースと相互作用することができ、また憑依効果に対するすべてのセーヴに+4のステータスボーナスを得る。これは、憑依している霊が他の憑依からあなたを守るためである。</p>\n<p>この状態は10分持続し、その後エコーは完全に消滅する　次に日課の準備を行うまで。あなたはこの効果を〈解除〉できる。</p>\n<p>7レベルであなたは選んだスキルのマスターとなり、13レベルで選んだ武器のエキスパートとなり、15レベルで選んだスキルのレジェンダリーとなる。</p>",
       "selfEffect": "効果: 残響の受容",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
@@ -2413,7 +2413,7 @@
     "Sever Conduit": {
       "name": "セバー・コンデュイット/Sever Conduit",
       "description": "|||<p><strong>トリガー</strong> あなたのアイドロンが、あなたを0 ヒットポイントにしかねない、即死効果以外の効果によるダメージを受けるを受けた。</p><hr /><p><strong>効果</strong> あなたはアイドロンとのリンクを素早く消し、あなたが倒される前に、絆で結ばれた味方を存在から消し去る。あなたのアイドロンは非顕現状態となり、あなたは1分の間、〈アイドロンを顕現させる〉を行うことができない。その代わり、あなたはその誘発したダメージを受けない。ただし、あなたのアイドロンはそのダメージに伴う他のあらゆる悪影響を依然として受ける。</p>|||",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Prophecy's Pawn": {
       "name": "プロフェシーズ・ポーン/Prophecy's Pawn",
@@ -2477,7 +2477,7 @@
     },
     "Dragon Breath (Eidolon)": {
       "name": "ドラゴン・ブレス（アイドロン）/Dragon Breath (Eidolon)",
-      "description": "<p>アイドロンが破壊的なエネルギーの奔流を吐き出す。アイドロンは範囲内のすべてのクリーチャーに1d6ダメージを与える。これはあなたの呪文DCに対する基本反応セーヴを行う。ブレス武器の範囲とダメージ種別は、アイドロンがこの能力を得た時に選択する。その後、アイドロンは次の[[/r 1d4 #rounds]]{1d4ラウンド}の間、再びブレス武器を使用できない。</p>\n<p>3レベルおよびそれ以降2レベルごとに、ダメージは1d6増加する。</p>",
+      "description": "<p>あなたのアイドロンは破壊的なエネルギーを吐き出し、範囲内のすべてのクリーチャーに、あなたの呪文DCに対する基本反応セーヴで@Damage[(ceil(@actor.level / 2))d6[untyped]|options:area-damage]のダメージを与える。その後、あなたのアイドロンは[[/r 1d4 #rounds]]{1d4ラウンド}の間、ドラゴン・ブレスを再び使用することができない。3レベルの時点と、以降2レベルごとに、このダメージは1d6増加する。</p>\n<p>アイドロンがこの能力を得たとき、あなたは範囲を@Template[type:line|distance:60]または@Template[type:cone|distance:30]から選び、ダメージ種別を酸、冷気、雷撃、火炎、刺突、毒、虚無から選ぶ。あなたのアイドロンがアーケインのトレイトを持つ場合、あなたは代わりに力場を選ぶことができる。アイドロンがディバインのトレイトを持つ場合はスピリットを、オカルトのトレイトを持つ場合は精神を、あなたは代わりに選ぶことができる。あなたが特定の種類のドラゴンをモデルにあなたのアイドロンを作る場合、あなたのGMは、あなたが追加のダメージ種別から選ぶことを認めるかもしれない。</p>\n<p>ドラゴン・ブレスは、あなたのアイドロンの系統のトレイトと、選んだダメージ種別に対応するトレイトを持つ(あなたが刺突ダメージを選んだ場合を除く)。</p>",
       "source": "Pathfinder Impossible Magic"
     },
     "Spread Propaganda": {
@@ -2705,7 +2705,7 @@
     "Tendril Strike": {
       "name": "テンドリル・ストライク/Tendril Strike",
       "description": "<p>身体を限界まで伸ばし、あなたのアイドロンは、通常であればリーチが届かない敵を攻撃する。あなたのアイドロンは近接の素手の〈ストライク〉を行い、その〈ストライク〉の間、リーチが5フィート増加する。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Topple the Pillar of Heaven": {
       "name": "トップル・ザ・ピラー・オブ・ヘブン/Topple the Pillar of Heaven",
@@ -2721,7 +2721,7 @@
     "Corpse Crenellation": {
       "name": "コープス・クレネレーション/Corpse Crenellation",
       "description": "<p><strong>使用制限</strong> once per 10分</p><hr /><p>組織的かつ衝撃的な効率性をもって、一部のチェリアックスやヘルナイトの分隊は、倒した敵の死体を一時的な土塁に変えることができる。あなたのコマンダーのバナーのオーラ内にいる最大2人の分隊員に合図を送る。これらの分隊員は自身の移動速度の半分まで〈ストライド〉し、あなたが指定した敵1体に対して近接または遠隔の〈ストライク〉をリアクションとして試みることができる。もしその敵がこれらのストライクによって0ヒットポイントまで減少したなら、その敵の死体は、その敵のスペース内または隣接するすべての分隊員に対して、あなたの次のターン終了時まで、あるいはその敵が@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}でなくなるか死亡するまで、軽遮蔽を提供する。この間、「遮蔽を取る」を行う分隊員は、最初に自身の移動速度の半分まで〈ストライド〉することもできるが、その移動を倒れた敵のスペース内または隣接する場所で終了しなければならない。倒れた敵よりも少なくとも2サイズ小さい分隊員は、代わりに通常遮蔽を得る。</p><hr /><p><strong>特殊</strong>もしあなたの分隊員の1人が、ダメージを与えるを行い、発動に2アクション以下を要するキャントリップを知っているか準備している場合、彼らはこの戦術によって通常与えられる他のアクションを取る代わりに、そのキャントリップを指定された敵を対象として発動できる。その場合、記載されている他のすべての恩恵を得る。</p>",
-      "source": "Pathfinder Adventure Path: Hell's Destiny"
+      "source": "Pathfinder #223: Hell's Destiny"
     },
     "Launch Fireworks": {
       "name": "ローンチ・ファイアワークス/Launch Fireworks",
@@ -2771,7 +2771,7 @@
     "Cleanse Soul Path": {
       "name": "クレンズ・ソウル・パス/Cleanse Soul Path",
       "description": "<p>あなたは瞑想や祈り、あるいはその他の方法で、あなたのアーマメントに対する魂の繋がりを強化しようとする。これには10分かかる。あなたの<em>ソウルフォージドの堕落</em>に対して対抗判定を行う。対抗ランクはあなたのレベルの半分を端数切り上げしたものであり、対抗判定修正値はあなたの《宗教》修正値である。成功した場合、あなたの<em>ソウルフォージドの堕落</em>の段階を1減少させる(最低で段階1まで)。</p>",
-      "source": "Pathfinder Secrets of Magic"
+      "source": "Pathfinder Impossible Magic"
     },
     "Burn out of Time": {
       "name": "バーン・アウト・オブ・タイム/Burn out of Time",
@@ -2843,6 +2843,190 @@
       "name": "インスパイアード・ストラタジェム/Inspired Stratagem",
       "description": "<p><strong>トリガー</strong>あなたが戦略を検討した味方が、攻撃ロールまたはスキル判定を行おうとしている。</p>\n<hr />\n<p><strong>効果</strong>その味方はトリガーとなった判定を2回ロールし、2つの結果のうち良い方を選択する。その後、その味方はあなたの「Inspired Stratagem」に対する一時的な完全耐性を得る。次の日課の準備まで</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.K0Sv9AHgq245hSLC]{効果: インスパイアード・ストラタジェム}</p>",
       "source": "Pathfinder Player Core"
+    },
+    "Unluck": {
+      "name": "アンラック/Unluck",
+      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>あなたは周囲の全員に特有の不運をもたらす。@Template[emanation|distance:10]内にいる動物、グレムリン、コーロー以外の各クリーチャーは、あなたのクラスDCと呪文DCのうち高い方に対して、@Check[will|against:class-spell]セーヴィング・スローを行わなければならない。そのクリーチャーが失敗した場合、そのクリーチャーは以後1分以内に行う次の判定で2回のロールを行わなければならず、悪い方の結果を採用しなければならない。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.bC5B8nxWxYtBlWqv]{効果: 〈アンラック〉}</p>",
+      "source": "Pathfinder Feybound"
+    },
+    "Inevitable Return": {
+      "name": "イネビタブル・リターン/Inevitable Return",
+      "description": "<p><strong>トリガー</strong>30フィート以内にいる小型または中型の敵が死亡する。</p><hr /><p>あなたの周囲の者たちの死は、あなたのアンデッドの軍勢の糧となるだけだ。あなたはトリガーとなった死体の占めるマスにスロールを作り出す。このスロールはトリガーとなったクリーチャーと同じサイズである。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Widdershins Thrice": {
+      "name": "ウィダーシンズ・スライス/Widdershins Thrice",
+      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>あなたは目を閉じ、反時計回りに3回まわる。あなたは目を開けると、1マイル以内にあるファーストワールドへ通じる最寄りのゲートの方向を感知できる。</p>",
+      "source": "Pathfinder Feybound"
+    },
+    "Gremlin Lice": {
+      "name": "グレムリン・ライス/Gremlin Lice",
+      "description": "<p><strong>使用制限</strong>1時間に1回</p>\n<p><strong>トリガー</strong>あるクリーチャーが、あなたに素手攻撃を命中させる、あなたへの組み付きに成功する、あなたに対して射程が接触の呪文を使用するなどして、あなたに触れる</p><hr /><p><strong>効果</strong>あなたに寄生しているシラミの一部が、あなたの攻撃者に飛び移る。トリガーとなったクリーチャーは、あなたのクラスDCと呪文DCのうち高い方に対する@Check[reflex|against:class-spell|options:inflicts:stupefied]セーヴに成功しなければ、シラミに気を散らされて@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁 1}状態となる(クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁 2}状態)。そのクリーチャーは、〈扱う〉アクションで自分の体をかくことで、シラミによる混濁状態を1ラウンドの間抑制できる。この寄生は、24時間が経過する、そのクリーチャーが全身を水に沈める、または厳しい寒さの環境にさらされる、のうち最初に起きた時点で終了する。</p>",
+      "source": "Pathfinder Feybound"
+    },
+    "Invoke Infernal Potency": {
+      "name": "インボーク・インファーナル・ポテンシー/Invoke Infernal Potency",
+      "description": "<p><strong>必要条件</strong>あなたが破滅状態である</p><hr /><p><strong>効果</strong>あなたの次のアクションが、恐怖かスピリチュアル・アーマメントのいずれかを生得呪文として発動するものであるなら、あなたはその呪文を、あなたのレベルの半分を端数切り上げした値より1低いランクに高位化できる。その後、あなたは自分の破滅状態の値を1増加させる。</p>",
+      "source": "Pathfinder Lost Omens Cheliax, Infernal Inheritance"
+    },
+    "Overflowing Blade": {
+      "name": "オーバーフローイング・ブレード/Overflowing Blade",
+      "description": "<p><strong>必要条件</strong>あなたが溢れていること</p><hr /><p><strong>効果</strong>あなたは内なる結節点の魔力を導いてあなたの武器または素手打撃を覆い、魔法エネルギーでそれを強化して、壊滅的な攻撃を繰り出す。近接〈ストライク〉を行う。その〈ストライク〉が命中した場合、あなたは追加で1d4のフォースダメージを与える。10レベルで、追加のダメージは2d4のフォースダメージに増加する。18レベルで、追加のダメージは3d4のフォースダメージに増加する。あなたはもはや溢れていない。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Solitary Invocation": {
+      "name": "ソリタリー・インボケーション/Solitary Invocation",
+      "description": "<p>あなたは、あなたから30フィート以内にあるあなたのルーンの1つの名を口にする。そのルーンは力を帯びて輝き、呼び起こしの項目に記載された効果を適用する。呼び起こされたルーンは役目を終え、その後消え去る。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Spiritual Scar": {
+      "name": "スピリチュアル・スカー/Spiritual Scar",
+      "description": "<p><strong>使用制限</strong>1日1回</p>\n<p><strong>トリガー</strong>あなたがフィーンドからスピリットダメージを受けそうになる</p><hr /><p><strong>効果</strong>あなたは、トリガーとなったダメージに対して、あなたのレベルの2倍にあなたの魅力修正値を加えた値に等しいスピリットダメージへの耐性を得る。この耐性によってあなたがダメージをまったく受けずに済んだ場合、あなたにダメージを与えようとしたフィーンドは霊的な反動を受ける。そのフィーンドは、1ラウンドにわたって@Check[will|against:class|options:inflicts:slowed]@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ 1}状態となるのを避けるため、あなたのクラスDCに対するセーヴを行わなければならない。</p>",
+      "source": "Pathfinder Bastion of Blasphemies Player's Guide"
+    },
+    "Green Thumb": {
+      "name": "グリーン・サム/Green Thumb",
+      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>あなたは隣接する植物に接触し、その植物を急速に成長させて開花させる。花びらと胞子があなたの周囲の空気を満たし、あなたはあなたの次のターン開始時まで@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となる。この効果の性質上、あなたの位置は依然として明白であるため、あなたはこの視認困難状態を利用して〈隠れる〉や〈忍び歩き〉を行うことはできない。</p>",
+      "source": "Pathfinder Feybound"
+    },
+    "Stellar Dance Stance": {
+      "name": "ステラー・ダンス・スタンス/Stellar Dance Stance",
+      "description": "<p><strong>必要条件</strong>あなたが過重状態ではなく、中装または重装の鎧を着用していないこと。</p><hr /><p><strong>効果</strong>あなたは頭上の星々のように自由に舞う。あなたはこの構えをとっている間、[[/act escape skill=performance]]または[[/act tumble-through skill=performance]]を行うために、《軽業》の判定の代わりに《芸能》の判定を行うことができる。あなたがこの判定に成功すると、あなたの構えは頂点に達する。あなたの舞いが頂点にある間、アジャイルまたはフィネスの武器および素手攻撃によるあなたのストライクは、武器のダメージダイスの数に等しい追加のフォースダメージを与える。</p>\n<p>あなたの構えが頂点にとどまるのは、あなたの次のターン開始時までか、あなたがその構えを解除するまでの、いずれか短い期間である。また、あなたの構えがすでに頂点にある場合、あなたはそれを頂点に達させることはできない。あなたが他の特技によって頂点に達するための別の方法を得た場合、これらの制限はそれらの方法にも適用される。</p>",
+      "source": "Pathfinder Feybound"
+    },
+    "Invoke Infernal Focus": {
+      "name": "インボーク・インファーナル・フォーカス/Invoke Infernal Focus",
+      "description": "<p><strong>使用制限</strong>1日1回</p>\n<p><strong>必要条件</strong>あなたは破滅状態である</p><hr /><p><strong>効果</strong>あなたはフォーカスポイントを1回復し、その後あなたの破滅状態の値を1増加させる。</p>",
+      "source": "Pathfinder Lost Omens Cheliax, Infernal Inheritance"
+    },
+    "Swing the Censer": {
+      "name": "スウィング・ザ・センサー/Swing the Censer",
+      "description": "<p><strong>使用制限</strong>10分ごとに1回</p>\n<p><strong>必要条件</strong>あなたは自身のセンサー・インプリメントを持っている。</p><hr /><p>あなたは自身の香炉を大きな弧を描くように振り、そこから出る煙を濃くする。あなたの次のターンの開始時まで、煙の中にいるクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、煙の外にいるすべてのクリーチャーは、煙の中にいるクリーチャーに対して視認困難状態となる。</p>",
+      "source": "Pathfinder Lost Omens Cheliax, Infernal Inheritance"
+    },
+    "Command a Thrall": {
+      "name": "コマンド・ア・スロール/Command a Thrall",
+      "description": "<p>あなたは、あなたのスロール1体に〈這い進む〉、〈伏せる〉、〈エスケープ〉、〈扱う〉、〈立ち上がる〉、〈ストライド〉、〈ストライク〉のいずれかを行わせる。スロールは単純な〈扱う〉アクションのみを行うことができ、スキル判定や複雑な動作を必要とするものは行うことができない。ただし、そのクリーチャーはあなたの呪文攻撃修正値を用いて、@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}の判定を行うことができる。この方法での脱出にはあなたのマルチアタック・ペナルティが適用され、その算出における攻撃回数にも数える。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Invoke Rune": {
+      "name": "インボーク・ルーン/Invoke Rune",
+      "description": "<p>あなたは30フィート以内にあるあなたのルーンを最大2つまで選び、その名を唱える。それぞれのルーンは力強く輝き、その呼び起こし欄に記載された効果を適用する。その後、呼び起こされたルーンは役目を終えて消え去る。あなたは1回の〈インボーク・ルーン〉アクションで最大2つのルーンを呼び起こすことができるが、同じルーンの複数の複製から影響を受けるはずのクリーチャーは、効果が重複する場合の通常の処理に従い、1回だけ影響を受ける。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Absorb Magic": {
+      "name": "アブソーブ・マジック/Absorb Magic",
+      "description": "<p><strong>必要条件</strong>あなたは魔力が溢れている状態ではない</p>\n<p><strong>トリガー</strong>30フィート以内にいる別のクリーチャーが呪文を発動するか、アーケイン、ディバイン、魔法、オカルト、プライマルのいずれかのトレイトを持つアクション、アクティビティ、リアクションを使用する</p><hr /><p><strong>効果</strong>あなたはトリガーとなった効果が生み出した魔力のごく一部を吸い込み、体内の結節点に蓄える。あなたは魔力が溢れている状態となる。あなたは最大1分の間、魔力が溢れている状態を維持し、その後、蓄えられた魔法エネルギーは消え去る。魔力が溢れている間、あなたはアーケイン、ディバイン、魔法、オカルト、プライマルのいずれかのトレイトを持つ効果に対するセーヴィング・スローに+1のステータスボーナスを得る。このボーナスは15レベルで+2となる。</p>",
+      "selfEffect": "効果：オーバーフローイング",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Consume Thrall": {
+      "name": "コンシューム・スロール/Consume Thrall",
+      "description": "<p><strong>使用制限</strong>1日1回</p>\n<p><strong>必要条件</strong>あなたのフォーカスポイントが0点であり、あなたから30フィート以内に少なくとも1体のスロールがいる。</p><hr /><p><strong>効果</strong>あなたは、あなたから30フィート以内にいるスロール1体を破壊し、フォーカスポイントを1点回復する。あなたはこのフォーカスポイントを、グレイブ呪文を発動するためにのみ消費できる。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Shift Spell": {
+      "name": "シフト・スペル/Shift Spell",
+      "description": "<p><strong>必要条件</strong>あなたは、持続中の呪文の作用範囲内にいるか、呪文の効果を受けている物体またはクリーチャーに物理的に接触できる状態にあり、かつ、あなたの導管を持っている</p><hr /><p><strong>効果</strong>スペルシフトを1つ選び、その呪文のDCに対して《秘術》判定を行う(その呪文に通常DCがない場合は、その呪文の使い手の呪文DCを用いる)。その呪文の使い手は、あなたが自分の呪文を変換しようとしていることに即座に気づき、その変換によって生じうる効果を直感的に理解するが、あなたのスキル判定の結果はわからない。その呪文の使い手は、同意するなら、あなたの判定の結果よりも成功段階が1段階高い結果をあなたが得ることを認めることができる。判定の効果は、選んだスペルシフトによって決まる。結果にかかわらず、その呪文は24時間の間、〈シフト・スペル〉に対する完全耐性を得る。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Double Spellstrike": {
+      "name": "ダブル・スペルストライク/Double Spellstrike",
+      "description": "<p><strong>使用制限</strong>1日1回</p>\n<p><strong>必要条件</strong>あなたの@UUID[Compendium.pf2e.actionspf2e.Item.QDW9H8XLIjuW2fE4]{スペルストライク}がチャージされている。</p><hr /><p>あなたはスペルストライクを行うが、1つではなく2つの呪文を発動する。あなたは、2つの呪文のランクの合計が10以下となり、どちらもスペルストライクであなたが発動できる呪文の通常の条件を満たすように、呪文の選択を行わなければならない。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Surprising Anatomy": {
+      "name": "サプライジング・アナトミー/Surprising Anatomy",
+      "description": "<p><strong>トリガー</strong>あなたのアイドロンに隣接する敵1体が、あなたのアイドロンにダメージを与える</p><hr /><p><strong>効果</strong>攻撃者に反撃するため、あなたのアイドロンの姿が恐ろしく変化する。あなたのアイドロンは、トリガーとなった敵に対して近接の素手〈ストライク〉を行う。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Forged in Fire": {
+      "name": "フォージド・イン・ファイア/Forged in Fire",
+      "description": "<p><strong>トリガー</strong>あなたが火炎ダメージを受ける</p>\n<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>あなたは、トリガーとなったダメージに対して、あなたのレベルの半分(最低1)に等しい火炎への耐性を得る。</p>",
+      "source": "Pathfinder Lost Omens Cheliax, Infernal Inheritance"
+    },
+    "Witticism": {
+      "name": "ウィティシズム/Witticism",
+      "description": "<p><strong>使用制限</strong>1時間に1回</p><hr /><p><strong>効果</strong>あなたは敵に辛辣な言葉を浴びせ、その敵が精神集中することを困難にする。あなたは30フィート以内にいるクリーチャーの意志DCに対して、@Check[performance|against:will]判定を行う。成功した場合、そのクリーチャーは、自身の次のターンが終了するか、あなたにダメージを与えるかのいずれか早い方まで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁 1}状態となる。</p>",
+      "source": "Pathfinder Feybound"
+    },
+    "Invoke Infernal Bargain": {
+      "name": "インボーク・インファーナル・バーゲイン/Invoke Infernal Bargain",
+      "description": "<p><strong>必要条件</strong>あなたが破滅状態ではない</p><hr /><p><strong>効果</strong>あなたは地獄との契約に訴え、デビルの力をみなぎらせる。あなたは、自分の次のターンの終了までに行う次の攻撃ロール、スキル判定、またはセーヴィング・スローに+2のステータスボーナスを得る。その後、あなたは@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅 1}状態となる。</p>",
+      "selfEffect": "効果：インボーク・インファーナル・バーゲイン",
+      "source": "Pathfinder Lost Omens Cheliax, Infernal Inheritance"
+    },
+    "Part the Veil": {
+      "name": "パート・ザ・ベール/Part the Veil",
+      "description": "<p><strong>必要条件</strong>あなたはいかなる敵からも視認されている状態ではない</p><hr /><p><strong>効果</strong>あなたはあなた自身の位相をずらして狭間へと入り込み、あなた自身を物理的な現実から覆い隠す。あなたは@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となる。あなたは現実から切り離されることで意識を向けられにくくなるため、この視認困難を利用して[[/act hide]]または[[/act sneak]]を行うことができる。あなたが敵対的なアクションを使用した場合、この効果はそのアクションの完了後に終了する。それ以外の場合、持続時間は1分である。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Fuel Impossible Spell": {
+      "name": "フューエル・インポッシブル・スペル/Fuel Impossible Spell",
+      "description": "<p>あなたは不可能な呪文に秘められた潜在能力を引き出すために、あなた自身をさらに危険にさらす。あなたは現在有効なあなたの不可能な呪文の1つについて、その呪文の説明に記載されているとおりに、効果をさらに強化する。あなたが不可能な呪文への力の注入を行うたびに、あなたは@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅 1}状態となるか、あなたがすでに破滅状態であるなら、あなたの破滅状態の値を1増加させる。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Invoke Infernal Flames": {
+      "name": "インボーク・インファーナル・フレイムズ/Invoke Infernal Flames",
+      "description": "<p><strong>トリガー</strong>あなたが、この特技によって得た素手攻撃でクリーチャーにクリティカルヒットしたとき</p>\n<p><strong>必要条件</strong>あなたが破滅状態である</p><hr /><p><strong>効果</strong>あなたは追加で武器ダメージダイス1個分と@Damage[1d4[persistent,fire]]ダメージを与える。その後、あなたの破滅状態の値を1増加させる。</p>",
+      "source": "Pathfinder Lost Omens Cheliax, Infernal Inheritance"
+    },
+    "Inflict Punishment": {
+      "name": "インフリクト・パニッシュメント/Inflict Punishment",
+      "description": "<p><strong>トリガー</strong>あなたが素手の〈ストライク〉、または間合いを持たない近接武器による〈ストライク〉があなたに命中する</p>\n<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong>あなたは体をひねり、攻撃者の攻撃を骨や鎧の硬い縁に当てさせて、攻撃者自身を負傷させる。あなたはトリガーとなったクリーチャーに@Damage[(floor(@actor.level/2))d8[piercing]]のダメージを与える(あなたのクラスDCと呪文DCのうち高い方を用いた基本反応セーヴ)。3レベル時と、それ以降2レベルごとに、このダメージは1d8増加する。</p>",
+      "source": "Pathfinder Lost Omens Cheliax, Infernal Inheritance"
+    },
+    "Plaintive Plea": {
+      "name": "プレインティブ・プリー/Plaintive Plea",
+      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>あなたは外交上の遭遇中、誰かを説得するために感情に訴えかける。あなたの次のアクティビティが、[[/act make-an-impression]]または〈要請する〉を行うための《交渉》判定を行うこと、あるいは影響力エンカウント中にクリーチャーに影響を与えるための判定を行うことなら、あなたは2回ロールして、より良い結果を採用できる。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Reloading Cascade": {
+      "name": "リローディング・カスケード/Reloading Cascade",
+      "description": "<p>あなたは@UUID[Compendium.pf2e.actionspf2e.Item.HbejhIywqIufrmVM]{アーケイン・カスケード}と〈扱う〉を使用して、火器に再装填する。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Flowing Engulf": {
+      "name": "フローイング・エンガルフ/Flowing Engulf",
+      "description": "<p>あなたのアイドロンは自身の移動速度の2倍までストライドし、その経路上にいるあらゆるクリーチャーの接敵面を通り抜けることができる。あなたのアイドロンが接敵面を通り抜けたクリーチャーのうち、アイドロンのサイズ以下のものは、あなたの呪文DCに対する@Check[reflex|options:inflicts:grabbed,inflicts:slowed]セーヴに成功しない限り包み込まれる。あなたのアイドロンが同じクリーチャーを包み込むための判定を行うことができるのは、〈フローイング・エンガルフ〉の1回の使用につき1回だけであり、自身の接敵面に収まるだけの数のクリーチャーを体内に収容できる。</p>\n<p>包み込まれたクリーチャーは、あなたのアイドロンの体内に引き込まれる。そのクリーチャーは包み込まれている限り、@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ 1}状態となり、あなたのアイドロンとともに移動する。そのクリーチャーは、あなたの呪文DCに対して@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{エスケープ}を行うことで脱出でき、あなたのアイドロンに隣接する、自身が選んだ接敵面へ移動する。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Trace Rune": {
+      "name": "トレース・ルーン/Trace Rune",
+      "description": "<p><span class=\"action-glyph\">1</span>または<span class=\"action-glyph\">2</span></p><hr /><p>あなたの指が舞い、輝く光がルーンの像を残す。あなたは、そのルーンの使用方法の項目に合致する、あなたに隣接する対象にルーンを1つ付与する。あなたは同時にいくつでもルーンを描いておくことができるが、各ルーンが残るのはあなたの次のターン終了時までに限られる。</p>\n<p>あなたがルーンを描くために2アクションを費やす場合、あなたは空中にそのルーンを描き、30フィート以内の対象にそのルーンを出現させる。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Echoing Call": {
+      "name": "エコーイング・コール/Echoing Call",
+      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>あなたの声や音楽は、他者のものより遠くまで響く。あなたの次のアクションが聴覚のトレイトを持つ場合、その射程を30フィート増加させる。</p>",
+      "source": "Pathfinder Feybound"
+    },
+    "Hilarious Insult": {
+      "name": "ヒラリアス・インサルト/Hilarious Insult",
+      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>あなたはクリーチャー1体に対して[[/act demoralize]]を行う。あなたが成功した場合、その対象は自身の次のターンの最初のアクションを、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態で費やす。あなたがクリティカル成功した場合、代わりにそのクリーチャーは自身の次のターンの終了時まで混乱状態となる。</p>",
+      "source": "Pathfinder Feybound"
+    },
+    "Sibilant Whispers": {
+      "name": "シビラント・ウィスパーズ/Sibilant Whispers",
+      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>以後10分の間、あなたはサクヴロス語を読んで理解することができる。また、あなたの話を聞くか、あなたとテレパシーで意思疎通するクリーチャーには、あなたが何語を話していても、あなたの言葉が魔法によってサクヴロス語に翻訳されて聞こえる。この効果により、あなたはサクヴロス語以外の言語で意思疎通することができないが、あなたはいつでもこの効果を〈解除〉できる。この効果が持続している間、あなたはサーペントフォークに影響を与えるための《欺瞞》、《交渉》、《威圧》判定に+2のステータスボーナスを得る。</p>",
+      "selfEffect": "効果：シビラント・ウィスパーズ",
+      "source": "Pathfinder Vaultlines Player's Guide"
+    },
+    "Rouse the World": {
+      "name": "ラウズ・ザ・ワールド/Rouse the World",
+      "description": "<p>30フィート以内の@Template[type:burst|distance:10]にある動植物や自然の諸要素が活気づき、あなたとあなたの味方を助け、あなたの耳元でささやく。この範囲をあなたの目覚めた世界と呼ぶ。あなたの目覚めた世界にいる間、あなたとあなたの味方は《運動》判定と《軽業》判定に+1の状況ボーナスを得る。また、あなたはこの範囲内のクリーチャーと障害について@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{〈思い出す〉}を行うための《自然》判定に+1の状況ボーナスを得る。</p>\n<p>この効果は10分持続するが、あなたはこれを〈解除〉できる。以降のターンでは、あなたは1ラウンドに1回、この能力を〈維持〉して、爆発のサイズを10フィート増加させることができる。あなたが〈ラウズ・ザ・ワールド〉を使用できる範囲は同時に1つだけであり、あなたがこの能力を再び使用すると、最初の範囲は元に戻る。</p>",
+      "source": "Pathfinder Impossible Magic"
+    },
+    "Hellish Impression": {
+      "name": "ヘリッシュ・インプレッション/Hellish Impression",
+      "description": "<p><strong>トリガー</strong>あなたが[[/act make-an-impression]]</p>を行うための《交渉》判定に失敗する。\n<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>あなたは、トリガーとなったアクションの対象に、1ランクの@UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]{チャーム}をディバイン生得呪文として発動する。</p>",
+      "source": "Pathfinder Lost Omens Cheliax, Infernal Inheritance"
+    },
+    "Invoke Blessing": {
+      "name": "インボーク・ブレッシング/Invoke Blessing",
+      "description": "<p><strong>使用制限</strong>1日1回</p>\n<p><strong>トリガー</strong>あなたがセーヴィング・スローを行おうとしている。</p><hr /><p><strong>効果</strong>あなたはフェアリーの後見人に心の中で祝福を願い、後見人は魔法を使ってあなたに有利になるよう運命をねじ曲げる。あなたは判定を2回ロールし、良い方の結果を採用する。</p>",
+      "selfEffect": "効果：インボーク・ブレッシング",
+      "source": "Pathfinder Feybound"
     }
   },
   "mapping": {
