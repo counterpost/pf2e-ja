@@ -1,11 +1,11 @@
 {
   "id": "pf2e-ja",
   "title": "Pathfinder 2e 日本語化モジュール",
-  "description": "Pathfinder 2e システム用の日本語化モジュールです。",
+  "description": "Foundry VTT の Pathfinder 2e システムを日本語にする非公式の無料モジュールです。画面の表示とコンペンディウムを日本語にします。",
   "authors": [
     { "name": "counterpost" }
   ],
-  "version": "0.3.18",
+  "version": "0.4.0",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -36,6 +36,11 @@
   "languages": [
     { "lang": "ja", "name": "日本語", "path": "lang/ja.json" }
   ],
+  "url": "https://github.com/counterpost/pf2e-ja",
+  "readme": "https://github.com/counterpost/pf2e-ja/blob/main/README.md",
+  "bugs": "https://github.com/counterpost/pf2e-ja/issues",
+  "changelog": "https://github.com/counterpost/pf2e-ja/blob/main/CHANGELOG.md",
+  "license": "LICENSE",
   "manifest": "https://raw.githubusercontent.com/counterpost/pf2e-ja/main/module.json",
   "download": "https://github.com/counterpost/pf2e-ja/archive/refs/heads/main.zip"
 }

@@ -1,63 +1,61 @@
-# pf2e-ja
-パスファインダー2e日本語化計画
+# Pathfinder 2e 日本語化モジュール（pf2e-ja）
 
-## 翻訳計画
+[Foundry VTT](https://foundryvtt.com/) の Pathfinder 2e システム（[pf2e](https://github.com/foundryvtt/pf2e)）を日本語で遊ぶための、非公式の無料モジュールです。
+画面の表示と、コンペンディウム（特技・呪文・アイテムなど）を日本語にします。
 
-1. とりあえず遊べるようにする  
-2. セブン・ドゥーム・オブ・サンドポイントを日本語で遊びやすくする  
-3. コンペンディウムを日本語化する  
-4. 他のシナリオを日本語化する  
+## 導入方法
 
-## 翻訳指針
+1. Foundry VTT の「アドオンモジュール」→「モジュールをインストール」を開く
+2. 「マニフェストURL」に次のURLを貼り付けて、インストールする
 
-### 用語表記の基本方針
+   ```
+   https://raw.githubusercontent.com/counterpost/pf2e-ja/main/module.json
+   ```
 
-- カタカナを積極的に多用する  
-  - Archive of Nethys 等で原文確認を容易にするため  
-  - 他の GM の判断やネット検索を容易にするため  
-  - 公式が D&D との決別を図っているため、日本語化もそれに寄せるため  
-  - 英語ゲームに無理に日本語を当てはめること自体がナンセンスだと考えているため  
-  - カタカナ用語は日本語として既に広く浸透しているため  
-  - 最終的には英語名でやり取りされることが多く、完全翻訳の意味が薄いため  
+3. ワールドを開き、「モジュール管理」で次の3つを有効にする
+   - Pathfinder 2e 日本語化モジュール
+   - [Babele](https://github.com/League-of-Foundry-Developers/fvtt-module-babele)（必須）
+   - [libWrapper](https://github.com/ruipin/fvtt-lib-wrapper)（必須）
+4. 設定で言語を「日本語」にする
 
-### 能力・用語の扱い
+対応する Foundry VTT のバージョンは 13〜14 です。
 
-- 特徴・特技・技能は漢字が被りやすいため、以下のように表記する  
-  - トレイト 
-  - スキル  
-  - フィートは技能と特徴がなくなったため特技にする。一番馴染みのない単語だから。
+## 対応状況
 
-- 一般的に定着しているステータスは日本語訳を使用する  
-  - 例：attribute → 能力値  
+| 内容 | 状況 |
+|---|---|
+| 画面の表示 | ほぼ日本語（新しく増えた一部は英語） |
+| 特技・呪文・アイテム・アクション・背景・ヘリテージ・クラス特徴など | 日本語 |
+| 状態・ハザード・ジャーナル | 日本語 |
+| Monster Core のモンスター | 名前などは日本語、説明文の多くは英語 |
+| PF2e 8.7.2 で増えた項目 | 翻訳中。訳が入るまで英語で表示 |
+| 神格・効果・使い魔のアビリティ | 未対応 |
 
-### スキル名について
+市販のシナリオの本文は、このモジュールには含めていません。
 
-- スキル名はすべてカタカナ表記に統一する事はやめた。  
-  - 実際のプレイの体感結果、日本語に翻訳しておいたほうがプレイフィールが良い事が分かった。
-  - 一番使う単語達なので、より直感的に理解できるほうがユーザーフレンドリーである。
-  - 専門知識/Loreだけは、誤訳によるシナリオ進行停止を防ぐため、戦争/warロアのように原文併記を行う
+## 翻訳の方針
 
-### クラス能力・アイテム・スペル
+読んで意味が分かることと、同じ用語をいつも同じ訳にすることを大切にしています。
 
-- フィート、クラス固有能力、装備、マジックアイテム、スペルはすべてカタカナ表記  
-- 例外として、中華由来・日本由来の武器については漢字表記も検討中  
+- **名前（特技・呪文・アイテム・クラス特徴など）**: 基本はカタカナ表記。[Archives of Nethys](https://2e.aonprd.com/) などで原文を探しやすくするため。和訳した方が分かりやすい名前は和訳する
+- **スキル名**: 日本語訳。何度も使う言葉なので、直感的に分かることを優先する
+- **フィート（feat）**: 「特技」と訳す
+- **能力値などの定着した言葉**: 日本語訳
+- **状態（condition）**: 日本語訳。プレイ中にすぐイメージできるようにするため
+- **説明文**: 検索のしやすさより、日本語としての読みやすさを優先する
 
-### 説明文・フレーバーテキスト
+翻訳には機械翻訳（AI）を使い、用語は人が決めた辞書でそろえています。
 
-- 説明文や派生語は日本語訳を優先する  
-  - Archive of Nethys で検索対象とならなさそうなものは、検索性よりも日本語としての分かりやすさを重視する  
+## 不具合・誤訳の報告、連絡先
 
-### 読みやすさとしての例外
+[Issues](https://github.com/counterpost/pf2e-ja/issues) へお願いします。項目の名前と、どこがおかしいかを書いてもらえると助かります。
 
-- カタカナ表記で発音が被り、判別しづらい場合は日本語訳を採用する    
+変更の記録は [CHANGELOG.md](CHANGELOG.md) にあります。
 
-### 状態異常（Conditions）
+## 権利とライセンス
 
-- 状態異常はすべて日本語化する  
-  - プレイ中に状態を即座にイメージできることを重視  
-  - Foundry VTT 上ですぐに詳細確認できるため、検索性は重視しない  
-  - 状態異常は計算式に組み込まれるため、あまり検索される事はないと思われる
+- このモジュールのプログラム（`scripts`、`styles`）は [MIT License](LICENSE) です。ゲームの文章とその訳文は MIT License の対象ではありません。
+- 元になったルールの文章は、出典の本ごとに Open Game License 1.0a（OGL）または ORC License で公開されているものです。どちらに当たるかは、Foundry VTT の各項目の出典欄で確認できます。
+- Pathfinder は Paizo Inc. の商標です。
 
-
-### インストールURL
-https://raw.githubusercontent.com/counterpost/pf2e-ja/main/module.json
+pf2e-ja uses trademarks and/or copyrights owned by Paizo Inc., used under Paizo's Community Use Policy ([paizo.com/licenses/communityuse](https://paizo.com/licenses/communityuse)). We are expressly prohibited from charging you to use or access this content. pf2e-ja is not published, endorsed, or specifically approved by Paizo. For more information about Paizo Inc. and Paizo products, visit [paizo.com](https://paizo.com).
