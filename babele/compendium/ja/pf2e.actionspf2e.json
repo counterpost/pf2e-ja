@@ -282,7 +282,7 @@
     },
     "Spinning Crush": {
       "name": "スピニング・クラッシュ/Spinning Crush",
-      "description": "<p><strong>必要条件</strong> あなたは装填された火器か装填されたクロスボウを構えている</p><hr /><p>激しく回転し、武器で周囲を叩きながら発射で勢いを増す。あなたに隣接しているすべてのクリーチャーは@Damage[(4d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{4d6 殴打ダメージ plus your Strength modifier}のダメージを受ける；あなたの火器にストライキング・ルーンが付いている場合は@Damage[(6d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{6d6}に増え、グレーター・ストライキングなら@Damage[(8d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{8d6}、メジャー・ストライキングなら@Damage[(10d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{10d6}になる。この能力はウェポン・スペシャライゼーションのような、火器によるストライクでダメージを増加させる他の効果には適用されない。この攻撃で影響を受けたクリーチャーは@Check[reflex|against:gunslinger|basic|options:area-effect,forced-movement]セーヴを行う。セーヴに失敗したクリーチャーはあなたから直接10フィート押し出される.</p>",
+      "description": "<p><strong>必要条件</strong> あなたは装填された火器か装填されたクロスボウを構えている</p><hr /><p>激しく回転し、武器で周囲を叩きながら発射で勢いを増す。あなたに隣接しているすべてのクリーチャーは@Damage[(4d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{4d6+あなたの筋力修正値の殴打ダメージ}を受ける。あなたの火器にストライキング・ルーンが付いている場合は@Damage[(6d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{6d6}に増え、グレーター・ストライキングなら@Damage[(8d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{8d6}、メジャー・ストライキングなら@Damage[(10d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{10d6}になる。この能力はウェポン・スペシャライゼーションのような、火器によるストライクでダメージを増加させる他の効果には適用されない。この攻撃で影響を受けたクリーチャーは@Check[reflex|against:gunslinger|basic|options:area-effect,forced-movement]セーヴを行う。セーヴに失敗したクリーチャーはあなたからまっすぐ10フィート押し出される。</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Thundering Roar": {
@@ -699,7 +699,7 @@
     },
     "Heavy is the Crown": {
       "name": "ヘビー・イズ・ザ・クラウン/Heavy is the Crown",
-      "description": "<p>権威の重みがあなたと近くの生物に重くのしかかる。@Template[type:burst|distance:15] の範囲内で、60 フィート以内にいるすべての敵は @Damage[(@actor.level)[spirit]|options:area-damage]{spirit damage damage equal to your level} を受ける。対象はあなたのクラス DC に対して @Check[will|against:exemplar|basic|options:area-effect] セーヴを行う。セーヴに失敗した敵は直ちにひざまずき、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている} を フリーアクション として落とす必要がある。</p>",
+      "description": "<p>権威の重みがあなたと近くの生物に重くのしかかる。@Template[type:burst|distance:15] の範囲内で、60 フィート以内にいるすべての敵は @Damage[(@actor.level)[spirit]|options:area-damage]{あなたのレベルに等しいスピリットダメージ}を受ける。対象はあなたのクラス DC に対して @Check[will|against:exemplar|basic|options:area-effect] セーヴを行う。セーヴに失敗した敵は直ちにひざまずき、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている} を フリーアクション として落とす必要がある。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Reactive Falsehood": {
@@ -921,7 +921,7 @@
     },
     "Mirrored Wall": {
       "name": "ミラード・ウォール/Mirrored Wall",
-      "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<p><strong>必要条件</strong>あなたの分隊員の少なくとも1人が明るい光の中にいるか、ブルズアイ・ランタンのような集光型の光源を利用できる状態であること。</p><hr /><p>あなたの分隊員は盾を反射する光沢が出るまで磨き上げ、敵の目に眩い光を反射させるように構える。あなたのすべての分隊員は、〈盾を構える〉か、@UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{シールド}をリアクションとして発動することができる。</p>\n<p>その後、コマンダーのバナーのオーラ内にいて、現在盾を構えている(アクティブな<em>shield</em>キャントリップを発動している呪文の使い手である味方を含む)分隊員に合図を送り、60フィート以内の敵1体を選択する。この陣形は構えられた盾で光を反射させ、敵の目に当てる。対象はあなたのクラスDCに対する@Check[fortitude|against:commander|options:inflicts:blinded,inflicts:dazzled]セーヴィング・スローに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態に1ラウンドの間なる(クリティカル失敗の場合、そのクリーチャーは盲目状態が終了した後も@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態に3ラウンドの間なる)。</p>\n<p>あなたは盾を構えている追加の味方に合図を送り、この戦術に参加させることができる。対象はこのセーヴに、参加した追加の分隊員の数に等しい状況ペナルティを受ける(対象のセーヴに対する状況ペナルティは最大-4まで)。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.IIjE6NOYpOfRuCBR]{効果: ミラード・ウォール}</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<p><strong>必要条件</strong>あなたの分隊員の少なくとも1人が明るい光の中にいるか、ブルズアイ・ランタンのような集光型の光源を利用できる状態であること。</p><hr /><p>あなたの分隊員は盾を反射する光沢が出るまで磨き上げ、敵の目に眩い光を反射させるように構える。あなたのすべての分隊員は、〈盾を構える〉か、@UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{シールド}をリアクションとして発動することができる。</p>\n<p>その後、コマンダーのバナーのオーラ内にいて、現在盾を構えている(アクティブな<em>シールド</em>キャントリップを発動している呪文の使い手である味方を含む)分隊員に合図を送り、60フィート以内の敵1体を選択する。この陣形は構えられた盾で光を反射させ、敵の目に当てる。対象はあなたのクラスDCに対する@Check[fortitude|against:commander|options:inflicts:blinded,inflicts:dazzled]セーヴィング・スローに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態に1ラウンドの間なる(クリティカル失敗の場合、そのクリーチャーは盲目状態が終了した後も@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態に3ラウンドの間なる)。</p>\n<p>あなたは盾を構えている追加の味方に合図を送り、この戦術に参加させることができる。対象はこのセーヴに、参加した追加の分隊員の数に等しい状況ペナルティを受ける(対象のセーヴに対する状況ペナルティは最大-4まで)。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.IIjE6NOYpOfRuCBR]{効果: ミラード・ウォール}</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Selfish Shield": {
@@ -1901,12 +1901,12 @@
     },
     "True Shapeshift": {
       "name": "トゥルー・シェイプシフト/True Shapeshift",
-      "description": "<p><strong>必要条件</strong>あなたは@UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{アンテイムド・フォーム}の効果を受けている。</p>\n<hr />\n<p><strong>効果</strong>あなたは<em>untamed form</em>リストにある他の任意の姿に変身する。その姿の持続時間が以前の姿と異なる場合、短い方の持続時間を使用して残りの持続時間を決定する。</p>",
+      "description": "<p><strong>必要条件</strong>あなたは@UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{アンテイムド・フォーム}の効果を受けている。</p>\n<hr />\n<p><strong>効果</strong>あなたは<em>アンテイムド・フォーム</em>リストにある他の任意の姿に変身する。その姿の持続時間が以前の姿と異なる場合、短い方の持続時間を使用して残りの持続時間を決定する。</p>",
       "source": "Pathfinder Player Core"
     },
     "Activate Resonant Reflection": {
       "name": "アクティベート・レゾナント・リフレクション/Activate Resonant Reflection",
-      "description": "<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> envision</p>\n<p><strong>Frequency</strong> once per day for each reflection</p><hr /><p>あなたは自分の共鳴リフレクションのうち1つを起動する：</p>",
+      "description": "<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> envision</p>\n<p><strong>使用制限</strong> リフレクションごとに1日1回</p><hr /><p>あなたは自分の共鳴リフレクションのうち1つを起動する：</p>",
       "source": "Pathfinder #153: Life's Long Shadows"
     },
     "Climb": {
@@ -2785,7 +2785,7 @@
     },
     "Sanguine Revitalization": {
       "name": "サングイン・リバイタライゼーション/Sanguine Revitalization",
-      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたの分隊は敵の動脈から噴き出す血によって活力を取り戻す。コマンダーのバナーのオーラ内にいるクリーチャーを1体選び、そのオーラ内にいる、刺突または斬撃の近接武器を構えている、あるいは刺突または斬撃の近接素手攻撃を持つすべての分隊員に合図を送る。その味方はフリーアクションとして、自身の移動速度の半分まで〈ストライド〉できる。もし彼らがこの移動を対象のリーチ内で終了した場合、彼らはリアクションとして、要求された武器または素手攻撃でその対象を〈ストライク〉できる。</p>\n<p>すべての〈ストライク〉が完了した時点で、対象がダメージを受けており、かつ出血ダメージに対する完全耐性を持たない場合、対象はあなたのクラスDCに対する@Check[fortitude|against:commander|options:damaging-effect,inflicts:bleed] セーヴィング・スローを行わなければならず、失敗すると@Damage[10[persistent,bleed]]{10 points of persistent bleed}ダメージを受ける。対象はこの戦術の一部として行われた成功した〈ストライク〉の回数に等しい状況ペナルティをセーヴに受ける(最大で–4の状況ペナルティまで)。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.kJndFOHNBH8SR5IM]{効果: サングイン・リバイタライゼーション}</p>\n<p>あなたの分隊員は敵の差し迫った敗北の光景によって活力を与えられる。@Template[type:emanation|distance:20]にいる各分隊員は@Damage[10d6[healing]] ヒットポイントを回復する。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたの分隊は敵の動脈から噴き出す血によって活力を取り戻す。コマンダーのバナーのオーラ内にいるクリーチャーを1体選び、そのオーラ内にいる、刺突または斬撃の近接武器を構えている、あるいは刺突または斬撃の近接素手攻撃を持つすべての分隊員に合図を送る。その味方はフリーアクションとして、自身の移動速度の半分まで〈ストライド〉できる。もし彼らがこの移動を対象のリーチ内で終了した場合、彼らはリアクションとして、要求された武器または素手攻撃でその対象を〈ストライク〉できる。</p>\n<p>すべての〈ストライク〉が完了した時点で、対象がダメージを受けており、かつ出血ダメージに対する完全耐性を持たない場合、対象はあなたのクラスDCに対する@Check[fortitude|against:commander|options:damaging-effect,inflicts:bleed] セーヴィング・スローを行わなければならず、失敗すると@Damage[10[persistent,bleed]]{10ポイントの継続出血}ダメージを受ける。対象はこの戦術の一部として行われた成功した〈ストライク〉の回数に等しい状況ペナルティをセーヴに受ける(最大で–4の状況ペナルティまで)。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.kJndFOHNBH8SR5IM]{効果: サングイン・リバイタライゼーション}</p>\n<p>あなたの分隊員は敵の差し迫った敗北の光景によって活力を与えられる。@Template[type:emanation|distance:20]にいる各分隊員は@Damage[10d6[healing]] ヒットポイントを回復する。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Amassed Assault": {

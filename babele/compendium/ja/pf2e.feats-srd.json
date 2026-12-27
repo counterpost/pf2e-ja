@@ -2266,7 +2266,7 @@
     },
     "You Can't Keep Us Down": {
       "name": "ユー・キャント・キープ・アス・ダウン/You Can't Keep Us Down",
-      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p>あなたは仲間の動揺を目の当たりにし、彼らの心に壊れない希望を送り、戦いに踏み留まるよう奮い立たせる。60フィート内のすべての仲間で@UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{瀕死}、または@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}か@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}である者は、@Damage[(3*@actor.level)[healing]]{three times your level}に等しいヒットポイントの数を回復する。その後、60フィート内のすべての仲間で@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}な者は、反応を引き起こさないフリーアクションとして立ち上がることができる。</p>",
+      "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p>あなたは仲間の動揺を目の当たりにし、彼らの心に壊れない希望を送り、戦いに踏み留まるよう奮い立たせる。60フィート内のすべての仲間で@UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{瀕死}、または@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}か@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}である者は、@Damage[(3*@actor.level)[healing]]{あなたのレベルの3倍}に等しいヒットポイントの数を回復する。その後、60フィート内のすべての仲間で@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}な者は、反応を引き起こさないフリーアクションとして立ち上がることができる。</p>",
       "source": "Pathfinder War of Immortals",
       "prerequisites": [
         {
@@ -2705,7 +2705,7 @@
     },
     "Punishing Shove": {
       "name": "パニッシング・シャヴ/Punishing Shove",
-      "description": "<p>あなたが敵を押し戻すとき、あなたは自分の鎧を着た体全体の力を注ぎ込む。クリーチャーを成功裏に@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}した場合、そのクリーチャーは@Damage[(@actor.abilities.str.mod + @actor.skills.athletics.rank*(@actor.skills.athletics.rank - 1))[bludgeoning]]{殴打ダメージ equal to your Strength modifier}の量のダメージを受ける(クリティカル成功の場合は@Damage[(2*(@actor.abilities.str.mod + @actor.skills.athletics.rank*(@actor.skills.athletics.rank - 1)))[bludgeoning]]{double that amount})。このダメージは、あなたが《運動》のエキスパートになると2増加し、マスターになると6増加し、レジェンダリーになると12増加する。</p>",
+      "description": "<p>あなたが敵を押し戻すとき、あなたは自分の鎧を着た体全体の力を注ぎ込む。クリーチャーを成功裏に@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}した場合、そのクリーチャーは@Damage[(@actor.abilities.str.mod + @actor.skills.athletics.rank*(@actor.skills.athletics.rank - 1))[bludgeoning]]{あなたの筋力修正値に等しい殴打ダメージ}を受ける(クリティカル成功の場合は@Damage[(2*(@actor.abilities.str.mod + @actor.skills.athletics.rank*(@actor.skills.athletics.rank - 1)))[bludgeoning]]{その2倍})。このダメージは、あなたが《運動》のエキスパートになると2増加し、マスターになると6増加し、レジェンダリーになると12増加する。</p>",
       "source": "Pathfinder Battlecry!",
       "prerequisites": [
         {
@@ -6483,7 +6483,7 @@
     },
     "Mental Static": {
       "name": "メンタル・スタティック/Mental Static",
-      "description": "<p><strong>トリガー</strong>あなたはクリーチャーからの精神的効果に対して意志セーヴのクリティカル成功を収める。 </p>\n<hr />\n<p>あなたの思考は、劣った精神があなたの内面に侵入しようとする際に応報する。あなたはトリガーとなったクリーチャーに@Damage[@actor.level[mental]]{精神ダメージ equal to your level}を与える。もしあなたが望むなら、ダメージに沿った単一の精神的イメージをそのクリーチャーに送ることができる。たとえば、見守る目や、無限の海の中で浮遊する恐怖などである。 </p>",
+      "description": "<p><strong>トリガー</strong>あなたはクリーチャーからの精神的効果に対して意志セーヴのクリティカル成功を収める。 </p>\n<hr />\n<p>あなたの思考は、劣った精神があなたの内面に侵入しようとする際に応報する。あなたはトリガーとなったクリーチャーに@Damage[@actor.level[mental]]{あなたのレベルに等しい精神ダメージ}を与える。もしあなたが望むなら、ダメージに沿った単一の精神的イメージをそのクリーチャーに送ることができる。たとえば、見守る目や、無限の海の中で浮遊する恐怖などである。 </p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Roll the Bones of Fate": {
@@ -17262,7 +17262,7 @@
     },
     "Cleansing Spell": {
       "name": "クレンジング・スペル/Cleansing Spell",
-      "description": "<p>錬成済み天の光で、あなたの魔法はより効果的に傷を癒し、苦難を浄化することができる。あなたの次のアクションが生きているクリーチャーの癒しのトレイトを持つ呪文を〈呪文の発動〉することであれば、その呪文の対象1体は@Damage[(@actor.level)[healing]]{number of ヒットポイント equal to your level}を再獲得する(通常得られるヒットポイントに加えて)。さらに、その呪文の対象1体に影響を与える病や毒を打ち消すことを試みることができる。この2つの対象は同じクリーチャーでも異なるクリーチャーでもよいが、どちらも癒しの呪文の対象である必要がある。</p>",
+      "description": "<p>天の光を吹き込まれ、あなたの魔法はより効果的に傷を癒し、苦難を浄化することができる。あなたの次のアクションが生きているクリーチャーの癒しのトレイトを持つ呪文を〈呪文の発動〉することであれば、その呪文の対象1体は@Damage[(@actor.level)[healing]]{あなたのレベルに等しいヒットポイント}を回復する(通常得られるヒットポイントに加えて)。さらに、その呪文の対象1体に影響を与える病や毒を打ち消すことを試みることができる。この2つの対象は同じクリーチャーでも異なるクリーチャーでもよいが、どちらも癒しの呪文の対象である必要がある。</p>",
       "source": "Pathfinder War of Immortals",
       "prerequisites": [
         {
@@ -25104,7 +25104,7 @@
     },
     "Momentum Strike": {
       "name": "モメンタム・ストライク/Momentum Strike",
-      "description": "<p>あなたは武器の振りに負荷をかけることで、敵を他の敵に押し込むことができる。あなたのサイズと同じかそれより小さい敵に対して近接 〈ストライク〉を行う。命中してダメージを与えた場合、敵をあなたが選んだ方向に最大5フィート (クリティカルヒットの場合は最大10フィート)移動させることができる。この移動中、敵はあなたのリーチ内に留まらなければならず、障害物の中に移動させることができない。対象を他のクリーチャーのスペースに移動させることはできる。そうした場合、二番目のクリーチャーは殴打ダメージを受け、そのダメージは@Damage[(2*(@actor.abilities.str.mod))[bludgeoning]]{double your Strength modifier}に等しく、対象から離される。二番目のクリーチャーが移動できるスペースがない場合、対象をその中に移動させることはできない。</p>",
+      "description": "<p>あなたは武器の振りに負荷をかけることで、敵を他の敵に押し込むことができる。あなたのサイズと同じかそれより小さい敵に対して近接 〈ストライク〉を行う。命中してダメージを与えた場合、敵をあなたが選んだ方向に最大5フィート (クリティカルヒットの場合は最大10フィート)移動させることができる。この移動中、敵はあなたのリーチ内に留まらなければならず、障害物の中に移動させることができない。対象を他のクリーチャーのスペースに移動させることはできる。そうした場合、二番目のクリーチャーは@Damage[(2*(@actor.abilities.str.mod))[bludgeoning]]{あなたの筋力修正値の2倍}に等しい殴打ダメージを受け、同じスペースにいなくなるまで対象から押し離される。二番目のクリーチャーが移動できるスペースがない場合、対象をその中に移動させることはできない。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Unstable Patronage": {
@@ -26018,7 +26018,7 @@
     },
     "Into the Labyrinth": {
       "name": "イントゥ・ザ・ラビリンス/Into the Labyrinth",
-      "description": "<p>神話のミノタウロスとの繋がりを呼び起こし、あなたは敵を、あなた自身が考案したパズルで満たされた複雑な迷宮へと追い込む。1日1回、あなたは@UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7]{クワンダリー}を第8ランクのオカルト生得呪文として発動できる。これはパズルの部屋ではなく迷宮の形をとる。対象は呪文から脱出するために《オカルト学》を使用することを試みることはできない(<em>quandary</em>の通常通り)が、迷宮の回廊を通り抜ける道を見つけるために《生存術》を使用することはできる。</p>",
+      "description": "<p>神話のミノタウロスとの繋がりを呼び起こし、あなたは敵を、あなた自身が考案したパズルで満たされた複雑な迷宮へと追い込む。1日1回、あなたは@UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7]{クワンダリー}を第8ランクのオカルト生得呪文として発動できる。これはパズルの部屋ではなく迷宮の形をとる。対象は呪文から脱出するために《オカルト学》を使用することを試みることはできない(<em>クワンダリー</em>の通常通り)が、迷宮の回廊を通り抜ける道を見つけるために《生存術》を使用することはできる。</p>",
       "source": "Pathfinder Howl of the Wild"
     },
     "Spell Network": {
@@ -28723,7 +28723,7 @@
     },
     "Cutting Rebuke": {
       "name": "カッティング・リビューク/Cutting Rebuke",
-      "description": "<p>もし言葉で人を殺せるなら、詩人が世界を支配するかもしれない。あなたの言葉はそれができる。あなたは@UUID[Compendium.pf2e.feats-srd.Item.0GF2j54roPFIDmXf]{ボン・モット}スキル特技を獲得する。あなたはBon Motのために《交渉》判定を行う際、ミシックポイントを消費してミシック習熟度で判定を行うことができる。判定が成功した場合、対象に(クリティカル成功なら2倍の)@Damage[(@actor.level)[mental]]{精神ダメージ equal to your level}を与えることもできる。</p>",
+      "description": "<p>もし言葉で人を殺せるなら、詩人が世界を支配するかもしれない。あなたの言葉はそれができる。あなたは@UUID[Compendium.pf2e.feats-srd.Item.0GF2j54roPFIDmXf]{ボン・モット}スキル特技を獲得する。あなたはボン・モットのために《交渉》判定を行う際、ミシックポイントを消費してミシック習熟度で判定を行うことができる。判定が成功した場合、対象に(クリティカル成功なら2倍の)@Damage[(@actor.level)[mental]]{あなたのレベルに等しい精神ダメージ}を与えることもできる。</p>",
       "source": "Pathfinder War of Immortals",
       "prerequisites": [
         {
@@ -31776,7 +31776,7 @@
     },
     "Channel Smite": {
       "name": "チャネル・スマイト/Channel Smite",
-      "description": "<p><strong>コスト</strong> @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{ハーム}または@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}呪文を消費する。</p>\n<hr />\n<p>あなたは、生命と死のエネルギーを近接攻撃を通じて敵に注ぎ込む。近接に対して〈ストライク〉を行う。命中した場合、標的にダメージを与えるのとは別に、消費した呪文の1アクション版を発動する。対象は、その呪文によってのダメージとは別に、あなたの〈ストライク〉からの通常のダメージを受ける。対象はセーヴで自動的に失敗を得る(あなたの〈ストライク〉がクリティカルヒットだった場合はクリティカル失敗になる)。この方法で発動される呪文には手作業トレイトがない。</p>\n<p>あなたの〈ストライク〉が失敗するか、そのエネルギータイプによってダメージを受けないクリーチャー(たとえばアンデッドクリーチャーでない者に<em>heal</em>呪文を当てた場合)に命中した場合、呪文は無効になり効果はない。</p>",
+      "description": "<p><strong>コスト</strong> @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{ハーム}または@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}呪文を消費する。</p>\n<hr />\n<p>あなたは、生命と死のエネルギーを近接攻撃を通じて敵に注ぎ込む。近接に対して〈ストライク〉を行う。命中した場合、標的にダメージを与えるのとは別に、消費した呪文の1アクション版を発動する。対象は、その呪文によってのダメージとは別に、あなたの〈ストライク〉からの通常のダメージを受ける。対象はセーヴで自動的に失敗を得る(あなたの〈ストライク〉がクリティカルヒットだった場合はクリティカル失敗になる)。この方法で発動される呪文には手作業トレイトがない。</p>\n<p>あなたの〈ストライク〉が失敗するか、そのエネルギータイプによってダメージを受けないクリーチャー(たとえばアンデッドクリーチャーでない者に<em>ヒール</em>呪文を当てた場合)に命中した場合、呪文は無効になり効果はない。</p>",
       "source": "Pathfinder Player Core"
     },
     "Duskwalker Lore": {
@@ -38918,7 +38918,7 @@
     },
     "Tamper": {
       "name": "タンパー/Tamper",
-      "description": "<p>あなたは空いている手を使って、敵の武器や鎧をいじくり回す。あなたのリーチ内にいる敵が持っている武器か、あなたのリーチ内にいる敵が着用している鎧のいずれかを選択する。その敵の反応 DCに対して@Check[crafting|against:reflex] 判定を行う。</p>\n<hr />\n<p><strong>クリティカル成功</strong> あなたのいじくり回しは驚くほど効果的だ。武器をいじくり回した場合、その敵は、その武器による攻撃ロールとダメージ・ロールに-2の状況ペナルティを受ける。鎧をいじくり回した場合、その鎧は敵の移動を妨げ、その敵を@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態にし、その移動速度に-10フィートのペナルティを与える。この効果は、どちらを使ったかに関わらず、敵がそれを解除するために〈扱う〉を行うまで持続する。 @UUID[Compendium.pf2e.feat-effects.Item.rzcpTJU9MvW1x1gz]{効果: 鎧 Tampered With (クリティカル成功)} @UUID[Compendium.pf2e.feat-effects.Item.o7qm13OmaYOMwgib]{効果: 武器 Tampered With (クリティカル成功)}</p>\n<p><strong>成功</strong> あなたのいじくり回しは一時的に効果がある。クリティカル成功の場合と同様だが、敵がそれを解除するために〈扱う〉を行わなかったとしても、あなたの次のターンの開始時に効果は終了する。 @UUID[Compendium.pf2e.feat-effects.Item.IfRkgjyh0JzGalIy]{効果: 鎧 Tampered With (成功)} @UUID[Compendium.pf2e.feat-effects.Item.4QWayYR3JSL9bk2T]{効果: 武器 Tampered With (成功)}</p>\n<p><strong>クリティカル失敗</strong> あなたのいじくり回しは劇的に裏目に出て、あなた自身の道具や道具から小さな爆発が起こる。あなたは@Damage[(@actor.level)[fire]]{火炎ダメージ equal to your level}を受ける。</p>",
+      "description": "<p>あなたは空いている手を使って、敵の武器や鎧をいじくり回す。あなたのリーチ内にいる敵が持っている武器か、あなたのリーチ内にいる敵が着用している鎧のいずれかを選択する。その敵の反応 DCに対して@Check[crafting|against:reflex] 判定を行う。</p>\n<hr />\n<p><strong>クリティカル成功</strong> あなたのいじくり回しは驚くほど効果的だ。武器をいじくり回した場合、その敵は、その武器による攻撃ロールとダメージ・ロールに-2の状況ペナルティを受ける。鎧をいじくり回した場合、その鎧は敵の移動を妨げ、その敵を@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態にし、その移動速度に-10フィートのペナルティを与える。この効果は、どちらを使ったかに関わらず、敵がそれを解除するために〈扱う〉を行うまで持続する。 @UUID[Compendium.pf2e.feat-effects.Item.rzcpTJU9MvW1x1gz]{効果: 鎧 Tampered With (クリティカル成功)} @UUID[Compendium.pf2e.feat-effects.Item.o7qm13OmaYOMwgib]{効果: 武器 Tampered With (クリティカル成功)}</p>\n<p><strong>成功</strong> あなたのいじくり回しは一時的に効果がある。クリティカル成功の場合と同様だが、敵がそれを解除するために〈扱う〉を行わなかったとしても、あなたの次のターンの開始時に効果は終了する。 @UUID[Compendium.pf2e.feat-effects.Item.IfRkgjyh0JzGalIy]{効果: 鎧 Tampered With (成功)} @UUID[Compendium.pf2e.feat-effects.Item.4QWayYR3JSL9bk2T]{効果: 武器 Tampered With (成功)}</p>\n<p><strong>クリティカル失敗</strong> あなたのいじくり回しは劇的に裏目に出て、あなた自身の道具や道具から小さな爆発が起こる。あなたは@Damage[(@actor.level)[fire]]{あなたのレベルに等しい火炎ダメージ}を受ける。</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Leshy Glide": {
@@ -43389,7 +43389,7 @@
     },
     "Following Smite": {
       "name": "フォロイング・スマイト/Following Smite",
-      "description": "<p><strong>必要条件</strong>あなたの最後のアクションは@UUID[Compendium.pf2e.feats-srd.Item.5ELeiNtEDgXfBcwt]{ヘラルドズ・ウェポン}によって強化された武器または素手攻撃による〈ストライク〉であった。</p><hr /><p>あなたはあなたの神格の力を呼び覚まし、それをあなたの武器を通して導く。あなたの前のアクションで攻撃したクリーチャーは、あなたのクラスのDCまたはあなたの呪文のDCの高い方に対して@Check[reflex|against:class-spell]セーヴィング・スローを行わなければならない。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@Damage[(floor(@actor.level/2))[spirit]]{spirit damage equal to half your level}を受け取る。</p>\n<p><strong>失敗</strong>対象は@Damage[(@actor.level)[spirit]]{spirit damage equal to your level}を受け、ノックされる@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}。</p>\n<p><strong>クリティカル失敗</strong>対象は@Damage[(2*@actor.level)[spirit]]{spirit damage equal to twice your level}、転倒する、およびあなたの次のターン開始時まで@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となるあなたの次のターン開始時まで。</p>",
+      "description": "<p><strong>必要条件</strong>あなたの最後のアクションは@UUID[Compendium.pf2e.feats-srd.Item.5ELeiNtEDgXfBcwt]{ヘラルドズ・ウェポン}によって強化された武器または素手攻撃による〈ストライク〉であった。</p><hr /><p>あなたはあなたの神格の力を呼び覚まし、それをあなたの武器を通して導く。あなたの前のアクションで攻撃したクリーチャーは、あなたのクラスのDCまたはあなたの呪文のDCの高い方に対して@Check[reflex|against:class-spell]セーヴィング・スローを行わなければならない。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@Damage[(floor(@actor.level/2))[spirit]]{あなたのレベルの半分に等しいスピリットダメージ}を受ける。</p>\n<p><strong>失敗</strong>対象は@Damage[(@actor.level)[spirit]]{あなたのレベルに等しいスピリットダメージ}を受け、打ち倒されて@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@Damage[(2*@actor.level)[spirit]]{あなたのレベルの2倍に等しいスピリットダメージ}を受け、打ち倒されて伏せている状態となり、あなたの次のターン開始時まで@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となる。</p>",
       "source": "Pathfinder Lost Omens Divine Mysteries",
       "prerequisites": [
         {
@@ -44011,7 +44011,7 @@
     },
     "Fermenting Liquors": {
       "name": "ファーメンティング・リカーズ/Fermenting Liquors",
-      "description": "<p><strong>使用制限</strong>1日1回</p>\n<p><strong>必要条件</strong>あなたは手が1つ空いている。</p><hr /><p>毎日特別な保存された酒を用意する。意欲的な隣接クリーチャーに酒を提供する。対象は@Damage[(2*@actor.level)[healing]]{ヒットポイント equal to twice your level}を回復する。加えて、1時間の間、全ての《交渉》判定は対象に+1のステータスボーナスを得る。</p>",
+      "description": "<p><strong>使用制限</strong>1日1回</p>\n<p><strong>必要条件</strong>あなたは手が1つ空いている。</p><hr /><p>毎日特別な保存された酒を用意する。意欲的な隣接クリーチャーに酒を提供する。対象は@Damage[(2*@actor.level)[healing]]{あなたのレベルの2倍に等しいヒットポイント}を回復する。加えて、1時間の間、その対象に影響を与えるためのすべての《交渉》判定は+1のステータスボーナスを得る。</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide"
     },
     "Gildedsoul": {
@@ -44636,7 +44636,7 @@
     },
     "Numbing Spice Exhalation": {
       "name": "ナミング・スパイス・エクスヘイレーション/Numbing Spice Exhalation",
-      "description": "<p>あなたはアルケミー保存されたペッパーをアルケミー食料消費アイテムに混ぜて、アルケミーの炎でスパイスを加えることができる。修正されたアルケミー食料が消費されると、ユーザーの口が一時的に麻痺する。次の1時間以内に、あなたは1回のアクションを使って、@Template[type:cone|distance:15]に炎の噴流を吐くことができる。コーン内の各クリーチャーは@Damage[(floor(@actor.level/2))d6[fire]|options:area-damage]{1d6 火炎ダメージ for every two levels you have}を受け、あなたのクラスDCに対する@Check[reflex|against:class|basic|options:area-effect]セーヴを行う。</p>",
+      "description": "<p>あなたはアルケミー保存されたペッパーをアルケミー食料消費アイテムに混ぜて、アルケミーの炎でスパイスを加えることができる。修正されたアルケミー食料が消費されると、ユーザーの口が一時的に麻痺する。次の1時間以内に、あなたは1回のアクションを使って、@Template[type:cone|distance:15]に炎の噴流を吐くことができる。コーン内の各クリーチャーは@Damage[(floor(@actor.level/2))d6[fire]|options:area-damage]{あなたの2レベルにつき1d6の火炎ダメージ}を受け、あなたのクラスDCに対する@Check[reflex|against:class|basic|options:area-effect]セーヴを行う。</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide"
     },
     "Ceremony of Protection": {
@@ -47121,7 +47121,7 @@
     },
     "High-Speed Regeneration": {
       "name": "ハイスピード・リジェネレーション/High-Speed Regeneration",
-      "description": "<p><strong>トリガー</strong>あなたのターンが始まる。</p><hr /><p>あなたの傷はほとんど考えずに織りなされる。あなたは@Damage[(2*@actor.level)[healing]]{ヒットポイント equal to double your level}を取り戻す。この変異を得たとき、GMは秘密裏にエネルギーダメージまたは貴金属の一種を選択する。火やコールド・アイアンなどである。あなたがその種類のダメージを受けると、あなたの傷は煙を上げるあなたの次のターン終了時まで、あなたが高位の移動速度再生を使用するのを妨げる。</p><hr /><p><strong>覚醒</strong>あなたの再生は、死の淵から自動的にあなたをセーヴすることができる。1日1回、あなたのヒットポイントが0にされる代わりに、高位の移動速度再生を使用できる。あなたは気絶せず、回復したHPの数に留まる。</p><hr /><p><strong>覚醒</strong>再生があなたを活気づける。あなたは移動速度に+10フィートのステータスボーナスを得るあなたのターン終了時まで。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.tx0S0fnfZ6Q2o80H]{効果: High-移動速度 Regeneration 移動速度 Boost}</p>",
+      "description": "<p><strong>トリガー</strong>あなたのターンが始まる。</p><hr /><p>あなたの傷はほとんど考えずに織りなされる。あなたは@Damage[(2*@actor.level)[healing]]{あなたのレベルの2倍に等しいヒットポイント}を回復する。この変異を得たとき、GMは秘密裏にエネルギーダメージまたは貴金属の一種を選択する。火やコールド・アイアンなどである。あなたがその種類のダメージを受けると、あなたの次のターン終了時まで傷から煙が上がり、あなたはハイスピード・リジェネレーションを使用できなくなる。</p><hr /><p><strong>覚醒</strong>あなたの再生は、死の淵から自動的にあなたを救うことができる。1日1回、あなたのヒットポイントが0にされる代わりに、ハイスピード・リジェネレーションを使用できる。あなたは気絶せず、回復したHPの数に留まる。</p><hr /><p><strong>覚醒</strong>再生があなたを活気づける。あなたは自分のターン終了時まで、移動速度に+10フィートのステータスボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.tx0S0fnfZ6Q2o80H]{効果: ハイスピード・リジェネレーション移動速度ブースト}</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Scorched on the Crackling Mountain": {
