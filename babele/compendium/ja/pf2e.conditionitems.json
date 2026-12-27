@@ -3,7 +3,7 @@
   "entries": {
     "Observed": {
       "name": "視認されている/Observed",
-      "description": "<p>視界にあるものはあなたに観察される。もし生物が、《隠密》を使って@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}のように発見を避ける手段を取れば、観察される代わりに@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}や@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態になることがある。視覚以外の明瞭な感覚を持っているなら、その感覚を使って生物や物体を観察できるかもしれない。精密な感覚だけで生物を観察できる。もし不精密な感覚のみで生物を@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉ing}する場合、その生物は観察されるのではなく隠れたままになる。</p>"
+      "description": "<p>視界にあるものはあなたに観察される。もし生物が、《隠密》を使って@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}のように発見を避ける手段を取れば、観察される代わりに@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}や@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態になることがある。視覚以外の明瞭な感覚を持っているなら、その感覚を使って生物や物体を観察できるかもしれない。精密な感覚だけで生物を観察できる。もし不精密な感覚のみで生物を@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}する場合、その生物は観察されるのではなく隠れたままになる。</p>"
     },
     "Doomed": {
       "name": "破滅/Doomed",
@@ -91,7 +91,7 @@
     },
     "Hidden": {
       "name": "隠れている/Hidden",
-      "description": "<p>自分が生物に対して隠れている間、その生物はあなたがいるスペースは知っているが正確にどこにいるかは分からない。通常は《隠密》を使って@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}することで隠れる。@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を、不明瞭な感覚しか使えないクリーチャーが行う場合、それは@UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{視認されている}の代わりに隠れたままでいる。あなたが隠れている相手の生物はあなたにとって@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}であり、攻撃、呪文、その他の効果であなたを狙うときに@Check[flat|showDC:all|dc:11]に成功しなければあなたに影響を及ぼせない。範囲効果はこのフラットチェックの対象にならない.</p>\n<p>生物はあなたを観察しようとしてseekアクションを使えるかもしれない.</p>"
+      "description": "<p>自分が生物に対して隠れている間、その生物はあなたがいるスペースは知っているが正確にどこにいるかは分からない。通常は《隠密》を使って@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}することで隠れる。@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を、不明瞭な感覚しか使えないクリーチャーが行う場合、それは@UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{視認されている}の代わりに隠れたままでいる。あなたが隠れている相手の生物はあなたにとって@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}であり、攻撃、呪文、その他の効果であなたを狙うときに@Check[flat|showDC:all|dc:11]に成功しなければあなたに影響を及ぼせない。範囲効果はこのフラットチェックの対象にならない.</p>\n<p>生物はあなたを観察しようとして〈見回す〉アクションを使えるかもしれない.</p>"
     },
     "Prone": {
       "name": "伏せている/Prone",
@@ -103,7 +103,7 @@
     },
     "Persistent Damage": {
       "name": "継続ダメージ/Persistent Damage",
-      "description": "<p>継続する効果（例えば炎に焼かれるなど）によってダメージを受けている状態。表記は「Xの持続的な[type]ダメージ」となり、ここで「X」は与えられるダメージ量、「[type]」はダメージ種類を示す。通常のダメージと同様に、攻撃ロールや セーヴ の結果により倍化または半減することがある。継続ダメージは即座に受けるのではなく、この状態を持っている限り各ターン終了時に受け、そのたびにダメージダイスを振り直す。継続ダメージを受けた後、継続ダメージから回復するかを判定するために @Check[flat|showDC:all|dc:15] を振る。成功すれば状態は終了する。</p>"
+      "description": "<p>継続する効果（例えば炎に焼かれるなど）によってダメージを受けている状態。表記は「Xの持続的な[種別]ダメージ」となり、ここで「X」は与えられるダメージ量、「[種別]」はダメージ種類を示す。通常のダメージと同様に、攻撃ロールや セーヴ の結果により倍化または半減することがある。継続ダメージは即座に受けるのではなく、この状態を持っている限り各ターン終了時に受け、そのたびにダメージダイスを振り直す。継続ダメージを受けた後、継続ダメージから回復するかを判定するために @Check[flat|showDC:all|dc:15] を振る。成功すれば状態は終了する。</p>"
     },
     "Enfeebled": {
       "name": "衰弱/Enfeebled",
@@ -147,7 +147,7 @@
     },
     "Blinded": {
       "name": "盲目/Blinded",
-      "description": "<p>見ることができない。通常の地形はすべてあなたにとって移動困難地形になる。視覚を使って何かを検出することはできない。視覚を必要とするPerception判定は自動的にクリティカル失敗となり、視覚があなたの唯一の 明瞭な感覚 である場合、Perception判定に対して –4 のステータス罰を受ける。視覚効果に対してあなたは完全耐性を持つ。盲目 は @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ} を上書きする。</p>"
+      "description": "<p>見ることができない。通常の地形はすべてあなたにとって移動困難地形になる。視覚を使って何かを検出することはできない。視覚を必要とする《知覚》判定は自動的にクリティカル失敗となり、視覚があなたの唯一の 明瞭な感覚 である場合、《知覚》判定に対して –4 のステータス罰を受ける。視覚効果に対してあなたは完全耐性を持つ。盲目 は @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ} を上書きする。</p>"
     },
     "Slowed": {
       "name": "スロウ/Slowed",
