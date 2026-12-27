@@ -33,7 +33,7 @@
       "stealth": "<p>（エキスパート）</p>",
       "name": "ファイアーボール・ルーン/Fireball Rune",
       "description": "<p>不可視のルーンが、半径20フィートの不可視の球形の魔法センサーを作り出す。</p>",
-      "disable": "<p>@Check[thievery|dc:22|name:Erase the Rune] (expert)を行ってセンサーを作動させずにルーンを消去する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (3レベル; 打ち消し DC 20)を行ってそのルーンを打ち消す。</p>"
+      "disable": "<p>@Check[thievery|dc:22|name:Erase the Rune] (エキスパート)を行ってセンサーを作動させずにルーンを消去する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (3レベル; 打ち消し DC 20)を行ってそのルーンを打ち消す。</p>"
     },
     "Electric Latch Rune": {
       "items": {
@@ -45,7 +45,7 @@
       "stealth": "<p>(訓練済み)</p>",
       "name": "エレクトリック・ラッチ・ルーン/Electric Latch Rune",
       "description": "<p>ドアのラッチに刻まれた不可視のルーンが、強力な電撃を放つ。</p>",
-      "disable": "<p>@Check[thievery|dc:20|name:Scratch Out the Rune|traits:action:disable-a-device] (expert)を行って電撃を流さずにルーンを削り取る。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (2レベル; 打ち消し DC 18)を行ってそのルーンを打ち消す。</p>"
+      "disable": "<p>@Check[thievery|dc:20|name:Scratch Out the Rune|traits:action:disable-a-device] (エキスパート)を行って電撃を流さずにルーンを削り取る。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (2レベル; 打ち消し DC 18)を行ってそのルーンを打ち消す。</p>"
     },
     "Malevolent Mannequins": {
       "reset": "<p>このハーントは、対象となるクリーチャーがいなくなると非活性化し、通常1ラウンドかけてリセットされる。その間、マネキンは元の位置へと移動する。マネキンが元の位置から150フィート以上離れている場合、マネキンはラウンドごとに150フィートずつ戻るため、ハーントのリセットにはより長い時間がかかる。</p>",
@@ -61,7 +61,7 @@
       "routine": "<p>(9アクション)各マネキンは各ターンにハーントのアクションを3つ使用し、ハーントは無力化または破壊されたマネキン1体につき各ターン3アクションを失う。各マネキンは最初のアクションで最大50フィート〈ストライド〉し、残りの2つのアクションでクロックワークの拳によるストライクを行う。それぞれが個別のマルチアタック・ペナルティを持つ。</p>",
       "name": "マレヴォレント・マネキンズ/Malevolent Mannequins",
       "description": "<p>凶暴な霊の群れが3体のクロックワーク・マネキンに憑依しており、それぞれが近くを歩こうとするあらゆるクリーチャーに襲いかかる。</p>",
-      "disable": "<p>@Check[thievery|dc:37|name:Jam a mannequin's clockwork mechanisms|traits:clockwork,haunt,mechanical,hazard]{《盗賊術》 (master)}を行ってマネキンのクロックワークの機構を詰まらせるか、@Check[religion|dc:35|name:Exorcise a spirit from a mannequin|traits:clockwork,haunt,mechanical,hazard]{《宗教》 (expert)}を2回行ってマネキンから霊を祓う。</p>"
+      "disable": "<p>@Check[thievery|dc:37|name:Jam a mannequin's clockwork mechanisms|traits:clockwork,haunt,mechanical,hazard]{《盗賊術》 (マスター)}を行ってマネキンのクロックワークの機構を詰まらせるか、@Check[religion|dc:35|name:Exorcise a spirit from a mannequin|traits:clockwork,haunt,mechanical,hazard]{《宗教》 (エキスパート)}を2回行ってマネキンから霊を祓う。</p>"
     },
     "Slamming Door": {
       "items": {
@@ -104,7 +104,7 @@
       "items": {
         "0fjRyLkdj1a2kfGM": {
           "name": "フォーリング・サイズズ/Falling Scythes",
-          "description": "<p><strong>トリガー</strong>トリップワイヤーが引かれるか切断される。</p>\n<hr />\n<p><strong>効果</strong>両方の刃が振り下ろされ、それぞれが天井の溝の下にいるすべてのクリーチャーに対して攻撃(Strike)を行う。</p>"
+          "description": "<p><strong>トリガー</strong>トリップワイヤーが引かれるか切断される。</p>\n<hr />\n<p><strong>効果</strong>両方の刃が振り下ろされ、それぞれが天井の溝の下にいるすべてのクリーチャーに対して〈ストライク〉を行う。</p>"
         },
         "oaNkRH35bkjdSm6P": {
           "name": "サイズ/Scythe",
@@ -120,7 +120,7 @@
       "stealth": "<p>(レジェンダリー)</p>",
       "name": "セカンド・チャンス/Second Chance",
       "description": "<p>物体や場所に結びつけられた強力な防御魔法が、クリーチャーとその味方の年齢を退行させようとする。</p>",
-      "disable": "<p>@Check[thievery|dc:46|name:Dismantle Spell|traits:action:disable-a-device] (legendary)を行って、目を閉じた状態で、最も古い記憶から順に鮮明な人生の記憶をすべて思い出しながら、呪文を一度に小さな断片ずつ分解する</p>"
+      "disable": "<p>@Check[thievery|dc:46|name:Dismantle Spell|traits:action:disable-a-device] (レジェンダリー)を行って、目を閉じた状態で、最も古い記憶から順に鮮明な人生の記憶をすべて思い出しながら、呪文を一度に小さな断片ずつ分解する</p>"
     },
     "Frozen Moment": {
       "items": {
@@ -132,7 +132,7 @@
       "stealth": "<p>（マスター）</p>",
       "name": "フローズン・モーメント/Frozen Moment",
       "description": "<p>防御魔法が、侵入者や泥棒になろうとする者を乱れた時間の流れの中に閉じ込めようとする。</p>",
-      "disable": "<p>@Check[thievery|dc:38|name:Disassemble Spell Components|traits:action:disable-a-device] (legendary)を行って、瞬きする間に呪文の無数の構成要素を急速に分解する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (9レベル; 打ち消し DC 36)を行って、罠が作動する前にそれを打ち消すか、罠が作動した後に1体のクリーチャーに対する効果を打ち消す。</p>"
+      "disable": "<p>@Check[thievery|dc:38|name:Disassemble Spell Components|traits:action:disable-a-device] (レジェンダリー)を行って、瞬きする間に呪文の無数の構成要素を急速に分解する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (9レベル; 打ち消し DC 36)を行って、罠が作動する前にそれを打ち消すか、罠が作動した後に1体のクリーチャーに対する効果を打ち消す。</p>"
     },
     "Hampering Web": {
       "items": {
@@ -160,7 +160,7 @@
       "stealth": "<p>(訓練済み)</p>",
       "name": "イエロー・モールド/Yellow Mold",
       "description": "<p>有毒なカビの胞子が近くのクリーチャーを襲う。</p>",
-      "disable": "<p>@Check[survival|dc:26|name:Remove the Mold] (expert)を行って胞子を作動させずにカビを取り除く</p>"
+      "disable": "<p>@Check[survival|dc:26|name:Remove the Mold] (エキスパート)を行って胞子を作動させずにカビを取り除く</p>"
     },
     "Telekinetic Swarm Trap": {
       "hpDetails": "テレキネティック・クラウドと同様",
@@ -344,7 +344,7 @@
       "stealth": "<p>(マスター)</p>",
       "name": "ジェラス・アブジュラー/Jealous Abjurer",
       "description": "<p>ローブをまとったスピリットが床から現れ、非難するように指をさす。</p>",
-      "disable": "<p>@Check[arcana|dc:36|name:Convince the Spirit]、@Check[nature|dc:36|name:Convince the Spirit]、@Check[occultism|dc:36|name:Convince the Spirit]、または@Check[religion|dc:36|name:Convince the Spirit] (master)で、対象の魔法に関する知識は侮るにはあまりに深いと霊を説得する</p>"
+      "disable": "<p>@Check[arcana|dc:36|name:Convince the Spirit]、@Check[nature|dc:36|name:Convince the Spirit]、@Check[occultism|dc:36|name:Convince the Spirit]、または@Check[religion|dc:36|name:Convince the Spirit] (マスター)で、対象の魔法に関する知識は侮るにはあまりに深いと霊を説得する</p>"
     },
     "Vorpal Executioner": {
       "hpDetails": "ジャンクションごとに",
@@ -376,7 +376,7 @@
         },
         "Pz2JfI4HEqH5iEwA": {
           "name": "フィルス・フィーバー/Filth Fever",
-          "description": "<p>フィルス・フィーバーによる不調および@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態は、その病気が治癒するまで自然には回復しない。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:20]</p>\n<p><strong>第1段階</strong> 保菌者(無症状)([[/gmr 1d4 #hours]]{1d4時間})</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1} (1日)</p>\n<p><strong>第3段階</strong> 不調1 かつ、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1} (1日)</p>\n<p><strong>第4段階</strong> 気絶 (1日)</p>\n<p><strong>第5段階</strong> 死亡</p>"
+          "description": "<p>フィルス・フィーバーによる不調および@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態は、その病気が治癒するまで自然には回復しない。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:20]</p>\n<p><strong>第1段階</strong> 保菌者([[/gmr 1d4 #hours]]{1d4時間})</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1} (1日)</p>\n<p><strong>第3段階</strong> 不調1 かつ、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1} (1日)</p>\n<p><strong>第4段階</strong> 気絶 (1日)</p>\n<p><strong>第5段階</strong> 死亡</p>"
         }
       },
       "routine": "<p>(1アクション)洪水は前方へ60フィート進み、その範囲内のすべてのクリーチャーに衝突する。洪水がクリーチャーを打ちのめし、下流へと引きずり込むため、各クリーチャーは@Check[fortitude|dc:30]セーヴを行わなければならない。与えるダメージの量と種類は洪水の性質に基づき、特定の種類の洪水は追加の効果を課す。荒れ狂う水のため、洪水の範囲内にいるクリーチャーは移動するために〈水泳〉の@Check[athletics|dc:20|name:Swim|traits:action:swim]判定を行わなければならず、各ラウンドに〈水泳〉の判定に成功しなかった者は溺れる可能性がある。</p>\n<hr>\n<p><strong>クリティカル成功</strong>：そのクリーチャーはダメージを受けない。</p>\n<p><strong>成功</strong>：そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>：そのクリーチャーは全てのダメージを受けるとともに、水と共に10フィート移動させられる。</p>\n<p><strong>クリティカル失敗</strong>：そのクリーチャーは2倍のダメージを受けるとともに、水と共に20フィート移動させられる。</p>\n<hr>\n<ul>\n<li><strong>酸性の流出物</strong>：この腐食性の洪水は移動しながら肉を溶かし、@Damage[1d12[bludgeoning],(1d12+8)[acid]]{1d12 殴打ダメージおよび1d12+8 酸ダメージ}を与える。さらに、頑健セーヴでクリティカルに失敗したクリーチャーには@Damage[2d6[persistent,acid]]ダメージを与える。</li>\n<li><strong>打ち寄せる波</strong>：この押し寄せる水の洪水は@Damage[(2d12+10)[bludgeoning]]ダメージを与える。</li>\n<li><strong>不快な廃棄物</strong>：この洪水は下水の流出物や腐った食べ物のような汚染された、あるいは病気を媒介する物体を巻き込んでいる。これは@Damage[(2d12+8)[bludgeoning]]ダメージを与える。洪水にさらされた各クリーチャーは@Check[fortitude|dc:29]セーヴを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となり、クリティカル失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。さらに、洪水の水に接触したクリーチャーは汚物熱(@Check[fortitude|dc:20])にさらされる。</li>\n<li><strong>鋭利な瓦礫</strong>：水は様々な物体を巻き込んでおり、その中には特に鋭利なものもある。この洪水は@Damage[1d12[bludgeoning]]ダメージと@Damage[(1d12+12)[piercing]]ダメージを与える。</li>\n<li><strong>粘着性のグー</strong>：この物質は特に粘着性が高い。これは@Damage[(2d12+6)[bludgeoning]]ダメージを与える。さらに、洪水の中にいる各クリーチャーは、各ラウンドの自身のターンの開始時に@Check[reflex|dc:29]セーヴを行わなければならない。セーヴに失敗すると、1ラウンドの間、すべての移動速度に–10フィートの状況ペナルティを受ける。クリティカル失敗すると、代わりに@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態になり、1ラウンドの間続く。</li>\n</ul>",
@@ -496,7 +496,7 @@
         }
       },
       "routine": "<p>(4アクション)この罠は、無力化された噴水口1つにつき、毎ターン1アクションを失う。この罠がアクションを行うたびに、噴水口から水が噴き出し、水位が5フィート上昇する。穴が水で満たされると、この穴はアクションの使用を停止するが、穴の中にいるクリーチャーは溺れ始める。</p>",
-      "stealth": "<p>(trained); @Check[perception|dc:22|traits:action:seek] (エキスパート)で穴が開いた際に噴水口に気づく。</p>",
+      "stealth": "<p>(訓練済み); @Check[perception|dc:22|traits:action:seek] (エキスパート)で穴が開いた際に噴水口に気づく。</p>",
       "name": "ドラウニングピット/Drowning Pit",
       "description": "<p>落とし戸が、深さ30フィートで底に5フィートの水がある10フィート四方の穴を覆っている。壁にある4つの噴水口は、隠された水槽につながっている。各噴水口は、穴の上部から6インチの場所で、それぞれ異なる壁から突き出ている。</p>",
       "disable": "<p>@Check[thievery|dc:18] (訓練済み)で各噴水口を封印するか、@Check[thievery|dc:22] (訓練済み)で落とし戸を開けるか、あるいは@Check[athletics|dc:22]で落とし戸を@UUID[Compendium.pf2e.action-macros.Macro.yMTKMnaYSGtDz4wk]{〈こじ開ける〉: 《運動》}する。</p>"
@@ -585,7 +585,7 @@
       "stealth": "<p>(master)</p>",
       "name": "グラスプ・オブ・ザ・ダムド/Grasp Of The Damned",
       "description": "<p>これらの絶望的な霊は、邪悪な神の名の下に大いなる残虐行為を犯した人々の残響である。今や彼らに残されているのは、自らの魂が呪われたという知識と、邪悪な主人たちに強力な生け贄を捧げることで自らの運命を改善できるという揺るぎない信念だけである。</p>",
-      "disable": "<p>@Check[religion|dc:46|name:Call For Divine Intervention] (master) を行って神格に介入を促し、儀式を打ち消す</p>"
+      "disable": "<p>@Check[religion|dc:46|name:Call For Divine Intervention] (マスター) を行って神格に介入を促し、儀式を打ち消す</p>"
     },
     "Bloodthirsty Urge": {
       "items": {
@@ -664,7 +664,7 @@
         },
         "HoWRGPkBlJjsL9zl": {
           "name": "クラディス・毒/Cladis Poison",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:19]</p>\n<p><strong>最大持続時間</strong> 4時間</p>\n<p><strong>第1段階</strong> @Damage[1d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1} (1時間)</p>\n<p><strong>第2段階</strong> @Damage[2d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2} (1時間)</p>\n<p><strong>第3段階</strong> @Damage[3d6[poison]]ダメージおよびdrained 2 (1時間)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:19]</p>\n<p><strong>最大持続時間</strong> 4時間</p>\n<p><strong>第1段階</strong> @Damage[1d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1} (1時間)</p>\n<p><strong>第2段階</strong> @Damage[2d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2} (1時間)</p>\n<p><strong>第3段階</strong> @Damage[3d6[poison]]ダメージおよび消耗2 (1時間)</p>"
         }
       },
       "stealth": "<p>(訓練済み)</p>",

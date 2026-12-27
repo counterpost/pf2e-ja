@@ -217,7 +217,7 @@
         },
         "TQzV6HYAwG8ru5Jc": {
           "name": "サーペントフォーク・ヴェノム/Serpentfolk Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:16]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d4[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1} (1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d4[poison]]ダメージおよびenfeebled 1 (1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:16]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d4[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1} (1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d4[poison]]ダメージおよび衰弱1 (1ラウンド)</p>"
         }
       },
       "name": "ジス・サーペントフォーク/Zyss Serpentfolk",
@@ -486,7 +486,7 @@
         },
         "lV8lCapoUOFDMPz8": {
           "name": "パクワジー・ポイズン/Pukwudgie Poison",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:25]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6 rounds</p>\n<p><strong>第1段階</strong> @Damage[1d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[1d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[1d6[poison]]ダメージ、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態、およびstupefied 2(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:25]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[1d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[1d6[poison]]ダメージ、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態、および混濁2(1ラウンド)</p>"
         }
       },
       "name": "パクウジー/Pukwudgie",
@@ -1519,7 +1519,7 @@
         },
         "QtiX9tEriHb92lTU": {
           "name": "パウンス/Pounce",
-          "description": "<p>スミロドンは移動(ストライド)を行い、その移動の終了時に〈ストライク〉を行う。スミロドンがこのアクションを開始した時点で@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態であったなら、この能力の〈ストライク〉が終わるまで隠れている状態を維持する。</p>"
+          "description": "<p>スミロドンは〈ストライド〉を行い、その移動の終了時に〈ストライク〉を行う。スミロドンがこのアクションを開始した時点で@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態であったなら、この能力の〈ストライク〉が終わるまで隠れている状態を維持する。</p>"
         },
         "WBvBXluaSwwxLaJ4": {
           "name": "スニーク・アタック",
@@ -1546,7 +1546,7 @@
         },
         "bKmTRJI4PjS70sWZ": {
           "name": "イネクソラブル・マーチ/Inexorable March",
-          "description": "<p>その石の堅牢は自身の移動速度まで移動(ストライド)し、その移動経路に入ったクリーチャーを押しやり、そのクリーチャーが移動を止めようと試みたならダメージを与える。クリーチャーは@Check[fortitude|dc:34]セーヴィング・スローに成功することで、その道を塞ぐことを試みることができる。クリティカル成功の場合、抵抗したクリーチャーはダメージを受けない。それ以外の場合、そのクリーチャーはこのコンストラクトの拳による攻撃を受けたかのようにダメージを受ける。</p>"
+          "description": "<p>その石の堅牢は自身の移動速度まで〈ストライド〉し、その移動経路に入ったクリーチャーを押しやり、そのクリーチャーが移動を止めようと試みたならダメージを与える。クリーチャーは@Check[fortitude|dc:34]セーヴィング・スローに成功することで、その道を塞ぐことを試みることができる。クリティカル成功の場合、抵抗したクリーチャーはダメージを受けない。それ以外の場合、そのクリーチャーはこのコンストラクトの拳による攻撃を受けたかのようにダメージを受ける。</p>"
         },
         "XymjEjeEe9YiU4DM": {
           "name": "スロー・ロック"
@@ -2477,7 +2477,7 @@
         },
         "E0mO28h15c34tr9P": {
           "name": "チェンジ・シェイプ",
-          "description": "<p>カッシシアンは鳩、翼のある人型生物、犬、あるいは魚の姿をとることができる。通常、これによって彼らの移動速度やストライクの攻撃およびダメージ・ボーナスが変化することはないが、ストライクが与えるダメージ種別が変化する場合がある(典型的には殴打になる)。特定の形態に関するその他の変更点は以下に記す。</p><ul><li><p><strong>ドッグ</strong></p><ul><li><strong>サイズ</strong>小型;</li><li>@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.rqfnQ5VHT5hxm25r]{嗅覚 (Imprecise) 30フィート},</li><li><strong>移動速度</strong> 40フィート;</li><li><strong>スキル</strong> 《運動》 [[/r 1d20+6]]{+6};</li><li><strong>近接</strong> <span class=\"action-glyph\">1</span> jaws +7, <strong>ダメージ</strong> 1d6+2刺突 plus @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.BCLvAx4Pz4MLa2pu]{ノックダウン}</li></ul></li><li><p><strong>フィッシュ</strong></p><ul><li><strong>移動速度</strong> 〈水泳〉 30フィート</li></ul></li></ul><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+          "description": "<p>カッシシアンは鳩、翼のある人型生物、犬、あるいは魚の姿をとることができる。通常、これによって彼らの移動速度やストライクの攻撃およびダメージ・ボーナスが変化することはないが、ストライクが与えるダメージ種別が変化する場合がある(典型的には殴打になる)。特定の形態に関するその他の変更点は以下に記す。</p><ul><li><p><strong>ドッグ</strong></p><ul><li><strong>サイズ</strong>小型;</li><li>@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.rqfnQ5VHT5hxm25r]{嗅覚 (不明瞭) 30フィート},</li><li><strong>移動速度</strong> 40フィート;</li><li><strong>スキル</strong> 《運動》 [[/r 1d20+6]]{+6};</li><li><strong>近接</strong> <span class=\"action-glyph\">1</span> jaws +7, <strong>ダメージ</strong> 1d6+2刺突 plus @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.BCLvAx4Pz4MLa2pu]{ノックダウン}</li></ul></li><li><p><strong>フィッシュ</strong></p><ul><li><strong>移動速度</strong> 〈水泳〉 30フィート</li></ul></li></ul><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
         },
         "nlXD4kgKurvpC2DF": {
           "name": "アイ・ビームズ/Eye Beams",
@@ -2992,7 +2992,7 @@
         },
         "wfIAFcaANDUUhMSm": {
           "name": "ヴァニッシュ/Vanish",
-          "description": "<p><strong>トリガー</strong> イエティが戦闘中でない間に@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}または@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}であり、かつクリーチャーがそれを観測しようとしている。</p>\n<hr />\n<p><strong>効果</strong> イエティは自身の移動速度の半分まで移動(Strides)または登攀(Climbs)して、@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}ことができる場所へ移動し、その後〈隠れる〉を行う。もしその新しい《隠密》判定の結果が、トリガーとなったクリーチャーの《知覚》DC以上であれば、イエティは隠れたままである。</p>"
+          "description": "<p><strong>トリガー</strong> イエティが戦闘中でない間に@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}または@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}であり、かつクリーチャーがそれを観測しようとしている。</p>\n<hr />\n<p><strong>効果</strong> イエティは自身の移動速度の半分まで〈ストライド〉または〈登攀〉を行って、@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}ことができる場所へ移動し、その後〈隠れる〉を行う。もしその新しい《隠密》判定の結果が、トリガーとなったクリーチャーの《知覚》DC以上であれば、イエティは隠れたままである。</p>"
         },
         "JzaTbuj22X9HmmQi": {
           "name": "アークティック・パッセージ/Arctic Passage",
@@ -3729,7 +3729,7 @@
         },
         "azVkPps7BUkHzups": {
           "name": "ベールフル・シュリーク/Baleful Shriek",
-          "description": "<p>レヴナントは恐ろしく泣き叫ぶ。@Template[burst|distance:60]の範囲内にいる各クリーチャーは、@Check[will|dc:23]セーヴを行わなければならない。そのセーヴィング・スローの結果にかかわらず、影響を受けたクリーチャーはその後、1時間の間、Baleful Shriekに対する完全耐性を得る。レヴナントの殺害者は、この能力の無力化トレイトのため、成功段階を改善することは決してできない。</p>\n<p>レヴナントは[[/gmr 1d4 #Recharge Baleful Shriek]]{1d4ラウンド}の間、Baleful Shriekを再び使用することはできない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーはfrightened 2状態となり、さらに@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態に1ラウンドの間なる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、[[/gmr 1d4 #rounds]]{1d4ラウンド}の間paralyzed状態となる。</p>"
+          "description": "<p>レヴナントは恐ろしく泣き叫ぶ。@Template[burst|distance:60]の範囲内にいる各クリーチャーは、@Check[will|dc:23]セーヴを行わなければならない。そのセーヴィング・スローの結果にかかわらず、影響を受けたクリーチャーはその後、1時間の間、Baleful Shriekに対する完全耐性を得る。レヴナントの殺害者は、この能力の無力化トレイトのため、成功段階を改善することは決してできない。</p>\n<p>レヴナントは[[/gmr 1d4 #Recharge Baleful Shriek]]{1d4ラウンド}の間、Baleful Shriekを再び使用することはできない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは恐れている2状態となり、さらに@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態に1ラウンドの間なる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、[[/gmr 1d4 #rounds]]{1d4ラウンド}の間麻痺状態となる。</p>"
         },
         "uekYQ2OOlHBFFZEA": {
           "name": "絞め付け",
@@ -3883,7 +3883,7 @@
         },
         "WuUxcHe2LEnb3BVQ": {
           "name": "巨大サソリの毒液/Giant Scorpion Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:18]</p><hr /><p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d10[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d10[poison]]ダメージおよびenfeebled 1状態(1ラウンド)</p>\n<p><strong>第3段階</strong> 2d10毒ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:18]</p><hr /><p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d10[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d10[poison]]ダメージおよび衰弱1状態(1ラウンド)</p>\n<p><strong>第3段階</strong> 2d10毒ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態(1ラウンド)</p>"
         },
         "JJc1A4ggjxl0zB12": {
           "name": "掴み"
@@ -4245,7 +4245,7 @@
         },
         "MpNlJrdPvv9bECNE": {
           "name": "シンフル・バイト",
-          "description": "<p>シンスポーンの顎による攻撃を受けたクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p><hr /><p><strong>クリティカル成功</strong>効果なし</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> sickened 2状態に加え、1分の間、移動速度に–10フィートのステータスペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.9Qyu0HN5j6DO8Izc]{効果: Sinful Bite}</p>"
+          "description": "<p>シンスポーンの顎による攻撃を受けたクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p><hr /><p><strong>クリティカル成功</strong>効果なし</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> 不調2状態に加え、1分の間、移動速度に–10フィートのステータスペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.9Qyu0HN5j6DO8Izc]{効果: Sinful Bite}</p>"
         }
       },
       "name": "スロースポーン/Slothspawn",
@@ -5017,7 +5017,7 @@
         },
         "mK3REH0Jcz0NP7Bh": {
           "name": "ヴァンパイア・ヴァルネラビリティーズ/Vampire Vulnerabilities",
-          "description": "<p>すべてのヴァンパイアは以下の脆弱性を持つ。</p>\n<ul>\n<li><strong>強迫観念</strong>ヴァンパイアは奇妙で理解しがたい強迫観念を持つクリーチャーである。一般的なヴァンパイアは、棺の中に隠れて運ばれている場合を除き、自発的に流れる水を渡ることはできない。また、権限を持つ者から招待されない限り、私的な住居に入ることもできない。あなたの判断により、ヴァンパイアは異なる強迫観念を持つかもしれない。例えば、海賊のヴァンパイアは招待されない限り固い地面に足を踏み入れることができないかもしれない。ヴァンパイアは依然としてこれらのアクションを強制される可能性があり、嫌悪感を克服するのと同じように強迫観念を克服できるかもしれない。</li>\n<li><strong>嫌悪感</strong>ヴァンパイアは、振りかざされたニンニクや、ホーリーの神聖化を選べる神格の宗教的シンボルから、自発的に10フィート以内に近づくことはできない。ニンニクや宗教的シンボルを振りかざすには、クリーチャーはそれを行うために〈扱う〉を行わなければならず、それは1ラウンドの間、振りかざされた状態となる(〈盾を構える〉のと同様である)。もしヴァンパイアが意図せず嫌悪の対象から10フィート以内に近づいた場合、彼らは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、嫌悪の対象から10フィート以上離れるまで、その対象から逃げ出す。嫌悪の対象にさらされてから1ラウンドが経過した後、ヴァンパイアは1アクションとして@Check[will|dc:25]セーヴを行うことができる。これは精神集中(concentrate)のトレイトを持つ。成功すれば、彼らは[[/gmr 1d6 #rounds]]{1d6ラウンド}の間(クリティカル成功なら1時間の間)、嫌悪感を克服する。</li>\n<li><strong>杭</strong>ヴァンパイアの心臓に打ち込まれた木の杭は、そのヴァンパイアのHPを0にし、棺の中にいる時でさえ、0 HPを超えて回復することを防ぐ。ヴァンパイアに杭を打ち込むには3アクションが必要であり、ヴァンパイアが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態である場合にのみ有効である。杭が取り除かれれば、ヴァンパイアは再び0 HPを超えて回復できるようになり、もし棺の中にいれば、杭が取り除かれた時点で1時間の休息期間が始まる。杭が刺さった状態でヴァンパイアの首が切り落とされ、聖水が塗布されると、そのヴァンパイアは破壊される。</li><li><strong>日光</strong>直射日光にさらされると、ヴァンパイアは即座に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。ヴァンパイアが日光の下でターンを終了するたびに、スロウ状態の値は1増加し、日光の下から出るとこの状態は終了する。この方法でヴァンパイアがすべてのアクションを失った場合、彼らは破壊される。光に対する超自然的な嫌悪感のため、ヴァンパイアは影を落とさず、鏡に姿を映さない。\n</li>\n</ul>"
+          "description": "<p>すべてのヴァンパイアは以下の脆弱性を持つ。</p>\n<ul>\n<li><strong>強迫観念</strong>ヴァンパイアは奇妙で理解しがたい強迫観念を持つクリーチャーである。一般的なヴァンパイアは、棺の中に隠れて運ばれている場合を除き、自発的に流れる水を渡ることはできない。また、権限を持つ者から招待されない限り、私的な住居に入ることもできない。あなたの判断により、ヴァンパイアは異なる強迫観念を持つかもしれない。例えば、海賊のヴァンパイアは招待されない限り固い地面に足を踏み入れることができないかもしれない。ヴァンパイアは依然としてこれらのアクションを強制される可能性があり、嫌悪感を克服するのと同じように強迫観念を克服できるかもしれない。</li>\n<li><strong>嫌悪感</strong>ヴァンパイアは、振りかざされたニンニクや、ホーリーの神聖化を選べる神格の宗教的シンボルから、自発的に10フィート以内に近づくことはできない。ニンニクや宗教的シンボルを振りかざすには、クリーチャーはそれを行うために〈扱う〉を行わなければならず、それは1ラウンドの間、振りかざされた状態となる(〈盾を構える〉のと同様である)。もしヴァンパイアが意図せず嫌悪の対象から10フィート以内に近づいた場合、彼らは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、嫌悪の対象から10フィート以上離れるまで、その対象から逃げ出す。嫌悪の対象にさらされてから1ラウンドが経過した後、ヴァンパイアは1アクションとして@Check[will|dc:25]セーヴを行うことができる。これは精神集中のトレイトを持つ。成功すれば、彼らは[[/gmr 1d6 #rounds]]{1d6ラウンド}の間(クリティカル成功なら1時間の間)、嫌悪感を克服する。</li>\n<li><strong>杭</strong>ヴァンパイアの心臓に打ち込まれた木の杭は、そのヴァンパイアのHPを0にし、棺の中にいる時でさえ、0 HPを超えて回復することを防ぐ。ヴァンパイアに杭を打ち込むには3アクションが必要であり、ヴァンパイアが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態である場合にのみ有効である。杭が取り除かれれば、ヴァンパイアは再び0 HPを超えて回復できるようになり、もし棺の中にいれば、杭が取り除かれた時点で1時間の休息期間が始まる。杭が刺さった状態でヴァンパイアの首が切り落とされ、聖水が塗布されると、そのヴァンパイアは破壊される。</li><li><strong>日光</strong>直射日光にさらされると、ヴァンパイアは即座に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。ヴァンパイアが日光の下でターンを終了するたびに、スロウ状態の値は1増加し、日光の下から出るとこの状態は終了する。この方法でヴァンパイアがすべてのアクションを失った場合、彼らは破壊される。光に対する超自然的な嫌悪感のため、ヴァンパイアは影を落とさず、鏡に姿を映さない。\n</li>\n</ul>"
         },
         "yYXID6QLMJVxA2xM": {
           "name": "ヴォイド・ヒーリング"
@@ -5142,7 +5142,7 @@
         },
         "H9cKHc9OAHiXKDzf": {
           "name": "スウォーミング・バイツ",
-          "description": "<p>スウォームの占める空間にいる各敵は@Damage[3d6[piercing]|options:area-damage]ダメージを受ける(@Check[fortitude|dc:21|basic|options:area-effect,inflicts:clumsy]セーヴ)。Swarming Bitesに対するセーヴに失敗したクリーチャーは、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となる。影響を受けている間にそのクリーチャーが精神集中(concentrate)または手作業(manipulate)アクションを行おうとする場合、@Check[flat|dc:5]に成功しなければならず、失敗するとそのアクションは失われる。そのアクションを消費した後、効果が適用される前に判定を行うこと。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.0aRm0b55015XPj7Y]{効果: Swarming Bites}</p>"
+          "description": "<p>スウォームの占める空間にいる各敵は@Damage[3d6[piercing]|options:area-damage]ダメージを受ける(@Check[fortitude|dc:21|basic|options:area-effect,inflicts:clumsy]セーヴ)。Swarming Bitesに対するセーヴに失敗したクリーチャーは、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となる。影響を受けている間にそのクリーチャーが精神集中または手作業アクションを行おうとする場合、@Check[flat|dc:5]に成功しなければならず、失敗するとそのアクションは失われる。そのアクションを消費した後、効果が適用される前に判定を行うこと。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.0aRm0b55015XPj7Y]{効果: Swarming Bites}</p>"
         }
       },
       "name": "アーミー・アント・スウォーム/Army Ant Swarm",
@@ -5346,7 +5346,7 @@
         },
         "ZSBangxptZQWQrmm": {
           "name": "トレジャー・ダイヴ",
-          "description": "<p><strong>必要条件</strong>そのドラゴンの身体は財宝で覆われておらず、かつそのドラゴンは自身の財宝の隣接マスにいる</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは自身の陸上移動速度を用いて、財宝の中を移動(Strid)または穴掘り(Burrow)する。ドラゴンは自身を硬貨、魔法のアイテム、その他の財宝で覆う。魔法のアイテムとの接触によりそのドラゴンは活性化し、消費済みの自発的呪文スロットを1つ回復する。</p>\n<p>そのドラゴンはこの方法で移動している間、他のクリーチャーのスペースを通り抜けることができる。そのドラゴンの小径にいるクリーチャー(そのドラゴンが穴掘りしている場合はその真上にいるクリーチャー)は、@Check[reflex|dc:33]セーヴを行わなければならず、失敗すると10フィート押しやられる(クリティカル失敗した場合は20フィート押しやられ、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる)。</p>"
+          "description": "<p><strong>必要条件</strong>そのドラゴンの身体は財宝で覆われておらず、かつそのドラゴンは自身の財宝の隣接マスにいる</p>\n<hr />\n<p><strong>効果</strong>そのドラゴンは自身の陸上移動速度を用いて、財宝の中を〈ストライド〉または〈穴掘り〉を行う。ドラゴンは自身を硬貨、魔法のアイテム、その他の財宝で覆う。魔法のアイテムとの接触によりそのドラゴンは活性化し、消費済みの自発的呪文スロットを1つ回復する。</p>\n<p>そのドラゴンはこの方法で移動している間、他のクリーチャーのスペースを通り抜けることができる。そのドラゴンの小径にいるクリーチャー(そのドラゴンが穴掘りしている場合はその真上にいるクリーチャー)は、@Check[reflex|dc:33]セーヴを行わなければならず、失敗すると10フィート押しやられる(クリティカル失敗した場合は20フィート押しやられ、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる)。</p>"
         },
         "xAnWgLECiMfi9alB": {
           "name": "アカウンティング・ロア"
@@ -5370,7 +5370,7 @@
         },
         "TBlBPLZKvFBHjjgU": {
           "name": "スロー",
-          "description": "<p>ゾンビは永続的にslowed 1状態であり、リアクションを使用することはできない。</p>"
+          "description": "<p>ゾンビは永続的にスロウ1状態であり、リアクションを使用することはできない。</p>"
         },
         "27wudVSiScZejHwt": {
           "name": "ヴォイド・ヒーリング"
@@ -5403,7 +5403,7 @@
         },
         "NWD8KA0NNOrEyrvq": {
           "name": "フライング・ストレーフ/Flying Strafe",
-          "description": "<p>ヒッポグリフは自身の飛行速度まで飛行(フライ)し、その移動中の任意の時点でタロンによるストライクを2回行う。各〈ストライク〉は異なるクリーチャーを対象としなければならない。これらの攻撃には通常のマルチアタック・ペナルティが適用される。</p>"
+          "description": "<p>ヒッポグリフは自身の飛行速度まで飛行し、その移動中の任意の時点でタロンによるストライクを2回行う。各〈ストライク〉は異なるクリーチャーを対象としなければならない。これらの攻撃には通常のマルチアタック・ペナルティが適用される。</p>"
         }
       },
       "name": "ヒポグリフ/Hippogriff",
@@ -5523,7 +5523,7 @@
         },
         "MpNlJrdPvv9bECNE": {
           "name": "シンフル・バイト",
-          "description": "<p>シンスポーンの顎に命中されたクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>影響を受けない</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> sickened 2状態に加え、1分の間@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる</p>"
+          "description": "<p>シンスポーンの顎に命中されたクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>影響を受けない</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> 不調2状態に加え、1分の間@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる</p>"
         }
       },
       "name": "グラトニースポーン/Gluttonyspawn",
@@ -5813,7 +5813,7 @@
         },
         "Eizm8JTXmxGFPtFL": {
           "name": "ヴァーダント・バースト",
-          "description": "<p>ガード・レシーが死亡したとき、その体から原始のエネルギーが爆発し、@Template[emanation|distance:30]以内にいる各植物クリーチャーの@Damage[1d8[healing]]{1d8 ヒットポイント}を回復させる。この範囲はガード(ひょうたん)で満たされ、移動困難地形となる。</p>\n<p>その地形がこれらのガードにとって適した環境でない場合、それらは24時間後に枯れる。</p>"
+          "description": "<p>ガード・レシーが死亡したとき、その体から原始のエネルギーが爆発し、@Template[emanation|distance:30]以内にいる各植物クリーチャーの@Damage[1d8[healing]]{1d8 ヒットポイント}を回復させる。この範囲はひょうたんで満たされ、移動困難地形となる。</p>\n<p>その地形がこれらのガードにとって適した環境でない場合、それらは24時間後に枯れる。</p>"
         },
         "sCLiSoe59ubmpiPk": {
           "name": "チェンジ・シェイプ",
@@ -6102,7 +6102,7 @@
         },
         "48CFcDY5R0rTxFmv": {
           "name": "キーン・アイズ/Keen Eyes",
-          "description": "<p>ハーフリングは、自身から30フィート以内にいる@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}または@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}のクリーチャーを見つけるために@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}アクションを使用する際、+2の状況ボーナスを得る。</p>\n<p>ハーフリングが自身に対して@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}またはhidden状態のクリーチャーを対象とする時はいつでも、フラットチェックの判定のDCを、concealed状態の対象に対しては@Check[flat|dc:3]に、hidden状態の対象に対しては@Check[flat|dc:9]に減少させる。</p>"
+          "description": "<p>ハーフリングは、自身から30フィート以内にいる@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}または@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}のクリーチャーを見つけるために@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}アクションを使用する際、+2の状況ボーナスを得る。</p>\n<p>ハーフリングが自身に対して@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}または隠れている状態のクリーチャーを対象とする時はいつでも、フラットチェックの判定のDCを、視認困難状態の対象に対しては@Check[flat|dc:3]に、隠れている状態の対象に対しては@Check[flat|dc:9]に減少させる。</p>"
         }
       },
       "name": "ハーフリング・ストリート・ウォッチャー/Halfling Street Watcher",
@@ -6345,7 +6345,7 @@
         },
         "pG17snAKOgqgqba1": {
           "name": "リープ/Reap",
-          "description": "<p>デュラハンはリーチ内の死んだクリーチャーの頭部を取り除く。デュラハンの恐るべき存在感(frightful presence)の範囲内にいる各クリーチャーは、たとえ一時的な完全耐性を持っていても、新しいセーヴを行わなければならない。</p>"
+          "description": "<p>デュラハンはリーチ内の死んだクリーチャーの頭部を取り除く。デュラハンのフライトフル・プレゼンスの範囲内にいる各クリーチャーは、たとえ一時的な完全耐性を持っていても、新しいセーヴを行わなければならない。</p>"
         },
         "VRVvTkZmbfIqx7uw": {
           "name": "サモン・スティード/Summon Steed",
@@ -6394,7 +6394,7 @@
         },
         "jjcSFQRRi1OZjeeX": {
           "name": "インスピレーション/Inspiration",
-          "description": "<p>ニンフ・クイーンは、1体の知性あるクリーチャーに自身の好意の証(通常は彼女の髪の毛だが、他の重要な物体であることもある)を与えることで、そのクリーチャーを鼓舞する。そのクリーチャーが彼女の証を携帯し、彼女と良好な関係を保っている限り、そのクリーチャーはすべての《製作》判定、《芸能》判定、意志セーヴに＋1のステータスボーナスを得る。</p>\n<p>もしニンフがバードに証を与え、彼女がそのバードのミューズである場合、クイーンは証によって与えられる追加の恩恵を1つ選択する：すべての《専門知識》判定に＋1のステータスボーナス、組成(compositions)の効果を決定する際の《芸能》判定に＋2のステータスボーナス、未訓練のスキル判定に＋4のステータスボーナス、またはフェイに対する意志セーヴに＋2のステータスボーナス。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.iSyyR4QVOaY6mxtg]{効果: Nymph Queen's Inspiration}</p>"
+          "description": "<p>ニンフ・クイーンは、1体の知性あるクリーチャーに自身の好意の証(通常は彼女の髪の毛だが、他の重要な物体であることもある)を与えることで、そのクリーチャーを鼓舞する。そのクリーチャーが彼女の証を携帯し、彼女と良好な関係を保っている限り、そのクリーチャーはすべての《製作》判定、《芸能》判定、意志セーヴに＋1のステータスボーナスを得る。</p>\n<p>もしニンフがバードに証を与え、彼女がそのバードのミューズである場合、クイーンは証によって与えられる追加の恩恵を1つ選択する：すべての《専門知識》判定に＋1のステータスボーナス、コンポジションの効果を決定する際の《芸能》判定に＋2のステータスボーナス、未訓練のスキル判定に＋4のステータスボーナス、またはフェイに対する意志セーヴに＋2のステータスボーナス。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.iSyyR4QVOaY6mxtg]{効果: Nymph Queen's Inspiration}</p>"
         }
       },
       "skillSpecialCrafting": [
@@ -6435,7 +6435,7 @@
         },
         "UHqRmL7WFwTZuFam": {
           "name": "ボイドズ・エンブレース/Void's Embrace",
-          "description": "<p>日光の下で犠牲者がこの呪いに対するセーヴィング・スローに成功した場合、呪いは終了する。この呪いを受けている間、あなたを呪ったレイスの耐性を無視する。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[will|dc:24]</p><hr /><p><strong>第1段階</strong> 犠牲者はあらゆる光の下で@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる (1時間)</p>\n<p><strong>第2段階</strong> 犠牲者は生命感知(lifesense)30フィートを得るが、あらゆる光の下で@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる (1時間)</p>\n<p><strong>第3段階</strong> 第2段階と同様だが、そのクリーチャーはさらに@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.TTCw5NusiSSkJU1x]{虚無 治癒}を持つ (1時間)</p>\n<p><strong>第4段階</strong> 犠牲者は@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となり、目覚めることができなくなる (1日)</p>\n<p><strong>第5段階</strong> そのクリーチャーは死亡してレイスとなり、その体は灰となって崩れ去る</p>"
+          "description": "<p>日光の下で犠牲者がこの呪いに対するセーヴィング・スローに成功した場合、呪いは終了する。この呪いを受けている間、あなたを呪ったレイスの耐性を無視する。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[will|dc:24]</p><hr /><p><strong>第1段階</strong> 犠牲者はあらゆる光の下で@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる (1時間)</p>\n<p><strong>第2段階</strong> 犠牲者は生命感知30フィートを得るが、あらゆる光の下で@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる (1時間)</p>\n<p><strong>第3段階</strong> 第2段階と同様だが、そのクリーチャーはさらに@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.TTCw5NusiSSkJU1x]{虚無 治癒}を持つ (1時間)</p>\n<p><strong>第4段階</strong> 犠牲者は@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となり、目覚めることができなくなる (1日)</p>\n<p><strong>第5段階</strong> そのクリーチャーは死亡してレイスとなり、その体は灰となって崩れ去る</p>"
         }
       },
       "name": "レイス/Wraith",
@@ -6483,7 +6483,7 @@
         },
         "OAt8guQQNXMQRYHW": {
           "name": "パウンス",
-          "description": "<p>グリフォンはストライドを行い、その移動の終了時に爪による〈ストライク〉を行う。もしグリフォンがこのアクションを開始した時点で@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態であったなら、攻撃の後までhidden状態のままである。</p>"
+          "description": "<p>グリフォンはストライドを行い、その移動の終了時に爪による〈ストライク〉を行う。もしグリフォンがこのアクションを開始した時点で@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態であったなら、攻撃の後まで隠れている状態のままである。</p>"
         },
         "zbeji4Adkt0WFV5B": {
           "name": "リーガル・シュリーク/Regal Shriek",
@@ -6558,7 +6558,7 @@
         },
         "MpNlJrdPvv9bECNE": {
           "name": "シンフル・バイト",
-          "description": "<p>シンスポーンの顎で攻撃を受けたクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 影響を受けない</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> sickened 2に加え、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態と@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態に1分の間なる</p>"
+          "description": "<p>シンスポーンの顎で攻撃を受けたクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 影響を受けない</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> 不調2状態に加え、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態と@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態に1分の間なる</p>"
         }
       },
       "name": "プライドスポーン/Pridespawn",
@@ -6646,7 +6646,7 @@
         },
         "P658sPuiyqAqTdkz": {
           "name": "フォーカス・ビューティー",
-          "description": "<p>ニンフの美貌(nymph's beauty)の影響をすでに受けている対象がセーヴに失敗した場合、クイーンの姿がそのクリーチャーの精神に焼き付き、視力が健全な肉体(sound body)や同様の効果で回復するまで、そのクリーチャーは実質的に盲目状態となる。</p>\n<p>ナイアドクイーンは〈解除〉を行うことができる。</p>\n<hr />\n<p>ニンフ・クイーンは自身の美貌を対象1体に集中させる。対象は彼女のニンフの美貌オーラに対するセーヴ(@Check[will|dc:23]セーヴ)を行わなければならない。クリーチャーが失敗し、かつすでにオーラの影響を受けていた場合、ニンフ・クイーンのデータに記載されたより大きな効果を受ける。</p>\n<p>ニンフ・クイーンは特定のクリーチャーに対して、1ターンに1回しか美貌集中(Focus Beauty)を行えない。</p>"
+          "description": "<p>ニンフズ・ビューティーの影響をすでに受けている対象がセーヴに失敗した場合、クイーンの姿がそのクリーチャーの精神に焼き付き、視力がサウンド・ボディや同様の効果で回復するまで、そのクリーチャーは実質的に盲目状態となる。</p>\n<p>ナイアドクイーンは〈解除〉を行うことができる。</p>\n<hr />\n<p>ニンフ・クイーンは自身の美貌を対象1体に集中させる。対象は彼女のニンフズ・ビューティーオーラに対するセーヴ(@Check[will|dc:23]セーヴ)を行わなければならない。クリーチャーが失敗し、かつすでにオーラの影響を受けていた場合、ニンフ・クイーンのデータに記載されたより大きな効果を受ける。</p>\n<p>ニンフ・クイーンは特定のクリーチャーに対して、1ターンに1回しかフォーカス・ビューティーを行えない。</p>"
         },
         "lQKrggSbzpvqq4YB": {
           "name": "インスピレーション",
@@ -6756,7 +6756,7 @@
         },
         "cuSg2YxJeOWsi3XS": {
           "name": "ハルシナトリー・ブレス",
-          "description": "<p>そのドラゴンは感覚を襲い、@Damage[17d6[mental]|options:area-damage]ダメージを与える雲を、@Template[cone|distance:50](@Check[will|dc:41|options:area-effect]セーヴ)の範囲に吐き出す。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンド(クリティカル失敗した場合は1分)の間なり、その後1時間の間、ハルシネイトリー・ブレスによって混乱状態になることに対する一時的な完全耐性を得る。</p>\n<p>そのドラゴンはHallucinatory Breathを[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4 rounds}の間、再び使用できない。</p>"
+          "description": "<p>そのドラゴンは感覚を襲い、@Damage[17d6[mental]|options:area-damage]ダメージを与える雲を、@Template[cone|distance:50](@Check[will|dc:41|options:area-effect]セーヴ)の範囲に吐き出す。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1ラウンド(クリティカル失敗した場合は1分)の間なり、その後1時間の間、ハルシネイトリー・ブレスによって混乱状態になることに対する一時的な完全耐性を得る。</p>\n<p>そのドラゴンはHallucinatory Breathを[[/gmr 1d4 #Recharge Hallucinatory Breath]]{1d4ラウンド}の間、再び使用できない。</p>"
         },
         "YGFIBzztMdCKAOGu": {
           "name": "ランジング・バイト",
@@ -6791,7 +6791,7 @@
         },
         "oXq7JKUPh72N7tPy": {
           "name": "チェンジ・シェイプ",
-          "description": "<ul>\n<li><strong>人間</strong>\n<ul>\n<li><strong>近接</strong> fist +11 <strong>ダメージ</strong> 1d4+8</li>\n</ul>\n</li>\n<li><strong>動物</strong>\n<ul>\n<li><strong>移動速度</strong> 40フィート</li>\n<li><strong>近接</strong> jaws with @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.BCLvAx4Pz4MLa2pu]{ノックダウン}</li>\n</ul>\n</li>\n</ul>\n<hr />\n<p>そのウェアクリーチャーはヒューマノイド形態、ハイブリッド形態、または動物形態に変身する。各形態には固有の永続的な外見がある。真のウェアクリーチャーの本来の形態はハイブリッド形態である。</p>\n<p>ヒューマノイド形態では、そのウェアクリーチャーは本来のヒューマノイドのサイズを使用し、顎と爪のストライクを失い、爪が与える斬撃ダメージに等しい殴打ダメージを与える拳の近接〈ストライク〉を得る。</p>\n<p>動物形態では、その移動速度とサイズはその動物のものに変化し、その動物が持つ(Grabのような)特殊な〈ストライク〉効果を(まだ持っていない場合)獲得し、武器によるストライクを失う。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+          "description": "<ul>\n<li><strong>人間</strong>\n<ul>\n<li><strong>近接</strong> fist +11 <strong>ダメージ</strong> 1d4+8</li>\n</ul>\n</li>\n<li><strong>動物</strong>\n<ul>\n<li><strong>移動速度</strong> 40フィート</li>\n<li><strong>近接</strong> jaws with @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.BCLvAx4Pz4MLa2pu]{ノックダウン}</li>\n</ul>\n</li>\n</ul>\n<hr />\n<p>そのウェアクリーチャーはヒューマノイド形態、ハイブリッド形態、または動物形態に変身する。各形態には固有の永続的な外見がある。真のウェアクリーチャーの本来の形態はハイブリッド形態である。</p>\n<p>ヒューマノイド形態では、そのウェアクリーチャーは本来のヒューマノイドのサイズを使用し、顎と爪のストライクを失い、爪が与える斬撃ダメージに等しい殴打ダメージを与える拳の近接〈ストライク〉を得る。</p>\n<p>動物形態では、その移動速度とサイズはその動物のものに変化し、その動物が持つ(掴みのような)特殊な〈ストライク〉効果を(まだ持っていない場合)獲得し、武器によるストライクを失う。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
         },
         "Xmaw18x2qDwDq7tB": {
           "name": "カース・オブ・ザ・ウェアウルフ/Curse of the Werewolf",
@@ -7300,7 +7300,7 @@
         },
         "v0n7ntTptPAp7TPz": {
           "name": "ブレイジャー/Brazier",
-          "description": "<p>そのスタチューは熱い石炭で満たされた大きな火鉢を運んでいる。燃える石炭によるストライクを行ったり、生きたまま焼く(Burn Alive)を使用したりするには、スタチューはその火鉢を片手に持っているか、あるいは手が届く範囲に置いていなければならない。</p>\n<p>クリーチャーはスタチューを攻撃対象にする代わりに、直接火鉢を対象にすることができる。火鉢はスタチューと同じACとセーヴを持つ。</p>\n<p>火鉢に15の冷気ダメージを与えるか、少なくとも2ガロンの水で消火すると、石炭は消える。これにより、スタチューは生きたまま焼くを使用できなくなり、その遠隔攻撃は火炎ダメージを与えなくなる。</p>"
+          "description": "<p>そのスタチューは熱い石炭で満たされた大きな火鉢を運んでいる。燃える石炭によるストライクを行ったり、バーン・アライブを使用したりするには、スタチューはその火鉢を片手に持っているか、あるいは手が届く範囲に置いていなければならない。</p>\n<p>クリーチャーはスタチューを攻撃対象にする代わりに、直接火鉢を対象にすることができる。火鉢はスタチューと同じACとセーヴを持つ。</p>\n<p>火鉢に15の冷気ダメージを与えるか、少なくとも2ガロンの水で消火すると、石炭は消える。これにより、スタチューは生きたまま焼くを使用できなくなり、その遠隔攻撃は火炎ダメージを与えなくなる。</p>"
         },
         "M203mlcBNFvAqyIJ": {
           "name": "バーン・アライブ/Burn Alive",
@@ -7400,11 +7400,11 @@
         },
         "GVNTgGaXcebR64nT": {
           "name": "パーティションド・アナトミー/Partitioned Anatomy",
-          "description": "<p><strong>トリガー</strong>ムクラディが@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態、または@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態になろうとしている</p>\n<hr />\n<p><strong>効果</strong>ムクラディはその衰弱させる効果を神経系のある特定の部分に限定し、その効果を無視するが、代わりに自身の選択した1つの頭部をその効果の持続時間中休眠状態にする。その頭部は、その間〈ストライク〉やエネルギーの吐息(Breathe Energy)に使用することはできない。ムクラディのすべての頭部が休眠状態である場合、この能力は使用できない。</p>"
+          "description": "<p><strong>トリガー</strong>ムクラディが@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態、または@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態になろうとしている</p>\n<hr />\n<p><strong>効果</strong>ムクラディはその衰弱させる効果を神経系のある特定の部分に限定し、その効果を無視するが、代わりに自身の選択した1つの頭部をその効果の持続時間中休眠状態にする。その頭部は、その間〈ストライク〉やブリーズ・エナジーに使用することはできない。ムクラディのすべての頭部が休眠状態である場合、この能力は使用できない。</p>"
         },
         "7JcMtxcKSyHdqEQX": {
           "name": "スピッティング・レイジ/Spitting Rage",
-          "description": "<p><strong>トリガー</strong>クリーチャーがムクラディに対してクリティカルヒットを達成した</p>\n<hr />\n<p><strong>効果</strong>ムクラディのエネルギーの吐息(Breathe Energy)がリチャージされる。ムクラディはこのリアクションの一部として、直ちにエネルギーの吐息を使用できる。エネルギーの吐息が自然にリチャージされるまで、ムクラディはこのリアクションを再び使用することはできない。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーがムクラディに対してクリティカルヒットを達成した</p>\n<hr />\n<p><strong>効果</strong>ムクラディのブリーズ・エナジーがリチャージされる。ムクラディはこのリアクションの一部として、直ちにエネルギーの吐息を使用できる。エネルギーの吐息が自然にリチャージされるまで、ムクラディはこのリアクションを再び使用することはできない。</p>"
         },
         "TwSJCzLZ4KcJKaWT": {
           "name": "ブリーズ・エナジー/Breathe Energy",
@@ -7584,7 +7584,7 @@
         },
         "mB9tYATe35GSN6Tm": {
           "name": "スターライト・ブラスト/Starlight Blast",
-          "description": "<p>ライラキエンは聖なる星明かりの爆風を@Template[emanation|distance:5]に放つ。範囲内の敵は@Damage[2d6[spirit]|options:area-damage]ダメージを受け、@Check[reflex|dc:17|basic|options:area-effect]セーヴを行う。ライラキエンはStarlight Blastまたは自身の星明かりの光線による遠隔攻撃を[[/gmr 1d4 #Recharge Starlight Attacks]]{1d4 rounds}の間使用できない。</p>"
+          "description": "<p>ライラキエンは聖なる星明かりの爆風を@Template[emanation|distance:5]に放つ。範囲内の敵は@Damage[2d6[spirit]|options:area-damage]ダメージを受け、@Check[reflex|dc:17|basic|options:area-effect]セーヴを行う。ライラキエンはStarlight Blastまたは自身の星明かりの光線による遠隔攻撃を[[/gmr 1d4 #Recharge Starlight Attacks]]{1d4ラウンド}の間使用できない。</p>"
         }
       },
       "name": "リラキエン/Lyrakien",
@@ -7730,7 +7730,7 @@
         },
         "m2Lkbdk2rZWG8ZPl": {
           "name": "キャスト・アウト/Cast Out",
-          "description": "<p>霊的なエネルギーの@Template[emanation|distance:20]が侵入者たちを押し戻し、まるで彼らの魂を追い払おうとしているかのように作用する。範囲内の各クリーチャーは、@Check[will|dc:29|options:area-effect,damaging-effect]セーヴの結果に応じて@Damage[8d6[spirit]|options:area-damage]ダメージを受ける。</p>\n<p>そのクレイ・エフィジーは[[/gmr 1d4 #Recharge Cast Out]]{1d4 rounds}の間、再びCast Outを行うことはできない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは全てのダメージを受けるとともに、@Damage[3d6[persistent,spirit]]ダメージを受ける。この継続ダメージは、そのクリーチャーがクレイ・エフィジーから60フィート以上離れるか、クレイ・エフィジーが破壊されると終了する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、継続ダメージは@Damage[6d6[persistent,spirit]]に増加する。</p>"
+          "description": "<p>霊的なエネルギーの@Template[emanation|distance:20]が侵入者たちを押し戻し、まるで彼らの魂を追い払おうとしているかのように作用する。範囲内の各クリーチャーは、@Check[will|dc:29|options:area-effect,damaging-effect]セーヴの結果に応じて@Damage[8d6[spirit]|options:area-damage]ダメージを受ける。</p>\n<p>そのクレイ・エフィジーは[[/gmr 1d4 #Recharge Cast Out]]{1d4ラウンド}の間、再びCast Outを行うことはできない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは全てのダメージを受けるとともに、@Damage[3d6[persistent,spirit]]ダメージを受ける。この継続ダメージは、そのクリーチャーがクレイ・エフィジーから60フィート以上離れるか、クレイ・エフィジーが破壊されると終了する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、継続ダメージは@Damage[6d6[persistent,spirit]]に増加する。</p>"
         },
         "wW484fFKCzlYxNJv": {
           "name": "ヘヴィ・ストライド/Heavy Stride",
@@ -7805,7 +7805,7 @@
         },
         "tQ1m9uzdwC96pkCY": {
           "name": "ハイドローリック・アスフィクシエーション/Hydraulic Asphyxiation",
-          "description": "<p><strong>必要条件</strong>対象は水中に完全に沈んでおり、マーフォーク・ウェイヴコーラーから30フィート以内で、息を止めていること。</p>\n<hr />\n<p><strong>効果</strong>マーフォーク・ウェイヴコーラーは潮を操って敵の喉を締め上げ、対象をその場に固定し、貴重な空気を吐き出させる。対象は@Check[fortitude|dc:18]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、1ラウンドの間、直ちに[[/gmr 1d4 #rounds]]{1d4 rounds}分の空気を失う(クリティカル失敗した場合はその2倍)。</p>"
+          "description": "<p><strong>必要条件</strong>対象は水中に完全に沈んでおり、マーフォーク・ウェイヴコーラーから30フィート以内で、息を止めていること。</p>\n<hr />\n<p><strong>効果</strong>マーフォーク・ウェイヴコーラーは潮を操って敵の喉を締め上げ、対象をその場に固定し、貴重な空気を吐き出させる。対象は@Check[fortitude|dc:18]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、1ラウンドの間、直ちに[[/gmr 1d4 #rounds]]{1d4ラウンド}分の空気を失う(クリティカル失敗した場合はその2倍)。</p>"
         }
       },
       "name": "マーフォーク・ウェーブコーラー/Merfolk Wavecaller",
@@ -7852,7 +7852,7 @@
         },
         "JS74Gdm0nVhPpG4k": {
           "name": "マインドワーピング/Mindwarping",
-          "description": "<p>ヴロライカイの刺突は精神を歪める。攻撃を受けたクリーチャーは@Check[will|dc:44]セーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態に1分間なる。</p>\n<p><strong>失敗</strong>そのクリーチャーはstupefied 1状態となる。もし既にstupefied状態であれば、代わりにそのstupefied値が1増加する(最大で@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁4}まで)。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様。さらにそのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1分間なる。</p>"
+          "description": "<p>ヴロライカイの刺突は精神を歪める。攻撃を受けたクリーチャーは@Check[will|dc:44]セーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態に1分間なる。</p>\n<p><strong>失敗</strong>そのクリーチャーは混濁1状態となる。もし既に混濁状態であれば、代わりにその混濁値が1増加する(最大で@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁4}まで)。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様。さらにそのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1分間なる。</p>"
         }
       },
       "name": "ヴロリカイ/Vrolikai",
@@ -7961,7 +7961,7 @@
         },
         "t1G2FbWy88tYUk7w": {
           "name": "マグマ・ワーム・ヴェノム/Magma Worm Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:41]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d6[poison]]ダメージおよびdrained 1(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[2d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}(1ラウンド)。</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:41]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d6[poison]]ダメージおよび消耗1(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[2d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}(1ラウンド)。</p>"
         },
         "NBXY2jJ5QKUZlI60": {
           "name": "ロック・トンネラー",
@@ -8226,7 +8226,7 @@
         },
         "LcpFmBryvzaDNDcL": {
           "name": "パーフェクト・エイム/Perfect Aim",
-          "description": "<p>ホブゴブリンの射手は@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態を無視する。</p>\n<p>その対象は遮蔽(軽度)から恩恵を得られず、ホブゴブリンの射手の攻撃に対しては、通常遮蔽によるACボーナスを2減少させる。</p>"
+          "description": "<p>ホブゴブリンの射手は@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態を無視する。</p>\n<p>その対象は軽遮蔽から恩恵を得られず、ホブゴブリンの射手の攻撃に対しては、通常遮蔽によるACボーナスを2減少させる。</p>"
         },
         "9ja6Q3mPufB7rxnt": {
           "name": "ランニング・リロード/Running Reload",
@@ -8375,7 +8375,7 @@
         },
         "MpNlJrdPvv9bECNE": {
           "name": "シンフル・バイト",
-          "description": "<p>シーンスポーンの顎が命中したクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>影響を受けない</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> sickened 2、および1分の間@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}</p>"
+          "description": "<p>シーンスポーンの顎が命中したクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>影響を受けない</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> 不調2、および1分の間@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}</p>"
         }
       },
       "name": "ラストスポーン/Lustspawn",
@@ -8400,7 +8400,7 @@
         },
         "XK9Va6QKy2g8z1dZ": {
           "name": "ジャイアント・オクトパス・ヴェノム/Giant Octopus Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:26]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[2d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d6[poison]]ダメージ、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}、およびoff-guard(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[2d6[poison]]ダメージ、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}、およびoff-guard(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:26]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[2d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d6[poison]]ダメージ、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}、および無防備(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[2d6[poison]]ダメージ、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}、および無防備(1ラウンド)</p>"
         },
         "jsgHC6kdtZdnAJMT": {
           "name": "インク・クラウド",
@@ -8435,7 +8435,7 @@
         },
         "ZBtCPkUsbHV2Q27J": {
           "name": "マンティコア・ヴェノム/Manticore Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:22]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d10[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d10[poison]]ダメージおよびenfeebled 1(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[2d10[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:22]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d10[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d10[poison]]ダメージおよび衰弱1(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[2d10[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}(1ラウンド)</p>"
         }
       },
       "name": "マンティコア（スコーピオン・テール）/Manticore (Scorpion Tail)",
@@ -8964,7 +8964,7 @@
         },
         "9he851OaVPSpTPTg": {
           "name": "デヴァウアー・オール/Devour All",
-          "description": "<p>スウォームは足元の地面を食い荒らす。スウォームは移動(Stride)を行う。彼らが移動中に占めるすべてのマスは移動困難地形となる。彼らが通過するすべてのクリーチャーは@Check[reflex|dc:21]セーヴに成功しなければ、 @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>"
+          "description": "<p>スウォームは足元の地面を食い荒らす。スウォームは〈ストライド〉を行う。彼らが移動中に占めるすべてのマスは移動困難地形となる。彼らが通過するすべてのクリーチャーは@Check[reflex|dc:21]セーヴに成功しなければ、 @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>"
         },
         "4yvGfMCIeRQHkhLP": {
           "name": "マッドニング・ギバーズ/Maddening Gibbers",
@@ -9104,7 +9104,7 @@
         },
         "OeHuAJLeUtdJFHfo": {
           "name": "ライノセラス・チャージ/Rhinoceros Charge",
-          "description": "<p>サイは2回移動(Stride)し、その後、角による〈ストライク〉を行う。サイが少なくとも20フィート移動していれば、その〈ストライク〉のダメージは@Damage[(3d8+6)[piercing]]ダメージに増加する。この攻撃で打撃を受けた中型以下のクリーチャーは、@Check[reflex|dc:21]セーヴに成功しなければならず、失敗すると一撃の衝撃によって自動的に@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}され、5フィート後退して@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>"
+          "description": "<p>サイは2回〈ストライド〉を行い、その後、角による〈ストライク〉を行う。サイが少なくとも20フィート移動していれば、その〈ストライク〉のダメージは@Damage[(3d8+6)[piercing]]ダメージに増加する。この攻撃で打撃を受けた中型以下のクリーチャーは、@Check[reflex|dc:21]セーヴに成功しなければならず、失敗すると一撃の衝撃によって自動的に@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}され、5フィート後退して@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>"
         },
         "VQZuQhcA0A15y8kQ": {
           "name": "蹂躙",
@@ -9194,7 +9194,7 @@
         },
         "Dzxj1t6HVexa7Wyz": {
           "name": "プラメット/Plummet",
-          "description": "<p>ウォースウォーンのスクラップ・ボール〈ストライク〉が命中したクリーチャーは、@Check[reflex|dc:37]セーヴを行わなければならない。失敗した場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。もし対象が空中にいた場合、最大120フィート落下し、落下ダメージを受け、もしその降下によって地面に到達したなら伏せている状態(prone)となる。クリティカル失敗した場合、対象はさらにスクラップの山の下に押し込められる([[/act escape dc=37]])。</p>"
+          "description": "<p>ウォースウォーンのスクラップ・ボール〈ストライク〉が命中したクリーチャーは、@Check[reflex|dc:37]セーヴを行わなければならない。失敗した場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。もし対象が空中にいた場合、最大120フィート落下し、落下ダメージを受け、もしその降下によって地面に到達したなら伏せている状態となる。クリティカル失敗した場合、対象はさらにスクラップの山の下に押し込められる([[/act escape dc=37]])。</p>"
         },
         "S2UbYSN0YRKJbMS0": {
           "name": "蹂躙",
@@ -9220,7 +9220,7 @@
         },
         "huAbJHogJo4HKgXV": {
           "name": "リジュヴェネーション/Rejuvenation",
-          "description": "<p>ゴースト・メイジの計画を完了させることで、それは死後の世界へ旅立つことができる。</p>\n<hr />\n<p>ゴーストが破壊された場合、それは[[/br 2d4 #days]]{2d4 days}後に、自身が縛られている場所に完全に回復した状態で再形成される。ゴーストが永久に破壊されるのは、誰かがその存在理由を突き止め、その霊が安らかに眠ることを妨げている何らかの事柄を正した時のみである。</p>"
+          "description": "<p>ゴースト・メイジの計画を完了させることで、それは死後の世界へ旅立つことができる。</p>\n<hr />\n<p>ゴーストが破壊された場合、それは[[/br 2d4 #days]]{2d4日}後に、自身が縛られている場所に完全に回復した状態で再形成される。ゴーストが永久に破壊されるのは、誰かがその存在理由を突き止め、その霊が安らかに眠ることを妨げている何らかの事柄を正した時のみである。</p>"
         },
         "juKKPoneZ4x5mqlo": {
           "name": "ヴォイド・ヒーリング"
@@ -9539,7 +9539,7 @@
         },
         "EhmJLz0h6EUzbywV": {
           "name": "ホール・アウェイ/Haul Away",
-          "description": "<p><strong>必要条件</strong>ジャイアント・アントが大型以下のクリーチャーを@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}している。</p>\n<hr />\n<p><strong>効果</strong>ジャイアント・アントは自身の完全な移動速度まで移動(ストライド)し、組み付いているクリーチャーを一緒に運ぶ。もし組み付いているクリーチャーが中型以上である場合、ジャイアント・アントは@UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{過重}状態となる。</p>"
+          "description": "<p><strong>必要条件</strong>ジャイアント・アントが大型以下のクリーチャーを@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}している。</p>\n<hr />\n<p><strong>効果</strong>ジャイアント・アントは自身の完全な移動速度まで〈ストライド〉し、組み付いているクリーチャーを一緒に運ぶ。もし組み付いているクリーチャーが中型以上である場合、ジャイアント・アントは@UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{過重}状態となる。</p>"
         },
         "Zt3p0OLPOAG0F5xm": {
           "name": "掴み"
@@ -9621,7 +9621,7 @@
         },
         "AprrZws05iHlgmeT": {
           "name": "ソートセンス(60フィート)/Thoughtsense 60 feet",
-          "description": "<p>ゾーリアンはクリーチャーの精神的本質を記載された射程を持つ明瞭な感覚として感知する。思考感知(ソートセンス)でマインドレスのクリーチャーを感知することはできない。</p>"
+          "description": "<p>ゾーリアンはクリーチャーの精神的本質を記載された射程を持つ明瞭な感覚として感知する。ソートセンスでマインドレスのクリーチャーを感知することはできない。</p>"
         },
         "rve8KfBmapuJodhm": {
           "name": "ボディ・シーフ/Body Thief",
@@ -9669,11 +9669,11 @@
         },
         "reoPbPNpXyLy56Ny": {
           "name": "シュラウド・オブ・フレイム/Shroud of Flame",
-          "description": "<p>20フィート。@Damage[4d6[fire]|options:area-damage]、@Check[reflex|dc:37|basic|options:area-effect]セーヴ。</p>\n<p>このオーラが有効な間、フェニックスに近接攻撃を命中させるか、あるいはその他の方法で彼らに接触した隣接するクリーチャーは、@Damage[2d6[fire]]ダメージを受ける。フェニックスは1アクションでこのオーラを起動または停止できる。このアクションは集中(コンセントレイト)のトレイトを持つ。</p>"
+          "description": "<p>20フィート。@Damage[4d6[fire]|options:area-damage]、@Check[reflex|dc:37|basic|options:area-effect]セーヴ。</p>\n<p>このオーラが有効な間、フェニックスに近接攻撃を命中させるか、あるいはその他の方法で彼らに接触した隣接するクリーチャーは、@Damage[2d6[fire]]ダメージを受ける。フェニックスは1アクションでこのオーラを起動または停止できる。このアクションは精神集中のトレイトを持つ。</p>"
         },
         "eBfnitbq2Wb56ZRG": {
           "name": "フレイミング・ストレーフ/Flaming Strafe",
-          "description": "<p>フェニックスは超高温の炎を纏って輝き、自身の移動速度まで飛行(フライ)する。彼らが通過する各マスの20フィート以内にいる各クリーチャーに@Damage[6d6[fire]]ダメージを与える(@Check[reflex|dc:37|basic]セーヴ)。</p>"
+          "description": "<p>フェニックスは超高温の炎を纏って輝き、自身の移動速度まで飛行する。彼らが通過する各マスの20フィート以内にいる各クリーチャーに@Damage[6d6[fire]]ダメージを与える(@Check[reflex|dc:37|basic]セーヴ)。</p>"
         }
       },
       "name": "フェニックス/Phoenix",
@@ -9773,7 +9773,7 @@
         },
         "yC1vWH3Q9V6GoICd": {
           "name": "シロッコ・ブレス/Sirocco Breath",
-          "description": "<p>エア・スキャンプは@Template[cone|distance:15]に切り裂く風を作り出し、その範囲内の各クリーチャーに@Damage[2d6[slashing]|options:area-damage]ダメージを与える(@Check[reflex|dc:17|basic|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに10フィート押し戻される。</p>\n<p>エア・スキャンプは[[/gmr 1d4 #Recharge Sirocco Breath]]{1d4 rounds}の間、シロッコ・ブレスを再び使用できない。</p>"
+          "description": "<p>エア・スキャンプは@Template[cone|distance:15]に切り裂く風を作り出し、その範囲内の各クリーチャーに@Damage[2d6[slashing]|options:area-damage]ダメージを与える(@Check[reflex|dc:17|basic|options:area-effect]セーヴ)。セーヴに失敗したクリーチャーは、さらに10フィート押し戻される。</p>\n<p>エア・スキャンプは[[/gmr 1d4 #Recharge Sirocco Breath]]{1d4ラウンド}の間、シロッコ・ブレスを再び使用できない。</p>"
         }
       },
       "name": "エア・スキャンプ/Air Scamp",
@@ -9947,7 +9947,7 @@
         },
         "2SfnAmO0wAMNDsit": {
           "name": "ヘルファイア・ブレス",
-          "description": "<p>ドラゴンは地獄の火炎の爆風を放ち、@Template[cone|distance:60]内の各クリーチャーに@Damage[21d6[fire]|options:area-damage]ダメージを与える(@Check[reflex|dc:42|basic|options:area-effect]セーヴ)。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Hellfire Breath]]{1d4 rounds}の間、ヘルファイア・ブレスを再び使用できない。</p>"
+          "description": "<p>ドラゴンは地獄の火炎の爆風を放ち、@Template[cone|distance:60]内の各クリーチャーに@Damage[21d6[fire]|options:area-damage]ダメージを与える(@Check[reflex|dc:42|basic|options:area-effect]セーヴ)。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Hellfire Breath]]{1d4ラウンド}の間、ヘルファイア・ブレスを再び使用できない。</p>"
         },
         "GLvwhJcnT0YW1PUg": {
           "name": "掴み強化"
@@ -10054,7 +10054,7 @@
         },
         "NIgj8uAlgosxMdVf": {
           "name": "スパイダー・スウォーム・ヴェノム/Spider Swarm Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:14]</p>\n<hr />\n<p><strong>最大持続時間</strong> 4ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1[poison]]および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[1d4[poison]]およびenfeebled 1(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:14]</p>\n<hr />\n<p><strong>最大持続時間</strong> 4ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1[poison]]および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[1d4[poison]]および衰弱1(1ラウンド)</p>"
         },
         "bEsmMOS1PqhLHHbh": {
           "name": "スウォーミング・バイツ",
@@ -10081,7 +10081,7 @@
         },
         "Y9uwye09GZjxaP9T": {
           "name": "ドワーフィン・ダフティネス",
-          "description": "<p>ドワーフは差し迫った危険に直面しても、冷静沈着であることが多い。このドワーフのターンの終了時に、そのfrightened状態を1ではなく2減少させる。</p>"
+          "description": "<p>ドワーフは差し迫った危険に直面しても、冷静沈着であることが多い。このドワーフのターンの終了時に、その恐れている状態を1ではなく2減少させる。</p>"
         },
         "VBOE9uRcSpXxBDKF": {
           "name": "トレモア/Tremor",
@@ -10140,7 +10140,7 @@
         },
         "OAt8guQQNXMQRYHW": {
           "name": "パウンス",
-          "description": "<p>アルスは移動(Stride)を行い、その移動の終了時にタロンによる〈ストライク〉を行う。アルスがこのアクションを開始した時点で@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態であったなら、攻撃の後までその状態は維持される。</p>"
+          "description": "<p>アルスは〈ストライド〉を行い、その移動の終了時にタロンによる〈ストライク〉を行う。アルスがこのアクションを開始した時点で@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態であったなら、攻撃の後までその状態は維持される。</p>"
         },
         "zbeji4Adkt0WFV5B": {
           "name": "リーガル・シュリーク",
@@ -10172,7 +10172,7 @@
         },
         "qugqAWTLubz9fcj2": {
           "name": "スピード・サージ",
-          "description": "<p><strong>使用制限</strong> 1日3回；</p>\n<hr />\n<p><strong>効果</strong>川のドレイクは移動(Stride)または飛行(フライ)を2回行う。</p>"
+          "description": "<p><strong>使用制限</strong> 1日3回；</p>\n<hr />\n<p><strong>効果</strong>川のドレイクは〈ストライド〉または〈飛行〉を2回行う。</p>"
         }
       },
       "name": "リバー・ドレイク/River Drake",
@@ -10247,7 +10247,7 @@
         },
         "7sOSn6x9XtFWAy5t": {
           "name": "イネクソラブル・マーチ",
-          "description": "<p>アイアン・ウォーデンは自身の移動速度まで移動(Stride)し、移動先に入った各クリーチャーを押し戻し、彼らが移動を阻止しようとした場合はダメージを与える。クリーチャーは@Check[fortitude|dc:37]セーヴに成功することで、その路を塞ぐことを試みることができる。クリティカル成功の場合、抵抗したクリーチャーはダメージを受けない。それ以外の場合、アイアン・ウォーデンの拳で攻撃されたかのようにダメージを受ける。</p>"
+          "description": "<p>アイアン・ウォーデンは自身の移動速度まで〈ストライド〉を行い、移動先に入った各クリーチャーを押し戻し、彼らが移動を阻止しようとした場合はダメージを与える。クリーチャーは@Check[fortitude|dc:37]セーヴに成功することで、その路を塞ぐことを試みることができる。クリティカル成功の場合、抵抗したクリーチャーはダメージを受けない。それ以外の場合、アイアン・ウォーデンの拳で攻撃されたかのようにダメージを受ける。</p>"
         },
         "wSyZJGdhvo67IbSF": {
           "name": "アイアン・ウォーデン・ポイズン/Iron Warden Poison",
@@ -10392,7 +10392,7 @@
         },
         "aD6MGcEF5IHZE5vn": {
           "name": "タービュレント・スカイズ/Turbulent Skies",
-          "description": "<p>20フィート。</p>\n<p>このエマナシオン内のすべてのマスは、移動(Stride)や飛行(フライ)を行うクリーチャーにとって移動困難地形となる。風(air)のトレイトを持つクリーチャーは完全耐性を持つ。</p>\n<p>ジャーザームは、精神集中(concentrate)のトレイトを持つ1アクションとして、このオーラを起動または停止できる。</p>"
+          "description": "<p>20フィート。</p>\n<p>このエマナシオン内のすべてのマスは、〈ストライド〉や〈飛行〉を行うクリーチャーにとって移動困難地形となる。風のトレイトを持つクリーチャーは完全耐性を持つ。</p>\n<p>ジャーザームは、精神集中のトレイトを持つ1アクションとして、このオーラを起動または停止できる。</p>"
         },
         "9gKykGpSYjcojkCw": {
           "name": "チェンジ・シェイプ",
@@ -10400,7 +10400,7 @@
         },
         "k0b4P1F8sPglTEue": {
           "name": "ハリケーン・ブラスト/Hurricane Blast",
-          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<hr />\n<p><strong>効果</strong>ジャーザームは、自身の荒れ狂う空のオーラ内にいる風(air)のトレイトを持たないすべてのクリーチャーを、直接離れる方向、時計回り、または反時計回りに20フィート移動させる。クリーチャーは@Check[fortitude|dc:21]セーヴに成功すれば、移動させられることを回避できる。</p>"
+          "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<hr />\n<p><strong>効果</strong>ジャーザームは、自身の荒れ狂う空のオーラ内にいる風のトレイトを持たないすべてのクリーチャーを、直接離れる方向、時計回り、または反時計回りに20フィート移動させる。クリーチャーは@Check[fortitude|dc:21]セーヴに成功すれば、移動させられることを回避できる。</p>"
         }
       },
       "name": "ジャートゥーム/Jaathoom",
@@ -10945,7 +10945,7 @@
         },
         "OgOkCo3ZpgcUbZr1": {
           "name": "ヴァンパイア・ヴァルネラビリティーズ",
-          "description": "<p>すべてのヴァンパイアは以下の脆弱性を持つ。</p>\n<ul>\n<li><strong>強迫観念</strong>ヴァンパイアは奇妙で理解しがたい強迫観念を持つクリーチャーである。一般的なヴァンパイアは、棺の中に隠れて運ばれている場合を除き、自発的に流れる水を渡ることはできない。また、権限を持つ者から招待されない限り、私的な住居に入ることもできない。あなたの判断により、ヴァンパイアは異なる強迫観念を持つかもしれない。例えば、海賊のヴァンパイアは招待されない限り固い地面に足を踏み入れることができないかもしれない。ヴァンパイアは依然としてこれらのアクションを強制される可能性があり、嫌悪感を克服するのと同じように強迫観念を克服できるかもしれない。</li>\n<li><strong>嫌悪感</strong>ヴァンパイアは、振りかざされたニンニクや、ホーリーの神聖化を選べる神格の宗教的シンボルから、自発的に10フィート以内に近づくことはできない。ニンニクや宗教的シンボルを振りかざすには、クリーチャーはそれを行うために〈扱う〉を行わなければならず、それは1ラウンドの間、振りかざされた状態となる(〈盾を構える〉のと同様である)。もしヴァンパイアが意図せず嫌悪の対象から10フィート以内に近づいた場合、彼らは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、嫌悪の対象から10フィート以上離れるまで、その対象から逃げ出す。嫌悪の対象にさらされてから1ラウンドが経過した後、ヴァンパイアは1アクションとして@Check[will|dc:25]セーヴを行うことができる。これは精神集中(concentrate)のトレイトを持つ。成功すれば、彼らは[[/gmr 1d6 #rounds]]{1d6ラウンド}の間(クリティカル成功なら1時間の間)、嫌悪感を克服する。</li>\n<li><strong>杭</strong>ヴァンパイアの心臓に打ち込まれた木の杭は、そのヴァンパイアのHPを0にし、棺の中にいる時でさえ、0 HPを超えて回復することを防ぐ。ヴァンパイアに杭を打ち込むには3アクションが必要であり、ヴァンパイアが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態である場合にのみ有効である。杭が取り除かれれば、ヴァンパイアは再び0 HPを超えて回復できるようになり、もし棺の中にいれば、杭が取り除かれた時点で1時間の休息期間が始まる。杭が刺さった状態でヴァンパイアの首が切り落とされ、聖水が塗布されると、そのヴァンパイアは破壊される。</li><li><strong>日光</strong>直射日光にさらされると、ヴァンパイアは即座に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。ヴァンパイアが日光の下でターンを終了するたびに、スロウ状態の値は1増加し、日光の下から出るとこの状態は終了する。この方法でヴァンパイアがすべてのアクションを失った場合、彼らは破壊される。光に対する超自然的な嫌悪感のため、ヴァンパイアは影を落とさず、鏡に姿を映さない。\n</li>\n</ul>"
+          "description": "<p>すべてのヴァンパイアは以下の脆弱性を持つ。</p>\n<ul>\n<li><strong>強迫観念</strong>ヴァンパイアは奇妙で理解しがたい強迫観念を持つクリーチャーである。一般的なヴァンパイアは、棺の中に隠れて運ばれている場合を除き、自発的に流れる水を渡ることはできない。また、権限を持つ者から招待されない限り、私的な住居に入ることもできない。あなたの判断により、ヴァンパイアは異なる強迫観念を持つかもしれない。例えば、海賊のヴァンパイアは招待されない限り固い地面に足を踏み入れることができないかもしれない。ヴァンパイアは依然としてこれらのアクションを強制される可能性があり、嫌悪感を克服するのと同じように強迫観念を克服できるかもしれない。</li>\n<li><strong>嫌悪感</strong>ヴァンパイアは、振りかざされたニンニクや、ホーリーの神聖化を選べる神格の宗教的シンボルから、自発的に10フィート以内に近づくことはできない。ニンニクや宗教的シンボルを振りかざすには、クリーチャーはそれを行うために〈扱う〉を行わなければならず、それは1ラウンドの間、振りかざされた状態となる(〈盾を構える〉のと同様である)。もしヴァンパイアが意図せず嫌悪の対象から10フィート以内に近づいた場合、彼らは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、嫌悪の対象から10フィート以上離れるまで、その対象から逃げ出す。嫌悪の対象にさらされてから1ラウンドが経過した後、ヴァンパイアは1アクションとして@Check[will|dc:25]セーヴを行うことができる。これは精神集中のトレイトを持つ。成功すれば、彼らは[[/gmr 1d6 #rounds]]{1d6ラウンド}の間(クリティカル成功なら1時間の間)、嫌悪感を克服する。</li>\n<li><strong>杭</strong>ヴァンパイアの心臓に打ち込まれた木の杭は、そのヴァンパイアのHPを0にし、棺の中にいる時でさえ、0 HPを超えて回復することを防ぐ。ヴァンパイアに杭を打ち込むには3アクションが必要であり、ヴァンパイアが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態である場合にのみ有効である。杭が取り除かれれば、ヴァンパイアは再び0 HPを超えて回復できるようになり、もし棺の中にいれば、杭が取り除かれた時点で1時間の休息期間が始まる。杭が刺さった状態でヴァンパイアの首が切り落とされ、聖水が塗布されると、そのヴァンパイアは破壊される。</li><li><strong>日光</strong>直射日光にさらされると、ヴァンパイアは即座に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。ヴァンパイアが日光の下でターンを終了するたびに、スロウ状態の値は1増加し、日光の下から出るとこの状態は終了する。この方法でヴァンパイアがすべてのアクションを失った場合、彼らは破壊される。光に対する超自然的な嫌悪感のため、ヴァンパイアは影を落とさず、鏡に姿を映さない。\n</li>\n</ul>"
         },
         "0w3FhoNrrNel3ZcH": {
           "name": "ヴォイド・ヒーリング"
@@ -11092,7 +11092,7 @@
         },
         "d3l2xwpTV1XkZBAO": {
           "name": "スパイン・レーキ/Spine Rake",
-          "description": "<p>そのシー・サーペントは背中の棘を広げ、水泳(Swim)またはストライド(Stride)を行う。移動中のいずれかの時点でサーペントに隣接した各クリーチャーは、@Damage[(4d6+8)[slashing]]ダメージを受ける(@Check[reflex|dc:32|basic]セーヴ)。</p>"
+          "description": "<p>そのシー・サーペントは背中の棘を広げ、〈水泳〉または〈ストライド〉を行う。移動中のいずれかの時点でサーペントに隣接した各クリーチャーは、@Damage[(4d6+8)[slashing]]ダメージを受ける(@Check[reflex|dc:32|basic]セーヴ)。</p>"
         },
         "4tsSsz41K5abcM8D": {
           "name": "スワロー・ホール",
@@ -12584,7 +12584,7 @@
         },
         "EaavbUg3YVjlCshj": {
           "name": "アイソレイティング・ワーズ/Isolating Words",
-          "description": "<p>セラプティスは、30フィート以内にいるクリーチャー1体に、もっともらしい秘密をテレパシーで説明する。そのクリーチャーは@Check[will|dc:37]セーヴに成功しなければ、周囲の者から精神的に切り離され、1分の間(クリティカル失敗した場合は永続的に)孤立してしまう。影響を受けたクリーチャーは誰のことも味方とは見なさず、耳にするあらゆる会話が歪められて対立を煽るものとなり、アンホーリー(unholy)でないクリーチャーの言語能力は無効化される。</p>\n<p>そのセーヴィング・スローの結果にかかわらず、そのクリーチャーは24時間の間、Isolating Wordsに対する完全耐性を得る。</p>"
+          "description": "<p>セラプティスは、30フィート以内にいるクリーチャー1体に、もっともらしい秘密をテレパシーで説明する。そのクリーチャーは@Check[will|dc:37]セーヴに成功しなければ、周囲の者から精神的に切り離され、1分の間(クリティカル失敗した場合は永続的に)孤立してしまう。影響を受けたクリーチャーは誰のことも味方とは見なさず、耳にするあらゆる会話が歪められて対立を煽るものとなり、アンホーリーでないクリーチャーの言語能力は無効化される。</p>\n<p>そのセーヴィング・スローの結果にかかわらず、そのクリーチャーは24時間の間、Isolating Wordsに対する完全耐性を得る。</p>"
         },
         "w8gml9QFMl3qkX5f": {
           "name": "掴み"
@@ -13092,7 +13092,7 @@
         },
         "vVucSfThIT1iEEjO": {
           "name": "ドラウニング・フック/Drowning Hook",
-          "description": "<p><strong>必要条件</strong>クリーチャー1体がマーシュ・ジャイアントのリーチ内にいて、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態である</p>\n<hr />\n<p><strong>効果</strong>マーシュ・ジャイアントは自身のガフ(鉤竿)を使ってそのクリーチャーを押し下げ、その下から水が泡立って湧き上がる。対象は伏せている状態でなくなるまで水中に沈められ、水中で呼吸できない場合は息を止めなければならない。対象は@Damage[4d6[bludgeoning]]ダメージを受け(@Check[fortitude|dc:23|basic]セーヴ)、セーヴに失敗した場合は3ラウンド分の空気を失う。</p>"
+          "description": "<p><strong>必要条件</strong>クリーチャー1体がマーシュ・ジャイアントのリーチ内にいて、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態である</p>\n<hr />\n<p><strong>効果</strong>マーシュ・ジャイアントは自身のギャフを使ってそのクリーチャーを押し下げ、その下から水が泡立って湧き上がる。対象は伏せている状態でなくなるまで水中に沈められ、水中で呼吸できない場合は息を止めなければならない。対象は@Damage[4d6[bludgeoning]]ダメージを受け(@Check[fortitude|dc:23|basic]セーヴ)、セーヴに失敗した場合は3ラウンド分の空気を失う。</p>"
         },
         "eoLK3mAvvXiMTLnH": {
           "name": "ツイスト・ザ・フック/Twist the Hook",
@@ -13142,7 +13142,7 @@
         },
         "WKWzTrWyiPJNihmZ": {
           "name": "ソートセンス(60フィート)",
-          "description": "<p>ゴスレグはクリーチャーの精神的本質を記載された射程を持つ明瞭な感覚として感知する。思考感知(thoughtsense)ではマインドレス(無知性)のクリーチャーを感知できない。</p>"
+          "description": "<p>ゴスレグはクリーチャーの精神的本質を記載された射程を持つ明瞭な感覚として感知する。思考感知ではマインドレスのクリーチャーを感知できない。</p>"
         },
         "ZXmHvK97G48b1T6I": {
           "name": "+1・ステイタス・トゥ・オール・セーヴズ・ヴァーサス・マジック"
@@ -13212,7 +13212,7 @@
         },
         "GXr4u9s0uuvI5J6d": {
           "name": "ヴァンパイア・ヴァルネラビリティーズ",
-          "description": "<p>すべてのヴァンパイアは以下の脆弱性を持つ。</p>\n<ul>\n<li><strong>強迫観念</strong>ヴァンパイアは奇妙で理解しがたい強迫観念を持つクリーチャーである。一般的なヴァンパイアは、棺の中に隠れて運ばれている場合を除き、自発的に流れる水を渡ることはできない。また、権限を持つ者から招待されない限り、私的な住居に入ることもできない。あなたの判断により、ヴァンパイアは異なる強迫観念を持つかもしれない。例えば、海賊のヴァンパイアは招待されない限り固い地面に足を踏み入れることができないかもしれない。ヴァンパイアは依然としてこれらのアクションを強制される可能性があり、嫌悪感を克服するのと同じように強迫観念を克服できるかもしれない。</li>\n<li><strong>嫌悪感</strong>ヴァンパイアは、振りかざされたニンニクや、ホーリーの神聖化を選べる神格の宗教的シンボルから、自発的に10フィート以内に近づくことはできない。ニンニクや宗教的シンボルを振りかざすには、クリーチャーはそれを行うために〈扱う〉を行わなければならず、それは1ラウンドの間、振りかざされた状態となる(〈盾を構える〉のと同様である)。もしヴァンパイアが意図せず嫌悪の対象から10フィート以内に近づいた場合、彼らは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、嫌悪の対象から10フィート以上離れるまで、その対象から逃げ出す。嫌悪の対象にさらされてから1ラウンドが経過した後、ヴァンパイアは1アクションとして@Check[will|dc:25]セーヴを行うことができる。これは精神集中(concentrate)のトレイトを持つ。成功すれば、彼らは[[/gmr 1d6 #rounds]]{1d6ラウンド}の間(クリティカル成功なら1時間の間)、嫌悪感を克服する。</li>\n<li><strong>杭</strong>ヴァンパイアの心臓に打ち込まれた木の杭は、そのヴァンパイアのHPを0にし、棺の中にいる時でさえ、0 HPを超えて回復することを防ぐ。ヴァンパイアに杭を打ち込むには3アクションが必要であり、ヴァンパイアが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態である場合にのみ有効である。杭が取り除かれれば、ヴァンパイアは再び0 HPを超えて回復できるようになり、もし棺の中にいれば、杭が取り除かれた時点で1時間の休息期間が始まる。杭が刺さった状態でヴァンパイアの首が切り落とされ、聖水が塗布されると、そのヴァンパイアは破壊される。</li><li><strong>日光</strong>直射日光にさらされると、ヴァンパイアは即座に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。ヴァンパイアが日光の下でターンを終了するたびに、スロウ状態の値は1増加し、日光の下から出るとこの状態は終了する。この方法でヴァンパイアがすべてのアクションを失った場合、彼らは破壊される。光に対する超自然的な嫌悪感のため、ヴァンパイアは影を落とさず、鏡に姿を映さない。\n</li>\n</ul>"
+          "description": "<p>すべてのヴァンパイアは以下の脆弱性を持つ。</p>\n<ul>\n<li><strong>強迫観念</strong>ヴァンパイアは奇妙で理解しがたい強迫観念を持つクリーチャーである。一般的なヴァンパイアは、棺の中に隠れて運ばれている場合を除き、自発的に流れる水を渡ることはできない。また、権限を持つ者から招待されない限り、私的な住居に入ることもできない。あなたの判断により、ヴァンパイアは異なる強迫観念を持つかもしれない。例えば、海賊のヴァンパイアは招待されない限り固い地面に足を踏み入れることができないかもしれない。ヴァンパイアは依然としてこれらのアクションを強制される可能性があり、嫌悪感を克服するのと同じように強迫観念を克服できるかもしれない。</li>\n<li><strong>嫌悪感</strong>ヴァンパイアは、振りかざされたニンニクや、ホーリーの神聖化を選べる神格の宗教的シンボルから、自発的に10フィート以内に近づくことはできない。ニンニクや宗教的シンボルを振りかざすには、クリーチャーはそれを行うために〈扱う〉を行わなければならず、それは1ラウンドの間、振りかざされた状態となる(〈盾を構える〉のと同様である)。もしヴァンパイアが意図せず嫌悪の対象から10フィート以内に近づいた場合、彼らは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、嫌悪の対象から10フィート以上離れるまで、その対象から逃げ出す。嫌悪の対象にさらされてから1ラウンドが経過した後、ヴァンパイアは1アクションとして@Check[will|dc:25]セーヴを行うことができる。これは精神集中のトレイトを持つ。成功すれば、彼らは[[/gmr 1d6 #rounds]]{1d6ラウンド}の間(クリティカル成功なら1時間の間)、嫌悪感を克服する。</li>\n<li><strong>杭</strong>ヴァンパイアの心臓に打ち込まれた木の杭は、そのヴァンパイアのHPを0にし、棺の中にいる時でさえ、0 HPを超えて回復することを防ぐ。ヴァンパイアに杭を打ち込むには3アクションが必要であり、ヴァンパイアが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態である場合にのみ有効である。杭が取り除かれれば、ヴァンパイアは再び0 HPを超えて回復できるようになり、もし棺の中にいれば、杭が取り除かれた時点で1時間の休息期間が始まる。杭が刺さった状態でヴァンパイアの首が切り落とされ、聖水が塗布されると、そのヴァンパイアは破壊される。</li><li><strong>日光</strong>直射日光にさらされると、ヴァンパイアは即座に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。ヴァンパイアが日光の下でターンを終了するたびに、スロウ状態の値は1増加し、日光の下から出るとこの状態は終了する。この方法でヴァンパイアがすべてのアクションを失った場合、彼らは破壊される。光に対する超自然的な嫌悪感のため、ヴァンパイアは影を落とさず、鏡に姿を映さない。\n</li>\n</ul>"
         },
         "VXAdFMEIJiPWyhRq": {
           "name": "ヴォイド・ヒーリング"
@@ -13695,7 +13695,7 @@
         },
         "TEn7gmE6LHEqbMLJ": {
           "name": "ダエオドン・チャージ/Daeodon Charge",
-          "description": "<p>ダエオドンは2回移動(Stride)し、その後牙による〈ストライク〉を行う。少なくとも20フィート移動していた場合、その攻撃ロールに+2の状況ボーナスを得る。この攻撃で打撃を受けた中型以下のサイズのクリーチャーは、@Check[reflex|dc:19]セーヴに成功しなければ、その打撃の衝撃によって@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態にされる。</p>"
+          "description": "<p>ダエオドンは2回〈ストライド〉を行い、その後牙による〈ストライク〉を行う。少なくとも20フィート移動していた場合、その攻撃ロールに+2の状況ボーナスを得る。この攻撃で打撃を受けた中型以下のサイズのクリーチャーは、@Check[reflex|dc:19]セーヴに成功しなければ、その打撃の衝撃によって@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態にされる。</p>"
         }
       },
       "name": "ダエオドン/Daeodon",
@@ -13716,7 +13716,7 @@
         },
         "TGIpZcekBlTtMIW2": {
           "name": "マッシブ・ラッシュ/Massive Rush",
-          "description": "<p>ハルクは移動(Stride)し、ダメージに+4の状況ボーナスを得て爪による〈ストライク〉を行う。もしそのストライクが命中すれば、ハルクは自動的に対象を10フィート押しやる。</p>"
+          "description": "<p>ハルクは〈ストライド〉を行い、ダメージに+4の状況ボーナスを得て爪による〈ストライク〉を行う。もしそのストライクが命中すれば、ハルクは自動的に対象を10フィート押しやる。</p>"
         }
       },
       "name": "スケルタル・ハルク/Skeletal Hulk",
@@ -13742,15 +13742,15 @@
         },
         "sqZIq7wiLeITXB6q": {
           "name": "ベンシック・ワーム・ヴェノム/Benthic Worm Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:37]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[3d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[4d6[poison]]ダメージおよびclumsy 2(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[6d6[poison]]ダメージおよびclumsy 2(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:37]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[3d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[4d6[poison]]ダメージおよびぎこちない2(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[6d6[poison]]ダメージおよびぎこちない2(1ラウンド)</p>"
         },
         "k8mtTYrWrnHjBMCO": {
           "name": "ブリーチ",
-          "description": "<p>ベンシック・ワームは自身の水泳移動速度まで水泳(Swim)し、その後水面から垂直に最大30フィート@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{リープ(〈跳躍〉)}し、跳躍の頂点でクリーチャーに対して〈ストライク〉を行う(これにより、水面から45フィート以内のクリーチャーを攻撃できる)。〈ストライク〉の後、ワームは水しぶきを上げて水中に戻る。この〈ストライク〉に@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.i18TlebMzwONyPhI]{掴み強化(Improved Grab)}を使用し、続けてファスト・スワロー(Fast Swallow)を行うことができる。</p>"
+          "description": "<p>ベンシック・ワームは自身の水泳移動速度まで〈水泳〉を行い、その後水面から垂直に最大30フィート@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{リープ(〈跳躍〉)}し、跳躍の頂点でクリーチャーに対して〈ストライク〉を行う(これにより、水面から45フィート以内のクリーチャーを攻撃できる)。〈ストライク〉の後、ワームは水しぶきを上げて水中に戻る。この〈ストライク〉に@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.i18TlebMzwONyPhI]{掴み強化}を使用し、続けてファスト・スワローを行うことができる。</p>"
         },
         "IYYi7B0j0PD17IXo": {
           "name": "ファスト・スワロー",
-          "description": "<p><strong>トリガー</strong>ワームがクリーチャーを@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}する。</p>\n<hr />\n<p><strong>効果</strong>ワームはスワロー・ホール(Swallow Whole)を使用する。</p>"
+          "description": "<p><strong>トリガー</strong>ワームがクリーチャーを@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}する。</p>\n<hr />\n<p><strong>効果</strong>ワームはスワロー・ホールを使用する。</p>"
         },
         "T2hVNG1lQgAAAy70": {
           "name": "スワロー・ホール",
@@ -13915,7 +13915,7 @@
         },
         "brUiOs09BE3PG1k1": {
           "name": "ナミング・ライツ/Numbing Lights",
-          "description": "<p>30フィート。</p>\n<p>ヴィディレスは薄暗い光を放つ。その光の中にいるクリーチャーは、各ラウンドに@Check[will|dc:34|options:area-effect,inflicts:stupefied]セーヴィング・スローを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる(あるいは、痺れる光によるstupefied状態の値を1増加させる。最大4まで)。</p>"
+          "description": "<p>30フィート。</p>\n<p>ヴィディレスは薄暗い光を放つ。その光の中にいるクリーチャーは、各ラウンドに@Check[will|dc:34|options:area-effect,inflicts:stupefied]セーヴィング・スローを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる(あるいは、痺れる光による混濁状態の値を1増加させる。最大4まで)。</p>"
         },
         "FtQATmD9TKhRQwoZ": {
           "name": "コンスタント・スペルズ"
@@ -13941,7 +13941,7 @@
         },
         "BbUXSiJXBUESesfr": {
           "name": "ソートランス/Thoughtlance",
-          "description": "<p>ヴィディレスの触手に接触されたクリーチャーは、@Check[will|dc:34]セーヴィング・スローを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となり、クリティカル失敗すると@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる。影響を受けたクリーチャーが自身のターンを終了するたびに、そのslowed状態の値は1減少する。</p>"
+          "description": "<p>ヴィディレスの触手に接触されたクリーチャーは、@Check[will|dc:34]セーヴィング・スローを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となり、クリティカル失敗すると@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる。影響を受けたクリーチャーが自身のターンを終了するたびに、そのスロウ状態の値は1減少する。</p>"
         },
         "ofZG0kDOYskLWahT": {
           "name": "ロア(エニイ・ワン・サブカテゴリー)"
@@ -14037,7 +14037,7 @@
         },
         "53LkbbyoyISSppMe": {
           "name": "ケイブ・ワーム毒液/Cave Worm Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:32]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[5d6[poison]]ダメージと@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[6d6[poison]]ダメージ、およびenfeebled 2(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[8d6[poison]]ダメージとenfeebled 2(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:32]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[5d6[poison]]ダメージと@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[6d6[poison]]ダメージ、および衰弱2(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[8d6[poison]]ダメージと衰弱2(1ラウンド)</p>"
         },
         "rGTmjeER3V1KY02w": {
           "name": "ファスト・スワロー",
@@ -14084,7 +14084,7 @@
         },
         "NoNrnnXaKdOmoBx6": {
           "name": "ハンテッド・フィアー/Hunted Fear",
-          "description": "<p>そのミノタウロスは獲物を狩る際に鼻を鳴らして足を踏み鳴らし、恐怖を植え付ける。ミノタウロスは《威圧》判定を行い、ミノタウロスの声は聞こえるが姿は見えない、60フィート以内のすべての生きているクリーチャーを@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{〈怯ませる〉}。1回ロールし、その結果をすべてのクリーチャーに適用する。</p>\n<p>対象が迷路や同様の移動が困難な構造物の中にいる場合、ミノタウロスはこの判定に+4の状況ボーナスを得る。その結果としてfrightened状態になったクリーチャーは、迷子になるのを防ぐための《生存術》判定に、1分の間、–2の状況ペナルティを受ける。各対象は1分の間、一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.mFnSXW6HTwS7Iu1k]{効果: 手配 フィアー}</p>"
+          "description": "<p>そのミノタウロスは獲物を狩る際に鼻を鳴らして足を踏み鳴らし、恐怖を植え付ける。ミノタウロスは《威圧》判定を行い、ミノタウロスの声は聞こえるが姿は見えない、60フィート以内のすべての生きているクリーチャーを@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{〈怯ませる〉}。1回ロールし、その結果をすべてのクリーチャーに適用する。</p>\n<p>対象が迷路や同様の移動が困難な構造物の中にいる場合、ミノタウロスはこの判定に+4の状況ボーナスを得る。その結果として恐れている状態になったクリーチャーは、迷子になるのを防ぐための《生存術》判定に、1分の間、–2の状況ペナルティを受ける。各対象は1分の間、一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.mFnSXW6HTwS7Iu1k]{効果: 手配 フィアー}</p>"
         },
         "MVKA8eKi1YTMeHKK": {
           "name": "パワフル・チャージ",
@@ -14105,7 +14105,7 @@
         },
         "0Qt9ULbGzJV8ZG3W": {
           "name": "シャドウ・スポーン",
-          "description": "<p>クリーチャーの影が〈盗み〉シャドウによって引き剥がされると、それは影を生み出したシャドウの指揮下にあるシャドウ・スポーンとなる。この@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.clzHAfegb9Rn6DOe]{シャドウ Spawn}は〈盗み〉シャドウを持たず、永続的かつ治療不可能な@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態となる。</p>\n<p>シャドウ・スポーンの元となったクリーチャーが死亡すると、そのシャドウ・スポーンは完全で自律的なシャドウとなる。クリーチャーがenfeebled状態から回復すると、その影は持ち主の元へ戻り、シャドウ・スポーンは消滅する。</p>"
+          "description": "<p>クリーチャーの影が〈盗み〉シャドウによって引き剥がされると、それは影を生み出したシャドウの指揮下にあるシャドウ・スポーンとなる。この@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.clzHAfegb9Rn6DOe]{シャドウ Spawn}は〈盗み〉シャドウを持たず、永続的かつ治療不可能な@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態となる。</p>\n<p>シャドウ・スポーンの元となったクリーチャーが死亡すると、そのシャドウ・スポーンは完全で自律的なシャドウとなる。クリーチャーが衰弱状態から回復すると、その影は持ち主の元へ戻り、シャドウ・スポーンは消滅する。</p>"
         },
         "0QWVJ7Of8cQNKp0N": {
           "name": "スリンク・イン・シャドウズ",
@@ -14461,7 +14461,7 @@
         },
         "nXUfkwitBNWhIe8d": {
           "name": "フォッシライゼーション/Fossilization",
-          "description": "<p>各ラウンドに1回、クリーチャーがパレオヒモス(古の巨獣)の顎からダメージを受けた場合、対象は@Check[fortitude|dc:32|options:inflicts:slowed,inflicts:petrified]セーヴを行わなければならない。失敗し、かつこの能力によってすでにスロウ状態になっていない場合、そのクリーチャーは1分の間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p>もしそのクリーチャーがすでにこの能力によってスロウ状態になっていた場合、セーヴに失敗すると、そのクリーチャーは永続的に@UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{石化}状態となる。</p>"
+          "description": "<p>各ラウンドに1回、クリーチャーがパレオヒモスの顎からダメージを受けた場合、対象は@Check[fortitude|dc:32|options:inflicts:slowed,inflicts:petrified]セーヴを行わなければならない。失敗し、かつこの能力によってすでにスロウ状態になっていない場合、そのクリーチャーは1分の間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p>もしそのクリーチャーがすでにこの能力によってスロウ状態になっていた場合、セーヴに失敗すると、そのクリーチャーは永続的に@UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{石化}状態となる。</p>"
         },
         "sMOW7L2I7HwP3CtJ": {
           "name": "リアセンブル/Reassemble",
@@ -15271,7 +15271,7 @@
         },
         "F11GjKJxm8bHuaf6": {
           "name": "ブライテッド・コンサンプション/Blighted Consumption",
-          "description": "<p><strong>トリガー</strong> 30フィート以内にいるクリーチャーが(錬金術アイテムやポーションを含む)飲食を行う。</p>\n<hr />\n<p><strong>効果</strong>その飲食物は、マミーが死ぬ前に与えられた腐食性の物質のように燃える。そのクリーチャーが@Check[fortitude|dc:24]セーヴに失敗した場合、飲食を終えた後に@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、マミーの30フィート以内にいる間は自身のsickened状態を軽減できない。</p>"
+          "description": "<p><strong>トリガー</strong> 30フィート以内にいるクリーチャーが(錬金術アイテムやポーションを含む)飲食を行う。</p>\n<hr />\n<p><strong>効果</strong>その飲食物は、マミーが死ぬ前に与えられた腐食性の物質のように燃える。そのクリーチャーが@Check[fortitude|dc:24]セーヴに失敗した場合、飲食を終えた後に@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、マミーの30フィート以内にいる間は自身の不調状態を軽減できない。</p>"
         },
         "koQZhbeUGolCUc4q": {
           "name": "ヴォイド・ヒーリング"
@@ -15317,7 +15317,7 @@
         },
         "WLcykyc9hp2QiTO4": {
           "name": "サーペントフォーク・ヴェノム",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:19]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d4[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d4[poison]]ダメージおよびenfeebled 1(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:19]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d4[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d4[poison]]ダメージおよび衰弱1(1ラウンド)</p>"
         },
         "YRhZxIyDuKIuiHky": {
           "name": "スニーク・アタック",
@@ -15418,7 +15418,7 @@
         },
         "1AbBtZhPY7lYpSm0": {
           "name": "ゴブリン・ポックス/Goblin Pox",
-          "description": "<p>ゴブリンとゴブリン・ドッグはゴブリン・ポックスに対する完全耐性を持つ。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:17]</p>\n<hr />\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1} (1ラウンド)</p>\n<p><strong>第2段階</strong> sickened状態1、および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1} (1ラウンド)</p>\n<p><strong>第3段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}、および自身のsickened状態の値を1未満に軽減できない (1日)</p>"
+          "description": "<p>ゴブリンとゴブリン・ドッグはゴブリン・ポックスに対する完全耐性を持つ。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:17]</p>\n<hr />\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1} (1ラウンド)</p>\n<p><strong>第2段階</strong> 不調1状態、および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1} (1ラウンド)</p>\n<p><strong>第3段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}、および自身の不調状態の値を1未満に軽減できない (1日)</p>"
         },
         "oEnTmvBRzYBAWuou": {
           "name": "引っかき/Scratch",
@@ -15495,11 +15495,11 @@
         },
         "Kv1pkf5Ma30A8n58": {
           "name": "シックニング・ディスプレイ/Sickening Display",
-          "description": "<p>サイスニゴットはその恐ろしい姿を完全にさらけ出し、@Template[emanation|distance:10]にいるクリーチャーは@Check[will|dc:17]セーヴを行わなければならない。クリーチャーがこのセーヴを行うと、そのクリーチャーは1分の間、以降のSickening Displaysに対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となり、不調状態である限りoff-guardとなる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。</p>"
+          "description": "<p>サイスニゴットはその恐ろしい姿を完全にさらけ出し、@Template[emanation|distance:10]にいるクリーチャーは@Check[will|dc:17]セーヴを行わなければならない。クリーチャーがこのセーヴを行うと、そのクリーチャーは1分の間、以降のSickening Displaysに対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となり、不調状態である限り無防備状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。</p>"
         },
         "GCC6Zf1NaPihfEJ0": {
           "name": "タングル・スポアーズ/Tangle Spores",
-          "description": "<p>サイスニゴットに噛みつかれたクリーチャーは、急速に成長する胞子に冒される。この胞子は素早く成長し、痙攣する棘や、髪のような繊維の恐ろしい青白い突起物となる。これらの突起物は噛み傷から噴出し、のたうち回ってそのクリーチャーの四肢に巻き付く。植物クリーチャーはtangle sporesに対するセーヴに–2の状況ペナルティを受ける。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:17];</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1} (1ラウンド)</p>\n<p><strong>第2段階</strong> clumsy 1および@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備} (1ラウンド)</p>\n<p><strong>第3段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}、無防備状態となり、あなたが手作業アクションを行おうとする場合、@Check[flat|dc:5]に成功しなければならず、失敗するとそのアクションは失われる。その判定はアクションを消費した後、効果が適用される前に行うこと(1ラウンド)。</p>"
+          "description": "<p>サイスニゴットに噛みつかれたクリーチャーは、急速に成長する胞子に冒される。この胞子は素早く成長し、痙攣する棘や、髪のような繊維の恐ろしい青白い突起物となる。これらの突起物は噛み傷から噴出し、のたうち回ってそのクリーチャーの四肢に巻き付く。植物クリーチャーはtangle sporesに対するセーヴに–2の状況ペナルティを受ける。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:17];</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1} (1ラウンド)</p>\n<p><strong>第2段階</strong> ぎこちない1および@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備} (1ラウンド)</p>\n<p><strong>第3段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}、無防備状態となり、あなたが手作業アクションを行おうとする場合、@Check[flat|dc:5]に成功しなければならず、失敗するとそのアクションは失われる。その判定はアクションを消費した後、効果が適用される前に行うこと(1ラウンド)。</p>"
         }
       },
       "name": "シスニゴット/Cythnigot",
@@ -15546,7 +15546,7 @@
         },
         "9jFyWZvzSML2VT0Y": {
           "name": "ソートセンス(60フィート)",
-          "description": "<p>ルー・チャリックはクリーチャーの精神の本質を、記載された射程を持つ明瞭な感覚として感知する。思考感知(ソートセンス)でマインドレスのクリーチャーを感知することはできない。</p>"
+          "description": "<p>ルー・チャリックはクリーチャーの精神の本質を、記載された射程を持つ明瞭な感覚として感知する。ソートセンスでマインドレスのクリーチャーを感知することはできない。</p>"
         },
         "sBY73yijWI9qogpX": {
           "name": "全方位視覚"
@@ -15590,7 +15590,7 @@
         },
         "Hd5SG091X71rJV1D": {
           "name": "コンフュージング・ディスプレイ/Confusing Display",
-          "description": "<p>オーグナガーののたうち回る四肢と肉体は、当惑させるような不安な様子で沸き立ち、うごめいている。@Template[emanation|distance:30]にいるクリーチャーは@Check[will|dc:34]セーヴを行わなければならず、その後、1分の間、以降のConfusing Displaysに対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーはstupefied 1状態となり、1分の間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーは攻撃や呪文によってダメージを受けるするたびに、混乱から回復するためのフラットチェックを行うことができない。</p>"
+          "description": "<p>オーグナガーののたうち回る四肢と肉体は、当惑させるような不安な様子で沸き立ち、うごめいている。@Template[emanation|distance:30]にいるクリーチャーは@Check[will|dc:34]セーヴを行わなければならず、その後、1分の間、以降のConfusing Displaysに対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは混濁1状態となり、1分の間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーは攻撃や呪文によってダメージを受けるするたびに、混乱から回復するためのフラットチェックを行うことができない。</p>"
         },
         "kuW4IJohw5LunECQ": {
           "name": "インヘイル・ヴァイタリティ/Inhale Vitality",
@@ -15598,7 +15598,7 @@
         },
         "UatC9BxVJopPgwJd": {
           "name": "ロッティング・カース/Rotting Curse",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:32]</p>\n<hr />\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1} (1日)</p>\n<p><strong>第2段階</strong> drained 2状態となり、そのクリーチャーは恐ろしい悪臭を放つ、醜く化膿した傷口をさらけ出す。被害者が刺突または斬撃ダメージを受けるたび、30フィート以内にいるクリーチャーは@Check[fortitude|dc:32]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。被害者はこのセーヴに自動的に失敗する(1日)。</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:32]</p>\n<hr />\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1} (1日)</p>\n<p><strong>第2段階</strong> 消耗2状態となり、そのクリーチャーは恐ろしい悪臭を放つ、醜く化膿した傷口をさらけ出す。被害者が刺突または斬撃ダメージを受けるたび、30フィート以内にいるクリーチャーは@Check[fortitude|dc:32]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。被害者はこのセーヴに自動的に失敗する(1日)。</p>"
         }
       },
       "name": "オーグナガー/Augnagar",
@@ -15646,7 +15646,7 @@
         },
         "2SfnAmO0wAMNDsit": {
           "name": "ヘルファイア・ブレス",
-          "description": "<p>ドラゴンは地獄の火炎の爆風を放ち、@Template[cone|distance:60]内の各クリーチャーに@Damage[21d6[fire]|options:area-damage]ダメージを与える(@Check[reflex|dc:42|basic|options:area-effect]セーヴ)。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Hellfire Breath]]{1d4 rounds}の間、ヘルファイア・ブレスを再び使用できない。</p>"
+          "description": "<p>ドラゴンは地獄の火炎の爆風を放ち、@Template[cone|distance:60]内の各クリーチャーに@Damage[21d6[fire]|options:area-damage]ダメージを与える(@Check[reflex|dc:42|basic|options:area-effect]セーヴ)。</p>\n<p>ドラゴンは[[/gmr 1d4 #Recharge Hellfire Breath]]{1d4ラウンド}の間、ヘルファイア・ブレスを再び使用できない。</p>"
         },
         "GLvwhJcnT0YW1PUg": {
           "name": "掴み強化"
@@ -15874,7 +15874,7 @@
         },
         "3DL5UJWwX9u1m4bv": {
           "name": "ソートセンス(60フィート)",
-          "description": "<p>ジャー＝トールはクリーチャーの精神の本質を、記載された射程を持つ明瞭な感覚として感知する。思考感知(thoughtsense)ではマインドレスのクリーチャーを感知することはできない。</p>"
+          "description": "<p>ジャー＝トールはクリーチャーの精神の本質を、記載された射程を持つ明瞭な感覚として感知する。思考感知ではマインドレスのクリーチャーを感知することはできない。</p>"
         },
         "EMWzNZneWpK3nLER": {
           "name": "+1ステイタストゥ・オール・セーヴズ・ヴァーサス・マジック"
@@ -15893,7 +15893,7 @@
         },
         "a8yy3kqZmWzMBKci": {
           "name": "マインド・スナッチャー・ヴェノム/Mind Snatcher Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:26]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d6[poison]]および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[1d6[poison]]、enfeebled 1、および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[2d6[poison]]、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}、およびslowed 1(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:26]</p>\n<hr />\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d6[poison]]および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[1d6[poison]]、衰弱1、および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[2d6[poison]]、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}、およびスロウ1(1ラウンド)</p>"
         },
         "JotouX7ikK4QZh6H": {
           "name": "ロア(オール・サブカテゴリー)/Lore (all subcategories)"
@@ -15929,7 +15929,7 @@
         },
         "MpNlJrdPvv9bECNE": {
           "name": "シンフル・バイト",
-          "description": "<p>シン・スポーンの顎による攻撃を受けたクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>影響を受けない</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> sickened 2に加え、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態が1分続く</p>"
+          "description": "<p>シン・スポーンの顎による攻撃を受けたクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>影響を受けない</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> 不調2状態に加え、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態が1分続く</p>"
         }
       },
       "name": "ラススポーン/Wrathspawn",
@@ -16132,7 +16132,7 @@
         },
         "0rf640gBxRc7gfuM": {
           "name": "スペイシャル・リップタイド/Spatial Riptide",
-          "description": "<p>30フィート。</p>\n<p>オーラ内でテレポーテーション能力を使用するか、テレポーテーションによってオーラ内に到着したクリーチャーは、@Check[fortitude|dc:38]セーヴに成功しなければ、テレポートを完了する前に[[/gmr 1d4 #rounds]]{1d4 rounds}の間、存在が消えてしまう。そのクリーチャーは行動することも、何かを感じることも、対象にされることもできない。セーヴに成功した場合、そのクリーチャーは通常通りテレポートを完了するが、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<p>ケケターはこの効果に対する完全耐性を持つ。</p>"
+          "description": "<p>30フィート。</p>\n<p>オーラ内でテレポーテーション能力を使用するか、テレポーテーションによってオーラ内に到着したクリーチャーは、@Check[fortitude|dc:38]セーヴに成功しなければ、テレポートを完了する前に[[/gmr 1d4 #rounds]]{1d4ラウンド}の間、存在が消えてしまう。そのクリーチャーは行動することも、何かを感じることも、対象にされることもできない。セーヴに成功した場合、そのクリーチャーは通常通りテレポートを完了するが、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<p>ケケターはこの効果に対する完全耐性を持つ。</p>"
         },
         "AniyCnlqZmw3IO9L": {
           "name": "チェンジ・シェイプ",
@@ -16173,7 +16173,7 @@
         },
         "9ROgeFg0LqFYjWto": {
           "name": "アウェイクン・ツリー/Awaken Tree",
-          "description": "<p>アーボリアル・リージェントは180フィート以内の木を根こそぎにし、@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.0Dsy2I3mu86Czjm0]{アウェイクンド・ツリー}の統計値を使用してミニオンとして戦わせる。アーボリアル・リージェントは一度に最大2体のアウェイクンド・ツリーを制御でき、両方の木に対して1つのアクションとして命令を出すことができる。このアクションは精神集中(concentrate)と聴覚(auditory)のトレイトを持つ。</p>"
+          "description": "<p>アーボリアル・リージェントは180フィート以内の木を根こそぎにし、@UUID[Compendium.pf2e.pathfinder-monster-core.Actor.0Dsy2I3mu86Czjm0]{アウェイクンド・ツリー}の統計値を使用してミニオンとして戦わせる。アーボリアル・リージェントは一度に最大2体のアウェイクンド・ツリーを制御でき、両方の木に対して1つのアクションとして命令を出すことができる。このアクションは精神集中と聴覚のトレイトを持つ。</p>"
         },
         "0BMCA9P7mLMAMs10": {
           "name": "サンダー・オブジェクツ/Sunder Objects",

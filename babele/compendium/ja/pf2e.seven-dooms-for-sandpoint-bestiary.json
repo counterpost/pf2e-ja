@@ -238,7 +238,7 @@
         },
         "huAbJHogJo4HKgXV": {
           "name": "リジュヴェネーション/Rejuvenation",
-          "description": "<p>ゴーストの魔道士の計画を完了させることで、そのゴーストは死後の世界へと旅立つことができる。</p>\n<hr />\n<p>ゴーストが破壊されたとき、それは自身が縛られている場所の中で[[/br 2d4 #days]]{2d4 days}後に再形成され、完全に回復する。ゴーストを永久に破壊できるのは、誰かがその存在の理由を突き止め、その魂が安息を得るのを妨げている原因を解決した場合のみである。</p>"
+          "description": "<p>ゴーストの魔道士の計画を完了させることで、そのゴーストは死後の世界へと旅立つことができる。</p>\n<hr />\n<p>ゴーストが破壊されたとき、それは自身が縛られている場所の中で[[/br 2d4 #days]]{2d4日}後に再形成され、完全に回復する。ゴーストを永久に破壊できるのは、誰かがその存在の理由を突き止め、その魂が安息を得るのを妨げている原因を解決した場合のみである。</p>"
         },
         "juKKPoneZ4x5mqlo": {
           "name": "ヴォイド・ヒーリング/Void Healing"
@@ -521,11 +521,11 @@
         },
         "VkmU3zCSF1tm61N6": {
           "name": "コマンド・コンフュージョン/Command Confusion",
-          "description": "<p><strong>トリガー</strong>クリーチャーがムノゴス(Mnoghoth)のマインドフォッグ(精神の霧)オーラに対するセーヴに失敗する</p>\n<hr />\n<p><strong>効果</strong> @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態のクリーチャーがそのラウンドに誰を攻撃するかを、GMがランダムに決定する代わりに、ムノゴスが決定する。選択された対象が混乱状態のクリーチャーの味方である場合、そのクリーチャーは即座に@Check[will|dc:25]セーヴを行うことができる。成功すると、その対象は混乱の通常ルール通りランダムに決定され、クリティカル成功すると、対象はもはや混乱状態ではなくなる。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーがムノゴスのマインドフォッグオーラに対するセーヴに失敗する</p>\n<hr />\n<p><strong>効果</strong> @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態のクリーチャーがそのラウンドに誰を攻撃するかを、GMがランダムに決定する代わりに、ムノゴスが決定する。選択された対象が混乱状態のクリーチャーの味方である場合、そのクリーチャーは即座に@Check[will|dc:25]セーヴを行うことができる。成功すると、その対象は混乱の通常ルール通りランダムに決定され、クリティカル成功すると、対象はもはや混乱状態ではなくなる。</p>"
         },
         "7tCu8SPq0TpF1lJX": {
           "name": "マインドフォッグ・オーラ/Mindfog Aura",
-          "description": "<p>20フィート。このオーラの中でターンを開始したクリーチャーは、@Check[will|dc:25|options:area-effect,inflicts:confused]セーヴに成功しなければならず、失敗すると1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。成功した場合、そのクリーチャーは1分の間一時的な完全耐性を得る。ムノゴスは、精神集中(concentrate)のトレイトを持つ1アクションとして、このオーラを抑制または起動できる。</p>"
+          "description": "<p>20フィート。このオーラの中でターンを開始したクリーチャーは、@Check[will|dc:25|options:area-effect,inflicts:confused]セーヴに成功しなければならず、失敗すると1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。成功した場合、そのクリーチャーは1分の間一時的な完全耐性を得る。ムノゴスは、精神集中のトレイトを持つ1アクションとして、このオーラを抑制または起動できる。</p>"
         },
         "tNfhf1JnOxOHfY86": {
           "name": "エンベノム・ウェポン/Envenom Weapon",
@@ -1097,11 +1097,11 @@
         },
         "SIGvsx61oNnyWzLT": {
           "name": "クリエイト・スポーン/Create Spawn",
-          "description": "<p>クリーチャーがファンガス・タイラントの精神を吸い取る口づけによってHPが0に減少した後に死亡した場合、ファンガス・タイラントは自身の菌類物質の一部をその犠牲者に分け与え、菌類の群生の中で24時間の間「成熟させる」ことで、この犠牲者をスポア・スロール(胞子の奴隷)に変えることができる。この時間が経過した後、そのクリーチャーは生き返るが、菌類特徴を得てスポア・スロールとなる。これは、アンデッドがその循環から外されるのと同様の方法で、クリーチャーの魂が死後の世界へ進むのを防ぐ。そのため、その循環を神聖なものとみなす者たち(特にファラズマの信者)は、スポア・スロールが生きているクリーチャーであるにもかかわらず、アンデッドと同じくらい邪悪なものとみなす。新しいスポア・スロールのレベルがその創造者よりも低い場合、それは創造者の支配下に入る。ファンガス・タイラントが一度にあまりに多くのスポア・スロールを支配しすぎた場合(GMの判断によって)、意志の強いスポア・スロールは@Check[will|dc:28]セーヴに成功することで自らを解放できる。通常、ファンガス・タイラントは、支配するには強力すぎる倒れた敵からスポア・スロールを創造することを避ける。なぜなら、自分たちを死後の世界から引きずり出した者に対して、そのような犠牲者が抱くであろう復讐への衝動をあまりにもよく理解しているからである。</p>"
+          "description": "<p>クリーチャーがファンガス・タイラントの精神を吸い取る口づけによってHPが0に減少した後に死亡した場合、ファンガス・タイラントは自身の菌類物質の一部をその犠牲者に分け与え、菌類の群生の中で24時間の間「成熟させる」ことで、この犠牲者をスポア・スロールに変えることができる。この時間が経過した後、そのクリーチャーは生き返るが、菌類特徴を得てスポア・スロールとなる。これは、アンデッドがその循環から外されるのと同様の方法で、クリーチャーの魂が死後の世界へ進むのを防ぐ。そのため、その循環を神聖なものとみなす者たち(特にファラズマの信者)は、スポア・スロールが生きているクリーチャーであるにもかかわらず、アンデッドと同じくらい邪悪なものとみなす。新しいスポア・スロールのレベルがその創造者よりも低い場合、それは創造者の支配下に入る。ファンガス・タイラントが一度にあまりに多くのスポア・スロールを支配しすぎた場合(GMの判断によって)、意志の強いスポア・スロールは@Check[will|dc:28]セーヴに成功することで自らを解放できる。通常、ファンガス・タイラントは、支配するには強力すぎる倒れた敵からスポア・スロールを創造することを避ける。なぜなら、自分たちを死後の世界から引きずり出した者に対して、そのような犠牲者が抱くであろう復讐への衝動をあまりにもよく理解しているからである。</p>"
         },
         "zTUk285orSz8VuBR": {
           "name": "胞子嚢成長/Grow Sporepod",
-          "description": "<p>ファンガス・タイラントは、60フィート以内の自身が見通せる任意の地点の地面から、人間サイズの菌類物質の鞘(スポアポッド)を破裂させて出現させる。一度作成されると、スポアポッドは1分の間、ファンガス・タイラントがそこから120フィートより遠くに離れるまで、またはそれが破壊されるまで(AC28、硬度10、20HP)持続する。ファンガス・タイラントは[[/gmr 1d4 #Recharge Grow Sporepod]]{1d4ラウンド}の間、再びスポアポッド育成を行うことはできないが、これとスポアポッドの1分の寿命を除けば、単一のファンガス・タイラントが同時にアクティブにできるスポアポッドの数に厳密な制限はない。</p>"
+          "description": "<p>ファンガス・タイラントは、60フィート以内の自身が見通せる任意の地点の地面から、人間サイズの菌類物質の鞘を破裂させて出現させる。一度作成されると、スポアポッドは1分の間、ファンガス・タイラントがそこから120フィートより遠くに離れるまで、またはそれが破壊されるまで(AC28、硬度10、20HP)持続する。ファンガス・タイラントは[[/gmr 1d4 #Recharge Grow Sporepod]]{1d4ラウンド}の間、再びスポアポッド育成を行うことはできないが、これとスポアポッドの1分の寿命を除けば、単一のファンガス・タイラントが同時にアクティブにできるスポアポッドの数に厳密な制限はない。</p>"
         },
         "mGQswZHQ8ZgVEJWy": {
           "name": "スポアストライド/Sporestride",
@@ -1207,7 +1207,7 @@
         },
         "yIgMRyJRd4jIcbTr": {
           "name": "アザトースの過酷な呪い",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ジラディニは30フィート以内に見えているクリーチャー1体を凝視しながら、アクロでアザトースの名を唱える。彼の目はオレンジ色に輝き、対象は物質界の中心で渦巻く混沌の短い幻視に耐え、その瞬間、宇宙における自分自身の無意味さを目撃する。対象は@Check[will|dc:26]セーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは1時間の間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>失敗</strong>クリーチャーは stupefied 1状態となる。また、毎夜初めて夜空を見上げたとき、@Check[will|dc:26]セーヴィング・スローを行わなければならず、失敗すると stupefied状態の値を1増加させる(最大で@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁4}状態まで、またはこの状態になっていない場合は stupefied 1状態となる)。たとえ stupefied状態が取り除かれても、対象は呪いが解けるまで、1晩に1回夜空を見上げたときにセーヴィング・スローを行い続けなければならない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、対象は物質界や大いなる彼方のどこにいようとも、故郷の国で太陽が沈むときに宇宙の重みを感じる。夜空を見上げる必要はない。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ジラディニは30フィート以内に見えているクリーチャー1体を凝視しながら、アクロでアザトースの名を唱える。彼の目はオレンジ色に輝き、対象は物質界の中心で渦巻く混沌の短い幻視に耐え、その瞬間、宇宙における自分自身の無意味さを目撃する。対象は@Check[will|dc:26]セーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは1時間の間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>失敗</strong>クリーチャーは混濁1状態となる。また、毎夜初めて夜空を見上げたとき、@Check[will|dc:26]セーヴィング・スローを行わなければならず、失敗すると混濁状態の値を1増加させる(最大で@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁4}状態まで、またはこの状態になっていない場合は混濁1状態となる)。たとえ混濁状態が取り除かれても、対象は呪いが解けるまで、1晩に1回夜空を見上げたときにセーヴィング・スローを行い続けなければならない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、対象は物質界や大いなる彼方のどこにいようとも、故郷の国で太陽が沈むときに宇宙の重みを感じる。夜空を見上げる必要はない。</p>"
         }
       },
       "blurb": "男性、デロ、クレリック",
@@ -1267,7 +1267,7 @@
         },
         "DU4FmtvzdaEohExI": {
           "name": "ステンチ",
-          "description": "<p>10フィート。このオーラに入るか、オーラ内でターンを開始したクリーチャーは、@Check[fortitude|dc:29|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴィング・スローに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗した場合は、sickened状態である限りさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる)。</p>\n<p>このオーラの中にいる間、クリーチャーは病気に対するセーヴィング・スローと、sickened状態から回復するための判定に-2の状況ペナルティを受ける。セーヴィング・スローに成功したクリーチャーは、1分の間一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果:悪臭}</p>"
+          "description": "<p>10フィート。このオーラに入るか、オーラ内でターンを開始したクリーチャーは、@Check[fortitude|dc:29|options:area-effect,inflicts:sickened,inflicts:slowed]セーヴィング・スローに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる(クリティカル失敗した場合は、不調状態である限りさらに@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる)。</p>\n<p>このオーラの中にいる間、クリーチャーは病気に対するセーヴィング・スローと、不調状態から回復するための判定に-2の状況ペナルティを受ける。セーヴィング・スローに成功したクリーチャーは、1分の間一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.wX9L6fbqVMLP05hn]{効果:悪臭}</p>"
         },
         "gfMJhKC18BGS96q4": {
           "name": "ヴォイド・ヒーリング"
@@ -1881,7 +1881,7 @@
         },
         "MpNlJrdPvv9bECNE": {
           "name": "シンフル・バイト/Sinful Bite",
-          "description": "<p>シンスポーンの顎による攻撃が命中したクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>影響を受けない</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> sickened 2、かつ1分の間@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}</p>"
+          "description": "<p>シンスポーンの顎による攻撃が命中したクリーチャーは、罪深い思考に襲われるため、@Check[will|dc:18]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>影響を受けない</p>\n<p><strong>成功</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}</p>\n<p><strong>失敗</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}</p>\n<p><strong>クリティカル失敗</strong> 不調2、かつ1分の間@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}</p>"
         }
       },
       "name": "グリードスポーン/Greedspawn",
@@ -1898,7 +1898,7 @@
         },
         "dyNhPooeY6ACzEdg": {
           "name": "デビルズ・ブレス",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>デビルズ・ディサイプルは手に持っている斬撃武器で自身の舌を切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:18|options:area-effect,damaging-effect]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[1d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[2d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[4d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによってsickened 1状態となり、さらに1分の間、煙によって@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>デビルズ・ディサイプルは手に持っている斬撃武器で自身の舌を切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:18|options:area-effect,damaging-effect]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[1d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[2d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[4d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって不調1状態となり、さらに1分の間、煙によって@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
         },
         "wLSyDiWVFxcv4ShC": {
           "name": "サンドポイント・デビル・ロア/Sandpoint Devil Lore"
@@ -1914,7 +1914,7 @@
         },
         "SDhkyVMBVMBEctke": {
           "name": "巻きつき/Coils",
-          "description": "<p><strong>必要条件</strong>クロックワーク・サーペントがコンストリクター・モード(締め付け形態)であること</p>"
+          "description": "<p><strong>必要条件</strong>クロックワーク・サーペントがコンストリクター・モードであること</p>"
         },
         "djIV45njqtZPf85k": {
           "name": "ワインドアップ/Wind-Up",
@@ -1930,15 +1930,15 @@
         },
         "vifFDe9xdMiljKzm": {
           "name": "クロックワーク・サーペントの毒/Clockwork Serpent Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:26]</p>\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[2d6[poison]]ダメージ、および@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d6[poison]]ダメージ、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}、およびoff-guard(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:26]</p>\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[2d6[poison]]ダメージ、および@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d6[poison]]ダメージ、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}、および無防備(1ラウンド)</p>"
         },
         "UBS0sNTttXtjVkf8": {
           "name": "絞め付け/Constrict",
-          "description": "<p>@Damage[(2d10+6)[bludgeoning]], @Check[fortitude|dc:26|basic]</p>\n<p><strong>必要条件</strong>クロックワーク・サーペントがコンストリクター・モード(締め付け形態)であること</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
+          "description": "<p>@Damage[(2d10+6)[bludgeoning]], @Check[fortitude|dc:26|basic]</p>\n<p><strong>必要条件</strong>クロックワーク・サーペントがコンストリクター・モードであること</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
         },
         "J7cCWQ1eDSYDRFmV": {
           "name": "威圧のフード/Intimidating Hood",
-          "description": "<p><strong>必要条件</strong> クロックワーク・サーペントがコブラ・モード(コブラ形態)であること</p>\n<hr />\n<p><strong>効果</strong> クロックワーク・サーペントはコブラのフードを広げる。@Template[emanation|distance:15]内のすべてのクリーチャーは@Check[will|dc:26]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態）となる。</p>"
+          "description": "<p><strong>必要条件</strong> クロックワーク・サーペントがコブラ・モードであること</p>\n<hr />\n<p><strong>効果</strong> クロックワーク・サーペントはコブラのフードを広げる。@Template[emanation|distance:15]内のすべてのクリーチャーは@Check[will|dc:26]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態）となる。</p>"
         },
         "TnRX0VH540FcF5oy": {
           "name": "粉砕のガラガラ/Shattering Rattle",
