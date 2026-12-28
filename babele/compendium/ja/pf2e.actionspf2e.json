@@ -3,7 +3,7 @@
   "entries": {
     "Mutagenic Flashback": {
       "name": "ミュータジェニック・フラッシュバック/Mutagenic Flashback",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p>短時間にわたってミュータジェンの効果が再燃する。最後の 日課の準備 以降に摂取したミュータジェンから1つ選ぶ。そのミュータジェンの効果を 1 分間得る.</p>",
+      "description": "<p><strong>使用制限</strong> 1日に1回</p>\n<hr />\n<p>あなたはミュータジェンの効果の一時的な再発を経験する。あなたが前回の日課の準備以降に摂取したミュータジェンを1つ選ぶ。あなたはそのミュータジェンの効果を1分間得る。</p>",
       "source": "Pathfinder Core Rulebook"
     },
     "Fling Magic": {
@@ -13,7 +13,7 @@
     },
     "Furious Strike": {
       "name": "フューリアス・ストライク/Furious Strike",
-      "description": "<p>あなたのアイドロンは近接の〈ストライク〉を行う。これを行うとマルチアタック・ペナルティの計算では2回攻撃とみなされる。この〈ストライク〉が命中した場合、アイドロンは武器ダメージの追加ダイスを1つ得て、ダメージロールに+1の状況ボーナスを得る.</p>\n<p>もしあなたが少なくとも第10レベルなら、これを追加ダイス2つかつ+2の状況ボーナスに増やす。さらに少なくとも第18レベルなら、追加ダイス3つかつ+3の状況ボーナスに増やす.</p>",
+      "description": "<p>あなたのアイドロンは近接の〈ストライク〉を行う。これはあなたのマルチアタック・ペナルティを計算する際、2回の攻撃として数える。この〈ストライク〉が命中した場合、あなたのアイドロンは武器ダメージ・ダイス1個分の追加ダメージを与え、そのダメージ・ロールに+1の状況ボーナスを得る。</p>\n<p>あなたが10レベル以上である場合、これを追加の武器ダメージ・ダイス2個と+2の状況ボーナスに増加させる。あなたが18レベル以上である場合、これを追加の武器ダメージ・ダイス3個と+3の状況ボーナスに増加させる。</p>",
       "source": "Pathfinder Impossible Magic"
     },
     "Restore the Moment": {
@@ -23,12 +23,12 @@
     },
     "Dazzle Seeker": {
       "name": "ダズル・シーカー/Dazzle Seeker",
-      "description": "<p><strong>誘発</strong> あるクリーチャーが、あなたがそれから @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難} であるためにあなたを狙うフラットチェックを行うとき</p>\n<hr />\n<p><strong>効果</strong> あなたは鮮やかな鱗を相手の目にちらつかせ、あなたの正確な位置を特定しにくくする。クリーチャーはフラットチェックを2回行い、低い方の結果を採用しなければならない.</p>",
+      "description": "<p><strong>トリガー</strong> あなたがクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態であるため、そのクリーチャーがあなたを対象とするフラットチェックを行う</p>\n<hr />\n<p><strong>効果</strong> あなたは自分の輝く鱗をそのクリーチャーの目に向けて閃かせ、そのクリーチャーがあなたの正確な位置を突き止めるのを難しくする。そのクリーチャーは、フラットチェックを2回ロールし、悪い方の結果を用いなければならない。</p>",
       "source": "Pathfinder Howl of the Wild"
     },
     "Intercession Spell": {
       "name": "インターセッション・スペル/Intercession Spell",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>誘発</strong> あなたのハイロファントが呪文を発動したとき</p><hr /><p><strong>効果</strong> ハイロファントの行為に直接介入し、彼らに追加の魔力を与える。彼らは呪文スロット、使用回数、あるいはフォーカスポイントを消費しない.</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong> あなたのハイエロファントが〈呪文の発動〉を行う</p><hr /><p><strong>効果</strong> あなたはハイエロファントの営みに直接介入し、そのハイエロファントに追加の魔力を与える。そのハイエロファントは呪文スロット、使用回数、フォーカスポイントを消費しない。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Raise Slabs": {
@@ -38,12 +38,12 @@
     },
     "Dancing Dodge": {
       "name": "ダンシング・ドッジ/Dancing Dodge",
-      "description": "<p><strong>誘発</strong> 戦闘の最初の ラウンド の間に〈ストライク〉で命中されたとき</p><hr /><p><strong>効果</strong> あなたは相手がまだ舞踏のような動きを予測できていないことを利用する。誘発した〈ストライク〉に対するあなたの アーマークラス に+3 の状況ボーナスを加え、その値でその〈ストライク〉の実際の結果を判定する.</p>",
+      "description": "<p><strong>トリガー</strong> 戦闘の最初のラウンド中に、〈ストライク〉があなたに命中する</p><hr /><p><strong>効果</strong> あなたは、敵が戦闘中のあなたの舞うような動きを予測する準備ができていないことを利用する。トリガーとなった〈ストライク〉に対するあなたのアーマークラスに＋3の状況ボーナスを加え、その〈ストライク〉の実際の結果を決定する。</p>",
       "source": "Pathfinder #204: Stage Fright"
     },
     "Consume Flesh": {
       "name": "コンシューム・フレッシュ/Consume Flesh",
-      "description": "<p><strong>必要条件</strong> あなたは過去1時間以内に死亡した、小型 以上の大きさのクリーチャーの死体に隣接している</p>\n<hr />\n<p>あなたは死体の一片をむさぼり食う。1 時間、満腹状態になる.</p>",
+      "description": "<p><strong>必要条件</strong> あなたは、過去1時間以内に死亡した小型以上のクリーチャーの死体に隣接している</p>\n<hr />\n<p>あなたは死体の一部をむさぼり食う。あなたは1時間満腹となる。</p>",
       "source": "Pathfinder Book of the Dead"
     },
     "Treat Wounds": {
@@ -78,7 +78,7 @@
     },
     "Catharsis": {
       "name": "カタルシス/Catharsis",
-      "description": "<p><strong>誘発</strong> あなたのカタルシス感情によって決まる</p>\n<hr />\n<p><strong>効果</strong> あなたはカタルシス感情に対して記載されているカタルシス発動効果を得る。その感情の情熱の恩恵を 3 ラウンド受ける。情熱が終わると、記載されている感情的な反動を被る。カタルシス を使った後、@UUID[Compendium.pf2e.actionspf2e.Item.EhLvRWFKhZ3HtrZO]{〈セトル・エモーションズ〉} 行為を行うまで再度使用できない。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.JysvElDwGZ5ABQ6x]{効果: エモーショナル・ファーバー}</p>",
+      "description": "<p><strong>トリガー</strong> あなたのカタルシスの感情によって決まる</p>\n<hr />\n<p><strong>効果</strong> あなたは、自分のカタルシスの感情に記載されたカタルシスの起動効果を得る。あなたは3ラウンドの間、その感情の感情的熱狂による恩恵を得る。あなたの感情的熱狂が終了すると、あなたは記載された感情の反動を受ける。カタルシスを使用した後、あなたは@UUID[Compendium.pf2e.actionspf2e.Item.EhLvRWFKhZ3HtrZO]{〈セトル・エモーションズ〉}のアクティビティを使用するまで、カタルシスを再び使用することができない。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.JysvElDwGZ5ABQ6x]{効果：感情的熱狂}</p>",
       "source": "Pathfinder Secrets of Magic"
     },
     "Reap the Field": {
@@ -93,7 +93,7 @@
     },
     "Clue In": {
       "name": "クルー・イン/Clue In",
-      "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<p><strong>誘発</strong> 他のクリーチャーが、あなたが進めている調査の核心に迫る手がかりを得るのに役立つ可能性のある判定を行う。</p><hr /><p>あなたは誘発したクリーチャーと情報を共有する。彼らはあなたの《パーシュー・ア・リード》からの調査ボーナスに等しい状況ボーナスをその判定に得る。状況に応じて、この反応に聴覚や言語のような適切なトレイトをGMが追加してよい。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.vhSYlQiAQMLuXqoc]{効果: クルー・イン}</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<p><strong>トリガー</strong> 他のクリーチャーが、あなたの進行中の調査のいずれかで中心となる疑問の解明に、あなたを近づける助けとなり得る判定を行う。</p><hr /><p>あなたはトリガーとなったクリーチャーに情報を共有する。そのクリーチャーは、その判定に、あなたが〈パーシュー・ア・リード〉から得る調査ボーナスに等しい状況ボーナスを得る。GMは状況に応じて、このリアクションに関連するトレイトを加えることができる。たとえば、あなたが口頭で情報を伝えている場合は、聴覚および言語依存が該当する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.vhSYlQiAQMLuXqoc]{効果：クルー・イン}</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Pick a Lock": {
@@ -113,7 +113,7 @@
     },
     "Once Bitten": {
       "name": "ワンス・ビトゥン/Once Bitten",
-      "description": "<p><strong>誘発</strong> あなたの隣接するクリーチャーが近接素手の〈ストライク〉であなたに命中した</p>\n<p><strong>必要条件</strong> あなたは攻撃者に毒を仕込むように衣服を準備している</p><hr /><p><strong>効果</strong> 誘発したクリーチャーは染み込んだ毒に曝露され、その毒は不活性化する。</p>",
+      "description": "<p><strong>トリガー</strong> あなたに隣接するクリーチャー1体が、近接の素手の〈ストライク〉であなたに命中する</p>\n<p><strong>必要条件</strong> あなたが攻撃者に毒を与えられるよう、自分の衣服に仕込みをしている</p><hr /><p><strong>効果</strong> トリガーとなったそのクリーチャーは、衣服に染み込ませた毒にさらされ、その毒は効力を失う。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "For Talmandor! For Freedom!": {
@@ -133,7 +133,7 @@
     },
     "Change Shape": {
       "name": "チェンジ・シェイプ/Change Shape",
-      "description": "<p>あなたはこのアクションの発生源が記述するとおりに自然の形に戻るか、新たな形を採る。</p>",
+      "description": "<p>あなたは本来の姿に戻るか、このアクションの取得元に記載されている新たな姿を取る。</p>",
       "source": "Pathfinder Lost Omens The Mwangi Expanse"
     },
     "Bend Time": {
@@ -153,12 +153,12 @@
     },
     "Spell-Woven Shot": {
       "name": "スペルウーブン・ショット/Spell-Woven Shot",
-      "description": "<p><strong>必要条件</strong> あなたは装填された魔法の火器か魔法のクロスボウを扱っている。</p><hr /><p><strong>効果</strong> あなたは発動に1または2アクションを要し、呪文攻撃ロールを必要とする呪文を〈呪文の発動〉する。呪文の効果は直ちに発動せず、必要な武器に付与される。その武器で〈ストライク〉を行う。あなたの呪文は弾薬とともに飛び、あなたの攻撃ロールの結果がその〈ストライク〉と呪文の両方の効果を決定する。これらはマルチアタック・ペナルティに対して2回の攻撃と見なされるが、呪文-ウーブン・ショットを完了するまでペナルティを適用しない。</p>",
+      "description": "<p><strong>必要条件</strong> あなたが装填済みの魔法の火器または魔法のクロスボウを構えている</p><hr /><p><strong>効果</strong> あなたは発動に1または2アクションを要し、呪文攻撃ロールを必要とする呪文の〈呪文の発動〉を行う。その呪文の効果は即座には発生せず、必要条件にある武器に込められる。その武器で〈ストライク〉を行う。あなたの呪文は矢弾とともに飛び、あなたの攻撃ロールの結果を使って、〈ストライク〉と呪文の両方の効果を決定する。これはあなたのマルチアタック・ペナルティにおいて2回の攻撃として数えるが、あなたはスペルウーブン・ショットを完了するまで、そのペナルティを適用しない。</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Devour Ambient Magic": {
       "name": "ディバウア・アンビエント・マジック/Devour Ambient Magic",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>誘発</strong> クリーチャーがあなただけを対象にして呪文を発動する</p><hr /><p><strong>効果</strong> あなたのオスティリはシアンの光を放ち、触手状のフィルターで魔法効果を喰らおうとする。あなたは誘発した呪文に対して@Check[arcana]または@Check[nature]判定を行い、反呪文のランクはあなたのレベルの半分に等しくできる。</p>",
+      "description": "<p><strong>使用制限</strong> 1日に1回</p>\n<p><strong>トリガー</strong> クリーチャーが、あなただけを対象として〈呪文の発動〉を行う</p><hr /><p><strong>効果</strong> あなたのオスティリは、その触手のような濾過器官が魔法効果を食らおうとする間、青緑色の光を放つ。あなたは、@Check[arcana]判定か@Check[nature]判定と、あなたのレベルの半分に等しい打ち消しランクを用いて、トリガーとなった呪文の打ち消しを行うことができる。</p>",
       "source": "Pathfinder Howl of the Wild"
     },
     "Buckle-Cut Blitz": {
@@ -252,17 +252,17 @@
     },
     "Brandish the Gorgon's Gaze": {
       "name": "ブランディッシュ・ザ・ゴーゴンズ・ゲイズ/Brandish the Gorgon's Gaze",
-      "description": "<p>あなたは自分の@UUID[Compendium.pf2e.classfeatures.Item.lJAQPRT2t8IABR4v]{ミラー・イージス}を掲げるが、それは通常の光沢を失い石の鈍い光沢を帯びているように見える。次の自分のターン開始前に鏡状の楯で近接攻撃を@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{シールド・ブロック}すると、そこにあるゴルゴンの目が誘発したクリーチャーに閃き、そのクリーチャーはあなたのクラスDCに対する@Check[fortitude|against:exemplar|options:inflicts:slowed]セーヴを行わなければならない。失敗すると、その者は体が部分的に石化しているため@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態になり、1分間続く。結果にかかわらず、そのクリーチャーは24時間の間、この効果に対する一時的な完全耐性を得る。</p>",
+      "description": "<p>あなたは@UUID[Compendium.pf2e.classfeatures.Item.lJAQPRT2t8IABR4v]{ミラー・イージス}を構える。ただし、その盾は普段の輝きの一部を失い、代わりに石の鈍い光沢を帯びるように見える。あなたの次のターンの開始前に、あなたがミラー・イージスで近接攻撃に対して@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{〈シールド・ブロック〉}を行うと、盾に描かれたゴルゴンの両眼がトリガーとなったクリーチャーに向かって閃く。そのクリーチャーは、あなたのクラスDCに対する@Check[fortitude|against:exemplar|options:inflicts:slowed]セーヴを行わなければならない。失敗すると、そのクリーチャーは体の一部が石化し、1分間@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。結果にかかわらず、そのクリーチャーは24時間、この効果に対する一時的な完全耐性を得る。</p>",
       "source": "Pathfinder #217: Death Sails a Wine-Dark Sea"
     },
     "Winged Leap": {
       "name": "ウィングド・リープ/Winged Leap",
-      "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p><hr /><p><strong>効果</strong> あなたの竜の仲間が飛行する。通常飛行速度を持たない場合、この移動のために飛行速度25フィートを得る。この移動の終了時に地面にいない場合は落下する。</p>",
+      "description": "<p><strong>使用制限</strong> 1ラウンドに1回</p><hr /><p><strong>効果</strong> あなたのドラゴンのコンパニオンが〈飛行〉を行う。そのコンパニオンが通常は飛行移動速度を持たない場合、そのコンパニオンはこの移動に限り25フィートの飛行移動速度を得る。この移動の終了時にそのコンパニオンがしっかりした地面にいなければ、そのコンパニオンは落下する。</p>",
       "source": "Pathfinder Lost Omens Draconic Codex"
     },
     "Protective Screen": {
       "name": "プロテクティブ・スクリーン/Protective Screen",
-      "description": "<p>あなたは戦魔道士を守る技で仲間を訓練した。1人の分隊員に合図する；その分隊員は反応としてバナーのオーラ内にいる任意の他の分隊員に向かって直接移動する。最初の分隊員が移動を終えて別の分隊員と隣接している場合、第二の分隊員は次の自分のターン終了まで、あるいは最初の分隊員から離れるまでのいずれか早い方まで呪文発動や遠隔攻撃で反応を誘発しなくなる。最初の分隊員が複数の分隊員と隣接して移動を終えた場合、最初の分隊員はどの隣接分隊員がこの恩恵を受けるかを選ばなければならない。</p>",
+      "description": "<p>あなたは戦場の魔術師を守るための技法を味方に訓練してきた。分隊員1名に合図を送る。その分隊員はリアクションとして、あなたのバナーのオーラ内にいる別の分隊員に向かってまっすぐに〈ストライド〉を行う。最初の分隊員が別の分隊員に隣接して移動を終えた場合、隣接された分隊員は、自分の次のターン終了時か、最初の分隊員に隣接しなくなるまでの、いずれか早い方まで、呪文の発動や遠隔攻撃によってリアクションを誘発しない。最初の分隊員が複数の別の分隊員に隣接して移動を終えた場合、最初の分隊員は、隣接する分隊員のうち誰がこの恩恵を得るか、選択を行わなければならない。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Death Drone": {
@@ -277,17 +277,17 @@
     },
     "Influence": {
       "name": "インフルエンス/Influence",
-      "description": "<p>NPCに好印象を与え、そのNPCに自分の大義を支持させようとする。対象のNPCに好印象を与えるためのスキル判定を行う。適用できるDCとスキルはNPCのスタットブロックに記載されている。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 選んだNPCに対して2の影響力ポイントを得る。</p>\n<p><strong>成功</strong> 選んだNPCに対して1の影響力ポイントを得る。</p>\n<p><strong>失敗</strong> 選んだNPCに影響力ポイントは得られない。</p>\n<p><strong>クリティカル失敗</strong> 選んだNPCに対して1の影響力ポイントを失う。</p>",
+      "description": "<p>あなたはNPCにあなたの主張を支持するよう説得するため、そのNPCに好印象を与える働きかけを行う。そのNPCに好印象を与えるためのスキル判定を行う。適用できるスキルとDCは、そのNPCのステータスブロックに記載されている。</p>\n<hr />\n<p><strong>クリティカル成功</strong> あなたは選んだNPCに対する影響ポイントを2得る。</p>\n<p><strong>成功</strong> あなたは選んだNPCに対する影響ポイントを1得る。</p>\n<p><strong>失敗</strong> あなたは選んだNPCに対する影響ポイントを得ない。</p>\n<p><strong>クリティカル失敗</strong> あなたは選んだNPCに対する影響ポイントを1失う。</p>",
       "source": "Pathfinder GM Core"
     },
     "Spinning Crush": {
       "name": "スピニング・クラッシュ/Spinning Crush",
-      "description": "<p><strong>必要条件</strong> あなたは装填された火器か装填されたクロスボウを構えている</p><hr /><p>激しく回転し、武器で周囲を叩きながら発射で勢いを増す。あなたに隣接しているすべてのクリーチャーは@Damage[(4d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{4d6+あなたの筋力修正値の殴打ダメージ}を受ける。あなたの火器にストライキング・ルーンが付いている場合は@Damage[(6d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{6d6}に増え、グレーター・ストライキングなら@Damage[(8d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{8d6}、メジャー・ストライキングなら@Damage[(10d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{10d6}になる。この能力はウェポン・スペシャライゼーションのような、火器による〈ストライク〉でダメージを増加させる他の効果には適用されない。この攻撃で影響を受けたクリーチャーは@Check[reflex|against:gunslinger|basic|options:area-effect,forced-movement]セーヴを行う。セーヴに失敗したクリーチャーはあなたからまっすぐ10フィート押し出される。</p>",
+      "description": "<p><strong>必要条件</strong> あなたが装填済みの火器または装填済みのクロスボウを構えている。</p><hr /><p>あなたは激しく回転し、近くにいる者たちに武器を叩きつけながら、発砲によって勢いを増す。あなたに隣接するすべてのクリーチャーは、@Damage[(4d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{4d6＋あなたの筋力修正値の殴打ダメージ}を受ける。このダメージは、あなたの火器にストライキング・ルーンがあるなら@Damage[(6d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{6d6}、グレーター・ストライキング・ルーンがあるなら@Damage[(8d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{8d6}、メジャー・ストライキング・ルーンがあるなら@Damage[(10d6+@actor.abilities.str.mod)[bludgeoning]|options:area-damage]{10d6}に増加する。この能力には、ウェポン・スペシャライゼーションなど、あなたの火器による〈ストライク〉のダメージを増加させる他の効果は適用されない。この攻撃の効果を受けるクリーチャーは、@Check[reflex|against:gunslinger|basic|options:area-effect,forced-movement]セーヴを行わなければならない。セーヴに失敗したクリーチャーは、さらにあなたからまっすぐ遠ざかる方向へ10フィート押し出される。</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Thundering Roar": {
       "name": "サンダリング・ロアー/Thundering Roar",
-      "description": "<p>対象が強烈な声を放つ。半径@Template[type:emanation|distance:10]内の各敵は@Damage[4d8[sonic]|options:area-damage]ダメージを受け、あなたの呪文DCに対する@Check[will|basic|against:spell|options:area-effect]セーヴを行う。意志セーヴに失敗した生物はさらに@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}される。</p>",
+      "description": "<p>対象は力強い声を放つ。@Template[type:emanation|distance:10]内の敵はそれぞれ、あなたの呪文DCに対する@Check[will|basic|against:spell|options:area-effect]セーヴを伴う@Damage[4d8[sonic]|options:area-damage]ダメージを受ける。意志セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>",
       "source": "Pathfinder Impossible Magic"
     },
     "Convocation of Greed": {
@@ -297,22 +297,22 @@
     },
     "Flowing Spirit Strike": {
       "name": "フローイング・スピリット・ストライク/Flowing Spirit Strike",
-      "description": "<p>輝く刃で2回〈ストライク〉を行う。いずれも同じ対象に対して行い、現在のマルチアタック・ペナルティを適用する。もし@UUID[Compendium.pf2e.classfeatures.Item.o8Q7wWx2oKvKMi1s]{グリーミング・ブレイド}が敏捷トレイトを持たない場合、2回目の〈ストライク〉は–2のペナルティを受ける。両方の攻撃が命中した場合、それらのダメージを合算し、すべて霊ダメージとして与える。</p>\n<p>精密ダメージは1回だけ加える。両〈ストライク〉のダメージを合算し、耐性と弱点は1回だけ適用する。これをマルチアタック・ペナルティの計算では2回の攻撃として扱う。</p>",
+      "description": "<p>グリーミング・ブレイドで2回の〈ストライク〉を行う。どちらも同じ対象に対して行い、あなたの現在のマルチアタック・ペナルティを使用する。@UUID[Compendium.pf2e.classfeatures.Item.o8Q7wWx2oKvKMi1s]{グリーミング・ブレイド}がアジャイルトレイトを持たない場合、2回目の〈ストライク〉には–2のペナルティが適用される。両方の攻撃が命中した場合、あなたはそれらのダメージを合算し、そのすべてをスピリットダメージとして与える。</p>\n<p>あなたが精密ダメージを加えるのは1回だけである。両方の〈ストライク〉のダメージを合算し、耐性と弱点を1回だけ適用する。これはあなたのマルチアタック・ペナルティを計算する際、2回の攻撃として数える。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Pop, Drop, and Lock": {
       "name": "ポップ、ドロップ、ロック/Pop, Drop, and Lock",
-      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたは分隊員に壊滅的な連携による排除を命じる。あなたの指揮官のバナーのオーラ内にいる同じ敵を射程内に持つ分隊員を最大3人まで合図する；その分隊員たちは反応としてその相手に対して〈ストライク〉、@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{〈足払い〉}、または@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉}を行うことができる。各分隊員はこの戦術で与えられた特定の1つの行動しか試みられず、アクションの実行順は任意で、同じ具体的アクションはこの戦術の一部として一度しか試みられない。</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたは分隊員に、壊滅的な連携攻撃で相手を倒すよう命令する。あなたのコマンダーのバナーのオーラ内にいて、全員が同じ敵を自分のリーチ内に収めている分隊員を最大3名選び、合図を送る。その分隊員たちは、リアクションとして、その相手に〈ストライク〉、@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{〈足払い〉}、@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉}のいずれかを行うことができる。各分隊員が行うことができるのは、この戦術によって与えられる特定のアクション1つだけである。これらのアクションは任意の順序で行うことができるが、この戦術の一環として同じアクションを行うことができるのは1回だけである。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Strike Hard!": {
       "name": "ストライク・ハード！/Strike Hard!",
-      "description": "<p>味方に攻撃を命じる。指揮官のバナーのオーラ内にいる分隊員に合図する。その味方は即座に反応として〈ストライク〉を行う。</p>",
+      "description": "<p>あなたは味方に攻撃を命じる。あなたのコマンダーのバナーのオーラ内にいる分隊員1人に合図を送る。その味方は即座にリアクションとして〈ストライク〉を行う。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Mighty Rage": {
       "name": "マイティ・レイジ/Mighty Rage",
-      "description": "<p><strong>発動</strong> 自分のターンに@UUID[Compendium.pf2e.actionspf2e.Item.Ah5g9pDwWF9b9VW9]{レイジ}アクションを使用したとき</p>\n<hr />\n<p>怒りトレイトを持つアクションを使用する。もしくは発動しているレイジのアクション数を2に増やして、代わりに怒りトレイトを持つ2アクションアクティビティを使用してもよい.</p>",
+      "description": "<p><strong>トリガー</strong> あなたが自分のターンに@UUID[Compendium.pf2e.actionspf2e.Item.Ah5g9pDwWF9b9VW9]{レイジ}アクションを使用する</p>\n<hr />\n<p>レイジのトレイトを持つアクションを1つ使用する。代わりに、あなたはトリガーとなったレイジのアクション数を2に増やすことで、レイジのトレイトを持つ2アクションのアクティビティを使用できる。</p>",
       "source": "Pathfinder Core Rulebook"
     },
     "Shove": {
@@ -327,7 +327,7 @@
     },
     "Unleash Psyche": {
       "name": "アンリーシュ・サイキ/Unleash Psyche",
-      "description": "<p><strong>発動</strong> あなたのターンが始まったとき.</p>\n<p><strong>必要条件</strong> あなたがエンカウント中で、前のターンに〈呪文の発動〉を行っており、かつあなたが@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}でないこと.</p><hr /><p>あなたは心の深淵に呼びかけ、サイキックの力をあふれさせる。あなたのプシュケーは2ラウンドの間、またはあなたが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}するまで解放された状態のままである（先に起こるほうまで）。自分の意思でその状態を鎮めることはできない。プシュケーが解放されている間、以下の効果が発生する.</p><ul><li>常にあなたはサイキック魔法の視覚的顕現に包まれる.</li><li> あなたがサイキックの呪文でダメージを与える呪文を発動したとき、その呪文のランクの2倍に等しいステータスボーナスをそのダメージに得る。これは呪文を発動したときに与える最初のダメージにのみ適用され、たとえ呪文が同じクリーチャーに複数回ダメージを与える場合でも、そのクリーチャーはその呪文につき一度だけこの追加ダメージを受ける.</li><li> あなたはプシュケートレイトを持つアクションを使用できる。解放されたプシュケーが収まった後、心はチャネルした全能力の負担から回復しなければならない。あなたは2ラウンドの間アンリーシュ・サイキを再び使用できず、あなたは@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となり2ラウンド続く.</li></ul>",
+      "description": "<p><strong>トリガー</strong> あなたのターンが開始する。</p>\n<p><strong>必要条件</strong> あなたがエンカウント中であり、あなたが前のターンに〈呪文の発動〉を行い、あなたが@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態ではない。</p><hr /><p>あなたは自分の精神の奥底に呼びかけ、念能力をあふれ出させる。あなたのプシュケーは2ラウンドが経過するか、あなたが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となるかの、いずれか早いほうまで解放されたままとなる。あなたは解放したプシュケーを自発的に鎮めることができない。あなたのプシュケーが解放されている間、以下の効果が発生する。</p><ul><li>あなたの念術魔法が視覚的に顕現し、常にあなたを取り巻く。</li><li>あなたがプシュケーックのスペルキャスティングを用いてダメージを与える呪文を発動すると、あなたはそのダメージに呪文ランクの2倍に等しいステータスボーナスを得る。これはその呪文の発動時に与える即時ダメージにのみ適用される。その呪文が同じクリーチャーに複数回ダメージを与える場合でも、個々のクリーチャーがこのダメージを受けるのは呪文1つにつき1回だけである。</li><li>あなたはプシュケーのトレイトを持つアクションを使用できる。あなたの解放されたプシュケーが鎮まった後、あなたの精神は全力を流し込んだ負荷からの回復を行わなければならない。あなたは2ラウンドの間、再びアンリーシュ・プシュケーを使用できず、2ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</li></ul>",
       "selfEffect": "効果: プシュケー解放",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
@@ -338,7 +338,7 @@
     },
     "Warding Sign": {
       "name": "ウォーディング・サイン/Warding Sign",
-      "description": "<p><strong>使用制限</strong> 1分に1回</p>\n<p><strong>発動</strong> あなたが魔法効果に対してセーヴを行うが、まだ判定を振っていないとき</p>\n<hr />\n<p><strong>効果</strong> あなたは個人的な異界の守りの印の力を呼び起こし、それが明るく瞬いてからゆっくりと消える。発動しているセーヴに対して+2の状況ボーナスを得る。効果が呪いである場合は+3の状況ボーナスを得る.</p>",
+      "description": "<p><strong>使用制限</strong> 1分に1回</p>\n<p><strong>トリガー</strong> あなたが魔法効果に対するセーヴィング・スローを行うが、まだロールしていない</p>\n<hr />\n<p><strong>効果</strong> あなたは自分だけの神秘的な守護の印の力を呼び起こし、その印は明るく輝いてからゆっくりと薄れていく。あなたはトリガーとなったセーヴィング・スローに＋2の状況ボーナスを得る。その効果が呪いなら、あなたは代わりに＋3の状況ボーナスを得る。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Energy Emanation": {
@@ -348,7 +348,7 @@
     },
     "Offer Story": {
       "name": "オファー・ストーリー/Offer Story",
-      "description": "<p>あなたは自身の旅の物語を、半径30フィート以内のクリーチャーと分かち合う。あなたはイストラレイの祝福を受け、次の自分のターン終了まで1のステータスボーナスをACおよび意志へのセーヴに得る。次のそのクリーチャーのターンに、その話を聞いたクリーチャーは聴覚・集中・言語・精神のトレイトを持つ1アクションを行って自身の物語で応答し、次のターンの終了まで同じ恩恵を得られる.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.dzYnksinvWvfgBVt]{効果: オファー・ストーリー}</p>",
+      "description": "<p>あなたは30フィート以内のクリーチャー1体に、自分の旅の物語を語る。あなたはイストラレイの祝福を得て、あなたの次のターン終了時まで、ACと意志セーヴに+1のステータスボーナスを得る。あなたが物語を語ったそのクリーチャーは、自分の次のターンに、聴覚、精神集中、言語依存、精神のトレイトを持つ1アクションを使って、自分自身の物語を語り返すことができる。そうすると、そのクリーチャーは続くターンの終了時まで同じ恩恵を得る。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.dzYnksinvWvfgBVt]{効果：オファー・ストーリー}</p>",
       "source": "Pathfinder Lost Omens Rival Academies"
     },
     "Scrappy Defiance": {
@@ -358,18 +358,18 @@
     },
     "Anadi Venom": {
       "name": "アナディ・ヴェノム/Anadi Venom",
-      "description": "<p><strong>使用制限</strong> 1日に自分のレベルと同じ回数</p>\n<hr />\n<p>あなたは牙に毒を塗る。次にこのターン終了前に行う牙の〈ストライク〉が命中してダメージを与えた場合、その〈ストライク〉は追加で1d6の毒ダメージを与える。クリティカル失敗の場合、毒は通常どおり無駄になる。12レベルで、この毒ダメージは2d6になる.</p>",
+      "description": "<p><strong>使用制限</strong> 1日あたりあなたのレベルに等しい回数</p>\n<hr />\n<p>あなたは自分の牙に毒を塗る。あなたのターンの終了前にあなたが次に行う牙による〈ストライク〉が命中してダメージを与えた場合、その〈ストライク〉は追加で1d6の毒ダメージを与える。クリティカル失敗の場合、通常どおり毒は無駄になる。12レベルになると、この毒ダメージは2d6に増加する。</p>",
       "selfEffect": "効果: アナディの毒",
       "source": "Pathfinder Lost Omens The Mwangi Expanse"
     },
     "Armor Up!": {
       "name": "アーマー・アップ！/Armor Up!",
-      "description": "<p><strong>効果</strong> 指を鳴らすと、鎧が身体に戻る.</p>",
+      "description": "<p><strong>効果</strong> あなたは指を鳴らす。その鎧はあなたの体に戻る。</p>",
       "source": "Pathfinder Secrets of Magic"
     },
     "Call Companion": {
       "name": "コンパニオンを呼ぶ/Call Companion",
-      "description": "<p>あなたは別のアニマル・コンパニオンを呼ぶために1分を費やし、アクティブな仲間を別の飼い慣らしたアニマル・コンパニオンと交替させる.</p>",
+      "description": "<p>あなたは1分かけて別のアニマル・コンパニオンを呼び、現在活動しているコンパニオンを、あなたの別のアニマル・コンパニオンと交代させる。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Twist Design": {
@@ -379,12 +379,12 @@
     },
     "Enter Runewell": {
       "name": "エンター・ルーンウェル/Enter Runewell",
-      "description": "<p>10分。あなたと触れている最大6体の同意するクリーチャーは、あなたとアニマ・フォーカス間の距離に関係なく、瞬時にあなたの<em>ルーンウェル</em>へ転送される.</p>",
+      "description": "<p>10分。あなたと、あなたが触れている同意するクリーチャー最大6体は、あなたとあなたのアニマ・フォーカスとの距離に関係なく、あなたの<em>ルーンウェル</em>内へ瞬時に移送される。</p>",
       "source": "Pathfinder #219: Lord of the Trinity Star"
     },
     "Only You and I": {
       "name": "オンリー・ユー・アンド・アイ/Only You and I",
-      "description": "<p>敵を運命的な決闘へと引き込む――勝利することを確信している一戦だ。射程内の敵1体を選ぶ。次の自分のターン終了まで、その敵はあなたに対する攻撃ロールに+2の状況ボーナスを得るが、あなたから離れて移動しようとする、あなた以外を標的にして〈ストライク〉を行う、またはあなたを対象に含まない〈呪文の発動〉を試みるたびに、クラスDCに対する@Check[will|against:exemplar]セーヴを行わなければならない。失敗した場合、その失敗に関連する行為は中断される。この効果が有効な間にその敵が〈ストライク〉であなたに攻撃を外すたびに、あなたは@Damage[(1d8+5)[healing]] ヒットポイントを回復する.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.ZdPLjPFwp9JuVRFf]{効果: オンリー・ユー・アンド・アイ}</p>",
+      "description": "<p>あなたは、自分が勝つと分かっている運命の戦いへと敵を引き込む。あなたのリーチ内の敵を1体選ぶ。あなたの次のターン終了時まで、その敵はあなたに対する攻撃ロールに+2の状況ボーナスを得る。ただし、その敵があなたから離れようとする、あなた以外の対象に〈ストライク〉を行おうとする、またはあなたを対象に含まない〈呪文の発動〉を行おうとするたびに、その敵はあなたのクラスDCに対して@Check[will|against:exemplar]セーヴを行わなければならない。失敗した場合、失敗した行為に関連するアクションは、その数にかかわらず妨害される。この効果が有効な間、その敵が〈ストライク〉であなたに命中しなかったときは毎回、あなたは@Damage[(1d8+5)[healing]]ヒットポイントを回復する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.ZdPLjPFwp9JuVRFf]{効果：オンリー・ユー・アンド・アイ}</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Instant Recovery": {
@@ -394,17 +394,17 @@
     },
     "Call on Ancient Blood": {
       "name": "コール・オン・エンシェント・ブラッド/Call on Ancient Blood",
-      "description": "<p><strong>発動</strong> あなたが魔法効果に対してセーヴを行うが、まだ判定を振っていないとき</p>\n<hr />\n<p>祖先の生来の耐性が魔法に対して急上昇してから徐々に衰える。あなたは発動したセーヴと魔法効果に対するその他のセーヴに対して、このターン終了時まで+1の状況ボーナスを得る.</p>",
+      "description": "<p><strong>トリガー</strong> あなたが魔法効果に対するセーヴィング・スローを行うが、まだロールしていない</p>\n<hr />\n<p>あなたの祖先が生来備えていた魔法への耐性が湧き上がり、その後ゆっくりと弱まっていく。あなたはトリガーとなったセーヴ、およびこのターンの終了までに行う魔法効果に対する他のセーヴィング・スローに、＋1の状況ボーナスを得る。</p>",
       "source": "Pathfinder Player Core"
     },
     "Transform Ammunition": {
       "name": "トランスフォーム・アミュニション/Transform Ammunition",
-      "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p><hr /><p><strong>効果</strong> 所持している非魔法の矢かボルトを、@UUID[Compendium.pf2e.feats-srd.Item.vUFvcrvszXlHvz2Y]{マジック・アミュニション}特技で選んだ1種類の魔法弾薬に変える。弾薬はターン終了前に射撃しなければ魔法が消散する。弾薬に起動の記述がある場合は、射撃する前にその弾薬を起動するために必要なアクションを消費する必要がある.</p>\n<p>通常その弾種で入手できない種類の魔法弾薬を選んでもよい。たとえば、本来ボルトにしかない魔法弾薬である@UUID[Compendium.pf2e.equipment-srd.Item.n5L7HE9H8jn8ftQy]{クライミング・ボルト}を矢に使ってもよい.</p>",
+      "description": "<p><strong>使用制限</strong> 1ラウンドに1回</p><hr /><p><strong>効果</strong> あなたは自分が携帯している魔法ではないアローまたはボルト1本を、@UUID[Compendium.pf2e.feats-srd.Item.vUFvcrvszXlHvz2Y]{マジック・アミュニション}特技で選択した種類のうち1種類の魔法の矢弾に変える。あなたは自分のターン終了前にその矢弾の射撃を行わなければならず、そうしなければ魔法は消散する。その矢弾に起動の項目がある場合、あなたはその矢弾を射撃する前に、起動に必要なアクションを消費する必要がある。</p>\n<p>あなたは、自分が使用している矢弾の種類では通常利用できない種類の魔法の矢弾を選択できる。例えば、@UUID[Compendium.pf2e.equipment-srd.Item.n5L7HE9H8jn8ftQy]{クライミング・ボルト}は通常ボルトにしか存在しない魔法の矢弾だが、あなたはこれをアローに使用できる。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Shift Immanence": {
       "name": "シフト・イマネンス/Shift Immanence",
-      "description": "<p><strong>使用制限</strong> 1ラウンドにつき1回</p><hr /><p>あなたは力を移し、自分のイコンの1つに神聖な火花を満たす。そのイコンは柔らかく光り、動くたびにかすかな音を発し、あるいは増大する神性に合う方法で明らかに強化され、そのイコンに神性のトレイトを与え、あなたの神聖な火花がそれを強化している限りそのイコンのイマネンス効果をあなたに与える。あなたの火花は分割できないため、同時に1つのイコンしか強化できない。火花を魂の奥深くに戻してどのイコンも強化しないようにシフト・イマネンスしてもよい.</p><hr /><p><strong>特殊</strong> 上記の使用に加え、イニシアチブを振ったときに発動するフリーアクションとしてもシフト・イマネンスできる.</p>",
+      "description": "<p><strong>使用制限</strong> 1ラウンドに1回</p><hr /><p>あなたは自分の力を移し、自分のアイコンの1つに、自分のディバインの火花を満たす。そのアイコンは、輝かしい光をほのかに放つか、動くときにかすかな鐘の音を響かせるか、あるいは他の形で、あなたの増していく神性にふさわしく明らかに力を帯びる。これにより、そのアイコンはディバインのトレイトを得て、あなたのディバインの火花がそのアイコンに力を与えている間、あなたはそのアイコンのイマネンス効果を得る。あなたの火花は分割できないため、同時に力を与えることができるアイコンは1つだけである。あなたは〈シフト・イマネンス〉を使用して、自分の火花を自分の魂の奥底に戻し、どのアイコンにも力を与えていない状態にすることもできる。</p><hr /><p><strong>特殊</strong> 上記の使用方法に加え、あなたはイニシアチブのロールをトリガーとするフリーアクションとして、〈シフト・イマネンス〉を使用することもできる。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Relentless Assault": {
@@ -419,12 +419,12 @@
     },
     "Thoughtful Reload": {
       "name": "ソートフル・リロード/Thoughtful Reload",
-      "description": "<p>分析的な静寂に沈み、目の前の敵に集中すると、手が本能的に弾丸を装填する。見えている相手に対して〈思い出す〉判定を試み、それから〈扱う〉をして再装填する.</p>",
+      "description": "<p>あなたが分析的な静寂の境地に深く沈み、目の前の敵に意識を集中させると、あなたの両手は本能的に弾丸を再装填する。あなたから見える敵1体について〈思い出す〉判定を行い、その後、再装填のために〈扱う〉を行う。</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Living Fortification": {
       "name": "リビング・フォーティフィケーション/Living Fortification",
-      "description": "<p><strong>発動</strong> あなたがイニシアチブを振ったとき.</p><hr /><p>あなたは火器やクロスボウで防御的な構えを取り、歩く塔のように振る舞う。〈扱う〉を行って火器かクロスボウを抜く。その武器をパリートレイトのように防御的に構え、最初のターン終了時までACに+1の状況ボーナスを得る。選んだ武器がパリートレイトを持つ場合は+2の状況ボーナスを得る.</p>",
+      "description": "<p><strong>トリガー</strong> あなたがイニシアチブをロールする。</p><hr /><p>あなたは火器またはクロスボウで防御姿勢を取り、歩く塔のように振る舞う。〈扱う〉を行い、火器またはクロスボウを抜く。その後、あなたはパリィ・トレイトと同様にその武器を防御用に構え、あなたの最初のターン終了時までACに+1の状況ボーナスを得る。選んだ武器がパリィ・トレイトを持つ場合、あなたは代わりに+2の状況ボーナスを得る。</p>",
       "selfEffect": "効果: 生ける要塞",
       "source": "Pathfinder Guns & Gears"
     },
@@ -435,7 +435,7 @@
     },
     "Automaton Aim": {
       "name": "オートマトン・エイム/Automaton Aim",
-      "description": "<p>体を落ち着け、戦場の状況を観察して次の射撃の射程を最大化する。今ターンに行う次の遠隔攻撃に対して、武器の2番目の射程単位へ発射する際のペナルティを–2から0に減らす。このアクションは同じターンにもう一度使って、武器の3番目の射程単位へ発射する際のペナルティを–4から0に減らすこともできる.</p>",
+      "description": "<p>あなたは体を安定させ、戦場の動きを観察して、次の射撃の射程を最大限に伸ばす。このターンにあなたが次に行う遠隔攻撃では、あなたの武器の第2射程単位への射撃によるペナルティを–2から0に減少させる。あなたは同じターンにこのアクションをもう1回使用することができる。そうした場合、このターンにあなたが次に行う遠隔攻撃では、あなたの武器の第3射程単位への射撃によるペナルティを–4から0に減少させる。</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Binding Vow": {
@@ -450,13 +450,13 @@
     },
     "Blizzard Evasion": {
       "name": "ブリザード・エヴェイジョン/Blizzard Evasion",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong> 単一の攻撃で物理ダメージを40以上受けたとき</p>\n<hr />\n<p><strong>効果</strong> あなたは最大3ラウンドの間、吹雪のように体を離散させる。効果中、あなたは物理ダメージに対して耐性 10を、そしてフォースダメージに対して弱点 10を得る。飛行速度は40フィートを得るが、アクションとして取れるのは@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{飛行}のみになる。あなたが体を離散させた状態で他のクリーチャーのスペースに入るたび（各ラウンドごとに最初の1回）、またはクリーチャーが最初にあなたのスペースに入ったとき、そのクリーチャーは@Damage[4d8[cold]]ダメージを受け、あなたのクラスDCか呪文DCのうち高い方を対象にした@Check[fortitude|against:class-spell] セーヴに成功しなければならない。失敗すると@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態になる。自分のターンの開始時に、あなたはこの効果をフリーアクションとして終了できる.</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong> あなたが1回の攻撃から40以上の物理ダメージを受ける</p>\n<hr />\n<p><strong>効果</strong> あなたは肉体を失い、最大3ラウンドの間、渦巻く吹雪と化す。この間、あなたは物理ダメージへの耐性10とフォースダメージへの弱点10を得る。あなたは40フィートの飛行移動速度を得るが、あなたが行うことができるアクションは@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{〈飛行〉}だけである。各ラウンドにおいて、肉体を失っているあなたが初めて他のクリーチャーのスペースに入ったとき、またはクリーチャーが初めてあなたのスペースに入ったとき、そのクリーチャーは@Damage[4d8[cold]]ダメージを受ける。さらに、そのクリーチャーは、あなたのクラスDCまたは呪文DCのうち高い方に対する@Check[fortitude|against:class-spell]セーヴィング・スローを行わなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。あなたのターンの開始時に、あなたはフリーアクションとしてこの効果を終了することができる。</p>",
       "selfEffect": "効果: 吹雪回避",
       "source": "Pathfinder Lost Omens Monsters of Myth"
     },
     "Siegebreaker": {
       "name": "シージブレイカー/Siegebreaker",
-      "description": "<p><strong>必要条件</strong> キックバックまたはスキャッタートレイトを持つ火器、または両手クロスボウを構えていること。</p><hr /><p>信じられない力で突進して武器を対象に叩きつけ、足場を固めて引き金を引く。[[/act leap]] または 〈ストライド〉を行い、その後必要な火器かクロスボウで隣接した目標に〈ストライク〉を行う。この〈ストライク〉は追加で3d8殴打ダメージを与え、対象の硬度を10ポイント無視する (存在する場合)、または対象が〈シールド・ブロック〉を使用している場合はそのシールドの硬度を無視する。</p>\n<p>〈ストライク〉の後、あなたは@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、必要な武器を防御的に構えてパリートレイトと同様の構えになり、1の状況ボーナスをACに得る。選んだ武器がパリートレイトを持つ場合は+2の状況ボーナスを得る。両方の効果は次の自分のターンの開始まで続く。このように移動不能状態になっている間に力によって移動させられる場合、その力はクラスDCに対する適切な判定に成功しなければならない。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.mXn36jST9Qu1u0zD]{効果: シージブレイカー}</p>",
+      "description": "<p><strong>必要条件</strong> あなたは、反動か散弾のトレイトを持つ火器、または両手用のクロスボウを構えている。</p><hr /><p>あなたは信じがたい力で突進して武器を対象に叩きつけ、それから足を踏ん張って引き金を引く。あなたは[[/act leap]]か〈ストライド〉を行い、その後、必要条件の火器かクロスボウで、隣接する対象に〈ストライク〉を行う。この〈ストライク〉は追加で3d8の殴打ダメージを与え、対象の硬度(もしあれば)を10ポイント無視する。対象が〈シールド・ブロック〉を使用したなら、この〈ストライク〉は対象の盾の硬度を10ポイント無視する。</p>\n<p>この〈ストライク〉の後、あなたは@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、あなたはパリィのトレイトのように必要条件の武器を防御の位置に構えて、ACに+1の状況ボーナスを得る。選んだ武器がパリィのトレイトを持つなら、あなたは代わりに+2の状況ボーナスを得る。どちらの効果も、次のあなたのターンの開始時まで持続する。あなたがこうして移動不能状態である間に、何らかの力があなたを動かそうとする場合、その力は、あなたのクラスDCに対する適切な判定に成功しなければならない。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.mXn36jST9Qu1u0zD]{効果：シージブレイカー}</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Delay": {
@@ -466,12 +466,12 @@
     },
     "Call Warshard Weapon": {
       "name": "コール・ウォーシャード・ウェポン/Call Warshard Weapon",
-      "description": "<p><strong>必要条件</strong> あなたはウォーシャード武器を手に持っておらず、ウォーシャード武器を構えられるように片手または両手が空いていること</p><hr /><p><strong>効果</strong> あなたのウォーシャード武器は、あなたとウォーシャード武器が同じ惑星上にいる限り、手元へ瞬間移動してくる。レベル15に達すると、ウォーシャード武器と同じ次元界にいるだけで呼び出せるようになり、レベル18では距離に関係なく呼び出せるようになる。もしあなたのウォーシャード武器があなたより高いレベルのミシック・クリーチャーの所持品にあるか、またはテレポーテイション魔法が機能しない領域に置かれている場合、@Check[flat|dc:16]判定を行う。成功すれば、ウォーシャード武器はそれでも手元へ瞬間移動する。</p>",
+      "description": "<p><strong>必要条件</strong> あなたは自分のウォーシャード武器を持っておらず、あなたにはそのウォーシャード武器を構えられるだけの空いた手がある</p><hr /><p><strong>効果</strong> あなたとあなたのウォーシャード武器が同じ惑星上にある限り、あなたのウォーシャード武器はあなたの手の中へテレポートする。15レベルでは、あなたは自分のウォーシャード武器と同じ次元界にいるだけでそれを呼び寄せることができ、18レベルでは、あなたはどれほど離れていても自分のウォーシャード武器を呼び寄せることができる。あなたのウォーシャード武器を、あなたよりレベルの高いミシック・クリーチャーが所持している場合や、あなたのウォーシャード武器が、テレポーテーションの魔法が機能しない区域に置かれている場合、あなたは@Check[flat|dc:16]を行う。成功すると、それでもあなたのウォーシャード武器はあなたの手の中へテレポートする。</p>",
       "source": "Pathfinder #219: Lord of the Trinity Star"
     },
     "Quick-Tempered": {
       "name": "クイック・テンパード/Quick-Tempered",
-      "description": "<p><strong>発動条件</strong> イニシアチブを行う。</p>\n<p><strong>必要条件</strong> あなたは@UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{過重}でなく、重装鎧を着ていない。</p><hr /><p>自由に動ける限り、怒りは本能的かつ瞬時に発現する。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.Ah5g9pDwWF9b9VW9]{レイジ}.</p>",
+      "description": "<p><strong>トリガー</strong> あなたがイニシアチブをロールする。</p>\n<p><strong>必要条件</strong> あなたは@UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{過重}状態ではなく、重装鎧を着用していない。</p><hr /><p>あなたが自由に動くことができる限り、あなたの怒りは本能的かつ瞬間的に湧き上がる。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.Ah5g9pDwWF9b9VW9]{レイジ}を使用する。</p>",
       "selfEffect": "効果: レイジ",
       "source": "Pathfinder Player Core 2"
     },
@@ -482,18 +482,18 @@
     },
     "Rage": {
       "name": "レイジ/Rage",
-      "description": "<p><strong>必要条件</strong> あなたが@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}ではなく、激怒中でないこと。</p><hr /><p>あなたは内なる激怒にアクセスして怒りを発散する。あなたはレベルとあなたの耐久力修正値を合計した数の一時的なヒットポイントを得る。激怒している間：</p><ul><li>近接の〈ストライク〉に対して追加で2ダメージを与える。この追加ダメージは、武器または素手攻撃がアジャイルである場合は半分になる。</li><li><p>あなたは精神集中トレイトを持つアクションを、同時にレイジトレイトも持たない限り使用できない。怒りの間でもあなたは@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}できる。</p></li></ul><p>激怒は1分間、あるいは気絶する（@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}）まで、またはエンカウントが終了するまで続く。いずれか早い方が適用される。あなたは自発的に怒りを止めることはできない。怒りを止めたとき、残っている一時的なヒットポイントは失われ、レイジから得た一時的なヒットポイントを同じレイジアクションで再び得ることはできない（1分間）。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.MaepXeSHiMoWDm7u]{効果: レイジの一時的ヒットポイントへの完全耐性}</p>",
+      "description": "<p><strong>必要条件</strong> あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態ではなく、レイジ中でもない。</p><hr /><p>あなたは内なる怒りを引き出し、レイジを開始する。あなたは、自分のレベルに自分の耐久力修正値を加えた値に等しい一時的ヒットポイントを得る。あなたがレイジ中である間、以下が適用される。</p><ul><li>あなたは近接の〈ストライク〉で追加で2ダメージを与える。あなたの武器または素手攻撃がアジャイルである場合、この追加ダメージは半分になる。</li><li><p>レイジのトレイトも持つ場合を除き、あなたは精神集中のトレイトを持つアクションを使用できない。あなたはレイジ中でも@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を行うことができる。</p></li></ul><p>レイジは、1分が経過する、あなたが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる、またはエンカウントが終了するまでの、いずれか最も早い時点まで持続する。あなたは自発的にレイジを終了することができない。あなたがレイジを終了すると、あなたはレイジによる残りの一時的ヒットポイントをすべて失い、1分間、再びレイジアクションを使用しても一時的ヒットポイントを得ることができない。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.MaepXeSHiMoWDm7u]{効果：レイジの一時的ヒットポイントへの完全耐性}</p>",
       "selfEffect": "効果: レイジ",
       "source": "Pathfinder Player Core 2"
     },
     "Remove Head": {
       "name": "リムーブ・ヘッド/Remove Head",
-      "description": "<p><strong>効果</strong> あなたは〈扱う〉して幽体の体から頭部を取り外し、自由な手にそれを保持する。頭部が切り離されている間、頭を使って障害物の上や周囲を見渡すことができ、隠れたままで視界を得られるが、効果が頭部から発せられない限りクリーチャーを対象に取るための効果線は持たない。頭を置いて体を独立して動かすこともできるが、その場合頭は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態を得、体は@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態になり、発声や声を必要とする聴覚トレイトを持つアクションを一切行えなくなる。頭部にダメージを受けた場合や体から50フィート以上離れた場合、あなたは自動的に頭をフリーアクションとして非物質化させ、首の上に再出現させることができる。</p>",
+      "description": "<p><strong>効果</strong> あなたは〈扱う〉を行って、自分の幽体から頭を取り外し、空いている片手に持つ。あなたの頭が外れている間、あなたは遮蔽の背後にとどまったまま、頭を使って障害物の周囲や上から見回すことができる。ただし、効果があなたの頭から発生する場合を除き、あなたから対象のクリーチャーへの効果線は通らない。あなたは頭をその場に残し、体を独立して動かすことができるが、あなたの頭は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となり、あなたの体は@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態および@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。また、あなたの体は、聴覚のトレイトを持ち、話すことや発声を必要とするアクションを一切行うことができない。あなたはフリーアクションとして、自分の頭を非実体化させ、自分の首の上に再出現させることができる。これは、あなたの頭が外れている間にダメージを受けるか、あなたの体から50フィートを超えて離れた場合、自動的に起こる。</p>",
       "source": "Pathfinder Lost Omens Shining Kingdoms"
     },
     "Fade Into Daydreams": {
       "name": "フェイド・イントゥ・デイドリームズ/Fade Into Daydreams",
-      "description": "<p>想像の飛躍が現実世界に漏れ出し、あなたはぼんやりとした、霞んだ、あるいは幻影に包まれた状態になる。あなたは次のターン開始まで@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}を得る。この隠蔽は、位置が明白な通常の隠蔽効果と同様に@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}ためには使用できない。</p>",
+      "description": "<p>あなたの自由奔放な想像が現実世界にあふれ出し、あなたの姿が不鮮明になったり、かすんだり、幻影に覆われたりする。あなたは次のあなたのターン開始時まで@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となる。位置が明らかなまま視認を困難にする効果の通常のルールに従い、この視認困難状態を利用して@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}ことはできない。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Dismiss": {
@@ -508,22 +508,22 @@
     },
     "Lantern Beam": {
       "name": "ランタン・ビーム/Lantern Beam",
-      "description": "<p><strong>必要条件</strong> ランタンの光が点いていること</p><hr /><p><strong>効果</strong> レンズが光を焼き尽くすビームに収束する。あなたは@Damage[((max(5,ceil(@actor.level/2)))d4)[fire]|options:area-damage]ダメージを@Template[line|distance:30]内のすべてのクリーチャーに与える。この効果はあなたのクラスDCまたは呪文DCのうち高い方に対する、@Check[reflex|against:class-spell|basic|options:area-effect]のセーヴに相当する。ランタンの光はその後消え、この能力もランタンの光も[[/r 1d4 #Recharge Lantern Beam]]{1d4ラウンド}の間再使用できない。11レベル以降およびその後2レベルごとに、ダメージは1d4増加する。</p>",
+      "description": "<p><strong>必要条件</strong> あなたのランタンの光が輝いている</p><hr /><p><strong>効果</strong> あなたのレンズがあなたの光を集束させ、焼き尽くす光線とする。あなたは@Template[line|distance:30]内のすべてのクリーチャーに@Damage[((max(5,ceil(@actor.level/2)))d4)[fire]|options:area-damage]ダメージを与える。これには、あなたのクラスDCか呪文DCのいずれか高い方に対する@Check[reflex|against:class-spell|basic|options:area-effect]セーヴィング・スローが伴う。その後、あなたのランタンの光は消え、あなたは[[/r 1d4 #Recharge Lantern Beam]]{1d4ラウンド}の間、この能力もランタンの光も再び使用することができない。11レベルの時点と、以後2レベルごとに、このダメージは1d4増加する。</p>",
       "source": "Pathfinder Howl of the Wild"
     },
     "Spirit Sanctification": {
       "name": "スピリット・サンクティフィケーション/Spirit Sanctification",
-      "description": "<p><strong>コスト</strong> 1 スピリット・ウィスプ</p><hr /><p><strong>効果</strong> あなたは即座に霊を浄化し、その霊は去る前に保護の祝福を与える。次に行うアクションがハルシオン呪文の発動である場合、あなたはセーヴィング・スローに+1のステータスボーナスを得るとともに、ハルシオン呪文のランクに等しい量の虚無ダメージに対する耐性を得る。これらの効果は1のラウンド持続する。</p>",
+      "description": "<p><strong>コスト</strong> スピリット・ウィスプ1つ</p><hr /><p><strong>効果</strong> あなたは即座にスピリットを浄化し、そのスピリットは去り際にあなたへ守護の祝福を授ける。あなたの次のアクションがハルシオン呪文の発動なら、あなたはセーヴィング・スローに＋1のステータスボーナスと、そのハルシオン呪文のランクに等しい虚無ダメージに対する耐性を得る。これらの効果は1ラウンド持続する。</p>",
       "source": "Pathfinder Claws of the Tyrant"
     },
     "Invoke Celestial Privilege": {
       "name": "インボーク・セレスティアル・プリビレッジ/Invoke Celestial Privilege",
-      "description": "<p><strong>トリガー</strong> あなたは神聖効果に対してセーヴを試みようとしているが、まだ判定を振っていないとき。</p>\n<hr />\n<p>あなたは発生した効果を超越し、害を受けることを拒否する。あなたは誘発したセーヴと、次のターン開始までの間に神聖効果に対して行う他のすべてのセーヴィング・スローに+1の状況ボーナスを得る。</p>",
+      "description": "<p><strong>トリガー</strong> あなたがディバイン効果に対するセーヴィング・スローを行うが、あなたがまだロールしていない。</p>\n<hr />\n<p>あなたはトリガーとなった効果を超越し、その効果による危害を拒む。あなたはトリガーとなったセーヴィング・スローと、次のあなたのターン開始時までにあなたがディバイン効果に対して行う他のすべてのセーヴィング・スローに、+1の状況ボーナスを得る。</p>",
       "source": "Pathfinder Lost Omens Ancestry Guide"
     },
     "Hellbreaker Strike": {
       "name": "ヘルブレイカー・ストライク/Hellbreaker Strike",
-      "description": "<p>武器か素手の〈ストライク〉を行う。この行為はマルチアタック・ペナルティを算定するときに2回の攻撃と見なされる。もしあなたの〈ストライク〉が命中したなら、追加で2d8の霊ダメージを与える。レベル18でこれが3d8の霊ダメージに増加する。</p>"
+      "description": "<p>武器または素手の〈ストライク〉を行う。これはあなたのマルチアタック・ペナルティを決定する際、2回の攻撃として数える。あなたの〈ストライク〉が命中した場合、あなたは追加で2d8のスピリットダメージを与える。18レベルの時点で、これは3d8のスピリットダメージに増加する。</p>"
     },
     "Lantern Strobe": {
       "name": "ランタン・ストロボ/Lantern Strobe",
@@ -633,17 +633,17 @@
     },
     "Share Death's Promises": {
       "name": "シェア・デスズ・プロミシズ/Share Death's Promises",
-      "description": "<p><strong>トリガー</strong> あなたのターンが始まるとき</p>\n<p><strong>必要条件</strong> あなたが Let 死 Be My 武器 からのダメージへのボーナスを受けている</p><hr /><p><strong>効果</strong> ミシック ポイントを支払う。あなたは、Let 死 Be My 武器 から受けているボーナスの2倍に等しいステータスボーナスをダメージに得る。この効果は 1 分間続く。この間、あなたの破滅、瀕死、または負傷状態の値が増減しても、このステータスボーナスは減少も増加もしない。</p>",
+      "description": "<p><strong>トリガー</strong> あなたのターンが開始する</p>\n<p><strong>必要条件</strong> あなたがレット・デス・ビー・マイ・ウェポンによるダメージへのボーナスを得ている</p><hr /><p><strong>効果</strong> ミシックポイントを1消費する。あなたは、レット・デス・ビー・マイ・ウェポンから得ているボーナスの2倍に等しい、ダメージへのステータスボーナスを得る。このボーナスは1分間持続する。この間、あなたの死の宣告状態、瀕死状態、重傷状態の値が減少または増加しても、このステータスボーナスは減少も増加もしない。</p>",
       "source": "Pathfinder #219: Lord of the Trinity Star"
     },
     "A Challenge for Heroes": {
       "name": "ア・チャレンジ・フォー・ヒーローズ/A Challenge for Heroes",
-      "description": "<p>あなたは敵を選び、60フィート以内の敵を英雄の試練に指定する。1分の間、その敵はあなたを対象とする各成功した〈ストライク〉または呪文ごとに追加で10のスピリットダメージを与える。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.pUXV4sks4p9Jc8Wb]{効果: ア・チャレンジ・フォー・ヒーローズ（敵）}</p>\n<p>その敵があなたにスピリットダメージを与えるたび、敵を近接射程にとらえている各味方は、たとえ通常その反応を持たなくても、その敵に対して@UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT]{〈リアクティブ・ストライク〉}を行うことができる。もしその味方がこの効果による反応的な〈ストライク〉で敵を撃破したなら、その味方は直ちにあなたのレベルと同等の一時的なヒットポイントを得る。これらは 1 分間持続する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Fky50BHCHmRTnHas]{効果: ア・チャレンジ・フォー・ヒーローズ（味方）}</p>",
+      "description": "<p>あなたは60フィート以内にいる敵1体を英雄の試練として宣言する。1分間、その敵は、あなたを対象とする〈ストライク〉または呪文が成功するたびに、あなたに追加で10のスピリットダメージを与える。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.pUXV4sks4p9Jc8Wb]{効果：英雄の試練（敵）}</p>\n<p>その敵があなたにスピリットダメージを与えるたびに、その敵を近接リーチ内に収めている味方はそれぞれ、その敵に対して@UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT]{〈リアクティブ・ストライク〉}を行うことができる。その味方が通常そのリアクションを持っていなくても行える。この効果によるリアクティブ・ストライクで味方がその敵を倒した場合、その味方は即座にあなたのレベルに等しい一時的ヒットポイントを得る。この一時的ヒットポイントは1分間持続する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Fky50BHCHmRTnHas]{効果：英雄の試練（味方）}</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Double Team": {
       "name": "ダブル・チーム/Double Team",
-      "description": "<p>チームが連携して敵を致命的な一撃に備えさせる。射程内に相手をとらえている仲間一人に合図を送る。その仲間は対象に対して @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉} または @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{〈位置をずらす〉} を フリーアクション として行える。もしその操作が成功し、対象が移動を終えたときに別の仲間の隣接に止まっていれば、二番目の仲間はその対象に対して反応として近接の〈ストライク〉を行うことができる。</p>",
+      "description": "<p>あなたのチームは協力し、敵に苛烈な攻撃を浴びせる機会を作る。リーチ内に敵がいる分隊員1体に合図を送る。その味方はフリーアクションとして、敵1体に@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}または@UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{〈位置をずらす〉}を行うことができる。その味方の戦技が成功し、対象が別の分隊員に隣接して移動を終えた場合、その2体目の分隊員はリアクションとして、その対象に対して近接の〈ストライク〉を行うことができる。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Swim": {
@@ -668,17 +668,17 @@
     },
     "Dampening Harmonics": {
       "name": "ダンプニング・ハーモニクス/Dampening Harmonics",
-      "description": "<p><strong>使用制限</strong> 1時間に1回</p>\n<hr />\n<p><strong>効果</strong> あなたは力場を張り、マギファージ 能力のトレイトを持つ呪文や魔法能力によって与えられるダメージに対して 耐性 の 10 を付与する（ただしフォースダメージは除く）。この力場は 10 分続く。力場がダメージを防いだたび、持続時間は 1 分短くなる。</p>",
+      "description": "<p><strong>使用制限</strong> 1時間に1回</p>\n<hr />\n<p><strong>効果</strong> あなたは力場を展開する。この力場により、あなたは、自分のマジフェイジ能力のトレイトを持つ呪文および魔法能力が与えるダメージに対して、フォースダメージを除き、耐性10を得る。この力場は10分間持続する。力場がダメージを防ぐたびに、持続時間が1分減少する。</p>",
       "source": "Pathfinder Howl of the Wild"
     },
     "Redistribute": {
       "name": "リディストリビュート/Redistribute",
-      "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<p><strong>トリガー</strong> 敵の〈ストライク〉があなたのアイドロンに対してクリティカルヒットになったとき</p><hr /><p>あなたのアイドロンは激しい一撃に反応して構成部位を組み替え、受けるであろう最大の損害を緩和する。誘発したクリティカルヒットは命中に変わる。あなたのアイドロンは直ちに形を切り替え、凝縮した形から分散した形へ、あるいは分散した形から凝縮した形へ移る。</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<p><strong>トリガー</strong> あなたのアイドロンに対する敵の〈ストライク〉がクリティカルヒットとなる。</p><hr /><p>あなたのアイドロンは強烈な一撃に反応して、自分を構成する複数の体を並べ替え、それらの体が受けるはずだったダメージの最も深刻な部分を軽減する。トリガーとなったクリティカルヒットは命中となる。あなたのアイドロンは即座に、凝縮形態から分散形態へ、または分散形態から凝縮形態へと形態を切り替える。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Channel Draconic Essence": {
       "name": "チャネル・ドラコニック・エッセンス/Channel Draconic Essence",
-      "description": "<p><strong>必要条件</strong> あなたはドラコニック・エッセンスをチャネルしておらず、ドラコニックギフト を所持または装備していること</p><hr /><p><strong>効果</strong> あなたは竜の庇護者の魔素の一部を呼び下ろす。あなたの庇護者に似た 中型 の幻影の竜が 30 フィート以内の任意のマスに出現する。この幻影の竜は攻撃や呪文で目標にできず、ヒットポイント、セーヴ、スキルも持たない。生物や物体と同じ空間を占めることができる。幻影の竜があなたのマスにいる間、眠りと麻痺に対するセーヴに対して +1 のステータスボーナスを得る。</p>\n<p>チャネル・ドラコニック・エッセンス は、再度 チャネル・ドラコニック・エッセンス を行うか、あなたが〈解除〉して効果を消すか、遭遇が終わるか、あなたが @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶} で落下するか、幻影の竜があなたから 120 フィート以上離れるまで続く（いずれか早いほう）。</p>",
+      "description": "<p><strong>必要条件</strong> あなたはドラコニック・エッセンスを伝導しておらず、ドラコニック・ギフトを持っているか着用している</p><hr /><p><strong>効果</strong> あなたはドラゴンの後援者が持つ魔法の精髄の一部を呼び降ろす。あなたの後援者に似た姿の中型の霊体のドラゴンが、30フィート以内の任意のマスに出現する。この霊体のドラゴンは、いかなる攻撃や呪文からも対象にされることができず、ヒットポイント、セーヴィング・スロー、スキルを持たない。この霊体のドラゴンは、クリーチャーや物体と同じスペースを占めることができる。あなたの霊体のドラゴンがあなたのスペースにいる間、あなたは睡眠と麻痺に対するセーヴに＋1のステータスボーナスを得る。</p>\n<p>〈チャネル・ドラコニック・エッセンス〉は、あなたが再び〈チャネル・ドラコニック・エッセンス〉を行う、あなたが効果を〈解除〉する、エンカウントが終了する、あなたが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる、または霊体のドラゴンがあなたから120フィートより遠くに離れる、のうち最初に起きた時点まで持続する。</p>",
       "selfEffect": "効果: 竜の真髄を導くドラコニック",
       "source": "Pathfinder Lost Omens Draconic Codex"
     },
@@ -689,7 +689,7 @@
     },
     "Tangle in Riddle": {
       "name": "タングル・イン・リドル/Tangle in Riddle",
-      "description": "<p>あなたは言葉を超越した奇妙な公案を唱え、30フィート以内のただ一体の生物だけがそれを理解する。対象はあなたのクラス DC に対する @Check[will|against:exemplar] セーヴを行わなければならない。その後、対象は1時間の間、この能力に対する完全耐性を得る。</p><hr /><p><strong>クリティカル成功</strong> 対象には影響がない。</p>\n<p><strong>成功</strong> 対象は @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1} 状態になり、1 の ラウンド を受ける。</p>\n<p><strong>失敗</strong> 対象はスタペファイド 1 になり、[[/gmr 1d4 #rounds]]{1d4ラウンド} の間続く。</p>\n<p><strong>クリティカル失敗</strong> 対象はスタペファイド 1 かつ @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態 になり、[[/gmr 1d4 #rounds]]{1d4ラウンド} の間続く。</p>",
+      "description": "<p>あなたは言語の壁を超える奇妙な公案を語り、30フィート以内にいる1体のクリーチャーだけがそれを理解する。対象はあなたのクラスDCに対する@Check[will|against:exemplar]セーヴを行わなければならない。その後、対象はこの能力に対する完全耐性を1時間得る。</p><hr /><p><strong>クリティカル成功</strong> 対象は効果を受けない。</p>\n<p><strong>成功</strong> 対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>失敗</strong> 対象は[[/gmr 1d4 #rounds]]{1d4ラウンド}の間、混濁1状態となる。</p>\n<p><strong>クリティカル失敗</strong> 対象は[[/gmr 1d4 #rounds]]{1d4ラウンド}の間、混濁1状態と@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>",
       "source": "Pathfinder #217: Death Sails a Wine-Dark Sea"
     },
     "Practical Research": {
@@ -699,7 +699,7 @@
     },
     "Heavy is the Crown": {
       "name": "ヘビー・イズ・ザ・クラウン/Heavy is the Crown",
-      "description": "<p>権威の重みがあなたと近くの生物に重くのしかかる。@Template[type:burst|distance:15] の範囲内で、60 フィート以内にいるすべての敵は @Damage[(@actor.level)[spirit]|options:area-damage]{あなたのレベルに等しいスピリットダメージ}を受ける。対象はあなたのクラス DC に対して @Check[will|against:exemplar|basic|options:area-effect] セーヴを行う。セーヴに失敗した敵は直ちにひざまずき、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている} を フリーアクション として落とす必要がある。</p>",
+      "description": "<p>権威の重みが、あなたと近くのクリーチャーに重くのしかかる。60フィート以内の@Template[type:burst|distance:15]内にいるすべての敵は、あなたのクラスDCに対する@Check[will|against:exemplar|basic|options:area-effect]セーヴを伴う、@Damage[(@actor.level)[spirit]|options:area-damage]{あなたのレベルに等しいスピリットダメージ}を受ける。セーヴに失敗した敵は直ちにひざまずく動作を行わなければならず、フリーアクションとして@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Reactive Falsehood": {
@@ -709,7 +709,7 @@
     },
     "Mirror-Trickery": {
       "name": "ミラー・トリッカリー/Mirror-Trickery",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong> あなたが〈ストライク〉で命中されるところである</p>\n<hr />\n<p><strong>効果</strong> 最後の瞬間に幻の複製を作り、敵をそれに攻撃させようとする。攻撃者は@Check[flat|dc:11]を行う；失敗した場合、攻撃は複製に命中し、結果をクリティカル成功から成功に、または成功から失敗に変える。</p>",
+      "description": "<p><strong>使用制限</strong> 1日に1回</p>\n<p><strong>トリガー</strong> あなたが〈ストライク〉によって命中を受けそうになる</p>\n<hr />\n<p><strong>効果</strong> あなたは土壇場で幻の分身を作り出し、あなたの代わりにその分身を攻撃させるべく、敵を欺く行為を行う。攻撃者は@Check[flat|dc:11]を行う。失敗した場合、攻撃は分身に命中し、その結果がクリティカル成功から成功へ、または成功から失敗へと変化する。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Fly": {
@@ -719,7 +719,7 @@
     },
     "Crash Against Me": {
       "name": "クラッシュ・アゲインスト・ミー/Crash Against Me",
-      "description": "<p>あなたの皮膚がほとんど破れないものになる。次の自分のターン開始まで、選んだダメージ種類に対してあなたはレベルに等しい 耐性 を得る。</p>\n<p>この間、もしそのダメージ種類と同じ種類のダメージを与える武器であなたを攻撃するクリーチャーがミスするか、あなたの 耐性 によってダメージを与えられなかった場合、その武器はあなたの皮膚に激しく当たり外れる。痛みを伴う反響によって攻撃した敵は @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備} され、その敵の次のターン開始までその武器での攻撃に対して –2 の状況ペナルティを受ける。</p>",
+      "description": "<p>あなたの皮膚はほぼ破壊不可能になる。あなたは次の自分のターンの開始まで、選択したダメージ種別に対して、あなたのレベルに等しい耐性を持つ。</p>\n<p>この間、あなたの耐性と同じダメージ種別を与える武器であなたを攻撃するクリーチャーが、あなたに命中しなかった場合、または命中してもあなたの耐性によってダメージを与えなかった場合、その武器はあなたの皮膚に当たって激しく鳴り響く。この痛みを伴う反響により、攻撃した敵は、その敵の次のターンの開始まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となり、その武器による攻撃に–2の状況ペナルティを受ける。</p>",
       "selfEffect": "効果: 我に衝突せよ",
       "source": "Pathfinder War of Immortals"
     },
@@ -896,7 +896,7 @@
     },
     "Opportune Riposte": {
       "name": "オポチューン・リポスト/Opportune Riposte",
-      "description": "<p><strong>トリガー</strong> 射程内の敵があなたに対する〈ストライク〉でクリティカル失敗したとき</p>\n<hr />\n<p>敵のしくじった攻撃の隙を突く。起動した敵に対して近接の〈ストライク〉を行うか、またはその敵が〈ストライク〉に使った武器を@UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{〈ディスアーム〉}しようと試みる.</p>",
+      "description": "<p><strong>トリガー</strong> あなたのリーチ内の敵が、あなたに対する〈ストライク〉にクリティカル失敗する</p>\n<hr />\n<p>あなたは敵の不手際な攻撃によって生じた隙を突く。あなたはトリガーとなった敵に近接の〈ストライク〉を行うか、その敵がその〈ストライク〉に使用した武器を落とさせるため、その敵に@UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{〈ディスアーム〉}を行う。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Liar's Hidden Blade": {
@@ -911,12 +911,12 @@
     },
     "Settle Emotions": {
       "name": "セトル・エモーションズ/Settle Emotions",
-      "description": "<p>あなたは感情を鎮めて再び制御下に戻すために、習得した技法を使って10分を費やす。これにより再び@UUID[Compendium.pf2e.actionspf2e.Item.2424g94rpoiN1IPh]{〈カタルシス〉}にアクセスできるようになる.</p>",
+      "description": "<p>あなたは10分を費やし、自分で編み出した技法を使って自分の感情を鎮め、再び制御下に置く。これにより、あなたは再び自分の@UUID[Compendium.pf2e.actionspf2e.Item.2424g94rpoiN1IPh]{カタルシス}を利用できるようになる。</p>",
       "source": "Pathfinder Secrets of Magic"
     },
     "Fracture Mountains": {
       "name": "フラクチャー・マウンテンズ/Fracture Mountains",
-      "description": "<p>あなたの霊は非常に濃密になり、触れる力を帯びる。@UUID[Compendium.pf2e.classfeatures.Item.jpS7wcMnBXK1rS4J]{タイタンズ・ブレイカー}で近接の〈ストライク〉を行う。これをマルチアタック・ペナルティの計算では2回分の攻撃として扱う。この〈ストライク〉が命中した場合、イコンの内在性からの追加の精神ダメージは4に増加し、さらに武器ダメージの追加ダイスが1個増える.</p>\n<p>もしあなたが少なくとも10レベルであれば、それは6の精神ダメージと追加ダイス2個に増え、さらに少なくとも18レベルであれば8の精神ダメージと追加ダイス3個に増える.</p>",
+      "description": "<p>あなたの魂は極めて濃密であり、実体を持つ力となっている。@UUID[Compendium.pf2e.classfeatures.Item.jpS7wcMnBXK1rS4J]{タイタンズ・ブレイカー}で近接の〈ストライク〉を行う。これはあなたのマルチアタック・ペナルティを計算する際、2回の攻撃として数える。この〈ストライク〉が命中した場合、イコンの内在によるあなたの追加スピリットダメージは4に増加し、さらに武器ダメージ・ダイス1個が追加される。</p>\n<p>あなたが10レベル以上である場合、これは6のスピリットダメージと追加の武器ダメージ・ダイス2個に増加する。あなたが18レベル以上である場合、これは8のスピリットダメージと追加の武器ダメージ・ダイス3個に増加する。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Mirrored Wall": {
@@ -931,7 +931,7 @@
     },
     "Avoid Dire Fate": {
       "name": "アボイド・ダイア・フェイト/Avoid Dire Fate",
-      "description": "<p><strong>必要条件</strong> あなたはアクティブなハロウオーメンを持っていること</p>\n<p><strong>トリガー</strong> あなたがハロウオーメンのスートに関連する判定で失敗またはクリティカル失敗したとき</p>\n<hr />\n<p><strong>効果</strong> その失敗を成功として扱い、クリティカル失敗を通常の失敗として扱う。あなたはもはやアクティブなハロウオーメンを持たない.</p>",
+      "description": "<p><strong>必要条件</strong> あなたには有効なハロウの予兆がある</p>\n<p><strong>トリガー</strong> あなたが、自分のハロウの予兆のスートに関連する判定に失敗またはクリティカル失敗する</p>\n<hr />\n<p><strong>効果</strong> その失敗を成功として、またはそのクリティカル失敗を失敗として扱う。あなたのハロウの予兆は有効でなくなる。</p>",
       "source": "Pathfinder Stolen Fate Player's Guide"
     },
     "Identify Magic": {
@@ -941,7 +941,7 @@
     },
     "Call Gun": {
       "name": "コール・ガン/Call Gun",
-      "description": "<p><strong>効果</strong> あなたは自由な手を高く掲げて保持し、日課の準備の間に選んだ火器かクロスボウを手に呼び寄せる。選んだ武器が同一界にある限り、それはあなたの手に現れる.</p>",
+      "description": "<p><strong>効果</strong> あなたは空いている手を高く掲げ、日課の準備で選んだ火器またはクロスボウを自分の手に呼び寄せる。あなたが選んだ武器が同じ次元界にある限り、その武器はあなたの手に出現する。</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Harrow the Fiend": {
@@ -951,7 +951,7 @@
     },
     "Tail Toxin": {
       "name": "テール・トキシン/Tail Toxin",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>必要条件</strong> あなたは貫通武器か切断武器を構えていること</p>\n<hr />\n<p>あなたは尾の毒を貫通または切断武器に塗る。もしその武器による次の〈ストライク〉があなたの次のターン終了前に命中してダメージを与えたなら、対象に対してあなたのレベルに等しい継続毒ダメージを与える.</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>必要条件</strong> あなたが刺突武器または斬撃武器を構えている</p>\n<hr />\n<p>あなたは自分の尾の毒を刺突武器または斬撃武器に塗る。あなたの次のターン終了前に、あなたがその武器で行う次の〈ストライク〉が命中してダメージを与えたなら、あなたは対象に自分のレベルに等しい継続毒ダメージを与える。</p>",
       "selfEffect": "効果: 尾の毒素",
       "source": "Pathfinder Player Core 2"
     },
@@ -987,7 +987,7 @@
     },
     "Calculate Threats": {
       "name": "キャルキュレート・スレッツ/Calculate Threats",
-      "description": "<p>精神が解放されると無意識にベクトルと力を計算し、回避すべき攻撃のありそうな軌道を示す。あなたは次のターン開始まで2の状況ボーナスをACと反応のセーヴに得る.</p>",
+      "description": "<p>あなたの精神が解き放たれている間、あなたの潜在意識はベクトルと力を自動的に計算し、迫り来る攻撃がたどると予想される軌道をあなたに示して、回避に役立てる。あなたは次の自分のターンの開始まで、ACと反応セーヴに＋2の状況ボーナスを得る。</p>",
       "selfEffect": "効果: 脅威の計算",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
@@ -998,12 +998,12 @@
     },
     "Rampaging Ferocity": {
       "name": "ランペイジング・フェロシティ/Rampaging Ferocity",
-      "description": "<p><strong>トリガー</strong> あなたが@UUID[Compendium.pf2e.feats-srd.Item.PlhPpdwIV0rIAJ8K]{オーク・フェロシティ}を使用するとき</p>\n<hr />\n<p> 死をかわしつつ激しく攻撃を繰り出す。単一の近接の〈ストライク〉を行う。この〈ストライク〉が敵を0ヒットポイントにした場合、このオーク フェロシティの発動は頻度にカウントされない.</p>",
+      "description": "<p><strong>トリガー</strong> あなたが@UUID[Compendium.pf2e.feats-srd.Item.PlhPpdwIV0rIAJ8K]{オーク・フェロシティ}を使用する</p>\n<hr />\n<p>あなたは死を退けながらも、獰猛な攻撃を繰り出す。近接の〈ストライク〉を1回行う。この〈ストライク〉によって敵のヒットポイントが0になった場合、今回のオーク・フェロシティの起動は、その使用制限に数えない。</p>",
       "source": "Pathfinder Advanced Player's Guide"
     },
     "Empty Vessel": {
       "name": "エンプティー・ヴェッセル/Empty Vessel",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong> あなたが精神ダメージを受けるか精神効果の影響を受けるとき</p>\n<hr />\n<p><strong>効果</strong> トリガーとなった効果に対して、意志のセーヴに+2の状況ボーナスを得るとともに、精神ダメージに対してあなたのレベルに等しい耐性を得る。これは初回の効果にのみ適用され、追加のセーヴや持続する精神ダメージ、その他の繰り返し効果には適用されない.</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong> あなたが精神ダメージを受けるか、精神効果の影響を受けることになる</p>\n<hr />\n<p><strong>効果</strong> あなたはトリガーとなった効果に対して、意志セーヴに+2の状況ボーナスと、あなたのレベルに等しい精神ダメージへの耐性を得る。これは最初の効果にのみ適用され、その後のセーヴ、継続精神ダメージ、その他の繰り返し生じる効果には適用されない。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Exploit Vulnerability": {
@@ -1013,7 +1013,7 @@
     },
     "Fey Jump": {
       "name": "フェイ・ジャンプ/Fey Jump",
-      "description": "<p><strong>使用制限</strong> 1時間に1回</p><hr /><p><strong>効果</strong> あなたは一瞬ファーストワールドを通り抜け、視認できる空きスペースへ最大60フィートまでテレポートする。これによって別のクリーチャーが一緒に移動することになる場合（それが外部次元コンテナに入っている場合でも）、そのアクションは失われる。</p>",
+      "description": "<p><strong>使用制限</strong> 1時間に1回</p><hr /><p><strong>効果</strong> あなたはほんの一瞬だけファーストワールドを跳び抜け、60フィートまで離れた、あなたが見ることのできる空いたスペースへテレポートする。これによって別のクリーチャーもあなたと共に運ばれることになる場合(あなたがそのクリーチャーを異次元の容器に入れて運んでいる場合でも)、このアクションは失われる。</p>",
       "source": "Pathfinder Lost Omens Rival Academies"
     },
     "Name Drop": {
@@ -1044,7 +1044,7 @@
     },
     "Sidestep Through Time": {
       "name": "サイドステップ・スルー・タイム/Sidestep Through Time",
-      "description": "<p><strong>トリガー</strong> あなたが範囲効果に対して反応のセーヴを試みようとしているとき</p><hr /><p><strong>効果</strong> 危険な結果を避けるために時間をすり抜ける。任意の方向に最大10フィートまでテレポートする。これにより効果範囲の外に出られるなら、当該効果に対して反応セーヴを行う必要はない。その後、あなたは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}の間1 ラウンドになる。</p>",
+      "description": "<p><strong>トリガー</strong> あなたが範囲効果に対する反応セーヴィング・スローを行う直前である</p><hr /><p><strong>効果</strong> あなたは時間の隙間をすり抜け、危険な結果を回避する。任意の方向へ最大10フィートまでテレポートする。これによってあなたがその範囲効果の外に出るなら、あなたはその効果に対する反応セーヴを行う必要がない。その後、あなたは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>",
       "source": "Pathfinder #219: Lord of the Trinity Star"
     },
     "Trip": {
@@ -1054,12 +1054,12 @@
     },
     "Call to Hand": {
       "name": "コール・トゥ・ハンド/Call to Hand",
-      "description": "<p>あなたが手を軽くひらめかせると、自動制御の槍や長柄武器が同じ次元にある限り手元にテレポートしてくる。あなたがレベル20であれば、武器がどこにあっても呼び寄せられる。もし武器があなたより高レベルのミシック・クリーチャーに構えられている場合、その武器をコール・トゥ・ハンドするにはミシックポイントを消費しなければならない。そうしないとこのアクションは失敗する—失敗した理由は分かるが、誰が武器を操っているかは分からない。</p>",
+      "description": "<p>あなたは手を軽く振るだけで、自律する槍または長柄武器をテレポートさせ、自分の手に握る。ただし、あなたとその武器が同じ次元界にいる必要がある。あなたが20レベルである場合、あなたは武器がどこにあっても、その武器を手元に呼び寄せることができる。あなたよりレベルが高いミシック・クリーチャーがその武器を構えている場合、あなたはその武器に〈コール・トゥ・ハンド〉を行うためにミシックポイント1の消費を行わなければならない。そうしなければ、このアクションは失敗する。あなたは失敗した理由を知るが、誰があなたの武器を支配しているかはわからない。</p>",
       "source": "Pathfinder #219: Lord of the Trinity Star"
     },
     "Executioner's Volley": {
       "name": "エクセキューショナーズ・ボレー/Executioner's Volley",
-      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p> あなたは部隊に致命的な狙撃隊として行動するよう命じる。あなたと指揮旗のオーラ内にいる各分隊員は、あなたが選んだ単一の目標に対してリアクションで遠隔の〈ストライク〉を行うことができる；耐性と弱点の判定に関しては全ての攻撃のダメージを合算する。指定対象が生きているクリーチャーである場合、これらの攻撃はデストレイトを得る。指定した対象がこの戦術の結果として死亡した場合、指揮旗の影響範囲内にいる他のすべての敵はあなたのクラスDCに対する@Check[will|against:commander|options:inflicts:frightened|traits:emotion,fear,mental]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態になる；これは感情・恐怖・精神効果である。</p><hr /><p><strong>特殊</strong> もし分隊員のうちの一人が射程30フィート以上でダメージを与え、かつ発動するのに2アクション以下で済むキャントリップを知っているか準備しているなら、その分隊員はこの戦術で通常与えられるアクションの代わりにそれを指定した敵に発動することができ、その他記載の利点をすべて得る。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p>あなたは分隊員に、必殺の一斉射撃を行うよう命じる。あなたと、あなたのコマンダーのバナーのオーラ内にいる各分隊員は、あなたが選んだ単一の対象に対して、リアクションとして遠隔の〈ストライク〉を行うことができる。耐性と弱点を適用する際は、すべての攻撃のダメージを合算する。指定した対象が生きているクリーチャーである場合、これらの攻撃は即死トレイトを得る。この戦術によって指定した対象が死亡した場合、あなたのコマンダーのバナーの効果範囲内にいる他のすべての敵は、あなたのクラスDCに対する@Check[will|against:commander|options:inflicts:frightened|traits:emotion,fear,mental]セーヴを行わなければならず、成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。これは感情、恐怖、精神効果である。</p><hr /><p><strong>特殊</strong> あなたの分隊員の1体が、射程が30フィート以上で、ダメージを与え、発動に必要なアクションが2以下のキャントリップを修得しているか準備している場合、その分隊員は、この戦術によって通常与えられる他のアクションを行う代わりに、指定した敵を対象としてそのキャントリップを発動できる。その分隊員は、記載された他のすべての恩恵を得る。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Drape Ambient Magic": {
@@ -1084,24 +1084,24 @@
     },
     "Stellar Misfortune": {
       "name": "ステラー・ミスフォーチュン/Stellar Misfortune",
-      "description": "<p><strong>使用制限</strong> 1日1回;</p>\n<p><strong>誘発</strong> 視界にいるクリーチャーがセーヴ、攻撃ロール、またはスキル判定を行おうとしているとき;</p>\n<p><strong>必要条件</strong> 星が見える夜空の下にいる必要がある;</p>\n<p><strong>効果</strong> あなたは破滅を告げる星の力を呼び起こし、対象の不運を増幅する。対象は誘発された判定を2回行い、より悪い結果を採用する。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回;</p>\n<p><strong>トリガー</strong> あなたから見えるクリーチャーが、セーヴィング・スロー、攻撃ロール、またはスキル判定を行う直前である;</p>\n<p><strong>必要条件</strong> あなたは星が見える夜空の下で使用を行わなければならない;</p>\n<p><strong>効果</strong> あなたは破滅をもたらす星の力を呼び起こし、対象の不運を悪化させる。対象はトリガーとなった判定のロールを2回行い、悪いほうの結果の採用を行わなければならない。</p>",
       "source": "Pathfinder Lost Omens Travel Guide"
     },
     "Harvest Blood": {
       "name": "ハーベスト・ブラッド/Harvest Blood",
-      "description": "<p><strong>必要条件</strong> あなたの直前のアクションは、出血に対する完全耐性を持たないクリーチャーに対する貫通または切断の近接の〈ストライク〉が成功している</p><hr /><p><strong>効果</strong> あなたは武器に残っている血を消費する。消耗状態の値を1減らし、体力修正値に等しい一時的なヒットポイントを得る。さらにそのクリーチャーの呪文に対するセーヴィング・スローに対して+1の状況ボーナスを1分間得る、または別のクリーチャーからハーベスト・ブラッドを行うまで。</p>",
+      "description": "<p><strong>必要条件</strong> あなたの直前のアクションが、出血への完全耐性を持たないクリーチャーに対する、刺突または斬撃の近接の〈ストライク〉であり、成功している</p><hr /><p><strong>効果</strong> あなたは武器に残った血を取り込む。あなたは自分の吸精状態の値を1減少させ、あなたの耐久力修正値に等しい一時的ヒットポイントを得る。さらに、あなたはそのクリーチャーの呪文に対するセーヴィング・スローに、1分間、またはあなたが別のクリーチャーに〈ハーベスト・ブラッド〉を行うまで、+1の状況ボーナスを得る。</p>",
       "selfEffect": "効果: 血液採取",
       "source": "Pathfinder War of Immortals"
     },
     "Swirl Crimson Shroud": {
       "name": "スワール・クリムゾン・シュラウド/Swirl Crimson Shroud",
-      "description": "<p>自分の覆いを〈扱う〉して周囲で渦巻かせることで、次の自分のターン開始時までACに+1の状況ボーナスを得る。</p>",
+      "description": "<p>あなたは自分の外套に対して〈扱う〉を行い、自分の周囲で翻すことで、あなたの次のターン開始時までACに＋1の状況ボーナスを得ることができる。</p>",
       "selfEffect": "効果: 真紅の帳(AC)",
       "source": "Pathfinder Adventure: Prey for Death"
     },
     "Fated Not to Die": {
       "name": "フェイテッド・ノット・トゥ・ダイ/Fated Not to Die",
-      "description": "<p><strong>誘発</strong> あなたは瀕死である</p>\n<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong> ハローカードを1枚引く。自動的に瀕死の状態を失うが、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}のままで、その値は0 ヒットポイントである。引いたカードがシールドのスートだった場合、目覚めてヒットポイントを@Damage[(1d6+@actor.level)[healing]]{1d6＋あなたのレベル}分回復する。</p>",
+      "description": "<p><strong>トリガー</strong> あなたが瀕死状態である</p>\n<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong> ハロウ・カードを1枚引くと、あなたは自動的に瀕死状態を失う。ただし、あなたはヒットポイントが0で、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態のままである。あなたが引いたカードが盾のスートであった場合、あなたは目覚め、あなたのヒットポイントは@Damage[(1d6+@actor.level)[healing]]{1d6 + あなたのレベル}に等しい量だけ回復する。</p>",
       "source": "Pathfinder Stolen Fate Player's Guide"
     },
     "Tap Ley Line": {
@@ -1116,7 +1116,7 @@
     },
     "Harvest Heartsliver": {
       "name": "ハーベスト・ハートスリバー/Harvest Heartsliver",
-      "description": "<p><strong>必要条件</strong> あなたはコトホガズの体内にいる。</p>\n<hr />\n<p> あなたはコトホガズの心臓の一部を盗み取ろうとする。攻撃ロールか@Check[acrobatics|dc:40]、@Check[athletics|dc:40]、@Check[medicine|dc:40]、@Check[nature|dc:40]、@Check[occultism|dc:40]、または@Check[religion|dc:40]の判定を行う。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 小さな不協和な心臓片を奪い、自分の所持品としてしまい、コトホガズの体から脱出できる。</p>\n<p><strong>成功</strong> クリティカル成功と同じ効果だが、脱出はできない。</p>\n<p><strong>失敗</strong> コトホガズの丸呑みのダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong> コトホガズの丸呑みのダメージを2倍受け、その心拍によって@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}され、1分間続く。</p>",
+      "description": "<p><strong>必要条件</strong> あなたがコソガズの体内にいる。</p>\n<hr />\n<p>あなたはコソガズの心臓の一部を盗む行為を行う。攻撃ロール、または@Check[acrobatics|dc:40]、@Check[athletics|dc:40]、@Check[medicine|dc:40]、@Check[nature|dc:40]、@Check[occultism|dc:40]、@Check[religion|dc:40]のいずれかの判定を行う。</p>\n<hr />\n<p><strong>クリティカル成功</strong> あなたは不協和を帯びた小さな心臓片を盗み、身につけて収納し、コソガズの体内から出ることができる。</p>\n<p><strong>成功</strong> クリティカル成功と同様だが、あなたは外に出ることができない。</p>\n<p><strong>失敗</strong> あなたはコソガズの丸呑みのダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong> あなたはコソガズの丸呑みのダメージの2倍を受け、その心音によって1分間@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>",
       "source": "Pathfinder Lost Omens Monsters of Myth"
     },
     "Burrow": {
@@ -1136,7 +1136,7 @@
     },
     "Intensify Vulnerability": {
       "name": "インテンシファイ・ヴァルネラビリティ/Intensify Vulnerability",
-      "description": "<p><strong>前提条件</strong> @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{〈エクスプロイト・ヴァルネラビリティ〉}</p>\n<p><strong>使用制限</strong> 1ラウンドにつき1回</p>\n<p><strong>必要条件</strong> あなたはエクスプロイト・ヴァルネラビリティの効果を受けており、対象を視認でき、かつこのラウンドでまだエクスプロイト・ヴァルネラビリティを使用していないこと。</p><hr /><p>\nあなたは再び導具と秘術を提示し、対象に対する効果をその導具固有の方法で強化する。あなたが所持している導具のうち1つから強化された脆弱性の恩恵を受け、それは次の自分のターン開始時まで続く。</p>",
+      "description": "<p><strong>前提条件</strong> @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{〈エクスプロイト・ヴァルネラビリティ〉}</p>\n<p><strong>使用制限</strong> 1ラウンド1回</p>\n<p><strong>必要条件</strong> あなたが〈エクスプロイト・ヴァルネラビリティ〉の恩恵を受けており、あなたがその対象を視認でき、このラウンドにあなたが〈エクスプロイト・ヴァルネラビリティ〉を使用していない。</p><hr /><p>あなたは再び装具とエソテリカを掲げ、あなたの装具に固有の方法で、対象に及ぼすそれらの効果を強める。あなたは持っている装具のうち1つから、脆弱性強化の恩恵を得る。この恩恵は次のあなたのターン開始時まで持続する。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Arcane Cascade": {
@@ -1152,17 +1152,17 @@
     },
     "Jinx": {
       "name": "ジンクス/Jinx",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> あなたは別のクリーチャーに不器用さの呪いをかけることができる。この呪いの射程は30フィートで、対象を視認できなければならない。対象はあなたのクラスDCまたは呪文DCのうち高い方に対して、@Check[will|against:class-spell]のセーヴを得る。</p>\n<hr />\n<p><strong>成功</strong> 対象は影響を受けず、24時間の間、一時的な完全耐性を得る。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となり、1分続く。</p>\n<p><strong>クリティカル失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態となり、1分続く。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> あなたは他のクリーチャー1体に、不器用さをもたらす呪いをかけることができる。この呪いの射程は30フィートであり、あなたは対象を視認できなければならない。対象は、あなたのクラスDCか呪文DCのいずれか高い方に対する@Check[will|against:class-spell]セーヴィング・スローを行う。</p>\n<hr />\n<p><strong>成功</strong> 対象は影響を受けず、24時間、一時的な完全耐性を得る。</p>\n<p><strong>失敗</strong> 対象は1分間@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態となる。</p>\n<p><strong>クリティカル失敗</strong> 対象は1分間@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態となる。</p>",
       "source": "Pathfinder Player Core"
     },
     "Influence Rumor": {
       "name": "うわさを操作する/Influence Rumor",
-      "description": "<p>あなたは少なくとも1日の休暇時間を費やして、噂の流れ、調子、あるいは内容を自分に有利なように操作しようとする。噂を意図する方向に変えるには@Check[diplomacy]判定に成功する必要がある。難易度はコミュニティの規模、住民の洞察力の相対的な高さ、そして他の噂屋の働きによってGMが決定するが、通常は小さな村では最低でもDC 15、町ではDC 20、都市ではDC 30、大都市ではDC 40程度になる。</p>",
+      "description": "<p>あなたは少なくとも1日のダウンタイムを費やし、自分に有利になるように噂の広まり方、論調、内容を操作する活動を行う。あなたが意図したとおりに噂を変化させるには、あなたは@Check[diplomacy]判定に成功する必要がある。難易度は、共同体の規模、住民の全般的な洞察力、他の噂を広める者たちの働きに基づいてGMが決定する。ただし、通常、小さな村ではDC 15、町ではDC 20、都市ではDC 30、大都市ではDC 40を下回らない。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Fight with Fear": {
       "name": "ファイト・ウィズ・フィアー/Fight with Fear",
-      "description": "<p><strong>誘発</strong> あなたの視界にいるクリーチャーがあなたに対して精神効果を使おうとするとき</p>\n<hr />\n<p><strong>効果</strong> 誘発したクリーチャーは意志セーヴを行わなければならず、その結果は以下の通りである。</p>\n<hr />\n<p><strong>成功</strong> クリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong> クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となり、あなたは誘発した精神効果に対する自分のセーヴまたはその他の防御に+2のステータスボーナスを得る。</p>\n<p><strong>クリティカル失敗</strong> クリーチャーは2の恐れている状態になり、あなたは誘発した精神効果の影響を受けない。</p>",
+      "description": "<p><strong>トリガー</strong> あなたが視認できるクリーチャーが、あなたに対して精神効果を使用する</p>\n<hr />\n<p><strong>効果</strong> トリガーとなったそのクリーチャーは意志セーヴを行わなければならない。その結果に応じて以下の効果が生じる。</p>\n<hr />\n<p><strong>成功</strong> そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong> そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となり、あなたはトリガーとなった精神効果に対するセーヴィング・スローまたはその他の防御に+2のステータスボーナスを得る。</p>\n<p><strong>クリティカル失敗</strong> そのクリーチャーは恐れている2状態となり、あなたはトリガーとなった精神効果の影響を受けない。</p>",
       "source": "Pathfinder Impossible Magic"
     },
     "Spin Tale": {
@@ -1223,7 +1223,7 @@
     },
     "One Moment till Glory": {
       "name": "ワン・モーメント・ティル・グローリー/One Moment till Glory",
-      "description": "<p>あなたは味方を鼓舞し、彼らを破滅の淵から勝利の瀬戸際へと引き戻す。オーラ内の各味方は、現在影響を受けていてセーヴを必要とする継続的な不利な効果または状態1つに対して、+2のステータスボーナスを得た新しいセーヴを直ちに行える。新しいセーヴの結果でその効果の帰結を決定せよ。ただし新しいセーヴの結果が元のセーヴより悪くなる場合は何も起こらない。各味方は特定の効果に対してこの恩恵を1度だけ受けられる。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.xHbMPpYEPwI0tmcV]{効果: ワン・モーメント・ティル・グローリー}</p>",
+      "description": "<p>あなたは味方を奮い立たせ、破滅の瀬戸際から勝利の目前へと導く。あなたのオーラ内の各味方は、現在自分に影響を及ぼしている、セーヴを必要とした持続中の有害な効果または状態1つに対して、+2のステータスボーナスを加えて即座に新たなセーヴィング・スローを行うことができる。新たなセーヴの結果を使用して、その効果の結果を決定する。ただし、新たなセーヴの結果が元のセーヴより悪くなる場合は、何も起こらない。各味方が同じ効果に対してこの恩恵を得ることができるのは、1回だけである。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.xHbMPpYEPwI0tmcV]{効果：ワン・モーメント・ティル・グローリー}</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Secure Disguises": {
@@ -1233,7 +1233,7 @@
     },
     "Manifest Realm": {
       "name": "マニフェスト・レルム/Manifest Realm",
-      "description": "<p><strong>使用制限</strong> 1時間に1回</p><hr /><p><strong>効果</strong> あなたは周囲の領域を汚染して自分の領域の顕現を作り、あなたを中心とした@Template[type:burst|distance:20]{半径20フィートの爆発}の範囲を生み出す。顕現した領域は敵にとって移動困難地形として扱われ、顕現領域内の敵は頑健セーヴに対して-1のペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.VrTaP6BcXo6sizn6]{効果: マニフェスト・レルム}</p>\n<p>その後のラウンドでは、あなたは各ラウンドにつき1回〈維持〉して顕現領域を維持でき、維持しない場合は顕現の半径が5フィート縮小する。</p>\n<p>あなたの領域は最大で1分間顕現し続け、あなたは顕現を〈解除〉できる。もし顕現の半径が0フィートに縮小するか、あなたが顕現の境界から100フィート以上離れて移動した場合、顕現は自動的に消滅する。</p>",
+      "description": "<p><strong>使用制限</strong> 1時間に1回</p><hr /><p><strong>効果</strong> あなたは周囲の範囲を堕落させ、あなたを中心とする@Template[type:burst|distance:20]{半径20フィートの爆発}内にあなたの領域を顕現させる。あなたが顕現させた領域は、あなたの敵にとって移動困難地形として扱われ、あなたの敵は、あなたが顕現させた領域内にいる間、頑健セーヴィング・スローに–1のペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.VrTaP6BcXo6sizn6]{効果：マニフェスト・レルム}</p>\n<p>あなたは以降のラウンドに、1ラウンドに1回、顕現させた領域に対して〈維持〉を行うことができる。あなたがそうしなかった場合、あなたが顕現させた領域の半径は5フィート減少する。</p>\n<p>あなたの領域は最大1分間顕現し続け、あなたは顕現させた領域に対して〈解除〉を行うことができる。あなたが顕現させた領域の半径が0フィートに減少するか、あなたが顕現させた領域の境界から100フィートを超えて離れた場合、あなたが顕現させた領域は自動的に〈解除〉される。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Bribe Contact": {
@@ -1253,18 +1253,18 @@
     },
     "Roaring Charge": {
       "name": "ロアリング・チャージ/Roaring Charge",
-      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたと分隊は大いに吠えて突進する。司令官の旗のオーラ内にいる全ての分隊員に合図を送る。これらの分隊員は反応として、観察している任意の敵に向かって自分の移動速度の最大2倍までを直接〈ストライド〉できる。</p>\n<p>この戦術での全ての移動が完了した後、分隊員の近く（各分隊員から10フィート以内）にいる任意の生物は、あなたのクラスのDCに対する@Check[will|against:commander|options:inflicts:frightened,inflicts:fleeing|traits:emotion,fear,incapacitation,mental]セーヴを行わなければならない。これは感情・恐怖・無力化・精神効果である。</p><hr /><p><strong>クリティカル成功</strong> いいえ効果。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}。</p>\n<p><strong>クリティカル失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}かつ@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、1 ラウンドの間続く。</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたとあなたの分隊は、すさまじい雄叫びを上げて一斉に突き進む。あなたは、あなたのコマンダーのバナーのオーラ内にいる分隊員全員に合図を送る。これらの分隊員は、リアクションとして、自身が視認しているいずれかの敵へまっすぐ向かって、自身の移動速度の2倍まで〈ストライド〉できる。</p>\n<p>この戦術による移動がすべて終わった時点で分隊員から10フィート以内にいるクリーチャーは、あなたのクラスDCに対する@Check[will|against:commander|options:inflicts:frightened,inflicts:fleeing|traits:emotion,fear,incapacitation,mental]セーヴを行わなければならず、結果は以下のとおりである。これは感情、恐怖、無力化、精神の効果である。</p><hr /><p><strong>クリティカル成功</strong> 効果はない。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Talon Stance": {
       "name": "タロン・スタンス/Talon Stance",
-      "description": "<p><strong>効果</strong> あなたは足の爪で広い弧を描く掃撃ができる、ゆるい構えに体を揺らす。行える〈ストライク〉は回転爪の素手攻撃のみになる。これらは@Damage[1d8[slashing]]ダメージを与え、格闘の種に属し、フィネス、薙ぎ払い、アンアームドのトレイトを持つ。回転爪の打撃を使うのに自由な手は必要ない。</p>",
+      "description": "<p><strong>効果</strong> あなたはゆったりとした構えで体を揺らし、足の爪で大きな弧を描くように薙ぎ払う。あなたが行うことのできる〈ストライク〉は、回転鉤爪の素手攻撃だけとなる。これらは@Damage[1d8[slashing]]ダメージを与え、剛腕の武器種に属し、フィネス、薙ぎ払い、素手のトレイトを持つ。あなたは回転鉤爪の〈ストライク〉を使用するために、空いている手を必要としない。</p>",
       "selfEffect": "構え: 鉤爪の構え",
       "source": "Pathfinder Howl of the Wild"
     },
     "Flash of Grandeur": {
       "name": "フラッシュ・オブ・グランジャー/Flash of Grandeur",
-      "description": "<p><strong>トリガー</strong> 敵があなたの味方にダメージを与え、両者があなたのチャンピオンのオーラ内にいるとき</p><hr /><p><strong>効果</strong> 威厳ある神聖な光があなたから放たれて敵を包む。味方は誘発されたダメージに対して、あなたのレベル + 2に等しい全ダメージへの耐性を得る。次の自分のターン終了時まで、攻撃者は@UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{リビーリング・ライト}の影響を受ける。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.DawVHfoPKbPJsz4k]{効果: チャンピオンズ・レジスタンス}</p>",
+      "description": "<p><strong>トリガー</strong> 敵があなたの味方にダメージを与え、その敵とその味方の両方があなたのチャンピオンのオーラ内にいる</p><hr /><p><strong>効果</strong> あなたから威厳に満ちたディバインの光がほとばしり、あなたの敵を包み込む。その味方はトリガーとなったダメージに対して、2 + あなたのレベルに等しい、すべてのダメージへの耐性を得る。次のあなたのターン終了時まで、攻撃者は@UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{リビーリング・ライト}の影響を受ける。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.DawVHfoPKbPJsz4k]{効果：チャンピオンの耐性}</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Psychic Defense": {
@@ -1274,12 +1274,12 @@
     },
     "Ready, Aim, Fire!": {
       "name": "レディ、エイム、ファイア！/Ready, Aim, Fire!",
-      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p> あなたは味方に遠隔攻撃の一斉射を合図する。敵を1体選び、指揮官のバナーのオーラ内にいる最大3人の部隊仲間に合図する。部隊仲間は〈扱う〉を行ってリロードをフリーアクションとして行い、反応としてその敵に対して遠隔の〈ストライク〉を行うことができる.</p><hr /><p><strong>特殊</strong> 部隊仲間のうちの誰かが射程が30フィート以上でダメージを与え、かつ発動に2以下のアクションしか必要としないキャントリップを知っているか準備している場合、そのキャントリップを対象の敵に発動して、この戦術で通常与えられる他のアクションの代わりに使用できる.</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたは味方に遠隔攻撃の一斉射撃を行うよう合図を送る。敵1体を選び、あなたのコマンダーのバナーのオーラ内の分隊員最大3名に合図を送る。あなたの分隊員たちは、フリーアクションとして〈扱う〉を行って再装填し、リアクションとしてその敵に遠隔の〈ストライク〉を行うことができる。</p><hr /><p><strong>特殊</strong> あなたの分隊員の誰かが、射程が30フィート以上で、ダメージを与え、発動に必要なアクション数が2以下のキャントリップを修得しているか準備している場合、その分隊員は、この戦術によって通常与えられる他のアクションを行う代わりに、その敵を対象としてそのキャントリップを発動できる。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Life Block": {
       "name": "ライフ・ブロック/Life Block",
-      "description": "<p><strong>トリガー</strong> 呪文の対象がダメージを受けるところである</p>\n<hr />\n<p><strong>効果</strong> 発動したダメージを10だけ軽減するが、あなたは5のヒットポイントを失う。たとえこれでダメージが0になっても、猛毒を持つマムシの牙による〈ストライク〉のようにダメージに付随する効果は依然として対象に適用される.</p>\n<hr />\n<p><strong>高位化 (+2)</strong> この反応はさらに10だけダメージを軽減し、あなたはさらに5のヒットポイントを失う。より少ないヒットポイントを失いたい場合、ダメージ軽減量と失うHPを、呪文の低ランク版が行える範囲まで減らすことを選べる（ただし呪文の実際のランクは下がらない）。</p>",
+      "description": "<p><strong>トリガー</strong> 呪文の対象がダメージを受けることになる</p>\n<hr />\n<p><strong>効果</strong> トリガーとなったダメージを10減少させるが、あなたは5ヒットポイントを失う。これによってダメージが0になった場合でも、対象は、バイパーの牙による〈ストライク〉の毒など、そのダメージに付随する効果を受ける。</p>\n<hr />\n<p><strong>高位化 (+2)</strong> このリアクションが減少させるダメージはさらに10増加し、あなたが失うヒットポイントもさらに5増加する。あなたが失うヒットポイントを少なくしたい場合、あなたは呪文の実際のランクを下げることなく、ダメージの減少量と失うHPを、この呪文のより低いランクで可能な量まで下げることを選択できる。</p>",
       "source": "Pathfinder Secrets of Magic"
     },
     "Expel Maelstrom": {
@@ -1289,7 +1289,7 @@
     },
     "Liberating Step": {
       "name": "リベレーティング・ステップ/Liberating Step",
-      "description": "<p><strong>トリガー</strong> 敵があなたの味方にダメージを与える、@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}、または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}し、両者があなたのチャンピオンのオーラ内にいるとき</p><hr /><p> あなたは味方を拘束から解放する.</p>\n<p>もしトリガーが味方がダメージを受けたことなら、その味方はトリガーとなったダメージに対して耐性を得る。その量は2 + あなたのレベルである.</p>\n<p>味方は拘束、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}、または@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}の効果から解放される試みをできる。彼らはセーヴを許すその効果に対して新たなセーヴを行うか、あるいはその効果から@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を行う（これをフリーアクションとして行う）。</p>\n<p>もし移動可能なら、その味方は逃げる必要がなくてもフリーアクションとして〈ステップ〉を行える.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.DawVHfoPKbPJsz4k]{効果: チャンピオンズ・レジスタンス}</p>",
+      "description": "<p><strong>トリガー</strong> 敵によってあなたの味方がダメージを受けるか、@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{つかまれた}状態または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束}状態となり、その敵とその味方の両方があなたのチャンピオンのオーラ内にいる</p><hr /><p>あなたは味方1体を拘束から解放する。</p>\n<p>トリガーが味方の受けたダメージであった場合、その味方はトリガーとなったダメージに対して、2 + あなたのレベルに等しい、すべてのダメージへの耐性を得る。</p>\n<p>その味方は、自分がつかまれた状態、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束}状態、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる原因となっている効果から抜け出すための行動を行うことができる。その味方は、そのような効果のうちセーヴを行えるもの1つに対して新たなセーヴを行うか、フリーアクションとして効果1つからの@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を行う。</p>\n<p>その味方が移動できる場合、その味方はフリーアクションとして〈ステップ〉を行うことができる。これは、その味方に脱出する必要がなかった場合でも行うことができる。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.DawVHfoPKbPJsz4k]{効果：チャンピオンの耐性}</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Goblin Jubilee": {
@@ -1299,7 +1299,7 @@
     },
     "Verdant Rest": {
       "name": "ヴァーダント・レスト/Verdant Rest",
-      "description": "<p>あなたは木やその他の非生物の植物に変身する。これは植物に変身するために@UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{ワン・ウィズ・プランツ}を使う効果と同様だが、あなたのACは30である。あなたはこの効果を〈解除〉して元に戻れる。自然の太陽光の下でこの姿で10分間休息すると、最大ヒットポイントの半分を回復する。もしこの形で日々の休息を取れば、休息は最大のヒットポイントまで回復させ、すべての非永続の@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗}、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}、および@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態を取り除き、さらに19レベル以下の毒と病気をすべて取り除く.</p>",
+      "description": "<p>あなたは樹木、またはクリーチャーではない他の植物に変身する。これは@UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{ワン・ウィズ・プランツ}を使用して植物に変身するのと同じ効果を持つが、あなたのACは30となる。あなたはこの効果を〈解除〉して元の姿に戻ることができる。あなたがこの形態で自然の陽光の下で10分間休息すると、あなたは自分の最大ヒットポイントの半分を回復する。あなたがこの形態で1日ごとの休息を取ると、その休息によってあなたのヒットポイントは最大まで回復し、永続的ではない@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗}状態、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態がすべて取り除かれる。さらに、19レベル以下の毒と病気もすべて取り除かれる。</p>",
       "source": "Pathfinder Player Core"
     },
     "Final Spite": {
@@ -1309,12 +1309,12 @@
     },
     "Mark the Center": {
       "name": "マーク・ザ・センター/Mark the Center",
-      "description": "<p>あなたは唇に手を当てて息を吐き、赤い魔除けの灰を半径@Template[type:cone|distance:15]の範囲に放つ。灰は範囲内の各敵の要所に1分間張り付く。灰で印されたクリーチャーが〈ストライク〉で命中してダメージを受けると、追加で4d6の精密か生命ダメージを受け（そのクリーチャーにとってより不利な方のダメージタイプを適用する）、その後印は消滅する。ダメージの種類はクリーチャーにとってより悪い方、すなわちGMの判断によってとする。あなたが13レベルに達し、その後は毎3レベルごとに、ダメージは1d6増加する.</p>",
+      "description": "<p>あなたは片手を口元に当てて息を吐き、@Template[type:cone|distance:15]に魔法を帯びた赤い灰を放つ。その灰は範囲内の各敵の急所に1分間付着する。灰で印を付けられたクリーチャーが〈ストライク〉によって命中を受け、ダメージを与えられたとき、そのクリーチャーは追加で4d6の精密ダメージまたは生命ダメージを受け、その後、そのクリーチャーの印は消える。ダメージ種別は、GMの判断によって、そのクリーチャーにとって不利な方となる。13レベル時と以降3レベルごとに、このダメージは1d6増加する。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "No Scar but This": {
       "name": "ノー・スカー・バット・ディス/No Scar but This",
-      "description": "<p>傷はほとんど跡もなく閉じる。あなたは@Damage[(ceil(@actor.level/2))d8[healing,vitality]|shortLabel]のヒットポイントを回復する。あなたが3レベルに達し、その後は毎2レベルごとに回復量が1d8増加する.</p>",
+      "description": "<p>あなたの傷は、ほとんど傷跡を残さずに塞がる。あなたは@Damage[(ceil(@actor.level/2))d8[healing,vitality]|shortLabel]ヒットポイントを回復する。3レベル時と以降2レベルごとに、この治癒量は1d8増加する。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Expeditious Inspection": {
@@ -1334,7 +1334,7 @@
     },
     "Disarming Interception": {
       "name": "ディスアーミング・インターセプション/Disarming Interception",
-      "description": "<p><strong>必要条件</strong> あなたは拳を受け流す構えをしている</p>\n<p><strong>トリガー</strong> あなたのリーチ内の敵が武器による〈ストライク〉であなたまたは味方を標的にしたとき</p><hr /><p><strong>効果</strong> あなたは敵が攻撃に使っている武器を@UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{〈ディスアーム〉}しようと試みる。あなたはこの〈ディスアーム〉判定に+2の恒常ボーナスを得る。判定に成功した場合、発動した攻撃は妨害される。もしその〈ディスアーム〉がクリティカル成功でかつ空いている手があるなら、対象のスペースに武器が落ちる代わりにそれを手で受け取ることができる.</p>",
+      "description": "<p><strong>必要条件</strong> あなたがパリィできる位置に拳を構えている</p>\n<p><strong>トリガー</strong> あなたのリーチ内にいる敵が、武器による〈ストライク〉であなたまたは味方を対象にする</p><hr /><p><strong>効果</strong> あなたは敵が攻撃に使用している武器に対して@UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{〈ディスアーム〉}を行う。あなたはこの〈ディスアーム〉判定に+2のステータスボーナスを得る。この判定に成功した場合、トリガーとなった攻撃は中断される。〈ディスアーム〉の結果がクリティカル成功で、あなたの片手が空いている場合、あなたは武器を対象のスペース内の地面に落とす代わりに、その武器を手で受け止めることができる。</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide"
     },
     "Discover": {
@@ -1344,7 +1344,7 @@
     },
     "Designate Ally": {
       "name": "デジグネート・アライ/Designate Ally",
-      "description": "<p>視認できる味方を1人選び、その者をあなたの指定味方にする。次の1分間、指定味方があなたに隣接していてあなたが意識状態にあるかぎり、指定味方は2の状況ボーナスをACおよび反応のセーヴに得る。常に1人だけ指定でき、新たに別の味方を指定すると前の味方はその恩恵を失う。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.uAWWAiuo5mSJSVY4]{効果: デジグネート・アライ}</p>",
+      "description": "<p>あなたが視認できる味方1体を選ぶ。その味方があなたの指定した味方となる。以後1分間、あなたの指定した味方があなたに隣接しており、あなたに意識がある間、その味方はACと反応セーヴィング・スローに+2の状況ボーナスを得る。あなたが同時に指定できる味方は1体だけであり、あなたが新たな味方を指定した場合、それまで指定されていた味方はすべての恩恵を失う。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.uAWWAiuo5mSJSVY4]{効果：デジグネート・アライ}</p>",
       "source": "Pathfinder Lost Omens Shining Kingdoms"
     },
     "Slayer's Identification": {
@@ -1463,7 +1463,7 @@
     },
     "Tactical Retreat": {
       "name": "タクティカル・リトリート/Tactical Retreat",
-      "description": "<p><strong>誘発</strong> あなたは怯えの状態を得る</p>\n<p><strong>使用制限</strong> 1時間に1回</p><hr /><p><strong>効果</strong> 用心が勇気に勝ると悟り、脅威から距離を取ることにする。あなたは次の自分のターン開始まで@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態を得て、〈ストライド〉する.</p>",
+      "description": "<p><strong>トリガー</strong> あなたが恐れている状態となる</p>\n<p><strong>使用制限</strong> 1時間に1回</p><hr /><p><strong>効果</strong> あなたは慎重さこそ勇気の大半を占めると悟り、脅威から距離を取ることを選ぶ。あなたは自分の次のターン開始時まで@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、〈ストライド〉を行う。</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide"
     },
     "Treat Poison": {
@@ -1483,18 +1483,18 @@
     },
     "Manifest Soulforged Armament": {
       "name": "マニフェスト・ソウルフォージド・アーマメント/Manifest Soulforged Armament",
-      "description": "<p><strong>必要条件</strong> ソウルフォージド武器またはソウルフォージド盾を召喚する場合、それを構えるための手が空いていること。ソウルフォージド鎧を召喚する場合、鎧を何も着用していないこと</p><hr /><p><strong>効果</strong> あなたに結び付けられたソウルフォージド武具を即座に構えるか、着用する。ソウルフォージド武具は、この効果を〈解除〉するまで顕現したままである.</p>\n<p>この能力を使うとき、1日につき1回、その武具のエッセンス形態を顕現できる。あなたはその武具のエッセンス・パワーを、それが解除されるまで得る。1分後、エッセンス形態の武具は自動的に解除される.</p>",
+      "description": "<p><strong>必要条件</strong> ソウルフォージド武器または盾を召喚する場合、あなたにはそれを構えるための空いた手がある。ソウルフォージド鎧を召喚する場合、あなたは鎧を着用していない</p><hr /><p><strong>効果</strong> あなたは即座に、あなたと結び付いたソウルフォージド武装を構えるか着用する。そのソウルフォージド武装は、あなたがこの効果に対して〈解除〉を行うまで顕現し続ける。</p>\n<p>あなたは1日に1回、この能力を使用するときに、その武装のエッセンス形態を顕現させることができる。あなたはその武装が〈解除〉されるまで、その武装のエッセンス・パワーを得る。1分後、エッセンス形態の武装は自動的に〈解除〉される。</p>",
       "source": "Pathfinder Impossible Magic"
     },
     "Unwavering Resilience": {
       "name": "アンウェーバリング・レジリエンス/Unwavering Resilience",
-      "description": "<p><strong>誘発</strong> あなたは毒、疾病、または精神効果に対するセーヴを試みようとしているが、まだ判定を振っていない。</p>\n<hr />\n<p>あなたは木の次元界の力に触れて、肉体と精神の強靭さを得る。誘発したセーヴに+1の状況ボーナスを得る。このセーヴでクリティカル成功すると、その成功により力づけられる：体中に一時的に花や新芽が芽生え、あなたはレベルに等しい数の一時的ヒットポイントを得る。これらの一時的ヒットポイントは1分間持続する。これらの一時的ヒットポイントが失われると、緑の成長は収まる。</p>",
+      "description": "<p><strong>トリガー</strong> あなたが毒、病気、精神の効果に対するセーヴィング・スローを行うが、あなたはまだロールしていない。</p>\n<hr />\n<p>あなたは木の次元界の力を引き出し、力と精神の強靱さを得る。あなたは、トリガーとなったセーヴに+1の状況ボーナスを得る。あなたがこのセーヴィング・スローにクリティカル成功したなら、あなたはその成功に力づけられる。花や若芽が一時的にあなたの全身から芽吹き、あなたは自分のレベルに等しい一時的ヒットポイントを得る。この一時的ヒットポイントは1分間持続する。この一時的ヒットポイントが失われると、青々とした草木は消えていく。</p>",
       "selfEffect": "効果: 不屈の回復力",
       "source": "Pathfinder #202: Severed at the Root"
     },
     "Coordinating Maneuvers": {
       "name": "コーディネーティング・マニューバーズ/Coordinating Maneuvers",
-      "description": "<p>味方チームは敵を不利な位置に誘い込むよう連携する。バナーのオーラ内にいるスクワッドメイト1人に合図する。対象のスクワッドメイトは直ちに〈ステップ〉をフリーアクションとして行える。その移動を相手の隣で終えた場合、その対象に対してリアクションとして@UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{〈位置をずらす〉}を試みられる。</p>",
+      "description": "<p>あなたのチームは、敵を不利な位置へ追い込むように動く。あなたは、あなたのバナーのオーラ内にいる分隊員1人に合図を送る。その分隊員は、フリーアクションとして即座に〈ステップ〉できる。その分隊員がこの移動を敵に隣接して終えたなら、その分隊員はリアクションとして、その対象に@UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{〈位置をずらす〉}を行うことができる。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Recall the Teachings": {
@@ -1504,7 +1504,7 @@
     },
     "Tactical Takedown": {
       "name": "タクティカル・テイクダウン/Tactical Takedown",
-      "description": "<p>あなたは敵を転倒させる連携動作を指示する。指揮官のバナーのオーラ内にいる最大2人のスクワッドメイトに合図する。各味方はリアクションとして移動速度の半分まで〈ストライド〉できる。もし両者がこの移動を敵の隣で終えた場合、その敵はあなたのクラスDCに対する@Check[reflex|against:commander|options:inflicts:prone]セーヴに成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}する。</p>",
+      "description": "<p>あなたは連携した機動を指揮し、敵を転倒させる。あなたのコマンダーのバナーのオーラ内にいる分隊員を最大2人まで選び、合図を送る。それらの味方はそれぞれ、リアクションとして自分の移動速度の半分まで〈ストライド〉できる。両者が同じ敵に隣接してこの移動を終えたなら、その敵はあなたのクラスDCに対する@Check[reflex|against:commander|options:inflicts:prone]セーヴを行わなければならず、成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "That's My Number": {
@@ -1524,17 +1524,17 @@
     },
     "Trench Digging": {
       "name": "トレンチ・ディギング/Trench Digging",
-      "description": "<p><strong>誘発</strong> あなたが強制移動を受けたとき</p>\n<hr />\n<p><strong>効果</strong> あなたは鉤爪スパイクを展開して地面を掘り返し、移動させられた各マスを移動困難地形にする。</p>",
+      "description": "<p><strong>トリガー</strong> あなたが強制移動を受ける</p>\n<hr />\n<p><strong>効果</strong> あなたは鉤爪のスパイクを展開して大地を掘り返し、強制移動であなたが通過する地面の各マスを移動困難地形にする。</p>",
       "source": "Pathfinder Howl of the Wild"
     },
     "Dutiful Retaliation": {
       "name": "デューティフル・リタリエーション/Dutiful Retaliation",
-      "description": "<p><strong>誘発</strong> あなたから15フィート以内の敵が〈ストライク〉であなたに命中してダメージを与えたとき。</p>\n<p><strong>必要条件</strong> あなたのアイドロンがあなたから15フィート以内にいること。</p><hr /><p><strong>効果</strong>あなたのアイドロンは本能的に幽体のエネルギーを閃かせ、あなたを傷つけようとした敵に反撃できるようになる。アイドロンは誘発した敵に対して、たとえその敵がアイドロンのリーチ内でなくても、近接の素手による〈ストライク〉を行う。</p>",
+      "description": "<p><strong>トリガー</strong> あなたから15フィート以内にいる敵が、あなたに〈ストライク〉を命中させ、あなたにダメージを与える</p>\n<p><strong>必要条件</strong> あなたのアイドロンがあなたから15フィート以内にいる</p><hr /><p><strong>効果</strong> あなたのアイドロンは本能的にエクトプラズムのエネルギーをきらめかせ、あなたに危害を加えた敵に反撃する。あなたのアイドロンはトリガーとなった敵に対して、近接の素手の〈ストライク〉を行う。その敵があなたのアイドロンのリーチ内にいなくても、この〈ストライク〉を行う。</p>",
       "source": "Pathfinder Impossible Magic"
     },
     "Shields Up!": {
       "name": "シールズ・アップ！/Shields Up!",
-      "description": "<p>あなたは味方に防御の準備を合図する。指揮官のバナーのオーラ内にいる全スクワッドメイトに合図し、それぞれが直ちにリアクションとして〈盾を構える〉できる。突き出し武器を携えているスクワッドメイトは、その武器を防御的に構えることで代替できる。</p><hr /><p><strong>特殊</strong> スクワッドメイトの誰かが@UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{シールド}のキャントリップを知っているか準備している場合、その者はこの戦術で通常与えられるアクションの代わりにリアクションとしてそのキャントリップを発動できる。</p>",
+      "description": "<p>あなたは味方に防御の準備をするよう合図を送る。あなたのコマンダーのバナーのオーラ内のすべての分隊員に合図を送る。各分隊員は即座に、リアクションとして〈盾を構える〉を行うことができる。パリィ武器を構えている分隊員は、代わりにリアクションとして、その武器を防御的に構えることができる。</p><hr /><p><strong>特殊</strong> あなたの分隊員の誰かが@UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{盾}キャントリップを修得しているか準備している場合、その分隊員は、この戦術によって通常与えられるアクションを行う代わりに、リアクションとしてそのキャントリップを発動できる。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Assume a Role": {
@@ -1544,12 +1544,12 @@
     },
     "Inscribe Shadow Pamor": {
       "name": "インスクライブ・シャドウ・パモール/Inscribe Shadow Pamor",
-      "description": "<p><strong>使用制限</strong> 1分に1回</p><hr /><p><strong>効果</strong> あなたは拳や武器を影に突き刺し、それを波紋のようなダマスク模様の暗闇で包む。次のアクションが〈ストライク〉である場合、影は攻撃とともに敵にまとわりついて視界を遮る。命中したとき、あなたの〈ストライク〉の対象は次の自分のターン開始まで@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態になる。対象は〈扱う〉アクションを使ってまとわりつく影を引きはがし、目が眩んだ状態を除去できる。クリティカルヒットの場合、影は特に頑固で引きはがせない。</p>",
+      "description": "<p><strong>使用制限</strong> 1分に1回</p><hr /><p><strong>効果</strong> あなたは自分の影に拳または武器を突き入れ、波打つダマスク模様のような闇でそれを包み込む。あなたの次のアクションが〈ストライク〉である場合、影はあなたの攻撃とともに敵にまとわりつき、その視界を遮る。命中した場合、あなたの〈ストライク〉の対象は、次のあなたのターン開始時まで@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。対象は〈扱う〉アクションを使用して、まとわりつく影を引きはがし、目が眩んだ状態を取り除くことができる。クリティカルヒットした場合、影はとりわけしつこくまとわりつき、引きはがすことができない。</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide"
     },
     "Recall Under Pressure": {
       "name": "リコール・アンダー・プレッシャー/Recall Under Pressure",
-      "description": "<p><strong>誘発</strong> 戦闘中にあなたが@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{〈思い出す〉}を行うとき</p>\n<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> 戦闘中に別のスキルで〈思い出す〉を振る代わりに、記憶は古い本で読んだ何かにフラッシュバックする。この〈思い出す〉判定は代わりにアカデミア《専門知識》判定で行う。思い出した情報が次の自分のターンまでに明らかに役立ちかつ正のエネルギーであった場合、無作為にハロウカードを1枚引く。士気が高まり、戦闘終了までのセーヴに+1のステータスボーナスを得るか、引いたカードが書物のスートだった場合は+2のステータスボーナスを得る。</p>",
+      "description": "<p><strong>トリガー</strong> あなたが戦闘中に@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{〈思い出す〉}を行う</p>\n<p><strong>使用制限</strong> 1日に1回</p>\n<hr />\n<p><strong>効果</strong> 戦闘中に別のスキルで〈思い出す〉のロールを行う代わりに、あなたの記憶に、古い本で読んだ何かが突然よみがえる。あなたは代わりに、今回の〈思い出す〉の判定をアカデミア《専門知識》判定で行う。あなたが思い出した情報が、あなたの次のターンまでに、明らかに役立ち、好ましい結果をもたらした場合、無作為にハロウ・カードを1枚引く。あなたは士気が高まることで、その戦闘エンカウントの残りの間、セーヴィング・スローに+1のステータスボーナスを得る。あなたが引いたカードが書物のスートだった場合、このステータスボーナスは+2となる。</p>",
       "selfEffect": "効果: プレッシャー下での想起",
       "source": "Pathfinder Stolen Fate Player's Guide"
     },
@@ -1580,7 +1580,7 @@
     },
     "Collect Spirit Remnant": {
       "name": "コレクト・スピリット・レムナント/Collect Spirit Remnant",
-      "description": "<p><strong>必要条件</strong> スピリットドウェリングを手に持っていること</p>\n<hr />\n<p><strong>効果</strong> スピリットドウェリングを、過去1分以内に幽霊、亡霊、またはその他の非実体アンデッドが破壊された地点にかざし、祈りや儀式の呪文を唱える。スピリットの残滓をスピリットドウェリングへと誘い込む。</p>",
+      "description": "<p><strong>必要条件</strong> あなたはスピリット・ドウェリングを持っている</p>\n<hr />\n<p><strong>効果</strong> あなたは、過去1分以内にハーント、ゴースト、または他の非実体のアンデッドが破壊された場所でスピリット・ドウェリングを掲げ、祈りを捧げるか儀式の呪文を唱える。あなたはスピリットの残滓をなだめて、自分のスピリット・ドウェリングに招き入れる。</p>",
       "source": "Pathfinder Book of the Dead"
     },
     "Devise a Stratagem": {
@@ -1612,7 +1612,7 @@
     },
     "Coiling Serpents": {
       "name": "コイリング・サーペンツ/Coiling Serpents",
-      "description": "<p>イコンで射程内の〈ストライク〉を行う。〈ストライク〉が命中した場合、目標はあなたのクラス DC に対する@Check[reflex|against:exemplar]セーヴに成功しなければならない。失敗すると矢は目標の周りに巻き付く多くの幽体の蛇に変化し、目標を@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}して、あなたのクラス DC に対する@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}の試行に成功するまで続けて拘束する。</p>",
+      "description": "<p>あなたのイコンで遠隔の〈ストライク〉を行う。その〈ストライク〉が命中した場合、対象はあなたのクラスDCに対する@Check[reflex|against:exemplar]セーヴを行わなければならない。失敗すると、矢は多数の霊妙なスネークに変化して対象に巻き付き、対象はあなたのクラスDCに対する@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}に成功するまで@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{動けない}状態となる。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Ringing Challenge": {
@@ -1740,18 +1740,18 @@
     },
     "Piranha Assault": {
       "name": "ピラニア・アサルト/Piranha Assault",
-      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>千の小さな噛み傷が、的確な一撃と同じく大きな敵を倒し得ると心得ている。指揮官の旗のオーラ内にいるクリーチャーを指定して全隊員に合図する。1分のあいだ、そのクリーチャーを攻撃してかつそのクリーチャーが耐性を持つ種類のダメージを与えたたびに、そのクリーチャーの耐性からあなたのレベルに等しい量を無視する。</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたは、1000回の小さな噛みつきも、的確な1回の命中と同じほど確実に、大きな敵を倒すことができると知っている。あなたのコマンダーのバナーのオーラ内のクリーチャー1体を指定し、すべての分隊員に合図を送る。1分間、各分隊員は、そのクリーチャーを攻撃し、そのクリーチャーが耐性を持つ種別のダメージを与えるたびに、あなたのレベルに等しい値だけ、そのクリーチャーの耐性を無視する。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Weaponsight": {
       "name": "ウェポンサイト/Weaponsight",
-      "description": "<p>目を閉じてウォーシャード武器に集中する。自分の目ではなく武器から世界を見ているかのように世界を知覚する。全方位を同時に見渡せるため側面を突かれることがない。武器を携えていない場合、ウォーシャード武器が自分と別の次元界にあるとこの能力は失敗する。このアクションの一部としてミシックポイントを消費すると、ウォーシャード武器越しに観察している間、視覚効果に対するセーヴをミシック習熟度で行う。武器越しの観察は最長1分、またはあなたがフリーアクションとして目を開けるまでのどちらか早い方まで続く。</p>",
+      "description": "<p>目を閉じ、あなたのウォーシャード武器に意識を集中する。あなたは自分の目を使う代わりに、武器の位置から観察しているかのように世界を知覚する。あなたはあらゆる方向を同時に見ることができるため、あなたを挟撃することはできない。あなたが自分の武器を持っていない場合、あなたのウォーシャード武器があなたとは異なる次元界にあるなら、この能力は失敗する。あなたがこのアクションの一環としてミシックポイントを1点消費すると、あなたは自分のウォーシャード武器を通して観察している間、視覚効果に対するセーヴィング・スローをミシック習熟度で行う。あなたは最大1分が経過するか、あなたがフリーアクションとして目を開くかの、いずれか早いほうまで、自分の武器を通して観察できる。</p>",
       "selfEffect": "効果: 武器の視界",
       "source": "Pathfinder #219: Lord of the Trinity Star"
     },
     "Break Them Down": {
       "name": "ブレイク・ゼム・ダウン/Break Them Down",
-      "description": "<p>敵はお前が削り出して射るだけの滓にすぎない。組み合わせ武器で近接の〈ストライク〉を行い、その後同じ敵に対して遠隔の〈ストライク〉を行う。モードを切り替える必要はない。近接の〈ストライク〉が命中した場合、遠隔の〈ストライク〉の攻撃ロールに+1の状況ボーナスを得る。各攻撃はマルチアタック・ペナルティの対象となるが、両方の攻撃を行うまではマルチアタック・ペナルティは増加しない。両方の〈ストライク〉が命中した場合、敵に追加で@Damage[2d6[bleed]]のダメージを与え、その持続する出血ダメージが終わるまでその敵は@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態になる。</p>",
+      "description": "<p>あなたの敵は、あなたが自らの伝説を削り出し、撃ち出すための屑にすぎない。あなたは複合武器を使い、同じ敵に対して近接の〈ストライク〉を1回行い、その後に遠隔の〈ストライク〉を1回行う。あなたは、このためにモードを切り替える必要はない。近接の〈ストライク〉が命中したなら、あなたは遠隔の〈ストライク〉の攻撃ロールに+1の状況ボーナスを得る。各攻撃はあなたのマルチアタック・ペナルティに数えるが、あなたが両方の攻撃を終えるまで、あなたのマルチアタック・ペナルティは増加しない。両方の〈ストライク〉が命中したなら、あなたはその敵に追加で@Damage[2d6[bleed]]ダメージを与え、その敵はこの継続出血ダメージが終わるまで@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>",
       "source": "Pathfinder Lost Omens Impossible Lands"
     },
     "Ghost Shot": {
@@ -1766,7 +1766,7 @@
     },
     "Strike, Breathe, Rend": {
       "name": "ストライク、ブリーズ、レンド/Strike, Breathe, Rend",
-      "description": "<p><strong>必要条件</strong> このターンの最後のアクションが@UUID[Compendium.pf2e.classfeatures.Item.ndSCXO9Dg57fmZIY]{ノーブル・ブランチ}での成功した〈ストライク〉であること。</p><hr /><p><strong>効果</strong> 接触の瞬間に武器に裂けるようなエネルギーの脈動を流す。〈ストライク〉の対象は、高貴の枝の武器のダメージダイスに等しい精神ダメージを受ける。これはストライキングルーンによる追加ダイスは含むが、特殊能力やプロパティルーン等によるものは含まない。</p>",
+      "description": "<p><strong>必要条件</strong> このターンのあなたの直前のアクションが、@UUID[Compendium.pf2e.classfeatures.Item.ndSCXO9Dg57fmZIY]{ノーブル・ブランチ}による成功した〈ストライク〉である</p><hr /><p><strong>効果</strong> あなたは命中の瞬間に、引き裂くようなエネルギーの波動を武器に流し込む。その〈ストライク〉の対象は、ノーブル・ブランチの武器ダメージ・ダイスに等しいスピリットダメージを受ける。これにはストライキング・ルーンによる追加ダイスはすべて含まれるが、特殊能力やプロパティルーンなどによる追加ダイスは含まれない。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Dragon Breath": {
@@ -1791,7 +1791,7 @@
     },
     "Cycle Elemental Stance": {
       "name": "サイクル・エレメンタル・スタンス/Cycle Elemental Stance",
-      "description": "<p><strong>必要条件</strong> あなたが元素スタンスのいずれかにいること。</p><hr /><p><strong>効果</strong> 〈ストライド〉または〈ステップ〉を行い、その後現在のものとは異なる元素スタンスに入る。</p>",
+      "description": "<p><strong>必要条件</strong> あなたはエレメンタルの構えのいずれかを取っている</p><hr /><p><strong>効果</strong> 〈ストライド〉または〈ステップ〉を行い、その後、現在取っているものとは異なるエレメンタルの構えに入る。</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide"
     },
     "Aegis of Envy": {
@@ -1801,7 +1801,7 @@
     },
     "Borrow an Arcane Spell": {
       "name": "呪文の借用/Borrow an Arcane Spell",
-      "description": "<p>あなたが呪文書から準備を行うアーケイン呪文の使い手であるなら、他人の呪文書から呪文を準備しようと試みることができる。GMは呪文のランクとレアリティに基づいて判定のためのDCを設定するが、通常は@UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]{〈呪文の修得〉}より少し容易である。</p>\n<hr />\n<p><strong>成功</strong> 借用した呪文を通常の呪文準備の一部として準備する。</p>\n<p><strong>失敗</strong> 呪文の準備に失敗するが、呪文スロットは別の呪文を準備するために残る。この呪文を再び準備しようとすることは、次に呪文を準備するときまでできない。</p>",
+      "description": "<p>あなたが呪文書を用いて呪文を準備するアーケインの呪文の使い手である場合、あなたは他者の呪文書から呪文の準備を行うことができる。GMはその呪文のランクとレアリティに基づいて判定のDCを設定する。通常、この判定は@UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]{〈呪文の修得〉}より少し容易である。</p>\n<hr />\n<p><strong>成功</strong> あなたは通常の呪文の準備の一環として、借りた呪文を準備する。</p>\n<p><strong>失敗</strong> あなたはその呪文の準備に失敗するが、その呪文スロットは別の呪文の準備に使用できるままである。あなたは次に呪文を準備するときまで、この呪文の準備を行うことができない。</p>",
       "source": "Pathfinder Player Core"
     },
     "Empower Breath": {
@@ -1811,12 +1811,12 @@
     },
     "Resist Elf Magic": {
       "name": "レジスト・エルフ・マジック/Resist Elf Magic",
-      "description": "<p><strong>トリガー</strong> あなたは魔法効果に対してセーヴを試みようとしているが、まだ振っていない。</p>\n<hr />\n<p>あなたの先祖から受け継いだ耐性が魔法から守る。トリガーされたセーヴに対して+1の状況ボーナスを得る。もしトリガー効果がアーケインである場合は、代わりに+2の状況ボーナスを得る。</p>",
+      "description": "<p><strong>トリガー</strong> あなたが魔法効果に対するセーヴィング・スローを行う際、まだロールを行っていない</p>\n<hr />\n<p>あなたが祖先から受け継いだ魔法への耐性が、あなたを守る。あなたはトリガーとなったセーヴィング・スローに+1の状況ボーナスを得る。トリガーとなった効果がアーケインである場合、あなたは代わりに+2の状況ボーナスを得る。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Bounce Away": {
       "name": "バウンス・アウェイ/Bounce Away",
-      "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<p><strong>トリガー</strong> 近接の〈ストライク〉が命中してあなたに殴打ダメージを与えた。</p><hr /><p><strong>効果</strong> トリガーとなった〈ストライク〉の殴打ダメージに対して、あなたはレベルに等しい耐性を得てから、移動速度の半分まで〈ストライド〉する。飛行速度を持っている場合は、ストライドの代わりに〈飛行〉できる。</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p>\n<p><strong>トリガー</strong> 近接の〈ストライク〉があなたに命中し、殴打ダメージを与える</p><hr /><p><strong>効果</strong> あなたはトリガーとなった〈ストライク〉による殴打ダメージに対し、あなたのレベルに等しい耐性を得る。その後、あなたは自分の移動速度の半分まで〈ストライド〉する。あなたに飛行移動速度がある場合、あなたは〈ストライド〉の代わりに〈飛行〉することができる。</p>",
       "source": "Pathfinder Lost Omens Draconic Codex"
     },
     "Repeat a Spell": {
@@ -1831,7 +1831,7 @@
     },
     "Amulet's Abeyance": {
       "name": "アミュレッツ・アベイアンス/Amulet's Abeyance",
-      "description": "<p><strong>トリガー</strong> あなたのエクスプロイト・ヴァルネラビリティの対象が、あなたまたはあなたから15フィート以内の味方にダメージを与えようとしている。</p>\n<p><strong>必要条件</strong> あなたはアミュレットの実装具を手に持ち、エクスプロイト・ヴァルネラビリティの恩恵を受けていること。</p><hr /><p>あなたは害を逸らすためにアミュレットを力強く差し出す。あなたか範囲内の対象味方（15フィート以内）は、トリガーされたダメージに対してすべてのダメージに対する耐性を得る。耐性は2＋あなたのレベルに等しい。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.90dTxPhFtbhK6Nv4]{効果: アミュレッツ・アベイアンス}</p>",
+      "description": "<p><strong>トリガー</strong> あなたの〈エクスプロイト・ヴァルネラビリティ〉の対象が、あなた、またはあなたから15フィート以内にいる味方にダメージを与えることになる。</p>\n<p><strong>必要条件</strong> あなたはアミュレットの祭具を持っており、〈エクスプロイト・ヴァルネラビリティ〉の恩恵を受けている。</p><hr /><p>あなたはアミュレットを力強く掲げ、危害を退ける。あなた、またはあなたから15フィート以内にいる対象の味方は、トリガーとなったダメージに対し、すべてのダメージへの耐性を得る。この耐性の値は2＋あなたのレベルに等しい。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.90dTxPhFtbhK6Nv4]{効果：アミュレッツ・アベイアンス}</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Mark for Death": {
