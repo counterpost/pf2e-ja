@@ -931,11 +931,11 @@
         },
         "SdvOPdD36kKFhSXc": {
           "name": "ウォード・コントラクト/Ward Contract",
-          "description": "<p>生存している契約デビルが所持している(角に掛けているものを含む)署名済みの契約書は、その契約デビル以外のすべてのクリーチャーからのダメージに対する完全耐性を持つ。契約デビルは、契約を破棄、無効化、または改変させるような精神効果に対する完全耐性を持つ。</p>"
+          "description": "<p>生存している契約デヴィルが所持している(角に掛けているものを含む)署名済みの契約書は、その契約デヴィル以外のすべてのクリーチャーからのダメージに対する完全耐性を持つ。契約デヴィルは、契約を破棄、無効化、または改変させるような精神効果に対する完全耐性を持つ。</p>"
         },
         "odPtrANIuNiSlgo5": {
           "name": "インファーナル・ウーンド/Infernal Wound",
-          "description": "<p>契約デビルの〈ストライク〉による傷は治癒に抵抗する。</p>\n<p>苦しんでいるクリーチャーに治癒魔法を使用しようとする呪文の使い手やアイテムは、まずその地獄の傷を打ち消そうと試みなければならない(DC 29)。それが打ち消されなかった場合、その治癒は効果を持たない。</p>"
+          "description": "<p>契約デヴィルの〈ストライク〉による傷は治癒に抵抗する。</p>\n<p>苦しんでいるクリーチャーに治癒魔法を使用しようとする呪文の使い手やアイテムは、まずその地獄の傷を打ち消そうと試みなければならない(DC 29)。それが打ち消されなかった場合、その治癒は効果を持たない。</p>"
         },
         "VhZJBu1NXWNgA9ey": {
           "name": "掴み"
@@ -3558,7 +3558,7 @@
         },
         "Vuf9BuaOfWRDE1dg": {
           "name": "リアクティヴ・ストライク(特殊)/Reactive Strike (Special)",
-          "description": "<p>ネッサリは、通常のトリガーに加え、自身のリーチ内にいるクリーチャーが精神集中アクションを使用した際にも、リアクティブな〈ストライク〉を行える。このデビルはトリガーとなった精神集中アクションを妨害することができ、その妨害はクリティカルヒットだけでなく、あらゆる命中時に発生する。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
+          "description": "<p>ネッサリは、通常のトリガーに加え、自身のリーチ内にいるクリーチャーが精神集中アクションを使用した際にも、リアクティブな〈ストライク〉を行える。このデヴィルはトリガーとなった精神集中アクションを妨害することができ、その妨害はクリティカルヒットだけでなく、あらゆる命中時に発生する。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
         },
         "lgo6Chb44AWipQBi": {
           "name": "絞め付け",
@@ -3577,8 +3577,8 @@
           "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:43]</p>\n<p><strong>最大持続時間</strong> 10ラウンド</p>\n<p><strong>第1段階</strong> @Damage[6d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[7d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[8d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗3}(1ラウンド)</p>"
         },
         "YpgcfJpD1jMhcu1X": {
-          "name": "シェイプ・デビルズ/Shape Devils",
-          "description": "<p>ネッサリは、600フィートの放射内にいる大量のオルトを、地獄の軍勢を増強するために、より強力なデビルへと作り変える。ネッサリは以下の表に記載された数のオルトを利用できなければならない。</p><table class=\"pf2e remaster\"><thead><tr><th>デビル レベル</th><th>オルトの数</th></tr></thead><tbody><tr><td>4以下</td><td>4</td></tr><tr><td>5-6</td><td>8</td></tr><tr><td>7-8</td><td>16</td></tr><tr><td>9-10</td><td>32</td></tr><tr><td>11-12</td><td>64</td></tr><tr><td>13-14</td><td>128</td></tr><tr><td>15-16</td><td>256</td></tr><tr><td>17-18</td><td>512</td></tr><tr><td>19-20</td><td>1,024</td></tr></tbody></table><p>ネッサリは1日につき100体のオルトを形成でき、11日間で最大1,100体まで形成できる。この方法で作成されたデビルはネッサリの支配下にあり、その命令に従う。ただし、作成されたネッサリや同等の力を持つ他のデビルは例外であり、常に独立している。その結果、仲間となるデビルを作成することを選ぶネッサリはほとんどいない。〈デビル形成〉アクティビティの終了時に、ネッサリは目的のデビルのレベルに対する信じがたい難易度の@Check[religion] 判定を行い、結果は以下の通りとなる。</p><hr /><p><strong>クリティカル成功</strong> ネッサリは集められたオルトから、1体ではなく2体のデビルを形成する。</p>\n<p><strong>成功</strong> ネッサリは目的のタイプとレベルのデビルを形成する。</p>\n<p><strong>失敗</strong> オルトから形成されたデビルは、意図したデビルより2レベル低い。</p>\n<p><strong>クリティカル失敗</strong> ネッサリはデビルの形成に失敗し、資源を浪費したとしてアークデビルの怒りを買う。</p>"
+          "name": "シェイプ・デヴィルズ/Shape Devils",
+          "description": "<p>ネッサリは、600フィートの放射内にいる大量のオルトを、地獄の軍勢を増強するために、より強力なデヴィルへと作り変える。ネッサリは以下の表に記載された数のオルトを利用できなければならない。</p><table class=\"pf2e remaster\"><thead><tr><th>デヴィル レベル</th><th>オルトの数</th></tr></thead><tbody><tr><td>4以下</td><td>4</td></tr><tr><td>5-6</td><td>8</td></tr><tr><td>7-8</td><td>16</td></tr><tr><td>9-10</td><td>32</td></tr><tr><td>11-12</td><td>64</td></tr><tr><td>13-14</td><td>128</td></tr><tr><td>15-16</td><td>256</td></tr><tr><td>17-18</td><td>512</td></tr><tr><td>19-20</td><td>1,024</td></tr></tbody></table><p>ネッサリは1日につき100体のオルトを形成でき、11日間で最大1,100体まで形成できる。この方法で作成されたデヴィルはネッサリの支配下にあり、その命令に従う。ただし、作成されたネッサリや同等の力を持つ他のデヴィルは例外であり、常に独立している。その結果、仲間となるデヴィルを作成することを選ぶネッサリはほとんどいない。〈デヴィル形成〉アクティビティの終了時に、ネッサリは目的のデヴィルのレベルに対する信じがたい難易度の@Check[religion] 判定を行い、結果は以下の通りとなる。</p><hr /><p><strong>クリティカル成功</strong> ネッサリは集められたオルトから、1体ではなく2体のデヴィルを形成する。</p>\n<p><strong>成功</strong> ネッサリは目的のタイプとレベルのデヴィルを形成する。</p>\n<p><strong>失敗</strong> オルトから形成されたデヴィルは、意図したデヴィルより2レベル低い。</p>\n<p><strong>クリティカル失敗</strong> ネッサリはデヴィルの形成に失敗し、資源を浪費したとしてアークデヴィルの怒りを買う。</p>"
         },
         "uT4KswZKvsTixIVs": {
           "name": "掴み強化"
@@ -7063,25 +7063,25 @@
         },
         "xvqAuoj6PiYh7fkw": {
           "name": "イージリー・ミスレッド/Easily Misled",
-          "description": "<p>フォレスト・トロールは、《欺瞞》判定に対する自身の《知覚》のDCに－4の状況ペナルティを受ける。</p>"
+          "description": "<p>フォレスト・トロルは、《欺瞞》判定に対する自身の《知覚》のDCに－4の状況ペナルティを受ける。</p>"
         },
         "50Meu5uWTOPYtMu6": {
           "name": "リジェネレーション20(電撃または火炎で停止)"
         },
         "aOSp9qgmlmphNocN": {
           "name": "フューリアス・フレイリング/Furious Flailing",
-          "description": "<p><strong>トリガー</strong>フォレスト・トロールが電撃または火炎ダメージを受けた。</p>\n<hr />\n<p><strong>効果</strong>トロールは自身のリーチ内にいるランダムなクリーチャーに対して爪による〈ストライク〉を行う。トロールが継続火炎ダメージを受けている場合、彼らはそれを除去するために@Check[flat|dc:15]を行う。</p>"
+          "description": "<p><strong>トリガー</strong>フォレスト・トロルが電撃または火炎ダメージを受けた。</p>\n<hr />\n<p><strong>効果</strong>トロルは自身のリーチ内にいるランダムなクリーチャーに対して爪による〈ストライク〉を行う。トロルが継続火炎ダメージを受けている場合、彼らはそれを除去するために@Check[flat|dc:15]を行う。</p>"
         },
         "hL2lPp4NV9CDYF29": {
           "name": "獲物を追いかける/Chase Prey",
-          "description": "<p>フォレスト・トロールは四つん這いで前方に突進し、ストライドを行ってから2回の爪の〈ストライク〉を行う。</p>"
+          "description": "<p>フォレスト・トロルは四つん這いで前方に突進し、ストライドを行ってから2回の爪の〈ストライク〉を行う。</p>"
         },
         "scw9HnbCVwAyFzok": {
           "name": "切り裂き",
           "description": "<p>爪</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Rend]</p>"
         }
       },
-      "name": "フォレスト・トロール/Forest Troll",
+      "name": "フォレスト・トロル/Forest Troll",
       "publicNotes": "<p>Forest trolls are gangly giants who stalk the fringes of civilization. They rely on their incredible strength to overpower foes with their vicious claws and toothy maws. These trolls stand anywhere from 12 to 16 feet tall, though they prefer to hunch for comfort and to lull foes into a false sense of security. Trolls are truly creatures of the forest, deeply linked in flesh and blood to the verdant habitats they consider their territory. In fact, when a forest troll is killed, their flesh turns into blackened lumps of charcoal, often still glowing with coals. Despite that, these creatures roam farther and wider than most of their kin, to the extent that they're the first creatures a common person thinks of when they hear the word \"troll.\"</p>\n<hr />\n<p>Slavering, cruel, invincible brutes: this is the villager's stock description for the dread monsters known as trolls. The roots of these stories are undoubtedly true. Trolls' flesh endlessly regrows, going so far as to sprout aberrant limbs or additional heads if not pruned, and a bottomless hunger is required to feed such unfettered growth. Even in the process of glutting themselves, however, trolls find opportunities to taunt their prey and inflict petty cruelties.</p>\n<p>A troll's ability to survive is so strong that they believe even the smallest scrap of flesh will slowly regenerate into a new form, suffering as all the powers of the land are gathered to revive them. Despite the pain, trolls speak of this unassailable vitality as a blessing from their creator. Few trolls have heard the laughter of demons who claim that creator cursed the trolls and cast them down from lofty heights, binding them so they could never rise again.</p>\n<p>Trolls prefer to remain solitary, keeping every scrap of food for themselves. In rare instances, an old and powerful troll comes to lead groups of trolls. Such warleaders possess enough cunning to lead their hordes in devastating raids and massacres, and their presence permanently alters the surrounding ecosystem. This link to their environment is an often misunderstood aspect of trollkind, and grows more acute with a troll's age and power. That's not to say trolls are valorous protectors of nature. They're vicious and territorial, and will blight their own territory forever if it means more to eat for a day.</p>"
     },
     "Bugbear Tormentor": {
@@ -8951,7 +8951,7 @@
         },
         "Wsl0Qe07OtlNGmr0": {
           "name": "サブサービエンス/Subservience",
-          "description": "<p>オートは自らの意志をほとんど持たないが、他のデビルは彼らを指揮することができる。非オートのデビルは、1回のアクションで、自身から60フィート以内にいるすべてのオートに命令を下すことができる。このアクションは聴覚および精神集中トレイトを持つ。デビルはオートが理解できる以下の命令のうち1つを選択し、オートはその命令に従う。この命令とその効果は、指揮者がオートの視界から外れたとき、同じまたは別のデビルによって新しい命令が下されたとき、あるいはオートが死亡したときに終了する。</p>\n<ul>\n<li><strong>攻撃</strong>オートは指揮者が指定した1体の対象を攻撃し、その対象に対する攻撃ロールに+1の状況ボーナスを得る。</li>\n<li><strong>〈防御態勢〉</strong>オートは指揮者の周囲を旋回し、近づいてくるあらゆるクリーチャーを攻撃する。オートは ACとセーヴに+1の状況ボーナスを得る。</li>\n<li><strong>回収</strong>オートは自身の移動速度に+10フィートの状況ボーナスを得て、指揮者が指定した物体や人物の確保を行う。オートは邪魔をするあらゆる者や物を攻撃する。</li>\n<li><strong>作業</strong>オートは指揮者に命じられた雑用を行う。\n\n</li>\n</ul>"
+          "description": "<p>オートは自らの意志をほとんど持たないが、他のデヴィルは彼らを指揮することができる。非オートのデヴィルは、1回のアクションで、自身から60フィート以内にいるすべてのオートに命令を下すことができる。このアクションは聴覚および精神集中トレイトを持つ。デヴィルはオートが理解できる以下の命令のうち1つを選択し、オートはその命令に従う。この命令とその効果は、指揮者がオートの視界から外れたとき、同じまたは別のデヴィルによって新しい命令が下されたとき、あるいはオートが死亡したときに終了する。</p>\n<ul>\n<li><strong>攻撃</strong>オートは指揮者が指定した1体の対象を攻撃し、その対象に対する攻撃ロールに+1の状況ボーナスを得る。</li>\n<li><strong>〈防御態勢〉</strong>オートは指揮者の周囲を旋回し、近づいてくるあらゆるクリーチャーを攻撃する。オートは ACとセーヴに+1の状況ボーナスを得る。</li>\n<li><strong>回収</strong>オートは自身の移動速度に+10フィートの状況ボーナスを得て、指揮者が指定した物体や人物の確保を行う。オートは邪魔をするあらゆる者や物を攻撃する。</li>\n<li><strong>作業</strong>オートは指揮者に命じられた雑用を行う。\n\n</li>\n</ul>"
         }
       },
       "name": "オート/Ort",
@@ -14532,21 +14532,21 @@
         },
         "zYvfnheP7qjnq8gj": {
           "name": "イージリー・ミスレッド",
-          "description": "<p>フォレスト・トロールは、《欺瞞》判定に対する自身の《知覚》DCに–4の状況ペナルティを受ける。</p>"
+          "description": "<p>フォレスト・トロルは、《欺瞞》判定に対する自身の《知覚》DCに–4の状況ペナルティを受ける。</p>"
         },
         "M4f06NOUIcSyQNr2": {
           "name": "リジェネレーション20(電撃または火炎で停止)/Regeneration 20 (Deactivated by Electricity or Fire)"
         },
         "sVBbOgkAz71v6dCn": {
           "name": "フューリアス・ロア/Furious Roar",
-          "description": "<p><strong>トリガー</strong>トロール・ウォーリーダーが電撃または火炎ダメージを受ける。</p>\n<hr />\n<p><strong>効果</strong>ウォーリーダーは自身の始原の咆哮を使用し、ダメージの発生源を認識している場合、それに向かって〈ストライド〉することができる。ウォーリーダーが継続火炎ダメージを受けている場合、それを取り除くために@Check[flat|dc:15]を行う。</p>"
+          "description": "<p><strong>トリガー</strong>トロル・ウォーリーダーが電撃または火炎ダメージを受ける。</p>\n<hr />\n<p><strong>効果</strong>ウォーリーダーは自身の始原の咆哮を使用し、ダメージの発生源を認識している場合、それに向かって〈ストライド〉することができる。ウォーリーダーが継続火炎ダメージを受けている場合、それを取り除くために@Check[flat|dc:15]を行う。</p>"
         },
         "XvzHmTTuESas7MeK": {
           "name": "リアクティヴ・ストライク"
         },
         "3wMfK5zZSqFhhTgs": {
           "name": "プライモーディアル・ロア/Primordial Roar",
-          "description": "<p>トロールのウォーリーダーは獣のような咆哮を放つ。@Template[emanation|distance:100]内のトロール以外の各クリーチャーは、@Check[will|dc:29]セーヴを行わなければならない。そのクリーチャーはその後、10分の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>"
+          "description": "<p>トロルのウォーリーダーは獣のような咆哮を放つ。@Template[emanation|distance:100]内のトロル以外の各クリーチャーは、@Check[will|dc:29]セーヴを行わなければならない。そのクリーチャーはその後、10分の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>"
         },
         "DCMczhMalqKEgAw0": {
           "name": "シェッド・アーマー/Shed Armor",
@@ -14554,10 +14554,10 @@
         },
         "2j4BTwMFwpBTqc1J": {
           "name": "スウィーピング・アクシズ/Sweeping Axes",
-          "description": "<p><strong>必要条件</strong>トロール・ウォーリーダーが2本のバトル・アクスを構えている</p>\n<hr />\n<p><strong>効果</strong>ウォーリーダーは、自身のリーチ内にいる各クリーチャーに対してバトル・アクスによる〈ストライク〉を行い、薙ぎ払いのボーナスが各攻撃に適用される。これらの攻撃は自身のマルチアタック・ペナルティに数えられるが、マルチアタック・ペナルティはすべての攻撃が終わるまで増加しない。</p>"
+          "description": "<p><strong>必要条件</strong>トロル・ウォーリーダーが2本のバトル・アクスを構えている</p>\n<hr />\n<p><strong>効果</strong>ウォーリーダーは、自身のリーチ内にいる各クリーチャーに対してバトル・アクスによる〈ストライク〉を行い、薙ぎ払いのボーナスが各攻撃に適用される。これらの攻撃は自身のマルチアタック・ペナルティに数えられるが、マルチアタック・ペナルティはすべての攻撃が終わるまで増加しない。</p>"
         }
       },
-      "name": "トロール・ウォーリーダー/Troll Warleader",
+      "name": "トロル・ウォーリーダー/Troll Warleader",
       "publicNotes": "<p>Long-lived trolls sometimes force their way through the twin distractions of hunger and pain to learn more about the world around them. To manage their regeneration, they learn to cover themselves in crude armor that slowly becomes integrated with the top layer of their flesh. Marked by this armor and aided by their superior wits, these warleaders gather a variety of trolls to serve them in raiding parties.</p>\n<p>The warleader presented here is a forest troll, but warleaders can be other types of trolls as well. Many of them are adapted to battle tactics that are best suited to their home environments.</p>\n<hr />\n<p>Slavering, cruel, invincible brutes: this is the villager's stock description for the dread monsters known as trolls. The roots of these stories are undoubtedly true. Trolls' flesh endlessly regrows, going so far as to sprout aberrant limbs or additional heads if not pruned, and a bottomless hunger is required to feed such unfettered growth. Even in the process of glutting themselves, however, trolls find opportunities to taunt their prey and inflict petty cruelties.</p>\n<p>A troll's ability to survive is so strong that they believe even the smallest scrap of flesh will slowly regenerate into a new form, suffering as all the powers of the land are gathered to revive them. Despite the pain, trolls speak of this unassailable vitality as a blessing from their creator. Few trolls have heard the laughter of demons who claim that creator cursed the trolls and cast them down from lofty heights, binding them so they could never rise again.</p>\n<p>Trolls prefer to remain solitary, keeping every scrap of food for themselves. In rare instances, an old and powerful troll comes to lead groups of trolls. Such warleaders possess enough cunning to lead their hordes in devastating raids and massacres, and their presence permanently alters the surrounding ecosystem. This link to their environment is an often misunderstood aspect of trollkind, and grows more acute with a troll's age and power. That's not to say trolls are valorous protectors of nature. They're vicious and territorial, and will blight their own territory forever if it means more to eat for a day.</p>"
     },
     "Dromaar Mountaineer": {

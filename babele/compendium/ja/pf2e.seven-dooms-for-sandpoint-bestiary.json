@@ -347,7 +347,7 @@
           "name": "コンポジット・ショートボウ"
         },
         "lKCBlYHM1b1jr4kU": {
-          "name": "デビルズ・ブレス/Devil's Breath",
+          "name": "デヴィルズ・ブレス/Devil's Breath",
           "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>昇華せし弟子は、手に持っている斬撃武器で自分の舌を切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:22|options:area-effect,damaging-effect]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[2d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[4d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[6d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによってシックンド1となり、煙によって1分の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
         },
         "QaupL7Xcp6m5YmUB": {
@@ -355,10 +355,10 @@
           "description": "<p>このクリーチャーの〈ストライク〉は、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のクリーチャーに対して追加で1d6の精密ダメージを与える。</p>"
         },
         "9PgsgSs2FeaigRls": {
-          "name": "サンドポイント・デビル・ロア/Sandpoint Devil Lore"
+          "name": "サンドポイント・デヴィル・ロア/Sandpoint Devil Lore"
         }
       },
-      "blurb": "サンドポイント・デビルの人間の信徒",
+      "blurb": "サンドポイント・デヴィルの人間の信徒",
       "name": "アセンデッド・ディサイプル/Ascended Disciple"
     },
     "The Watching Lords": {
@@ -476,13 +476,13 @@
       "items": {
         "dyzYm3GYzX3zWWr0": {
           "name": "硫黄の雲/Brimstone Cloud",
-          "description": "<p><strong>トリガー</strong> 生きているクリーチャーが穴の縁から10フィート以内に近づく。</p>\n<hr />\n<p><strong>効果</strong> 穴からサンドポイント・デビルの煙を帯びて燃え盛る幻影が立ち上るように現れ、硫黄の臭いがする煙の柱が部屋に立ち込める。エリア<strong>H6</strong>にいるすべてのクリーチャーは@Check[fortitude|dc:28]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態）となる。その後、この怪異はイニシアチブをロールする。</p>"
+          "description": "<p><strong>トリガー</strong> 生きているクリーチャーが穴の縁から10フィート以内に近づく。</p>\n<hr />\n<p><strong>効果</strong> 穴からサンドポイント・デヴィルの煙を帯びて燃え盛る幻影が立ち上るように現れ、硫黄の臭いがする煙の柱が部屋に立ち込める。エリア<strong>H6</strong>にいるすべてのクリーチャーは@Check[fortitude|dc:28]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態）となる。その後、この怪異はイニシアチブをロールする。</p>"
         }
       },
-      "routine": "<p>(1アクション；力術、火炎、オカルト)サンドポイント・デビルの煙を上げる幻視が穴の上に浮かび、火炎の翼を羽ばたかせ、頭を下げて部屋の中に火炎の@Template[cone|distance:30]を吐き出し、できるだけ多くのクリーチャーを標的にする。ガイストもこの火炎の爆発の標的になり得るが、その耐性が火炎に適用されることを忘れないこと。範囲内のすべてのクリーチャーは@Damage[7d6[fire]]ダメージを受ける(@Check[reflex|dc:28|basic|traits:fire,occult]セーヴ)。このセーヴィング・スローにクリティカル失敗したクリーチャーは、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態にもなる。この効果は感情、恐怖、精神のトレイトを持つ。</p>",
+      "routine": "<p>(1アクション；力術、火炎、オカルト)サンドポイント・デヴィルの煙を上げる幻視が穴の上に浮かび、火炎の翼を羽ばたかせ、頭を下げて部屋の中に火炎の@Template[cone|distance:30]を吐き出し、できるだけ多くのクリーチャーを標的にする。ガイストもこの火炎の爆発の標的になり得るが、その耐性が火炎に適用されることを忘れないこと。範囲内のすべてのクリーチャーは@Damage[7d6[fire]]ダメージを受ける(@Check[reflex|dc:28|basic|traits:fire,occult]セーヴ)。このセーヴィング・スローにクリティカル失敗したクリーチャーは、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態にもなる。この効果は感情、恐怖、精神のトレイトを持つ。</p>",
       "stealth": "<p>(エキスパート)</p>",
-      "name": "フィアー・オブ・ザ・デビル/Fear of the Devil",
-      "description": "<p>サンドポイント・デビルの煙と火炎の幻影が、悪臭を放つ煙の突風とともに穴から出現する。</p>",
+      "name": "フィアー・オブ・ザ・デヴィル/Fear of the Devil",
+      "description": "<p>サンドポイント・デヴィルの煙と火炎の幻影が、悪臭を放つ煙の突風とともに穴から出現する。</p>",
       "disable": "<p>@Check[diplomacy|dc:30](マスター)で、殺害された冒険者たちが残した不穏な恐怖をなだめて落ち着かせるか、あるいは@Check[religion|dc:30](マスター)で、守護の祈りによってこのハザードを妨害する(どちらかのスキルで2回成功すると、このハザードは無効化される)</p>"
     },
     "Flesh for the Hollow Star": {
@@ -716,8 +716,8 @@
           "name": "ショートソード/Shortsword"
         },
         "q9qnT4OPhxU6cbs9": {
-          "name": "デビルズ・カースト・ブレス/Devil's Cursed Breath",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ジョルダスは自身の舌を噛み切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:26|options:area-effect,damaging-effect]セーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[7d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[10d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって不調1状態となり、呪われる。犠牲者の火傷が完全に消えることはなく、呪われたクリーチャーは絶え間ない痛みからすべての攻撃に－2のステータスペナルティを受ける。治癒によって火傷の外見が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで解消される。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.khL2A1slsnufpJp4]{効果：デビルズ・カースド・ブレス}</p>"
+          "name": "デヴィルズ・カースト・ブレス/Devil's Cursed Breath",
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ジョルダスは自身の舌を噛み切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:26|options:area-effect,damaging-effect]セーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[7d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[10d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって不調1状態となり、呪われる。犠牲者の火傷が完全に消えることはなく、呪われたクリーチャーは絶え間ない痛みからすべての攻撃に－2のステータスペナルティを受ける。治癒によって火傷の外見が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで解消される。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.khL2A1slsnufpJp4]{効果：デヴィルズ・カースド・ブレス}</p>"
         }
       },
       "blurb": "男性のヒューマンのバード",
@@ -1133,14 +1133,14 @@
       "disable": "<p>扉の周囲に巧妙に隠されたトリガーのルーンを削り取るための@Check[thievery|dc:27](マスター)、または罠を打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4ランク、打ち消し DC23)</p>"
     },
     "Devil's Breath": {
-      "reset": "<p>デビルズ・ブレスは1時間後に自動的に再装填される。</p>",
+      "reset": "<p>デヴィルズ・ブレスは1時間後に自動的に再装填される。</p>",
       "items": {
         "DoFn41kj4boZ6xAp": {
           "name": "煙の吐息/Exhale Smoke",
-          "description": "<p><strong>トリガー</strong>ゴブリン以外のクリーチャーが、剥製のサンドポイント・デビルから10フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>剥製のサンドポイント・デビルが前方に突進し、顎を開け、血も凍るような遠吠えと悪臭を放つ灰色の煙を吐き出す。罠の南側(ピットへと通じる扉まで届く範囲)に向けられた@Template[cone|distance:30]の中にいるすべてのクリーチャーは、@Check[fortitude|dc:22|options:area-effect,inflicts:enfeebled]セーヴを行わなければならず、失敗すると1時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となり(クリティカル失敗の場合は8時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる)。</p>"
+          "description": "<p><strong>トリガー</strong>ゴブリン以外のクリーチャーが、剥製のサンドポイント・デヴィルから10フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>剥製のサンドポイント・デヴィルが前方に突進し、顎を開け、血も凍るような遠吠えと悪臭を放つ灰色の煙を吐き出す。罠の南側(ピットへと通じる扉まで届く範囲)に向けられた@Template[cone|distance:30]の中にいるすべてのクリーチャーは、@Check[fortitude|dc:22|options:area-effect,inflicts:enfeebled]セーヴを行わなければならず、失敗すると1時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となり(クリティカル失敗の場合は8時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる)。</p>"
         }
       },
-      "name": "デビルズ・ブレス",
+      "name": "デヴィルズ・ブレス",
       "description": "<p>剥製のモンスターは前方に突進し、遠吠えを上げ、悪臭を放つ煙を吐き出す。</p>",
       "disable": "<p>剥製の宝石の目を取り外すための@Check[thievery|dc:23]判定</p>"
     },
@@ -1418,14 +1418,14 @@
         },
         "cqrFa6Vv4ysyzmgT": {
           "name": "翼の乱舞/Wing Flurry",
-          "description": "<p>この偽のデビルの棘だらけの翼は、典型的な近接の選択肢を提供しないが、飛びながら敵を引っかいたり切り裂いたりするために使用できる。この翼のあるチュパカブラは、敵のスペースを@UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{〈すり抜ける〉}ことを試みる。そうする際、翼を猛烈に羽ばたかせ、その《軽業》判定に+2の状況ボーナスを得る。成功した場合、すり抜けたクリーチャーに@Damage[4d6[slashing]]ダメージを与える(クリティカル成功の場合は@Damage[8d6[slashing]]ダメージ)。</p>"
+          "description": "<p>この偽のデヴィルの棘だらけの翼は、典型的な近接の選択肢を提供しないが、飛びながら敵を引っかいたり切り裂いたりするために使用できる。この翼のあるチュパカブラは、敵のスペースを@UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{〈すり抜ける〉}ことを試みる。そうする際、翼を猛烈に羽ばたかせ、その《軽業》判定に+2の状況ボーナスを得る。成功した場合、すり抜けたクリーチャーに@Damage[4d6[slashing]]ダメージを与える(クリティカル成功の場合は@Damage[8d6[slashing]]ダメージ)。</p>"
         },
         "hegoW9J1eMFWn0I6": {
           "name": "掴み"
         }
       },
       "blurb": "チュパカブラの異能個体",
-      "name": "フォルス・デビル/False Devil",
+      "name": "フォルス・デヴィル/False Devil",
       "publicNotes": "<p>These notorious predators have an undeniable thirst for blood. Chupacabras prefer to prey upon the weak and slow, often hiding in wait and watching potential prey for long periods before attacking. Spry and stealthy, they most often make their homes in areas of high grass and protective rock, their slightly reflective scales allowing them to blend in well with such surroundings.</p>\n<p>Chupacabras prefer to eat lone travelers and farm animals (particularly goats), and leave little evidence of their presence apart from the grisly, blood-drained husks of their meals. Their tendency to stay out of sight combined with their naturally nocturnal activity often leads superstitious locals to conclude the worst, imagining that a particularly reckless vampire lives in the area.</p>\n<p>A typical chupacabra measures nearly 5-1/2 feet from its muzzle to the tip of its spiny tail, and it stands just under 4 feet tall. With their slight build and lightweight bones, most weigh close to 100 pounds. They mate rarely and only during the hottest months, with the females each producing a single egg that hatches into a tiny, dehydrated creature. The mother typically leaves helpless prey in her cave so the hatchling can immediately feed.</p>\n<p>Although chupacabras are typically solitary creatures, they have been known to form small gangs in bountiful areas. Members of these groups work well together, growing bold enough to attack larger animals, small herds, and otherwise more dangerous prey. Stories of chupacabras attacking travelers or laying siege to farmhouses typically stem from the hunting practices of such gangs. Regions where chupacabra activity like this is more common often have complex and colorful myths and tall tales about chupacabra capabilities or motive-and a few of the claims, such as that some chupacabras can fly, are all too true.</p>"
     },
     "Glorkus": {
@@ -1844,7 +1844,7 @@
           "name": "ショートボウ"
         },
         "uxi7mZBlBZgzITyC": {
-          "name": "デビルズ・カースト・ブレス",
+          "name": "デヴィルズ・カースト・ブレス",
           "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>アスメレリは自分の舌を噛み切り(@Damage[1[slashing]]のダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:24|options:area-effect,damaging-effect]のセーヴィング・スローを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[3d8[fire]|options:area-damage]のダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[6d8[fire]|options:area-damage]のダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[6d8[fire]|options:area-damage]のダメージを受け、火傷の激しい痛みによって不調1状態となり、さらに呪われる。犠牲者の火傷が完全に消えることはなく、呪われたクリーチャーは絶え間ない痛みによってすべての攻撃に–2のステータスペナルティを受ける。治癒によって火傷の見た目が変わったりペナルティが軽減されたりすることはないが、呪いを取り除くことで回復する。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.khL2A1slsnufpJp4]{効果:悪魔の呪いの息}</p>"
         },
         "zrZA50r5Dh8VELO4": {
@@ -1852,7 +1852,7 @@
           "description": "<p>アスメレリが次に行うアクションが、射程を持つ〈呪文の発動〉である場合、その呪文の射程を30フィート増加させる。</p>"
         },
         "fvcPV8pRjXHnp40l": {
-          "name": "サンドポイント・デビル・ロア/Sandpoint Devil Lore"
+          "name": "サンドポイント・デヴィル・ロア/Sandpoint Devil Lore"
         }
       },
       "blurb": "女性のハーフリングのソーサラー",
@@ -1897,15 +1897,15 @@
           "name": "ダガー"
         },
         "dyNhPooeY6ACzEdg": {
-          "name": "デビルズ・ブレス",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>デビルズ・ディサイプルは手に持っている斬撃武器で自身の舌を切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:18|options:area-effect,damaging-effect]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[1d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[2d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[4d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって不調1状態となり、さらに1分の間、煙によって@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
+          "name": "デヴィルズ・ブレス",
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>デヴィルズ・ディサイプルは手に持っている斬撃武器で自身の舌を切り(@Damage[1[slashing]]ダメージを受ける)、その後、燃え盛る煙の@Template[cone|distance:15]を吐き出す。範囲内の各クリーチャーは@Check[reflex|dc:18|options:area-effect,damaging-effect]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[1d8[fire]|options:area-damage]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[2d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは@Damage[4d8[fire]|options:area-damage]ダメージを受け、火傷の激しい痛みによって不調1状態となり、さらに1分の間、煙によって@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>"
         },
         "wLSyDiWVFxcv4ShC": {
-          "name": "サンドポイント・デビル・ロア/Sandpoint Devil Lore"
+          "name": "サンドポイント・デヴィル・ロア/Sandpoint Devil Lore"
         }
       },
       "blurb": "人間とハーフエルフの信者たち",
-      "name": "デビルズ・ディサイプル/Devil's Disciple"
+      "name": "デヴィルズ・ディサイプル/Devil's Disciple"
     },
     "Clockwork Serpent": {
       "items": {
