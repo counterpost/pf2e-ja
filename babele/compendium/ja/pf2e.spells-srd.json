@@ -795,7 +795,7 @@
       "time": "2"
     },
     "Hag's Fruit": {
-      "name": "ハッグズ・フルーツ/Hag's Fruit",
+      "name": "ハグズ・フルーツ/Hag's Fruit",
       "description": "<p>あなたは果物1つに、犠牲者を魔法の眠りに落とす呪いを込める。この呪文の持続時間中にその果物を最初に食べた者は、まどろみの呪いを受ける。この呪いのセーヴィング・スローDCには、あなたの呪文DCを使用する。</p>\n<hr />\n<p><strong>まどろみの呪い</strong> (呪い、無力化、死霊術、睡眠)</p>\n<p><strong>レベル</strong> 11</p>\n<hr />\n<p><strong>効果</strong> あなたは1ラウンドの間眠りに落ち、死んでいるように見える。クリティカル失敗の場合、この眠りは永続する。クリーチャーは、あなたが生きていると気づくには@Check[medicine|dc:30]判定に成功しなければならない。物音であなたが目覚めることはないが、あなたはダメージを受けると、この呪いに対する新たなセーヴィング・スローを行うことができる。</p>",
       "target": "非魔法の果実1つ",
       "range": "接触",
@@ -2664,7 +2664,7 @@
     },
     "Horrific Visage": {
       "name": "ホリフィック・ヴィサージ/Horrific Visage",
-      "description": "<p>あなたは一時的に自分の顔立ちをハッグの恐ろしい形相に変え、敵に恐怖を与える。範囲内の敵は意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>成功</strong>その敵は影響を受けない。</p>\n<p><strong>失敗</strong>その敵は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>その敵は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<hr />\n<p><strong>高位化 (5th)</strong>範囲内の敵は、成功で@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}、失敗で@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}、クリティカル失敗で@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}および1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。クリティカル成功の場合、それらは依然として影響を受けない。</p>",
+      "description": "<p>あなたは一時的に自分の顔立ちをハグの恐ろしい形相に変え、敵に恐怖を与える。範囲内の敵は意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>成功</strong>その敵は影響を受けない。</p>\n<p><strong>失敗</strong>その敵は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>その敵は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<hr />\n<p><strong>高位化 (5th)</strong>範囲内の敵は、成功で@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}、失敗で@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}、クリティカル失敗で@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}および1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。クリティカル成功の場合、それらは依然として影響を受けない。</p>",
       "time": "2"
     },
     "Lock": {
@@ -7060,7 +7060,7 @@
     },
     "Jealous Hex": {
       "name": "ジェラス・ヘックス",
-      "description": "<p>あなたはハッグ生来の嫉妬を引き出し、対象から最も優れた能力値を奪う。対象は、自身の最も高い能力値修正値に応じて不利な状態となる呪いを受ける。筋力(@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態)、敏捷力(@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態)、耐久力(@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗}状態)、または知力、判断力、魅力(@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態)である。同値の場合、そのクリーチャーは、同値の能力値に対応する状態のうちどれを受けるかを決める。対象は意志セーヴを行わなければならない。あなたの各ターンの開始時に、対象は再び意志セーヴを行うことができ、成功すると効果は終了する。</p><hr /><p><strong>成功</strong> 対象は影響を受けない。</p>\n<p><strong>失敗</strong> 状態の値は1である。</p>\n<p><strong>クリティカル失敗</strong> 状態の値は2である</p>",
+      "description": "<p>あなたはハグ生来の嫉妬を引き出し、対象から最も優れた能力値を奪う。対象は、自身の最も高い能力値修正値に応じて不利な状態となる呪いを受ける。筋力(@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態)、敏捷力(@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態)、耐久力(@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗}状態)、または知力、判断力、魅力(@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態)である。同値の場合、そのクリーチャーは、同値の能力値に対応する状態のうちどれを受けるかを決める。対象は意志セーヴを行わなければならない。あなたの各ターンの開始時に、対象は再び意志セーヴを行うことができ、成功すると効果は終了する。</p><hr /><p><strong>成功</strong> 対象は影響を受けない。</p>\n<p><strong>失敗</strong> 状態の値は1である。</p>\n<p><strong>クリティカル失敗</strong> 状態の値は2である</p>",
       "target": "1体のクリーチャー",
       "range": "30フィート",
       "duration": "1分",
@@ -8825,7 +8825,7 @@
     },
     "Blind Eye": {
       "name": "ブラインド・アイ",
-      "description": "<p>あなたは物体1つに魔法をかけ、魔法による観察に使用されるのを防ぐ。呪文構成要素ポーチや呪文の焦点具など、念視の呪文を発動するために使用する、魔法ではないアイテムにこの呪文を発動した場合、そのアイテムをその呪文の発動に使用することはできない。念視のために起動できる魔法のアイテム(@UUID[Compendium.pf2e.equipment-srd.Item.RM3SR1omNZfppZGl]{クリスタル・ボール（クリア・クォーツ）}や@UUID[Compendium.pf2e.equipment-srd.Item.ACa9QlFqdmW4s2Th]{ハッグ・アイ}など)に<em>ブラインド・アイ</em>を発動した場合、そのアイテムを念視の効果のために起動することはできない。レベルがブラインド・アイの呪文ランクの2倍以上の魔法のアイテムは、この方法では妨げられない。</p>",
+      "description": "<p>あなたは物体1つに魔法をかけ、魔法による観察に使用されるのを防ぐ。呪文構成要素ポーチや呪文の焦点具など、念視の呪文を発動するために使用する、魔法ではないアイテムにこの呪文を発動した場合、そのアイテムをその呪文の発動に使用することはできない。念視のために起動できる魔法のアイテム(@UUID[Compendium.pf2e.equipment-srd.Item.RM3SR1omNZfppZGl]{クリスタル・ボール（クリア・クォーツ）}や@UUID[Compendium.pf2e.equipment-srd.Item.ACa9QlFqdmW4s2Th]{ハグ・アイ}など)に<em>ブラインド・アイ</em>を発動した場合、そのアイテムを念視の効果のために起動することはできない。レベルがブラインド・アイの呪文ランクの2倍以上の魔法のアイテムは、この方法では妨げられない。</p>",
       "target": "1つのオブジェクト",
       "range": "接触",
       "duration": "次に日課の準備を行うまで",
