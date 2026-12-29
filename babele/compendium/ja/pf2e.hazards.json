@@ -178,7 +178,7 @@
       "stealth": "<p>(エキスパート)</p>",
       "name": "テレキネティック・スウォーム・トラップ/Telekinetic Swarm Trap",
       "description": "<p>念動術の魔力を宿した無害に見える飾りが三つ、部屋の物や部屋そのものの破片を引き寄せて回転する破片の雲にし、部屋のすべての生物を攻撃する。</p>",
-      "disable": "<p>@Check[thievery|dc:27|name:Take Apart Cloud|traits:action:disable-a-device] (マスター)でテレキネティック・クラウドを分解する、@Check[thievery|dc:32|name:Disable Telekinetic Decoration|traits:action:disable-a-device] (マスター)で念動力の装飾品をそれぞれ無効化する、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (6ランク; 打ち消し DC 30)で念動力の装飾品をそれぞれ打ち消す</p>"
+      "disable": "<p>@Check[thievery|dc:27|name:Take Apart Cloud|traits:action:disable-a-device] (エキスパート)でテレキネティック・クラウドを分解する、@Check[thievery|dc:32|name:Disable Telekinetic Decoration|traits:action:disable-a-device] (マスター)で念動力の装飾品をそれぞれ無力化する、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (6ランク; 打ち消しDC30)で念動力の装飾品をそれぞれ打ち消す</p>"
     },
     "Poisonous Mold": {
       "reset": "<p>完全に根絶(通常は酸または火炎を使用する)しない限り、そのカビは2週間かけて再生する。</p>",
@@ -277,7 +277,7 @@
       "stealth": "<p>(名人)を行い、遠くの物体が地面に激突する残響を聞く</p>",
       "name": "プラメティング・ドゥーム/Plummeting Doom",
       "description": "<p>4体の復讐に燃える霊が侵入者を捕らえ、近くにある高さ120フィートの崖の縁から投げ落とす。</p>",
-      "disable": "<p>@Check[athletics|dc:40|name:Forcefully Push Spirits Back] (訓練済み)で、霊たちが崖から突き落とされることを恐れるほど強く押し返す、あるいは@Check[religion|dc:40|name:Seal the Spirits] (達人)で、一時的に霊を封印する</p>"
+      "disable": "<p>@Check[athletics|dc:40|name:Forcefully Push Spirits Back] (訓練済み)で、霊たちが崖から突き落とされることを恐れるほど強く押し返す、あるいは@Check[religion|dc:40|name:Seal the Spirits] (エキスパート)で、一時的に霊を封印する</p>"
     },
     "Treacherous Scree": {
       "items": {
@@ -299,7 +299,7 @@
           "description": "<p><strong>トリガー</strong> クリーチャーがセンサーの検知範囲に入る。</p>\n<hr />\n<p><strong>効果</strong> 車輪が回転し始め、イニシアチブをロールする。</p>"
         }
       },
-      "routine": "<p>(2アクション)イニシアチブにおいて、この罠は1つ目のアクションを使用して回転し、その後停止する。車輪の回転が止まったときにどのセグメントが一番上になるかを決定するために1d6をロールする。車輪は2つ目のアクションを使用して、そのセグメントに記載された呪文(3レベル、DC 24、呪文攻撃修正+14)を再現する。この呪文の対象は、範囲内で最も近いクリーチャーを中心とするか、あるいはそのクリーチャーを含むものとする。必要であれば、この呪文の射程は100フィートに増加する。この罠によって発動される呪文はすべて秘術である。</p>\n<p><strong>1</strong> @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{スリープ}</p>\n<p><strong>2</strong> @UUID[Compendium.pf2e.spells-srd.Item.DCQHaLrYXMI37dvW]{パラライズ}</p>\n<p><strong>3</strong> @UUID[Compendium.pf2e.spells-srd.Item.9AAkVUCwF6WVNNY2]{ライトニング・ボルト}（100フィート直線）</p>\n<p><strong>4</strong> @UUID[Compendium.pf2e.spells-srd.Item.VosLNn2M8S7JH67D]{ブラインドネス}</p>\n<p><strong>5</strong> @UUID[Compendium.pf2e.spells-srd.Item.thAHF1zxNplLCJPO]{コースティック・ブラスト}</p>\n<p><strong>6</strong> @UUID[Compendium.pf2e.spells-srd.Item.J7Y7tl0bbdz7TcCc]{エンフィーブル}</p>",
+      "routine": "<p>(2アクション)イニシアチブにおいて、このトラップは1つ目のアクションを使用して回転し、その後停止する。車輪の回転が止まったときにどのセグメントが一番上になるかを決定するために1d6をロールする。車輪は2つ目のアクションを使用して、そのセグメントに記載された呪文(3ランク、DC 24、呪文攻撃修正値+14)を再現する。この呪文の対象は、範囲内で最も近いクリーチャーを中心とするか、あるいはそのクリーチャーを含むものとする。必要であれば、この呪文の射程は100フィートに増加する。このトラップによって発動される呪文はすべてアーケインである。</p>\n<p><strong>1</strong> @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{スリープ}</p>\n<p><strong>2</strong> @UUID[Compendium.pf2e.spells-srd.Item.DCQHaLrYXMI37dvW]{パラライズ}</p>\n<p><strong>3</strong> @UUID[Compendium.pf2e.spells-srd.Item.9AAkVUCwF6WVNNY2]{ライトニング・ボルト}（100フィート直線）</p>\n<p><strong>4</strong> @UUID[Compendium.pf2e.spells-srd.Item.VosLNn2M8S7JH67D]{ブラインドネス}</p>\n<p><strong>5</strong> @UUID[Compendium.pf2e.spells-srd.Item.thAHF1zxNplLCJPO]{コースティック・ブラスト}</p>\n<p><strong>6</strong> @UUID[Compendium.pf2e.spells-srd.Item.J7Y7tl0bbdz7TcCc]{エンフィーブル}</p>",
       "stealth": "<p>(エキスパート)で魔法のセンサーを感知する；（魔法のセンサーの）判定難易度（DC）が0であることに気づく</p>",
       "name": "ホイール・オブ・ミザリー/Wheel Of Misery",
       "description": "<p>壁にはめ込まれた華やかな車輪(6つのセグメントに分かれており、それぞれに色付きのルーンが刻まれている)は、その正面100フィート以内にいるクリーチャーを検知する魔法のセンサーによって制御されている。</p>",
@@ -444,7 +444,7 @@
       "stealth": "<p>(レジェンダリー)</p>",
       "name": "バンシー・シンフォニー/Banshee's Symphony",
       "description": "<p>魔法的に伝染する<em>バンシーの嘆き</em>呪文が、不可視でミイラ化したエルフの喉頭に閉じ込められている。</p>",
-      "disable": "<p>@Check[thievery|dc:42|name:Pierce Larynx|traits:action:disable-a-device] (マスター)で不可視の喉頭を正確に貫き、罠が作動する前に魔法を少量ずつ解放する。あるいは@Check[thievery|dc:44|name:Deconstruct Larynx|traits:action:disable-a-device] (レジェンダリー)を3回行い、罠が作動している間に喉頭を分解して呪文を引き裂く。もしくは呪文 DC 38 (9レベル)で罠が作動する前に<em>バンシーの嘆き</em>を打ち消す。</p>"
+      "disable": "<p>@Check[thievery|dc:42|name:Pierce Larynx|traits:action:disable-a-device] (マスター)で不可視の喉頭を正確に貫き、トラップが作動する前に魔法を少量ずつ解放する。あるいは@Check[thievery|dc:44|name:Deconstruct Larynx|traits:action:disable-a-device] (レジェンダリー)を3回行い、トラップが作動している間に喉頭を分解して呪文を引き裂く。もしくは呪文DC38 (9レベル)でトラップが作動する前に<em>ウェイル・オブ・ザ・バンシー</em>を打ち消す。</p>"
     },
     "Insistent Privacy Fence": {
       "reset": "<p>この罠は1分後に無効化されリセットされる。</p>",
@@ -480,11 +480,11 @@
           "description": "<p><strong>トリガー</strong>生きているクリーチャーが、かつての火災の犠牲者の遺骸から10フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>火災の過去の犠牲者が受けた苦痛の記憶が、トリガーとなったクリーチャーの精神を襲う。そのクリーチャーは@Check[will|dc:25]セーヴを行わなければならず、その後ハーントがイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調3}状態となり、そのハーントの範囲内に留まっている間およびその後3ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
         }
       },
-      "routine": "<p>(1アクション)ファントムの炎が怨念の宿る区域全体に猛威を振るい、区域内の各生きているクリーチャーに@Damage[4d6[fire]]ダメージを与える (@Check[will|dc:23|basic]セーヴ)。区域内のアンデッドのクリーチャーは、次のラウンドの間、炎を吹き込まれる。それらは火炎のトレイトと火炎に対する完全耐性を獲得し、すべての攻撃が追加で@Damage[1d6[fire]]ダメージを与える。区域内の物体は影響を受けない。</p>",
+      "routine": "<p>(1アクション)ファントムの炎がハーントの区域全体に猛威を振るい、区域内の各生きているクリーチャーに@Damage[4d6[fire]]ダメージを与える (@Check[will|dc:23|basic]セーヴ)。区域内のアンデッドクリーチャーは、次のラウンドの間、炎を吹き込まれる。それらは火炎のトレイトと火炎に対する完全耐性を獲得し、すべての攻撃が追加で@Damage[1d6[fire]]ダメージを与える。区域内の物体は影響を受けない。</p>",
       "stealth": "<p>(エキスパート)</p>",
       "name": "エターナル・フレイム/Eternal Flame",
       "description": "<p>荒れ狂う幽霊の業火が何もない空間から発生し、その範囲内にいるすべてのアンデッド・クリーチャーを強化する。このハーントは多くの場合、恐ろしい事故であれ意図的な処刑であれ、焼死した3人のグループの焦げた遺骸から発生し、彼らの復讐を果たされていない魂が怒りで燃え盛っている。</p>",
-      "disable": "<p>@Check[diplomacy|dc:27|name:Calm the Spirit's Rage] (達人)で3体の霊のうち1体の怒りを一時的に鎮めるか、@Check[religion|dc:30|name:Exorcise Spirit] (訓練済み)で霊のうち1体を祓う。怨念を無力化するには合計3回の成功が必要である。</p>"
+      "disable": "<p>@Check[diplomacy|dc:27|name:Calm the Spirit's Rage] (エキスパート)で3体の霊のうち1体の怒りを一時的に鎮めるか、@Check[religion|dc:30|name:Exorcise Spirit] (訓練済み)で霊のうち1体を祓う。ハーントを無力化するには合計3回の成功が必要である。</p>"
     },
     "Drowning Pit": {
       "hpDetails": "スパウト硬度8、スパウト HP 32 (BT 16)",
@@ -669,7 +669,7 @@
       },
       "stealth": "<p>(訓練済み)</p>",
       "name": "ポイズンド・ロック/Poisoned Lock",
-      "description": "<p>バネ仕掛けの毒針が、錠前の鍵穴の近くに隠されている。この罠を解除または破壊しても、錠前は解除または破壊されない。</p>",
+      "description": "<p>バネ仕掛けの毒針が、錠前の鍵穴の近くに隠されている。このトラップを無力化または破壊しても、錠前は無力化または破壊されない。</p>",
       "disable": "<p>@Check[thievery|dc:17|name:Disarm Lock Trap|traits:mechanical,trap](訓練済み)をばね機構に対して行う</p>"
     },
     "Snowfall": {
