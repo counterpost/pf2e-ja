@@ -9770,7 +9770,7 @@
     },
     "Delay Trap": {
       "name": "ディレイ・トラップ/Delay Trap",
-      "description": "<p><strong>トリガー</strong>あなたのリーチ内の罠が作動した。</p>\n<hr />\n<p>あなたは罠の効果を遅らせるために、その動作を妨害しようとする。その罠に対して、通常のアクションの結果の代わりに以下の結果を用いて、@UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{〈装置無力化〉}を行うための《盗賊術》判定を行う。</p>\n<hr />\n<p><strong>クリティカル成功</strong>あなたは罠が作動するのを防ぐか、あるいは作動をあなたの次のターンの開始時または終了時まで遅らせる。</p>\n<p><strong>成功</strong>上記と同様だが、GMがあなたにとってより悪い方を選択する。</p>\n<p><strong>失敗</strong>効果なし。</p>\n<p><strong>クリティカル失敗</strong>あなたは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となるあなたの次のターン開始時まで。</p>",
+      "description": "<p><strong>トリガー</strong>あなたのリーチ内の罠が作動した。</p>\n<hr />\n<p>あなたは罠の効果を遅らせるために、その動作を妨害しようとする。その罠に対して、通常のアクションの結果の代わりに以下の結果を用いて、@UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{〈装置無力化〉}を行うための《盗賊術》判定を行う。</p>\n<hr />\n<p><strong>クリティカル成功</strong>あなたは罠が作動するのを防ぐか、あるいは作動をあなたの次のターンの開始時または終了時まで遅らせる。</p>\n<p><strong>成功</strong>上記と同様だが、GMがあなたにとってより悪い方を選択する。</p>\n<p><strong>失敗</strong>効果なし。</p>\n<p><strong>クリティカル失敗</strong>あなたは、あなたの次のターン開始時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>",
       "source": "Pathfinder Player Core"
     },
     "Helpful Poppet": {
@@ -9974,7 +9974,7 @@
     },
     "Unbalancing Appearance": {
       "name": "アンバランシング・アピアランス/Unbalancing Appearance",
-      "description": "<p><strong>必要条件</strong>あなたのリーチ内にいるクリーチャーがあなたに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態であり、かつあなたがそのクリーチャーから@UUID[Compendium.pf2e.conditionitems.Item.9evPzg9E6muFcoSk]{気が付かれていない}である。</p><hr /><p>影から攻撃する時、あなたの敵はバランスを崩す。そのクリーチャーに対して近接の〈ストライク〉を行う。あなたの〈ストライク〉が命中した場合、対象はあなたのターンの残り時間中、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のままとなり、さらに@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態(クリティカルヒットの場合は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態)となるあなたの次のターン開始時まで。</p>",
+      "description": "<p><strong>必要条件</strong>あなたのリーチ内にいるクリーチャーがあなたに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態であり、かつあなたがそのクリーチャーから@UUID[Compendium.pf2e.conditionitems.Item.9evPzg9E6muFcoSk]{気が付かれていない}である。</p><hr /><p>影から攻撃する時、あなたの敵はバランスを崩す。そのクリーチャーに対して近接の〈ストライク〉を行う。あなたの〈ストライク〉が命中した場合、対象はあなたのターンの残り時間中、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のままとなり、さらにあなたの次のターン開始時まで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態(クリティカルヒットの場合は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態)となる。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -10503,7 +10503,7 @@
     },
     "Called Shot": {
       "name": "コールド・ショット/Called Shot",
-      "description": "<p>あなたは敵の体の特定の部位を狙って弱らせる。狙う敵の体の部位を宣言し、遠隔武器による〈ストライク〉を行う。命中してダメージを与えた場合、対象は狙った部位に応じて以下の効果のうち1つを受ける。より変わった体の構造を持つクリーチャーを攻撃する場合、GMは記載された効果を目安として使うべきである—たとえば、クリーチャーが攻撃に触手を使うなら、その触手に“腕”の効果を適用する。</p><ul><li><strong>腕</strong>対象はあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。クリティカルヒットの場合、対象は1分間の@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態にもなる。</li><li><strong>頭</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}あなたの次のターン終了時まで。クリティカルヒットの場合、さらに@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}で1分も受ける。</li><li><strong>脚</strong>対象はスピードに–10フィートのステータスペナルティを受けるあなたの次のターン終了時まで。クリティカルヒットの場合、さらにスピードに–5フィートのペナルティを1分受ける。</li><li><strong>翼</strong>対象が翼を使って飛んでいる場合、すぐに20フィート落下するか、クリティカルヒットの場合、40フィートで落下する。落下は徐々に進行するため、対象が地面に衝突しても、落下によるダメージは受けない。</li></ul><p>@UUID[Compendium.pf2e.feat-effects.Item.9yDGgsjW3vTZt0ez]{効果: コールド・ショット}</p>",
+      "description": "<p>あなたは敵の体の特定の部位を狙って弱らせる。狙う敵の体の部位を宣言し、遠隔武器による〈ストライク〉を行う。命中してダメージを与えた場合、対象は狙った部位に応じて以下の効果のうち1つを受ける。より変わった体の構造を持つクリーチャーを攻撃する場合、GMは記載された効果を目安として使うべきである—たとえば、クリーチャーが攻撃に触手を使うなら、その触手に“腕”の効果を適用する。</p><ul><li><strong>腕</strong>対象はあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。クリティカルヒットの場合、対象は1分間の@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態にもなる。</li><li><strong>頭</strong>対象はあなたの次のターン終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる。クリティカルヒットの場合、さらに@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態にも1分間なる。</li><li><strong>脚</strong>対象はあなたの次のターン終了時まで、すべての移動速度に–10フィートのステータスペナルティを受ける。クリティカルヒットの場合、さらにスピードに–5フィートのペナルティを1分受ける。</li><li><strong>翼</strong>対象が翼を使って飛んでいる場合、すぐに20フィート落下するか、クリティカルヒットの場合、40フィートで落下する。落下は徐々に進行するため、対象が地面に衝突しても、落下によるダメージは受けない。</li></ul><p>@UUID[Compendium.pf2e.feat-effects.Item.9yDGgsjW3vTZt0ez]{効果: コールド・ショット}</p>",
       "source": "Pathfinder Guns & Gears"
     },
     "Shift the Little Ones": {
@@ -12990,7 +12990,7 @@
     },
     "Living for the Applause": {
       "name": "リビング・フォー・ジ・アプローズ/Living for the Applause",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong> 観客がいる戦闘エンカウント中に、あなたが0ヒットポイント(ただし即座に死亡はしない)まで減少する。</p>\n<hr />\n<p>あなたを応援する観客がいる限り、何ものもあなたを止めることはできない。その注目はあなたを再活性化させ、気絶するのを防ぐ。あなたは1ヒットポイントの状態で踏みとどまり、あなたの@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}状態が1増加する。</p>\n<p>加えて、@Check[performance|dc:@self.dc] 判定を行うこと。そのDCはGMが決定するが、通常はあなたのレベルに対する標準的なDCか、観客に対して@UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{〈印象の改善〉}を行うためのDCのいずれか高い方となる。成功すると、観客はあなたの復活に拍手喝采し、敵を大いに落胆させる。もし対戦相手がとどめの一撃を放った場合、観客のリアクションを気にかけることで、あなたはACに+1の状況ボーナスを得るあなたの次のターン終了時まで。クリティカル成功すると、あなたはリビング・フォー・ジ・アプローズの1日1回の使用回数を消費せず、同じ日にそのリアクションをもう一度使用できる。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.YMdRmEcOlM3uU9Em]{効果: リビング・フォー・ジ・アプローズ}</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong> 観客がいる戦闘エンカウント中に、あなたが0ヒットポイント(ただし即座に死亡はしない)まで減少する。</p>\n<hr />\n<p>あなたを応援する観客がいる限り、何ものもあなたを止めることはできない。その注目はあなたを再活性化させ、気絶するのを防ぐ。あなたは1ヒットポイントの状態で踏みとどまり、あなたの@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}状態が1増加する。</p>\n<p>加えて、@Check[performance|dc:@self.dc] 判定を行うこと。そのDCはGMが決定するが、通常はあなたのレベルに対する標準的なDCか、観客に対して@UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{〈印象の改善〉}を行うためのDCのいずれか高い方となる。成功すると、観客はあなたの復活に拍手喝采し、敵を大いに落胆させる。対戦相手がとどめの一撃を放った場合の観客の反応を気にかけることで、あなたは、あなたの次のターン終了時まで、ACに+1の状況ボーナスを得る。クリティカル成功すると、あなたはリビング・フォー・ジ・アプローズの1日1回の使用回数を消費せず、同じ日にそのリアクションをもう一度使用できる。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.YMdRmEcOlM3uU9Em]{効果: リビング・フォー・ジ・アプローズ}</p>",
       "source": "Pathfinder Lost Omens Firebrands",
       "prerequisites": [
         {
@@ -19651,7 +19651,7 @@
     },
     "Mesmerizing Gaze": {
       "name": "メズマライジング・ゲイズ/Mesmerizing Gaze",
-      "description": "<p>あなたが誰かの視線と合うとき、その者はあなたから目を逸らすことができなくなる。あなたが見ることができ、かつあなたを見ることができる対象のクリーチャーを1体選ぶ。そのクリーチャーは@Check[will|against:class-spell]セーヴを行わなければならず、失敗するとあなたに対して@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となるあなたの次のターン終了時まで。このDCは、あなたのクラスDCか呪文DCのうち高い方である。そのクリーチャーがセーヴに成功したか、敵対的なアクションによって気を取られた状態が終了した場合、そのクリーチャーはあなたのメズマライジング・ゲイズに対して1日の間一時的な完全耐性を得る。</p>",
+      "description": "<p>あなたが誰かの視線と合うとき、その者はあなたから目を逸らすことができなくなる。あなたが見ることができ、かつあなたを見ることができる対象のクリーチャーを1体選ぶ。そのクリーチャーは@Check[will|against:class-spell]セーヴを行わなければならず、失敗するとあなたの次のターン終了時まで、あなたに対して@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となる。このDCは、あなたのクラスDCか呪文DCのうち高い方である。そのクリーチャーがセーヴに成功したか、敵対的なアクションによって気を取られた状態が終了した場合、そのクリーチャーはあなたのメズマライジング・ゲイズに対して1日の間一時的な完全耐性を得る。</p>",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
         {
@@ -19749,7 +19749,7 @@
     },
     "Resolute Defender": {
       "name": "レゾリュート・ディフェンダー/Resolute Defender",
-      "description": "<p>あなたは信仰と信念の力で盾を維持し、その日の戦いが終わるまで木が砕け、鋼が粉々になることを拒む。あなたの〈シールド・ブロック〉の最中に受けたダメージによって盾が破壊される場合、代わりにその盾は1ヒットポイント残った状態で無傷のままとなる。その構造はあなたが修理するまで弱体化し、同じ盾を再び守るためにレゾリュート・ディフェンダーを使用することはできなくなる次の日課の準備まで。</p>",
+      "description": "<p>あなたは信仰と信念の力で盾を維持し、その日の戦いが終わるまで木が砕け、鋼が粉々になることを拒む。あなたの〈シールド・ブロック〉の最中に受けたダメージによって盾が破壊される場合、代わりにその盾は1ヒットポイント残った状態で無傷のままとなる。その構造はあなたが修理するまで弱体化し、あなたは、あなたの次の日課の準備まで、同じ盾を再び守るためにレゾリュート・ディフェンダーを使用することができなくなる。</p>",
       "source": "Pathfinder Lost Omens Knights of Lastwall",
       "prerequisites": [
         {
@@ -22488,7 +22488,7 @@
     },
     "Empiricist's Eye": {
       "name": "エンピリシストズ・アイ/Empiricist's Eye",
-      "description": "<p>鋭くて刺突、あなたの目はすべてを見抜き、より多くのことを伝える。あなたの@UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{〈指し示す〉}のアクションは聴覚トレイトを失い、あなたは仲間に情報を伝えるために聞かれる必要がない。さらに、あなたが〈指し示す〉クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}あなたの仲間にあなたの次のターン開始時まで。</p><hr /><p><strong>特別</strong>あなたが@UUID[Compendium.pf2e.feats-srd.Item.y2XeMe1F18lIyo59]{ブラインドファイト}の特技を持っている場合、あなたの仲間はエンピリシストズ・アイによって無防備状態であるクリーチャーに対してその特技の恩恵を得る。</p>",
+      "description": "<p>鋭くて刺突、あなたの目はすべてを見抜き、より多くのことを伝える。あなたの@UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{〈指し示す〉}のアクションは聴覚トレイトを失い、あなたは仲間に情報を伝えるために聞かれる必要がない。さらに、あなたが〈指し示す〉クリーチャーはあなたの次のターン開始時まで、あなたの味方に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p><hr /><p><strong>特別</strong>あなたが@UUID[Compendium.pf2e.feats-srd.Item.y2XeMe1F18lIyo59]{ブラインドファイト}の特技を持っている場合、あなたの仲間はエンピリシストズ・アイによって無防備状態であるクリーチャーに対してその特技の恩恵を得る。</p>",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
         {
@@ -29937,7 +29937,7 @@
     },
     "Mountain Stronghold": {
       "name": "マウンテン・ストロングホールド/Mountain Stronghold",
-      "description": "<p><strong>必要条件</strong>あなたが@UUID[Compendium.pf2e.feats-srd.Item.ZL5UU9quCTvcWzfY]{マウンテン・スタンス}状態であること。</p>\n<hr />\n<p>あなたは大地とのつながりに集中し、あなたへの攻撃をブロックするよう山に呼びかける。あなたはACに+2の状況ボーナスを得るあなたの次のターン開始時まで。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.EfMaI6AnROP4X9lN]{効果: マウンテン・ストロングホールド}</p>\n<hr />\n<p><strong>特殊</strong>もしあなたがこの特技を持っているなら、@UUID[Compendium.pf2e.feats-srd.Item.ZL5UU9quCTvcWzfY]{マウンテン・スタンス}状態の間、あなたのACに対する敏捷力修正上限は+0から+1に増加する。</p>",
+      "description": "<p><strong>必要条件</strong>あなたが@UUID[Compendium.pf2e.feats-srd.Item.ZL5UU9quCTvcWzfY]{マウンテン・スタンス}状態であること。</p>\n<hr />\n<p>あなたは大地とのつながりに集中し、あなたへの攻撃をブロックするよう山に呼びかける。あなたは、あなたの次のターン開始時まで、ACに+2の状況ボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.EfMaI6AnROP4X9lN]{効果: マウンテン・ストロングホールド}</p>\n<hr />\n<p><strong>特殊</strong>もしあなたがこの特技を持っているなら、@UUID[Compendium.pf2e.feats-srd.Item.ZL5UU9quCTvcWzfY]{マウンテン・スタンス}状態の間、あなたのACに対する敏捷力修正上限は+0から+1に増加する。</p>",
       "selfEffect": "効果: 山の要塞",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
@@ -33271,7 +33271,7 @@
     },
     "Nature Prowler": {
       "name": "ネイチャー・プロウラー/Nature Prowler",
-      "description": "<p>あなたのターンが始まるときに@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}またはあなたの手配の獲物に気づかれない場合、そのクリーチャーはあなたに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}の状態になるあなたのターン終了時まで。自然の環境にいる場合、あなたは@UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]{〈気配を消す〉}し、全速力で@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}することができる。</p>",
+      "description": "<p>あなたのターンが始まるときに、あなたがあなたの手配の獲物から@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態であるか、気づかれていない場合、そのクリーチャーはあなたのターン終了時まで、あなたに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。自然の環境にいる場合、あなたは@UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]{〈気配を消す〉}し、全速力で@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}することができる。</p>",
       "source": "Pathfinder Howl of the Wild"
     },
     "Dragon Shape": {
@@ -34015,7 +34015,7 @@
     },
     "Panic the Dead": {
       "name": "パニック・ザ・デッド/Panic the Dead",
-      "description": "<p>活力はアンデッドに恐怖を与える。あなたが@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}呪文を使用してアンデッドにダメージを与えると、そのセーヴィング・スローに失敗したアンデッドは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}にもなる。もしそれがクリティカル失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態を得るあなたの次のターン開始時まで。マインドレス・アンデッドは、マインドレスであることを理由にこの効果への完全耐性を持つことはない。</p>",
+      "description": "<p>活力はアンデッドに恐怖を与える。あなたが@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}呪文を使用してアンデッドにダメージを与えると、そのセーヴィング・スローに失敗したアンデッドは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}にもなる。もしそれがクリティカル失敗した場合、そのクリーチャーはあなたの次のターン開始時まで、@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態を得る。マインドレス・アンデッドは、マインドレスであることを理由にこの効果への完全耐性を持つことはない。</p>",
       "source": "Pathfinder Player Core"
     },
     "Farabellus Flip": {
@@ -40760,7 +40760,7 @@
     },
     "Crystal Luminescence": {
       "name": "クリスタル・ルミネセンス/Crystal Luminescence",
-      "description": "<p>あなたの角は生物発光の色で輝き、@Template[emanation|distance:20]の範囲に明るい光を放つ(そしてその先の20フィートには薄暗い光を放つ)。この光は任意の色にできる。最も一般的な色は青と紫だが、トログロシは通常、白い光を放つ。この光は、あなたがこのアクションを再度行った場合、または@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態になった場合に消える。</p>\n<p>クリスタル・ルミネッセンスが有効な間に、呪文や能力があなたの輝く角を活性化させようとした場合、代わりにその呪文や能力は、明るい光と薄暗い光の半径をそれぞれ10フィート増加させるあなたの次のターン開始時まで。これは累積しないため、そのような能力を再度使用しても、半径が再び増加することはない。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.1bzFIIEw2K1CAUe9]{効果: クリスタル・ルミネセンス}</p>\n<p><strong>特殊</strong>あなたがトログロシの出自を持つ場合、この特技を2回目として選択できる(出自から自動的に獲得することに加えて)。そうした場合、その範囲を@Template[emanation|distance:40]に増加させる(そしてその先の40フィートには薄暗い光を放つ)。さらに、各ターンの最初にクリスタル・ルミネッセンスを使用する際、それをフリーアクションとして使用できる。</p>",
+      "description": "<p>あなたの角は生物発光の色で輝き、@Template[emanation|distance:20]の範囲に明るい光を放つ(そしてその先の20フィートには薄暗い光を放つ)。この光は任意の色にできる。最も一般的な色は青と紫だが、トログロシは通常、白い光を放つ。この光は、あなたがこのアクションを再度行った場合、または@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態になった場合に消える。</p>\n<p>クリスタル・ルミネッセンスが有効な間に、呪文や能力があなたの輝く角を活性化させようとした場合、代わりにその呪文や能力は、あなたの次のターン開始時まで、明るい光と薄暗い光の半径をそれぞれ10フィート増加させる。これは累積しないため、そのような能力を再度使用しても、半径が再び増加することはない。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.1bzFIIEw2K1CAUe9]{効果: クリスタル・ルミネセンス}</p>\n<p><strong>特殊</strong>あなたがトログロシの出自を持つ場合、この特技を2回目として選択できる(出自から自動的に獲得することに加えて)。そうした場合、その範囲を@Template[emanation|distance:40]に増加させる(そしてその先の40フィートには薄暗い光を放つ)。さらに、各ターンの最初にクリスタル・ルミネッセンスを使用する際、それをフリーアクションとして使用できる。</p>",
       "source": "Pathfinder Lost Omens Impossible Lands"
     },
     "Mariner's Fire": {
@@ -45217,7 +45217,7 @@
     },
     "Shield of Faith": {
       "name": "シールド・オブ・フェイス/Shield of Faith",
-      "description": "<p>あなたの領域呪文からの残留エネルギーが防御を強化する。フォーカスポイントを使って領域呪文を発動すると、あなたはACに+1のステータスボーナスを得る。あなたの次のターン開始時まで。</p>\n<p> @UUID[Compendium.pf2e.feat-effects.Item.5uMMLUvJOEmfMgeV]{効果: シールド・オブ・フェイス} </p>",
+      "description": "<p>あなたの領域呪文からの残留エネルギーが防御を強化する。フォーカスポイントを使って領域呪文を発動すると、あなたは、あなたの次のターン開始時まで、ACに+1のステータスボーナスを得る。</p>\n<p> @UUID[Compendium.pf2e.feat-effects.Item.5uMMLUvJOEmfMgeV]{効果: シールド・オブ・フェイス} </p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -47067,7 +47067,7 @@
     },
     "Overclock Senses": {
       "name": "オーバークロック・センシズ/Overclock Senses",
-      "description": "<p>あなたの感覚は加速し、時間が止まったかのように感じられるようになり、細かな詳細や迫りくる攻撃を捉えることができるようになる。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を行う。あなたが〈見回す〉を行った後、あなたは遠隔攻撃に対するACと、反応セーヴィング・スローに+2の状況ボーナスを得るあなたの次のターン開始時まで。</p>\n<p><strong>覚醒</strong>あなたがオーバークロック・センスを使用する際、現在の瞬間にさらに集中することができ、防御を犠牲にする代わりに、観察や計画のための見かけ上の時間を増やすことができる。あなたがオーバークロック・センスを使用する際、あなたは暗視の恩恵を得てこれを行う。もしあなたが14レベル以上であれば、真実の視界の恩恵を得てこれを行う。あなたは「見回す」を行った後、フリーアクションとして@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{〈思い出す〉}判定を行うことができる。感覚を使い果たしたあなたは、その後、ACと反応セーヴィング・スローへの通常のボーナスを得られない。</p>\n<p><strong>覚醒</strong>あなたは感覚をさらに研ぎ澄まし、攻撃が起こるほぼ直前に反応できるようになる。あなたがオーバークロック・センスによるボーナスを得ている間、もし遠隔攻撃があなたに命中する場合、あなたはリアクションを消費して攻撃者に再度攻撃ロールを行わせることができる(これは不運効果である)。また、もしあなたが反応セーヴに失敗する場合、あなたはリアクションを消費してセーヴを再度ロールすることができる(これは幸運効果である)。たとえ結果が悪くなったとしても、あなたは2回目の結果を受け入れなければならない。</p>",
+      "description": "<p>あなたの感覚は加速し、時間が止まったかのように感じられるようになり、細かな詳細や迫りくる攻撃を捉えることができるようになる。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}を行う。あなたが〈見回す〉を行った後、あなたは、あなたの次のターン開始時まで、遠隔攻撃に対するACと、反応セーヴィング・スローに+2の状況ボーナスを得る。</p>\n<p><strong>覚醒</strong>あなたがオーバークロック・センスを使用する際、現在の瞬間にさらに集中することができ、防御を犠牲にする代わりに、観察や計画のための見かけ上の時間を増やすことができる。あなたがオーバークロック・センスを使用する際、あなたは暗視の恩恵を得てこれを行う。もしあなたが14レベル以上であれば、真実の視界の恩恵を得てこれを行う。あなたは「見回す」を行った後、フリーアクションとして@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{〈思い出す〉}判定を行うことができる。感覚を使い果たしたあなたは、その後、ACと反応セーヴィング・スローへの通常のボーナスを得られない。</p>\n<p><strong>覚醒</strong>あなたは感覚をさらに研ぎ澄まし、攻撃が起こるほぼ直前に反応できるようになる。あなたがオーバークロック・センスによるボーナスを得ている間、もし遠隔攻撃があなたに命中する場合、あなたはリアクションを消費して攻撃者に再度攻撃ロールを行わせることができる(これは不運効果である)。また、もしあなたが反応セーヴに失敗する場合、あなたはリアクションを消費してセーヴを再度ロールすることができる(これは幸運効果である)。たとえ結果が悪くなったとしても、あなたは2回目の結果を受け入れなければならない。</p>",
       "selfEffect": "効果: オーバークロック感覚",
       "source": "Gatewalkers Player's Guide (Remastered)"
     },
@@ -47388,7 +47388,7 @@
     },
     "Shield Wallop": {
       "name": "シールド・ワロップ/Shield Wallop",
-      "description": "<p><strong>必要条件</strong>あなたは盾を構えている。</p><hr /><p>盾による攻撃は敵の意識を吹き飛ばす。シールドバッシュ、@UUID[Compendium.pf2e.equipment-srd.Item.dfum7DpOEkwxwTsT]{シールド・ボス}、または@UUID[Compendium.pf2e.equipment-srd.Item.nSO0Z662LkkLfa2u]{シールド・スパイクス}で〈ストライク〉を行う。命中してダメージを与えた場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となるあなたの次のターン開始時まで(クリティカルヒットの場合は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2})。もしあなたの盾が@UUID[Compendium.pf2e.equipment-srd.Item.ltundBNFAnP7bgPr]{タワー・シールド}、@UUID[Compendium.pf2e.equipment-srd.Item.tugYMolpupNz05cE]{フォートレス・シールド}、あるいはその背後であなたが@UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{〈遮蔽をとる〉}際にACへのより高い状況ボーナスを与える別の盾である場合、命中してダメージを与えたクリーチャーは代わりに混濁2状態となる(クリティカルヒットの場合は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁3})。</p>",
+      "description": "<p><strong>必要条件</strong>あなたは盾を構えている。</p><hr /><p>盾による攻撃は敵の意識を吹き飛ばす。シールドバッシュ、@UUID[Compendium.pf2e.equipment-srd.Item.dfum7DpOEkwxwTsT]{シールド・ボス}、または@UUID[Compendium.pf2e.equipment-srd.Item.nSO0Z662LkkLfa2u]{シールド・スパイクス}で〈ストライク〉を行う。命中してダメージを与えた場合、対象はあなたの次のターン開始時まで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態(クリティカルヒットの場合は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態)となる。もしあなたの盾が@UUID[Compendium.pf2e.equipment-srd.Item.ltundBNFAnP7bgPr]{タワー・シールド}、@UUID[Compendium.pf2e.equipment-srd.Item.tugYMolpupNz05cE]{フォートレス・シールド}、あるいはその背後であなたが@UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{〈遮蔽をとる〉}際にACへのより高い状況ボーナスを与える別の盾である場合、命中してダメージを与えたクリーチャーは代わりに混濁2状態となる(クリティカルヒットの場合は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁3})。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Kitharodian Actor Dedication": {
@@ -48765,7 +48765,7 @@
     },
     "Eye for Weakness": {
       "name": "アイ・フォー・ウィークネス/Eye for Weakness",
-      "description": "<p>あなたが目視できるクリーチャーについて@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{〈思い出す〉}に成功した時、あなたは他の結果に加えて、そのクリーチャーがホーリーまたはアンホーリーに対する弱点を持っているかどうかを自動的に知る。もしあなたが〈思い出す〉ための判定でクリティカル成功したなら、そのクリーチャーはあなたに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となるあなたのターン終了時まで。</p>",
+      "description": "<p>あなたが目視できるクリーチャーについて@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{〈思い出す〉}に成功した時、あなたは他の結果に加えて、そのクリーチャーがホーリーまたはアンホーリーに対する弱点を持っているかどうかを自動的に知る。もしあなたが〈思い出す〉ための判定でクリティカル成功したなら、そのクリーチャーはあなたのターン終了時まで、あなたに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {

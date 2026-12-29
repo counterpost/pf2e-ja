@@ -1647,7 +1647,7 @@
     },
     "Raise Neck": {
       "name": "レイズ・ネック/Raise Neck",
-      "description": "<p>あなたは頭を上げて攻撃姿勢をとる。あなたのナーガジのアンセストリーから与えられた牙による〈ストライク〉は、10フィートのリーチを得るあなたのターン終了時まで。</p>",
+      "description": "<p>あなたは頭を上げて攻撃姿勢をとる。あなたのナーガジのアンセストリーから与えられた牙による〈ストライク〉は、あなたのターン終了時まで、10フィートのリーチを得る。</p>",
       "source": "Pathfinder Lost Omens Impossible Lands"
     },
     "Unleash Realm": {
@@ -2066,7 +2066,7 @@
     },
     "Master Strike": {
       "name": "マスター・ストライク/Master Strike",
-      "description": "<p><strong>トリガー</strong>あなたの〈ストライク〉が@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のクリーチャーに命中し、ダメージを与えるを与えた。</p>\n<hr />\n<p>対象はあなたのクラスDCに対して@Check[fortitude|against:rogue]セーヴィング・スローを行う。その後、対象はあなたのマスター〈ストライク〉に対して1日の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。あなたの次のターン終了時まで。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる(期間は4ラウンド)。</p>\n<p><strong>クリティカル失敗</strong>対象は麻痺状態となる(期間は4ラウンド)、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる(期間は2時間)、あるいは死亡する(あなたの選択)。</p>",
+      "description": "<p><strong>トリガー</strong>あなたの〈ストライク〉が@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のクリーチャーに命中し、ダメージを与えるを与えた。</p>\n<hr />\n<p>対象はあなたのクラスDCに対して@Check[fortitude|against:rogue]セーヴィング・スローを行う。その後、対象はあなたのマスター〈ストライク〉に対して1日の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象はあなたの次のターン終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる(期間は4ラウンド)。</p>\n<p><strong>クリティカル失敗</strong>対象は麻痺状態となる(期間は4ラウンド)、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる(期間は2時間)、あるいは死亡する(あなたの選択)。</p>",
       "source": "Pathfinder Player Core"
     },
     "Craft": {
@@ -2401,7 +2401,7 @@
     },
     "Accept Echo": {
       "name": "アクセプト・エコー/Accept Echo",
-      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong>あなたはエコーを自身の身体に宿らせ、自身の周囲に輝くオーラ、光る淡緑色の虹彩、共鳴する声、そして自身の身体の周囲に霊のシルエットを得る。これらはすべて、他者からはっきりと見える。この状態の間、あなたは選んだ武器に訓練済みになり、選んだスキルにエキスパートとなる。さらに、この状態の間、エコーはあなたの身体を使って話し、ユニバースと相互作用することができ、また憑依効果に対するすべてのセーヴに+4のステータスボーナスを得る。これは、憑依している霊が他の憑依からあなたを守るためである。</p>\n<p>この状態は10分持続し、その後エコーは完全に消滅する次に日課の準備を行うまで。あなたはこの効果を〈解除〉できる。</p>\n<p>7レベルであなたは選んだスキルのマスターとなり、13レベルで選んだ武器のエキスパートとなり、15レベルで選んだスキルのレジェンダリーとなる。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong>あなたはエコーを自身の身体に宿らせ、自身の周囲に輝くオーラ、光る淡緑色の虹彩、共鳴する声、そして自身の身体の周囲に霊のシルエットを得る。これらはすべて、他者からはっきりと見える。この状態の間、あなたは選んだ武器に訓練済みになり、選んだスキルにエキスパートとなる。さらに、この状態の間、エコーはあなたの身体を使って話し、ユニバースと相互作用することができ、また憑依効果に対するすべてのセーヴに+4のステータスボーナスを得る。これは、憑依している霊が他の憑依からあなたを守るためである。</p>\n<p>この状態は10分持続し、その後、あなたが次に日課の準備を行うまで、エコーは完全に消滅する。あなたはこの効果を〈解除〉できる。</p>\n<p>7レベルであなたは選んだスキルのマスターとなり、13レベルで選んだ武器のエキスパートとなり、15レベルで選んだスキルのレジェンダリーとなる。</p>",
       "selfEffect": "効果: 残響の受容",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
@@ -2795,7 +2795,7 @@
     },
     "Overload Vision": {
       "name": "オーバーロード・ビジョン/Overload Vision",
-      "description": "<p><strong>トリガー</strong> 60フィート以内にいるクリーチャーがあなたに対して攻撃ロールを行おうとする。</p>\n<hr />\n<p><strong>効果</strong>そのトリガーとなったクリーチャーは頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる現在のターン終了時まで。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる現在のターン終了時まで。</p>\n<p><strong>クリティカル失敗</strong>対象は現在のターン終了時まで盲目状態となり、1分の間、目が眩んだ状態となる。</p>",
+      "description": "<p><strong>トリガー</strong> 60フィート以内にいるクリーチャーがあなたに対して攻撃ロールを行おうとする。</p>\n<hr />\n<p><strong>効果</strong>そのトリガーとなったクリーチャーは頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は現在のターン終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n<p><strong>失敗</strong>対象は現在のターン終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は現在のターン終了時まで盲目状態となり、1分の間、目が眩んだ状態となる。</p>",
       "source": "Pathfinder Secrets of Magic"
     },
     "Break Free": {
@@ -2805,7 +2805,7 @@
     },
     "Pincer Attack": {
       "name": "ピンサー・アタック/Pincer Attack",
-      "description": "<p>あなたは敵の脆弱性を突くために設計された攻撃的な陣形を呼びかける。すべての分隊員に合図を送る。各分隊員はリアクションとして〈ステップ〉できる。もし味方の誰かがこの移動を敵に隣接して終了した場合、その敵は、あなたおよびピンサー・アタックに応じた他のすべての分隊員からの近接攻撃に対して、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる あなたの次のターン開始時まで。</p>",
+      "description": "<p>あなたは敵の脆弱性を突くために設計された攻撃的な陣形を呼びかける。すべての分隊員に合図を送る。各分隊員はリアクションとして〈ステップ〉できる。もし味方の誰かがこの移動を敵に隣接して終了した場合、その敵は、あなたの次のターン開始時まで、あなたおよびピンサー・アタックに応じた他のすべての分隊員からの近接攻撃に対して、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Claw Stance": {
