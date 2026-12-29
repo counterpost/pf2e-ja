@@ -2824,7 +2824,7 @@
     },
     "Seven-Colored Cosmic Bridge": {
       "name": "セブンカラード・コズミック・ブリッジ/Seven-Colored Cosmic Bridge",
-      "description": "<p><strong>使用法</strong>近接武器イコンに付与</p><hr /><p>あなたの神聖な火花はきらめく色彩の乱舞となって輝き、光そのものと同じ速さであなたを世界中へ運ぶことができる。付与されたイコンは以下の能力を得る。</p>\n<p><strong>内在</strong> (光、テレポーテーション)あなたの武器は虹色の光を周囲にまき散らし、そのそれぞれが到達可能な目的地となる。あなたが敵に対して〈ストライク〉を成功させた時、フリーアクションとして、10フィート以内の占有されていない場所へテレポートすることを選択できる。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.ObFY26oKlreyVIUm]{フリーティング・アーク・スルー・ヘブン・アンド・アース}</strong> <span class=\"action-glyph\">3</span> (光、精神、テレポーテーション、超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.ObFY26oKlreyVIUm inline]</p>",
+      "description": "<p><strong>使用法</strong>近接武器イコンに付与</p><hr /><p>あなたの神聖な火花はきらめく色彩の乱舞となって輝き、光そのものと同じ速さであなたを世界中へ運ぶことができる。付与されたイコンは以下の能力を得る。</p>\n<p><strong>内在</strong> (光、テレポーテーション)あなたの武器は虹色の光を周囲にまき散らし、そのそれぞれが到達可能な目的地となる。あなたが敵に対して〈ストライク〉を成功させた時、フリーアクションとして、10フィート以内の占有されていない場所へテレポートすることを選択できる。</p>\n<p><strong>超越—@UUID[Compendium.pf2e.actionspf2e.Item.ObFY26oKlreyVIUm]{フリーティング・アーク・スルー・ヘブン・アンド・アース}</strong> <span class=\"action-glyph\">3</span> (光、スピリット、テレポーテーション、超越)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.ObFY26oKlreyVIUm inline]</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Propelling Sorcery": {
@@ -6457,7 +6457,7 @@
     },
     "Declare Anathema": {
       "name": "ディクレア・アナセマ/Declare Anathema",
-      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたは30フィート以内にいる、あなたが認識しているクリーチャーを禁忌であると宣言し、その友人も見知らぬ者も近寄らないように仕向ける。対象の意志DCに対する@Check[religion|against:will]判定を試みる。</p><hr /><p><strong>クリティカル成功</strong>その禁忌とされたクリーチャーを有益な効果の対象にしようとするクリーチャーは、@Check[flat|dc:5|showDC:all]に成功しなければならず、失敗するとそのアクションは妨害される。この呪いは、@UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{クレンズ・アフリクション}や同様の効果、あるいは贖罪の儀式によって取り除かれるまで続く。さらに、そのクリーチャーは1分間、スピリットダメージへの弱点10を得る。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.gyfPLgqeIgW7fYD0]{効果: ディクレア・アナセマ}</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、呪いは1分の間続く。</p>\n<p><strong>失敗</strong>クリティカル成功と同様だが、呪いは1ラウンドの間続き、対象は精神ダメージに対する弱点を得ない。</p>\n<p><strong>クリティカル失敗</strong>対象は影響を受けない。</p>",
+      "description": "<p><strong>使用制限</strong> 10分に1回</p><hr /><p>あなたは30フィート以内にいる、あなたが認識しているクリーチャーを禁忌であると宣言し、その友人も見知らぬ者も近寄らないように仕向ける。対象の意志DCに対する@Check[religion|against:will]判定を試みる。</p><hr /><p><strong>クリティカル成功</strong>その禁忌とされたクリーチャーを有益な効果の対象にしようとするクリーチャーは、@Check[flat|dc:5|showDC:all]に成功しなければならず、失敗するとそのアクションは妨害される。この呪いは、@UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{クレンズ・アフリクション}や同様の効果、あるいは贖罪の儀式によって取り除かれるまで続く。さらに、そのクリーチャーは1分間、スピリットダメージへの弱点10を得る。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.gyfPLgqeIgW7fYD0]{効果: ディクレア・アナセマ}</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、呪いは1分の間続く。</p>\n<p><strong>失敗</strong>クリティカル成功と同様だが、呪いは1ラウンドの間続き、対象はスピリットダメージに対する弱点を得ない。</p>\n<p><strong>クリティカル失敗</strong>対象は影響を受けない。</p>",
       "source": "Pathfinder Lost Omens Divine Mysteries",
       "prerequisites": [
         {
@@ -18066,7 +18066,7 @@
     },
     "Spiritual Disruption": {
       "name": "スピリチュアル・ディスラプション/Spiritual Disruption",
-      "description": "<p>あなたは、敵の魔法に対する霊的なつながりを断ち切る破壊的な力をチャネルする。近接の〈ストライク〉を行う。これは、あなたのマルチアタック・ペナルティを算出する際には2回の攻撃として数える。攻撃が命中した場合、対象は@Damage[1d6[persistent,spirit]]ダメージを受ける。対象は、持続的な霊的ダメージを受けなくなるまで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>",
+      "description": "<p>あなたは、敵の魔法に対する霊的なつながりを断ち切る破壊的な力をチャネルする。近接の〈ストライク〉を行う。これは、あなたのマルチアタック・ペナルティを算出する際には2回の攻撃として数える。攻撃が命中した場合、対象は@Damage[1d6[persistent,spirit]]ダメージを受ける。対象は、継続スピリットダメージを受けなくなるまで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -33051,7 +33051,7 @@
     },
     "One with the Spirits": {
       "name": "ワン・ウィズ・ザ・スピリッツ/One with the Spirits",
-      "description": "<p><strong>使用制限</strong>1時間に1回</p>\n<p><strong>必要条件</strong>あなたは「エンタースピリットトランス」の効果を受けている。</p><hr /><p>あなたが人生の中で呼び出した精霊は、あなたの肉体にエコーや霊的断片を残し、それを具現化してあなたを一時的に死者のように変える。その間、あなたは1分を得て、ファスト・ヒーリングの5を得る。あなたは@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態になる。この視認困難状態を使って@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}ことはできない。あなたの〈ストライク〉は、プロパティルーンの@UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{ゴースト・タッチ}の恩恵を得る。あなたが〈ストライク〉でダメージを与えるとき、その〈ストライク〉を通常のダメージ種別ではなく、霊的ダメージを与えるよう選択できる。</p>\n<p>ワン・ウィズ・ザ・スピリッツの発動中に、あなたが打ち倒されて@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる、またはあなたの@UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{瀕死}状態の値が増加する場合、霊たちはあなたの次のターン開始時にあなたを蘇生させ、30ヒットポイントまで回復させる。その後、ワン・ウィズ・ザ・スピリッツはただちに終了する。</p>",
+      "description": "<p><strong>使用制限</strong>1時間に1回</p>\n<p><strong>必要条件</strong>あなたは「エンタースピリットトランス」の効果を受けている。</p><hr /><p>あなたが人生の中で呼び出した精霊は、あなたの肉体にエコーや霊的断片を残し、それを具現化してあなたを一時的に死者のように変える。その間、あなたは1分を得て、ファスト・ヒーリングの5を得る。あなたは@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態になる。この視認困難状態を使って@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}ことはできない。あなたの〈ストライク〉は、プロパティルーンの@UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{ゴースト・タッチ}の恩恵を得る。あなたが〈ストライク〉でダメージを与えるとき、その〈ストライク〉を通常のダメージ種別ではなく、スピリットダメージを与えるよう選択できる。</p>\n<p>ワン・ウィズ・ザ・スピリッツの発動中に、あなたが打ち倒されて@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる、またはあなたの@UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{瀕死}状態の値が増加する場合、霊たちはあなたの次のターン開始時にあなたを蘇生させ、30ヒットポイントまで回復させる。その後、ワン・ウィズ・ザ・スピリッツはただちに終了する。</p>",
       "selfEffect": "効果: 精霊とひとつ",
       "source": "Pathfinder Lost Omens Divine Mysteries",
       "prerequisites": [
@@ -45100,7 +45100,7 @@
     },
     "Shield the Faithful": {
       "name": "シールド・ザ・フェイスフル/Shield the Faithful",
-      "description": "<p><strong>使用制限</strong>1時間に1回</p><hr /><p>あなたとあなたの側近くにいる者は、あなたの神格の力に守られる。1分間、あなたと、あなたから10フィート以内のすべての味方は、ACに+1のアイテムボーナスとスピリットへの耐性10を得る。さらに、あなたに隣接するクリーチャーがあなたに近接攻撃を命中させたとき、またはクリーチャーがあなたに接触するか、あなたに素手攻撃を命中させたとき、そのクリーチャーは@Damage[(ternary(gte(@actor.level,20),10,5))[spirit]]ダメージを受ける。</p>\n<p>20レベルで、精神耐性は15に増加し、精神ダメージは10に増加する。</p>",
+      "description": "<p><strong>使用制限</strong>1時間に1回</p><hr /><p>あなたとあなたの側近くにいる者は、あなたの神格の力に守られる。1分間、あなたと、あなたから10フィート以内のすべての味方は、ACに+1のアイテムボーナスとスピリットダメージへの耐性10を得る。さらに、あなたに隣接するクリーチャーがあなたに近接攻撃を命中させたとき、またはクリーチャーがあなたに接触するか、あなたに素手攻撃を命中させたとき、そのクリーチャーは@Damage[(ternary(gte(@actor.level,20),10,5))[spirit]]ダメージを受ける。</p>\n<p>20レベルで、スピリットへの耐性は15に増加し、スピリットダメージは10に増加する。</p>",
       "selfEffect": "効果: 盾の忠実な者",
       "source": "Pathfinder Lost Omens Divine Mysteries",
       "prerequisites": [
@@ -45612,7 +45612,7 @@
     },
     "Unassailable Enforcer": {
       "name": "アンアセーラブル・エンフォーサー/Unassailable Enforcer",
-      "description": "<p>ピュア・リージョンの信仰は、あなたを霊的な害から守る。あなたは霊的ダメージに対する耐性を、自身のレベルの半分に等しい値だけ得る。ダメージを与えた効果が〈ホーリー〉トレイトまたは〈アンホーリー〉トレイトを持っている場合、この耐性は2倍になる。</p>",
+      "description": "<p>ピュア・リージョンの信仰は、あなたを霊的な害から守る。あなたはスピリットダメージに対する耐性を、自身のレベルの半分に等しい値だけ得る。ダメージを与えた効果が〈ホーリー〉トレイトまたは〈アンホーリー〉トレイトを持っている場合、この耐性は2倍になる。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -48827,7 +48827,7 @@
     },
     "Klingegeist": {
       "name": "クリンゲガイスト/Klingegeist",
-      "description": "<p>数え切れないほどの処刑を行うために使用された@UUID[Compendium.pf2e.equipment-srd.Item.5Q5MfHX43Sjm8C6Z]{ファイナル・ブレード}の中に投獄された経験は、あなたに、同様の鋭利な殺人の道具に入り込み、憑依する適性を植え付けた。あなたは自身の精神と非実体な肉体を、2バルク以下で斬撃ダメージを与える保持していない武器へと投影する。</p>\n<p>刃に憑依している間、あなたの占有スペースは5フィートとなるが、あなたは自身のスペースを移動しようとする敵を遮ったり妨害したりすることはなく、また、挟撃の恩恵を得ることも提供することもない。あなたの習熟度がすでにそれより高い場合を除き、あなたはその武器の使用において訓練済み状態となり、あたかも自分がその武器を手に持っているかのように、その武器で〈ストライク〉アクションを行うことができる。</p>\n<p>あなたは30フィートの〈飛行〉移動速度を得る。また、あなたは〈ストライク〉および〈飛行〉アクションのみを行うことができ、これらはリアクションを誘発しない。あなたのACは18＋あなたのレベルとなり、憑依している武器の硬度とヒットポイントを持つ。ほとんどの片手用斬撃武器の場合、これは硬度5、HP 20である。あなたは武装解除されることはなく、また、あなたの真の肉体が直接傷つけられることもない(ただし、霊的ダメージは例外であり、これは武器の硬度とヒットポイントの両方を無視してあなたに直接ダメージを与える)。</p>\n<p>もしあなたのヒットポイントが0になるか、憑依している武器が壊れるか破壊された場合、あなたは即座にそこから追い出され、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。そうでなければ、この効果は10分間、またはあなたが〈解除〉するまで持続する。</p>",
+      "description": "<p>数え切れないほどの処刑を行うために使用された@UUID[Compendium.pf2e.equipment-srd.Item.5Q5MfHX43Sjm8C6Z]{ファイナル・ブレード}の中に投獄された経験は、あなたに、同様の鋭利な殺人の道具に入り込み、憑依する適性を植え付けた。あなたは自身の精神と非実体な肉体を、2バルク以下で斬撃ダメージを与える保持していない武器へと投影する。</p>\n<p>刃に憑依している間、あなたの占有スペースは5フィートとなるが、あなたは自身のスペースを移動しようとする敵を遮ったり妨害したりすることはなく、また、挟撃の恩恵を得ることも提供することもない。あなたの習熟度がすでにそれより高い場合を除き、あなたはその武器の使用において訓練済み状態となり、あたかも自分がその武器を手に持っているかのように、その武器で〈ストライク〉アクションを行うことができる。</p>\n<p>あなたは30フィートの〈飛行〉移動速度を得る。また、あなたは〈ストライク〉および〈飛行〉アクションのみを行うことができ、これらはリアクションを誘発しない。あなたのACは18＋あなたのレベルとなり、憑依している武器の硬度とヒットポイントを持つ。ほとんどの片手用斬撃武器の場合、これは硬度5、HP 20である。あなたは武装解除されることはなく、また、あなたの真の肉体が直接傷つけられることもない(ただし、スピリットダメージは例外であり、これは武器の硬度とヒットポイントの両方を無視してあなたに直接ダメージを与える)。</p>\n<p>もしあなたのヒットポイントが0になるか、憑依している武器が壊れるか破壊された場合、あなたは即座にそこから追い出され、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。そうでなければ、この効果は10分間、またはあなたが〈解除〉するまで持続する。</p>",
       "source": "Pathfinder Lost Omens Shining Kingdoms",
       "prerequisites": [
         {

@@ -445,7 +445,7 @@
     },
     "Host of Wrath": {
       "name": "ホスト・オブ・ラス/Host of Wrath",
-      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong> 1ミシックポイントを消費する。憤怒のルーンロード4人(アンゴセイン、ザイレン、サイビドス、アラズニスト)の霊が、1分の間、あなたの周囲を渦巻く。霊が留まっている間、あなたがリアクティブ・ストライクで命中またはクリティカルヒットするたびに、対象は追加で5の精神ダメージを受ける。もしあなたのリアクティブ・ストライクの対象が傲慢のルーンロードであるザンダーグルである場合、10の精神ダメージを受ける。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong> 1ミシックポイントを消費する。憤怒のルーンロード4人(アンゴセイン、ザイレン、サイビドス、アラズニスト)の霊が、1分の間、あなたの周囲を渦巻く。霊が留まっている間、あなたがリアクティブ・ストライクで命中またはクリティカルヒットするたびに、対象は追加で5のスピリットダメージを受ける。もしあなたのリアクティブ・ストライクの対象が傲慢のルーンロードであるザンダーグルである場合、代わりに追加で10のスピリットダメージを受ける。</p>",
       "source": "Pathfinder #220: Crypt of Runes"
     },
     "Blizzard Evasion": {
@@ -800,7 +800,7 @@
     },
     "Enter Spirit Trance": {
       "name": "エンター・スピリット・トランス/Enter Spirit Trance",
-      "description": "<p>あなたは自身の肉体の限界を押し広げる助けとなる、自らに課したトランスに入る。あなたは自身のレベルと耐久力修正値を合計した値に等しい一時的ヒットポイントを得る。このトランスは1分持続するか、あなたが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態になるか、あるいはあなたがそれを〈解除〉するまで持続する。いずれか早い方が優先される。</p>\n<p>このトランスの間、あなたは頑健セーヴィング・スローと意志セーヴィング・スローに+1のステータスボーナスを得て、あなたの近接の〈ストライク〉は1の追加精神ダメージを与える。他の能力は、あなたがスピリット・トランス状態であることを必要とする場合がある。トランスが終了したとき、あなたは「スピリット・トランスに入る」から得た残りの一時的ヒットポイントをすべて失い、1分の間はスピリット・トランスに入ることができない。</p>",
+      "description": "<p>あなたは自身の肉体の限界を押し広げる助けとなる、自らに課したトランスに入る。あなたは自身のレベルと耐久力修正値を合計した値に等しい一時的ヒットポイントを得る。このトランスは1分持続するか、あなたが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態になるか、あるいはあなたがそれを〈解除〉するまで持続する。いずれか早い方が優先される。</p>\n<p>このトランスの間、あなたは頑健セーヴィング・スローと意志セーヴィング・スローに+1のステータスボーナスを得て、あなたの近接の〈ストライク〉は1の追加のスピリットダメージを与える。他の能力は、あなたがスピリット・トランス状態であることを必要とする場合がある。トランスが終了したとき、あなたは「スピリット・トランスに入る」から得た残りの一時的ヒットポイントをすべて失い、1分の間はスピリット・トランスに入ることができない。</p>",
       "selfEffect": "効果: 霊のトランスに入るスピリット",
       "source": "Pathfinder Lost Omens Divine Mysteries"
     },
@@ -926,7 +926,7 @@
     },
     "Selfish Shield": {
       "name": "セルフィッシュ・シールド/Selfish Shield",
-      "description": "<p><strong>トリガー</strong> あなたのチャンピオンのオーラ内にいる敵があなたにダメージを与える</p><hr /><p><strong>効果</strong> あなたの自己利益があなたを守る。あなたはトリガーとなったダメージに対し、ダメージ種別に関係なく、2＋あなたのレベルの半分に等しい耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.h6nyMp4dtPXBfCJc]{効果: セルフィッシュ・シールド}</p>\n<p>さらに、あなたの次のターン終了時まで、トリガーとなったクリーチャーに対するあなたの〈ストライク〉は追加で1の精神ダメージを与える。この追加ダメージは9レベルで2、16レベルで3に増加する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.2a6fuugiPpICe3Li]{効果: チャンピオンの追加ダメージ}</p>",
+      "description": "<p><strong>トリガー</strong> あなたのチャンピオンのオーラ内にいる敵があなたにダメージを与える</p><hr /><p><strong>効果</strong> あなたの自己利益があなたを守る。あなたはトリガーとなったダメージに対し、ダメージ種別に関係なく、2＋あなたのレベルの半分に等しい耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.h6nyMp4dtPXBfCJc]{効果: セルフィッシュ・シールド}</p>\n<p>さらに、あなたの次のターン終了時まで、トリガーとなったクリーチャーに対するあなたの〈ストライク〉は追加で1のスピリットダメージを与える。この追加ダメージは9レベルで2、16レベルで3に増加する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.2a6fuugiPpICe3Li]{効果: チャンピオンの追加ダメージ}</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Avoid Dire Fate": {
@@ -1602,7 +1602,7 @@
     },
     "Iron Command": {
       "name": "アイアン・コマンド/Iron Command",
-      "description": "<p><strong>トリガー</strong>あなたのチャンピオンのオーラ内にいる敵があなたにダメージを与える</p><hr /><p><strong>効果</strong>あなたは、あえてあなたを傷つけた生意気な敵を、しかるべき場所に置く。あなたは敵に、服従してあなたの前に跪くよう命じる。もし彼らが拒否するなら、彼らは痛みと苦悩という代償を払わなければならない。敵は以下の選択肢のうち1つを選ばなければならない。</p><ul><li><strong>跪く</strong>敵はフリーアクションとして@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になる。</li><li><p><strong>拒否</strong>あなたは敵に@Damage[(ternary(gte(@actor.level,19),6,ternary(gte(@actor.level,16),5,ternary(gte(@actor.level,12),4,ternary(gte(@actor.level,9),3,ternary(gte(@actor.level,5),2,1))))))d6[mental]]ダメージを与える。このダメージは5レベルで2d6、9レベルで3d6、12レベルで4d6、16レベルで5d6、19レベルで6d6に増加する。</p></li></ul><p>敵がどちらの選択肢を選んだかに関わらず、それに対するあなたの〈ストライク〉は、あなたの次のターン終了時まで1の追加の精神ダメージを与える。この追加ダメージは9レベルで2、16レベルで3に増加する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.2a6fuugiPpICe3Li]{効果: チャンピオンの追加ダメージ}</p>",
+      "description": "<p><strong>トリガー</strong>あなたのチャンピオンのオーラ内にいる敵があなたにダメージを与える</p><hr /><p><strong>効果</strong>あなたは、あえてあなたを傷つけた生意気な敵を、しかるべき場所に置く。あなたは敵に、服従してあなたの前に跪くよう命じる。もし彼らが拒否するなら、彼らは痛みと苦悩という代償を払わなければならない。敵は以下の選択肢のうち1つを選ばなければならない。</p><ul><li><strong>跪く</strong>敵はフリーアクションとして@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になる。</li><li><p><strong>拒否</strong>あなたは敵に@Damage[(ternary(gte(@actor.level,19),6,ternary(gte(@actor.level,16),5,ternary(gte(@actor.level,12),4,ternary(gte(@actor.level,9),3,ternary(gte(@actor.level,5),2,1))))))d6[mental]]ダメージを与える。このダメージは5レベルで2d6、9レベルで3d6、12レベルで4d6、16レベルで5d6、19レベルで6d6に増加する。</p></li></ul><p>敵がどちらの選択肢を選んだかに関わらず、それに対するあなたの〈ストライク〉は、あなたの次のターン終了時まで1の追加のスピリットダメージを与える。この追加ダメージは9レベルで2、16レベルで3に増加する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.2a6fuugiPpICe3Li]{効果: チャンピオンの追加ダメージ}</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Prove Peace": {
@@ -1617,7 +1617,7 @@
     },
     "Ringing Challenge": {
       "name": "リンギング・チャレンジ/Ringing Challenge",
-      "description": "<p>あなたはイコンを武器、盾、または地面に打ち付け、衝撃波を放つ。この衝撃波は、@Template[type:cone|distance:30]または@Template[type:emanation|distance:15]にいるすべてのクリーチャーに@Damage[(max(1,(floor((@actor.level - 2)/2))))d4[spirit],(max(1,(floor((@actor.level - 2)/2))))d4[sonic]|options:area-damage]ダメージを与える(@Check[fortitude|against:exemplar|basic|options:area-effect]セーヴ)。セーヴィング・スローにクリティカル失敗したクリーチャーは、1分の間、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n<p>6レベルおよびその後2レベルごとに、ダメージは1d4の精神ダメージと1d4の音波ダメージだけ増加する。</p>",
+      "description": "<p>あなたはイコンを武器、盾、または地面に打ち付け、衝撃波を放つ。この衝撃波は、@Template[type:cone|distance:30]または@Template[type:emanation|distance:15]にいるすべてのクリーチャーに@Damage[(max(1,(floor((@actor.level - 2)/2))))d4[spirit],(max(1,(floor((@actor.level - 2)/2))))d4[sonic]|options:area-damage]ダメージを与える(@Check[fortitude|against:exemplar|basic|options:area-effect]セーヴ)。セーヴィング・スローにクリティカル失敗したクリーチャーは、1分の間、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n<p>6レベルおよびその後2レベルごとに、ダメージは1d4のスピリットダメージと1d4の音波ダメージだけ増加する。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Coughing Dragon": {
@@ -2031,7 +2031,7 @@
     },
     "Destructive Vengeance": {
       "name": "デストラクティヴ・ヴェンジェンス/Destructive Vengeance",
-      "description": "<p><strong>トリガー</strong>あなたのチャンピオンのオーラ内にいる敵があなたにダメージを与える</p><hr /><p><strong>効果</strong>流血は流血を招き、あなたは敵を忘却の彼方へと引きずり込む。あなたは自身が受けるダメージを@Damage[(ternary(gte(@actor.level,19),6,ternary(gte(@actor.level,16),5,ternary(gte(@actor.level,12),4,ternary(gte(@actor.level,9),3,ternary(gte(@actor.level,5),2,1))))))d6]増加させ、トリガーとなった敵に@Damage[(ternary(gte(@actor.level,19),6,ternary(gte(@actor.level,16),5,ternary(gte(@actor.level,12),4,ternary(gte(@actor.level,9),3,ternary(gte(@actor.level,5),2,1))))))d6[spirit]|options:destructive-vengeance:enemy]ダメージを与える。このリアクションを使用した際にあなたが受け、与えるダメージは、5レベルで2d6、9レベルで3d6、12レベルで4d6、16レベルで5d6、19レベルで6d6に増加する。</p>\n<p>さらに、あなたの次のターン終了時まで、トリガーとなったクリーチャーに対するあなたの〈ストライク〉は2の追加精神ダメージを与える。この追加ダメージは9レベルで4に、16レベルで6に増加する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.2a6fuugiPpICe3Li]{効果: チャンピオンの追加ダメージ}</p>",
+      "description": "<p><strong>トリガー</strong>あなたのチャンピオンのオーラ内にいる敵があなたにダメージを与える</p><hr /><p><strong>効果</strong>流血は流血を招き、あなたは敵を忘却の彼方へと引きずり込む。あなたは自身が受けるダメージを@Damage[(ternary(gte(@actor.level,19),6,ternary(gte(@actor.level,16),5,ternary(gte(@actor.level,12),4,ternary(gte(@actor.level,9),3,ternary(gte(@actor.level,5),2,1))))))d6]増加させ、トリガーとなった敵に@Damage[(ternary(gte(@actor.level,19),6,ternary(gte(@actor.level,16),5,ternary(gte(@actor.level,12),4,ternary(gte(@actor.level,9),3,ternary(gte(@actor.level,5),2,1))))))d6[spirit]|options:destructive-vengeance:enemy]ダメージを与える。このリアクションを使用した際にあなたが受け、与えるダメージは、5レベルで2d6、9レベルで3d6、12レベルで4d6、16レベルで5d6、19レベルで6d6に増加する。</p>\n<p>さらに、あなたの次のターン終了時まで、トリガーとなったクリーチャーに対するあなたの〈ストライク〉は2の追加のスピリットダメージを与える。この追加ダメージは9レベルで4に、16レベルで6に増加する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.2a6fuugiPpICe3Li]{効果: チャンピオンの追加ダメージ}</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Raconteur's Reload": {
@@ -2284,7 +2284,7 @@
     },
     "Giant-Felling Comet": {
       "name": "ジャイアント・フェリング・コメット/Giant-Felling Comet",
-      "description": "<p>あなたは@UUID[Compendium.pf2e.classfeatures.Item.LC8i3ZJjhhKEHSLI]{スターショット}を射撃し、@Template[type:burst|distance:5]内の60フィート以内で爆発を引き起こす。範囲内の各クリーチャーは、あなたのクラスDCに対する@Check[reflex|against:exemplar|basic|options:area-effect]セーヴに成功しなければならず、失敗するとそのスターショットによる通常の〈ストライク〉ダメージに等しい精神ダメージを受ける。あなたより大きいクリーチャーは、そのセーヴィング・スローに–2の状況ペナルティを受ける。この射撃には、その武器に通常必要とされるあらゆる弾薬が必要となる。</p>",
+      "description": "<p>あなたは@UUID[Compendium.pf2e.classfeatures.Item.LC8i3ZJjhhKEHSLI]{スターショット}を射撃し、@Template[type:burst|distance:5]内の60フィート以内で爆発を引き起こす。範囲内の各クリーチャーは、あなたのクラスDCに対する@Check[reflex|against:exemplar|basic|options:area-effect]セーヴに成功しなければならず、失敗するとそのスターショットによる通常の〈ストライク〉ダメージに等しいスピリットダメージを受ける。あなたより大きいクリーチャーは、そのセーヴィング・スローに–2の状況ペナルティを受ける。この射撃には、その武器に通常必要とされるあらゆる弾薬が必要となる。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Affix a Talisman": {
@@ -2775,7 +2775,7 @@
     },
     "Burn out of Time": {
       "name": "バーン・アウト・オブ・タイム/Burn out of Time",
-      "description": "<p>あなたの頭上で信じがたいほどのエネルギーが球体となって燃え上がり、その後、あなたの武器へと圧縮される。クリーチャー1体を〈ストライク〉する。その〈ストライク〉は追加で3d8の精神ダメージと3d8の虚無ダメージを与える。そのクリーチャーのヒットポイントが0になった場合、それは即座に殺され、灰と化す。これは現在ではなく、つい最近の過去において行われ、そのクリーチャーの最近のアクションの結果を消し去る。</p>\n<p>灰と化した対象のアクションの結果として、直近のラウンドの間にクリーチャーが死亡していた場合、そのクリーチャーは死亡した場所で@Damage[5d8[healing]]のヒットポイントを得て蘇生する。これはその死が遡及的に取り消されるためである。</p>",
+      "description": "<p>あなたの頭上で信じがたいほどのエネルギーが球体となって燃え上がり、その後、あなたの武器へと圧縮される。クリーチャー1体を〈ストライク〉する。その〈ストライク〉は追加で3d8のスピリットダメージと3d8の虚無ダメージを与える。そのクリーチャーのヒットポイントが0になった場合、それは即座に殺され、灰と化す。これは現在ではなく、つい最近の過去において行われ、そのクリーチャーの最近のアクションの結果を消し去る。</p>\n<p>灰と化した対象のアクションの結果として、直近のラウンドの間にクリーチャーが死亡していた場合、そのクリーチャーは死亡した場所で@Damage[5d8[healing]]のヒットポイントを得て蘇生する。これはその死が遡及的に取り消されるためである。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Flash of Memory": {
