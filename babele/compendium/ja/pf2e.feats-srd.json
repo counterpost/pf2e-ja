@@ -790,7 +790,7 @@
     },
     "Remote Detonation (Snarecrafter)": {
       "name": "リモート・デトネーション（スネアクラフター）/Remote Detonation (Snarecrafter)",
-      "description": "<p>ブラストルワークのスネア職人は、スネアが作動する前に魔法的に破壊する方が有利な場合があることを知っている。あなたが作成した120フィート以内の魔法のスネアを1つ選ぶ。そのスネアは自動的に破壊され、@Template[type:emanation|distance:5]内の各クリーチャーは、破壊されたスネアのレベルごとに@Damage[1d6[force]|options:area-damage]のダメージを受ける。ただし、あなたのクラスDCまたは呪文DCのいずれか高い方に対する基本@Check[reflex|against:class-spell|basic]セーヴを行うことでダメージを軽減できる。</p><hr /><p><strong>特殊</strong>あなたがブロード・スネアまたはジャイアント・スネアを爆破する場合、そのスネアが占めるマスのうち1つをエマナシオンの中心として選ぶ。</p>",
+      "description": "<p>ブラストルワークのスネア職人は、スネアが作動する前に魔法的に破壊する方が有利な場合があることを知っている。あなたが作成した120フィート以内の魔法のスネアを1つ選ぶ。そのスネアは自動的に破壊され、@Template[type:emanation|distance:5]内の各クリーチャーは、破壊されたスネアのレベルごとに@Damage[1d6[force]|options:area-damage]のダメージを受ける。ただし、あなたのクラスDCまたは呪文DCのいずれか高い方に対する基本@Check[reflex|against:class-spell|basic]セーヴを行うことでダメージを軽減できる。</p><hr /><p><strong>特殊</strong>あなたがブロード・スネアまたはジャイアント・スネアを爆破する場合、そのスネアが占めるマスのうち1つを放射の中心として選ぶ。</p>",
       "source": "Pathfinder Lost Omens Hellfire Dispatches",
       "prerequisites": [
         {
@@ -2440,7 +2440,7 @@
     },
     "Divine Presence": {
       "name": "ディバイン・プレゼンス/Divine Presence",
-      "description": "<p>あなたの魂はあなたの神格と一体となり、あなたに神の風格を与える。あなたがこの構えを取っている限り、あなたはオーラトレイトを持つ5フィートの放出を持つ。あなたがアクションを行うたびに、あなたは自分のスペースからそのアクションを行うか、その放出内の任意のスペースをあなたが占めるスペースであるかのように扱い、そこからそのアクションを行うことができる。全身がその放出内に収まった状態で自身のターンを終了した敵は、あなたの〈ストライク〉に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。あなたはその放出を〈維持〉することで、その半径を5フィート増加させることができる。半径は最大15フィートとなる。</p>",
+      "description": "<p>あなたの魂はあなたの神格と一体となり、あなたに神の風格を与える。あなたがこの構えを取っている限り、あなたはオーラトレイトを持つ5フィートの放射を持つ。あなたがアクションを行うたびに、あなたは自分のスペースからそのアクションを行うか、その放射内の任意のスペースをあなたが占めるスペースであるかのように扱い、そこからそのアクションを行うことができる。全身がその放射内に収まった状態で自身のターンを終了した敵は、あなたの〈ストライク〉に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。あなたはその放射を〈維持〉することで、その半径を5フィート増加させることができる。半径は最大15フィートとなる。</p>",
       "selfEffect": "構え: ディバインの存在",
       "source": "Pathfinder Lost Omens Divine Mysteries",
       "prerequisites": [
@@ -3162,7 +3162,7 @@
     },
     "Counter Curse": {
       "name": "カウンター・カース/Counter Curse",
-      "description": "<p><strong>トリガー</strong> あなた、または30フィート以内にいる味方が、あなたが存在を認識している敵や物体からの呪い効果または不運効果の対象となるか、その放出内にいる。</p>\n<p><strong>必要条件</strong> あなたがカース・メイルストロム状態である。</p><hr /><p>あなたは自分の渦のエネルギーを集め、その解き放たれた力を敵の呪いに投げつけて無力化を図る。あなたのレベルの半分(端数切り上げ)を打ち消しランクとし、あなたのクラスDC – 10または呪文DC – 10のうち高い方を打ち消し修正値として、トリガーとなった効果に対する打ち消し判定を行う。成功すると、あなたはその呪い効果または不運効果を無力化する。その効果が不運のオーラなどの常時効果であった場合、その効果は、そのクリーチャーまたは物体の次のターン開始時に自動的に復活する。あなたが成功したか失敗したかにかかわらず、あなたのカース・メイルストロム状態は終了する。</p>",
+      "description": "<p><strong>トリガー</strong> あなた、または30フィート以内にいる味方が、あなたが存在を認識している敵や物体からの呪い効果または不運効果の対象となるか、その放射内にいる。</p>\n<p><strong>必要条件</strong> あなたがカース・メイルストロム状態である。</p><hr /><p>あなたは自分の渦のエネルギーを集め、その解き放たれた力を敵の呪いに投げつけて無力化を図る。あなたのレベルの半分(端数切り上げ)を打ち消しランクとし、あなたのクラスDC – 10または呪文DC – 10のうち高い方を打ち消し修正値として、トリガーとなった効果に対する打ち消し判定を行う。成功すると、あなたはその呪い効果または不運効果を無力化する。その効果が不運のオーラなどの常時効果であった場合、その効果は、そのクリーチャーまたは物体の次のターン開始時に自動的に復活する。あなたが成功したか失敗したかにかかわらず、あなたのカース・メイルストロム状態は終了する。</p>",
       "source": "Pathfinder Dark Archive (Remastered)",
       "prerequisites": [
         {
@@ -4852,7 +4852,7 @@
     },
     "Zombie Horde": {
       "name": "ゾンビ・ホード/Zombie Horde",
-      "description": "<p>あなたは、蘇らせたコンストラクト・コンパニオンを、さまざまな死体から取った組み替え可能な部品で作り上げた。その独特な構造によって、あなたのコンパニオンは、数十、あるいは数百もの、はるかに小さな死体のコンストラクトへと分かれることができる。このよろめく群れは一体となって行動し、あなたの敵を圧倒できる。</p>\n<p>あなたは、あなたの蘇らせたコンストラクト・コンパニオンに命令する。コンパニオンは、通常のアクションの代わりに、元のスペースから@Template[emanation|distance:30]内で、小型と超小型のコンストラクト・コンパニオンの大群に分かれる。この大群は、放出内にいる敵それぞれに対して、攻撃ロールに+2の状況ボーナスを得て〈ストライク〉を1回行う。コンパニオンがすべての攻撃を終えるまで、マルチアタック・ペナルティは増加しない。小さなコンパニオンたちは、放出内の任意の場所で、元のサイズの1体のコンパニオンに再び結合する。</p>",
+      "description": "<p>あなたは、蘇らせたコンストラクト・コンパニオンを、さまざまな死体から取った組み替え可能な部品で作り上げた。その独特な構造によって、あなたのコンパニオンは、数十、あるいは数百もの、はるかに小さな死体のコンストラクトへと分かれることができる。このよろめく群れは一体となって行動し、あなたの敵を圧倒できる。</p>\n<p>あなたは、あなたの蘇らせたコンストラクト・コンパニオンに命令する。コンパニオンは、通常のアクションの代わりに、元のスペースから@Template[emanation|distance:30]内で、小型と超小型のコンストラクト・コンパニオンの大群に分かれる。この大群は、放射内にいる敵それぞれに対して、攻撃ロールに+2の状況ボーナスを得て〈ストライク〉を1回行う。コンパニオンがすべての攻撃を終えるまで、マルチアタック・ペナルティは増加しない。小さなコンパニオンたちは、放射内の任意の場所で、元のサイズの1体のコンパニオンに再び結合する。</p>",
       "source": "Pathfinder #180: The Smoking Gun",
       "prerequisites": [
         {
@@ -5301,7 +5301,7 @@
     },
     "In Tune": {
       "name": "イン・チューン/In Tune",
-      "description": "<p>あなたは卓越した演技のスキルを他者に同調させ、まるで誰にでもできるかのように、その相手にあなたのスキルのごく一部を与える。あなたの次のアクションが放出の範囲を持つコンポジション呪文の発動である場合、その範囲はあなたの代わりに、60フィート以内にいる、あなたが選択した同意している味方を起点に広がる。</p>\n<p>あなたが@UUID[Compendium.pf2e.feats-srd.Item.ot0uyFtnC1Whz5bp]{ダイレクテッド・オーディエンス}を持つ場合、あなたは代わりに、その円錐をその味方から発生させることができる。</p>",
+      "description": "<p>あなたは卓越した演技のスキルを他者に同調させ、まるで誰にでもできるかのように、その相手にあなたのスキルのごく一部を与える。あなたの次のアクションが放射の範囲を持つコンポジション呪文の発動である場合、その範囲はあなたの代わりに、60フィート以内にいる、あなたが選択した同意している味方を起点に広がる。</p>\n<p>あなたが@UUID[Compendium.pf2e.feats-srd.Item.ot0uyFtnC1Whz5bp]{ダイレクテッド・オーディエンス}を持つ場合、あなたは代わりに、その円錐をその味方から発生させることができる。</p>",
       "source": "Pathfinder Player Core",
       "prerequisites": [
         {
@@ -6006,7 +6006,7 @@
     },
     "Irradiate": {
       "name": "イレーディエート/Irradiate",
-      "description": "<p>あなたは放射線のオーラを発し、周囲の全員の具合を悪くする。@Template[emanation|distance:15]内のすべてのクリーチャーは@Check[fortitude|against:class-spell]セーヴに成功しなければならず、さもなければ@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。クリティカル失敗した場合、さらに1分間、@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。あなたは自分自身の放射線に対する完全耐性を持つ。この不調状態の値は、あなたのレベルが6を超える5レベルごとに1増加する。</p>\n<p><strong>覚醒</strong>あなたはこの放射のオーラを効率よく発するようになる。発散の半径が@Template[emanation|distance:60]{60フィート}になる。</p>\n<p><strong>覚醒</strong>あなたの放射線はより強力になる。範囲内のクリーチャーは、あなたの2レベルごとに追加で@Damage[(floor(@actor.level/2))d4[poison]|options:area-damage]{1d4毒}ダメージを受ける(@Check[fortitude|against:class-spell|basic|options:area-effect]セーヴ。この頑健セーヴは1回だけロールし、ダメージと不調状態の両方に適用する)。</p>",
+      "description": "<p>あなたは放射線のオーラを発し、周囲の全員の具合を悪くする。@Template[emanation|distance:15]内のすべてのクリーチャーは@Check[fortitude|against:class-spell]セーヴに成功しなければならず、さもなければ@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。クリティカル失敗した場合、さらに1分間、@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。あなたは自分自身の放射線に対する完全耐性を持つ。この不調状態の値は、あなたのレベルが6を超える5レベルごとに1増加する。</p>\n<p><strong>覚醒</strong>あなたはこの放射のオーラを効率よく発するようになる。放射の半径が@Template[emanation|distance:60]{60フィート}になる。</p>\n<p><strong>覚醒</strong>あなたの放射線はより強力になる。範囲内のクリーチャーは、あなたの2レベルごとに追加で@Damage[(floor(@actor.level/2))d4[poison]|options:area-damage]{1d4毒}ダメージを受ける(@Check[fortitude|against:class-spell|basic|options:area-effect]セーヴ。この頑健セーヴは1回だけロールし、ダメージと不調状態の両方に適用する)。</p>",
       "source": "Pathfinder #202: Severed at the Root"
     },
     "Unlimited Demesne": {
@@ -8156,7 +8156,7 @@
     },
     "World-Breaking Footfall": {
       "name": "ワールドブレイキング・フットフォール/World-Breaking Footfall",
-      "description": "<p><strong>必要条件</strong> あなたは@UUID[Compendium.pf2e.feats-srd.Item.RwOGkOLCalt4sqz6]{カイジュウ・スタンス}をとっており、地面に触れている。</p><hr /><p>あなたは地面を叩きつけ、恐ろしい咆哮を放ち、砕けた大地の破片をあらゆる方向に飛ばす。あなたの周囲の@Template[type:emanation|distance:20]の地面は移動困難地形となり、すでに移動困難地形だった場合は重度の移動困難地形となる。放出内にいるほかのクリーチャーはすべて@Damage[7d6[bludgeoning]|options:area-damage]ダメージを受け、あなたのクラスDCに対する@Check[reflex|against:monk|basic|options:area-effect]セーヴを行う。その後、あなたは[[/r 1d4 #Recharge World-Breaking Footfall]]の間、ワールドブレイキング・フットフォールを使用できない。</p>",
+      "description": "<p><strong>必要条件</strong> あなたは@UUID[Compendium.pf2e.feats-srd.Item.RwOGkOLCalt4sqz6]{カイジュウ・スタンス}をとっており、地面に触れている。</p><hr /><p>あなたは地面を叩きつけ、恐ろしい咆哮を放ち、砕けた大地の破片をあらゆる方向に飛ばす。あなたの周囲の@Template[type:emanation|distance:20]の地面は移動困難地形となり、すでに移動困難地形だった場合は重度の移動困難地形となる。放射内にいるほかのクリーチャーはすべて@Damage[7d6[bludgeoning]|options:area-damage]ダメージを受け、あなたのクラスDCに対する@Check[reflex|against:monk|basic|options:area-effect]セーヴを行う。その後、あなたは[[/r 1d4 #Recharge World-Breaking Footfall]]の間、ワールドブレイキング・フットフォールを使用できない。</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide",
       "prerequisites": [
         {
@@ -8383,7 +8383,7 @@
     },
     "Tectonic Stomp": {
       "name": "テクトニック・ストンプ/Tectonic Stomp",
-      "description": "<p>あなたは小規模な揺れを起こして、あなたの敵を転倒させる。@Template[emanation|distance:30]内で地面に立っているすべてのクリーチャーは、@Damage[(floor(@actor.level/2)d6)[bludgeoning]|options:area-damage]{あなたのレベル2につき1d6の殴打ダメージ}を受け、@Check[reflex|against:class-spell|basic|options:area-effect,inflicts:prone,inflicts:stunned]セーヴを行う。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p><hr /><p><strong>覚醒</strong> あなたの踏みつけは、地面から大きな破片も噴き出させる。あなたは放出内の誰もいないマスに、最大3つの石塊を地面から隆起させる。これらの石塊は互いに隣接させることができない。石塊は高さ5フィートで、移動を妨げ、その背後で@UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{〈遮蔽をとる〉}のに十分な大きさがある。石塊はAC10、硬度8、あなたのレベルに等しいヒットポイントを持つ。石塊はクリティカルヒットと精密ダメージに対する完全耐性を持つ。石塊はヒットポイントが0になると崩れ去り、1分後、またはあなたが再びテクトニック・ストンプを使用したときには、すべての石塊が崩れ去る。</p><hr /><p><strong>覚醒</strong> あなたの踏みつけは、ひどい失敗をした者を揺さぶる。セーヴにクリティカル失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>",
+      "description": "<p>あなたは小規模な揺れを起こして、あなたの敵を転倒させる。@Template[emanation|distance:30]内で地面に立っているすべてのクリーチャーは、@Damage[(floor(@actor.level/2)d6)[bludgeoning]|options:area-damage]{あなたのレベル2につき1d6の殴打ダメージ}を受け、@Check[reflex|against:class-spell|basic|options:area-effect,inflicts:prone,inflicts:stunned]セーヴを行う。セーヴに失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p><hr /><p><strong>覚醒</strong> あなたの踏みつけは、地面から大きな破片も噴き出させる。あなたは放射内の誰もいないマスに、最大3つの石塊を地面から隆起させる。これらの石塊は互いに隣接させることができない。石塊は高さ5フィートで、移動を妨げ、その背後で@UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{〈遮蔽をとる〉}のに十分な大きさがある。石塊はAC10、硬度8、あなたのレベルに等しいヒットポイントを持つ。石塊はクリティカルヒットと精密ダメージに対する完全耐性を持つ。石塊はヒットポイントが0になると崩れ去り、1分後、またはあなたが再びテクトニック・ストンプを使用したときには、すべての石塊が崩れ去る。</p><hr /><p><strong>覚醒</strong> あなたの踏みつけは、ひどい失敗をした者を揺さぶる。セーヴにクリティカル失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Suplex": {
@@ -17400,7 +17400,7 @@
     },
     "Topple The Titans": {
       "name": "トップル・ザ・タイタンズ/Topple The Titans",
-      "description": "<p><strong>使用制限</strong> 1分に1回</p>\n<p><strong>必要条件</strong> あなたの直前のアクションが、あなたよりサイズが少なくとも1段階大きいクリーチャーに対する@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{〈足払い〉}であり、それが成功またはクリティカル成功して、その敵が@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となった。</p><hr /><p>世界で最も強大なタイタンでさえ、地面に倒れていれば倒しやすい。あなたはそのような巨体を倒すことを使命としており、大地そのものを揺るがす力でほかの者も転倒させることができる。トリガーとなったクリーチャーの倒れる体が地面を揺らし、そのスペースから@Template[type:emanation|distance:10]に地震を発生させる。その放出内の各クリーチャーの反応DCに対して、トリガーとなったあなたの《運動》判定の結果を適用し、それらにも〈足払い〉を行う。あなたは手を空けておく必要がなく、あなたの〈足払い〉のいずれかがクリティカル失敗してもバランスを崩さない。</p>",
+      "description": "<p><strong>使用制限</strong> 1分に1回</p>\n<p><strong>必要条件</strong> あなたの直前のアクションが、あなたよりサイズが少なくとも1段階大きいクリーチャーに対する@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{〈足払い〉}であり、それが成功またはクリティカル成功して、その敵が@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となった。</p><hr /><p>世界で最も強大なタイタンでさえ、地面に倒れていれば倒しやすい。あなたはそのような巨体を倒すことを使命としており、大地そのものを揺るがす力でほかの者も転倒させることができる。トリガーとなったクリーチャーの倒れる体が地面を揺らし、そのスペースから@Template[type:emanation|distance:10]に地震を発生させる。その放射内の各クリーチャーの反応DCに対して、トリガーとなったあなたの《運動》判定の結果を適用し、それらにも〈足払い〉を行う。あなたは手を空けておく必要がなく、あなたの〈足払い〉のいずれかがクリティカル失敗してもバランスを崩さない。</p>",
       "source": "Pathfinder #217: Death Sails a Wine-Dark Sea"
     },
     "Protective Claws": {
@@ -20796,7 +20796,7 @@
     },
     "Seneschal Witch Dedication": {
       "name": "セネシャル・ウィッチ・デディケーション/Seneschal Witch Dedication",
-      "description": "<p>あなたが行方不明のパトロンとのつながりを理解しようと努めるにつれて、あなたは周囲の者たちとますます容易に絆を結べるようになる。生の魔法エネルギーはそのつながりを通じて容易にあふれ出すが、パトロンによる制御がないため、適切な呪文の形を取るよう求めるあなたの要求に抵抗することがある。</p>\n<p>あなたはウィッチズ・チャージ特技を得るが、あなたの使い魔や、その他のミニオントレイトを持つクリーチャーを庇護対象に選ぶことはできない。あなたがマニフェスト・ウィルを発動するか〈維持〉するとき、あなたの庇護対象が30フィート以内にいる限り、あなたはその呪文の放出の中心を、自身の代わりに庇護対象に置くことを選択できる。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.4goI7CCdYrtao62w]{セネシャル}</p>",
+      "description": "<p>あなたが行方不明のパトロンとのつながりを理解しようと努めるにつれて、あなたは周囲の者たちとますます容易に絆を結べるようになる。生の魔法エネルギーはそのつながりを通じて容易にあふれ出すが、パトロンによる制御がないため、適切な呪文の形を取るよう求めるあなたの要求に抵抗することがある。</p>\n<p>あなたはウィッチズ・チャージ特技を得るが、あなたの使い魔や、その他のミニオントレイトを持つクリーチャーを庇護対象に選ぶことはできない。あなたがマニフェスト・ウィルを発動するか〈維持〉するとき、あなたの庇護対象が30フィート以内にいる限り、あなたはその呪文の放射の中心を、自身の代わりに庇護対象に置くことを選択できる。</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.4goI7CCdYrtao62w]{セネシャル}</p>",
       "source": "Pathfinder War of Immortals",
       "prerequisites": [
         {
@@ -24931,7 +24931,7 @@
     },
     "Unnerving Expansion": {
       "name": "アンナービング・エクスパンション/Unnerving Expansion",
-      "description": "<p>あなたは自分の周囲に呪いを集め、それを外へあふれ出させて、あなたの大渦を拡大する。あなたのカース・メイルストローム状態の放出の半径は、そのカース・メイルストローム状態が終了するまで5フィート増加する。あふれ出す呪いは不安をかき立てる。あなたは自分のカース・メイルストロームの放出内にいるクリーチャー1体に対して@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{〈怯ませる〉}を行う。あなたはそのクリーチャーと共通の言語を持たないことによるペナルティを受けない。</p>",
+      "description": "<p>あなたは自分の周囲に呪いを集め、それを外へあふれ出させて、あなたの大渦を拡大する。あなたのカース・メイルストローム状態の放射の半径は、そのカース・メイルストローム状態が終了するまで5フィート増加する。あふれ出す呪いは不安をかき立てる。あなたは自分のカース・メイルストロームの放射内にいるクリーチャー1体に対して@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{〈怯ませる〉}を行う。あなたはそのクリーチャーと共通の言語を持たないことによるペナルティを受けない。</p>",
       "source": "Pathfinder Dark Archive (Remastered)",
       "prerequisites": [
         {
@@ -27852,7 +27852,7 @@
     },
     "Construct Shell": {
       "name": "コンストラクト・シェル/Construct Shell",
-      "description": "<p>あなたは自分のコンストラクトのイノベーションを改良し、あなたがそれに乗ったときに特殊な板やくぼみなどがあなたの周囲に部分的な障壁を形成して、さらなる防護を提供するようにした。あなたは自分のコンストラクトのイノベーションに騎乗している間、そのコンストラクトが間に入る攻撃だけでなく、すべての攻撃に対して軽遮蔽を得る。</p>\n<p>さらに、あなたがそのコンストラクトに乗っている間に、あなたのコンストラクトが@UUID[Compendium.pf2e.actionspf2e.Item.naKVqd8POxcnGclz]{エクスプロード}などの放出を使用した場合、あなたはその放出の効果を受けないことを選択できる。</p>",
+      "description": "<p>あなたは自分のコンストラクトのイノベーションを改良し、あなたがそれに乗ったときに特殊な板やくぼみなどがあなたの周囲に部分的な障壁を形成して、さらなる防護を提供するようにした。あなたは自分のコンストラクトのイノベーションに騎乗している間、そのコンストラクトが間に入る攻撃だけでなく、すべての攻撃に対して軽遮蔽を得る。</p>\n<p>さらに、あなたがそのコンストラクトに乗っている間に、あなたのコンストラクトが@UUID[Compendium.pf2e.actionspf2e.Item.naKVqd8POxcnGclz]{エクスプロード}などの放射を使用した場合、あなたはその放射の効果を受けないことを選択できる。</p>",
       "source": "Pathfinder Guns & Gears",
       "prerequisites": [
         {
@@ -27988,7 +27988,7 @@
     },
     "Trial by Skyfire": {
       "name": "トライアル・バイ・スカイファイア/Trial by Skyfire",
-      "description": "<p>あなたが大災厄の到来を予告すると、あなたの唇がつぶやきを漏らす。あなたは、その災厄をあなた自身が生き延びられることを願っている。あなたを中心とする@Template[emanation|distance:10]に、燃え盛る光条の雨が天から降り始める。この雨はあなたの各ターンの終了時に、放出内にいるすべてのクリーチャーに@Damage[2d6[fire]|options:area-damage]ダメージを与える(@Check[reflex|against:class-spell|basic|options:area-effect]セーヴ)。あなたはこの放出からあなた自身を除外できない。天の炎は1分間持続する。あなたはこれを〈解除〉できないが、あなたは〈維持〉アクションによって1ラウンドの間、この効果を抑制できる。あなたが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となった場合、この炎の雨は抑制される。トライアル・バイ・スカイファイアの持続時間中のいずれかの時点であなたが@UUID[Compendium.pf2e.conditionitems.Item.zXZjC8HLaRoLR17U]{カースバウンド3}状態またはカースバウンド4状態となった場合、放出は@Template[emanation|distance:15]{15フィート}に拡大し、ダメージは@Damage[4d6[fire]|options:area-damage|shortLabel]に増加する。</p>",
+      "description": "<p>あなたが大災厄の到来を予告すると、あなたの唇がつぶやきを漏らす。あなたは、その災厄をあなた自身が生き延びられることを願っている。あなたを中心とする@Template[emanation|distance:10]に、燃え盛る光条の雨が天から降り始める。この雨はあなたの各ターンの終了時に、放射内にいるすべてのクリーチャーに@Damage[2d6[fire]|options:area-damage]ダメージを与える(@Check[reflex|against:class-spell|basic|options:area-effect]セーヴ)。あなたはこの放射からあなた自身を除外できない。天の炎は1分間持続する。あなたはこれを〈解除〉できないが、あなたは〈維持〉アクションによって1ラウンドの間、この効果を抑制できる。あなたが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となった場合、この炎の雨は抑制される。トライアル・バイ・スカイファイアの持続時間中のいずれかの時点であなたが@UUID[Compendium.pf2e.conditionitems.Item.zXZjC8HLaRoLR17U]{カースバウンド3}状態またはカースバウンド4状態となった場合、放射は@Template[emanation|distance:15]{15フィート}に拡大し、ダメージは@Damage[4d6[fire]|options:area-damage|shortLabel]に増加する。</p>",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
         {
@@ -28467,7 +28467,7 @@
     },
     "Frightening Power": {
       "name": "フライトニング・パワー/Frightening Power",
-      "description": "<p><strong>必要条件</strong> あなたが自分の<em>ドラコニック・ギフト</em>を持っているか、着用している。</p><hr /><p>ドラゴンの精髄があなたの周囲できらめき、あなたの敵の抵抗力を奪う。@Template[type:emanation|distance:20]内の敵はそれぞれ、あなたのクラスDCと呪文DCのうち高い方に対して意志セーヴィング・スローを行わなければならない。あなたがチャネリング・ドラコニック・エッセンスを使用している場合、あなたの霊体のドラゴンをこの放出の起点にすることができる。セーヴを行ったクリーチャーは、そのセーヴィング・スローの結果にかかわらず、あなたのフライトニング・パワーに対して24時間、一時的な完全耐性を得る。</p><hr /><p><strong>クリティカル成功</strong> そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong> そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong> そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong> そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている4}状態となる。</p>",
+      "description": "<p><strong>必要条件</strong> あなたが自分の<em>ドラコニック・ギフト</em>を持っているか、着用している。</p><hr /><p>ドラゴンの精髄があなたの周囲できらめき、あなたの敵の抵抗力を奪う。@Template[type:emanation|distance:20]内の敵はそれぞれ、あなたのクラスDCと呪文DCのうち高い方に対して意志セーヴィング・スローを行わなければならない。あなたがチャネリング・ドラコニック・エッセンスを使用している場合、あなたの霊体のドラゴンをこの放射の起点にすることができる。セーヴを行ったクリーチャーは、そのセーヴィング・スローの結果にかかわらず、あなたのフライトニング・パワーに対して24時間、一時的な完全耐性を得る。</p><hr /><p><strong>クリティカル成功</strong> そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong> そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong> そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong> そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている4}状態となる。</p>",
       "source": "Pathfinder Lost Omens Draconic Codex",
       "prerequisites": [
         {
@@ -32871,7 +32871,7 @@
     },
     "Directed Audience": {
       "name": "ダイレクテッド・オーディエンス/Directed Audience",
-      "description": "<p>あなたはコンポジション呪文の範囲の形を変えることができる。あなたが範囲が放出であるコンポジション呪文を発動するたびに、あなたはその呪文の範囲を10フィート大きな円錐に変更できる。ただし、元の範囲の2倍が上限となる。例えば、あなたは@Template[emanation|distance:30]に効果を及ぼすコンポジション呪文を、@Template[cone|distance:40]に効果を及ぼすように変更することも可能だが、@Template[emanation|distance:5]は@Template[cone|distance:10]までしか変更できない。</p>",
+      "description": "<p>あなたはコンポジション呪文の範囲の形を変えることができる。あなたが範囲が放射であるコンポジション呪文を発動するたびに、あなたはその呪文の範囲を10フィート大きな円錐に変更できる。ただし、元の範囲の2倍が上限となる。例えば、あなたは@Template[emanation|distance:30]に効果を及ぼすコンポジション呪文を、@Template[cone|distance:40]に効果を及ぼすように変更することも可能だが、@Template[emanation|distance:5]は@Template[cone|distance:10]までしか変更できない。</p>",
       "source": "Pathfinder Player Core"
     },
     "Penetrating Shot": {
@@ -34938,7 +34938,7 @@
     },
     "Aura Shaping": {
       "name": "オーラ・シェイピング/Aura Shaping",
-      "description": "<p>あなたはあなたのキネティック・オーラのサイズを制御する。あなたはあなたのキネティック・オーラの放出を、@Template[emanation|distance:5]から@Template[emanation|distance:20]までの任意のサイズにできる(あなたは5の倍数を選ばなければならない)。あなたは〈チャネル・エレメンツ〉を行うときにサイズを選び、あなたのキネティック・オーラに作用する構えインパルスを使用するときに、そのサイズを変更できる。15レベルと20レベルで、あなたが選べる最大サイズをそれぞれ5フィート増加させる。</p>",
+      "description": "<p>あなたはあなたのキネティック・オーラのサイズを制御する。あなたはあなたのキネティック・オーラの放射を、@Template[emanation|distance:5]から@Template[emanation|distance:20]までの任意のサイズにできる(あなたは5の倍数を選ばなければならない)。あなたは〈チャネル・エレメンツ〉を行うときにサイズを選び、あなたのキネティック・オーラに作用する構えインパルスを使用するときに、そのサイズを変更できる。15レベルと20レベルで、あなたが選べる最大サイズをそれぞれ5フィート増加させる。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Expert Rivethun Spellcasting": {
@@ -39575,7 +39575,7 @@
     },
     "Kinetic Dampening": {
       "name": "キネティック・ダンプニング/Kinetic Dampening",
-      "description": "<p>あなたは周囲のエネルギーを吸収し、襲い来る打撃から伝わる力を弱めることができる。あなたの次のターンの開始時まで、あなたは物理ダメージに対する耐性5を得る。10レベルと、以降4レベルごとに、この耐性は5増加する。この間にあなたに命中した打撃は、エネルギーを吸い取られるため音を立てない。</p>\n<p><strong>覚醒</strong> あなたは減衰フィールドをあなたの周囲に広げ、味方のために安全な場所を作ることができる。あなたがキネティック・ダンプニングを使用する際に追加で1アクションを費やすと、あなたのフィールドはあなたの周囲の@Template[type:emanation|distance:15]に広がる。あなたは放出内のどのクリーチャーが影響を受けるかを選択できる。</p>\n<p><strong>覚醒</strong> あなたはより多様な波長を減衰させる。この特技を使用する際、あなたは火炎、電撃、音波ダメージのうち、あなたが選択したものに対する耐性も得る。</p>",
+      "description": "<p>あなたは周囲のエネルギーを吸収し、襲い来る打撃から伝わる力を弱めることができる。あなたの次のターンの開始時まで、あなたは物理ダメージに対する耐性5を得る。10レベルと、以降4レベルごとに、この耐性は5増加する。この間にあなたに命中した打撃は、エネルギーを吸い取られるため音を立てない。</p>\n<p><strong>覚醒</strong> あなたは減衰フィールドをあなたの周囲に広げ、味方のために安全な場所を作ることができる。あなたがキネティック・ダンプニングを使用する際に追加で1アクションを費やすと、あなたのフィールドはあなたの周囲の@Template[type:emanation|distance:15]に広がる。あなたは放射内のどのクリーチャーが影響を受けるかを選択できる。</p>\n<p><strong>覚醒</strong> あなたはより多様な波長を減衰させる。この特技を使用する際、あなたは火炎、電撃、音波ダメージのうち、あなたが選択したものに対する耐性も得る。</p>",
       "source": "Gatewalkers Player's Guide (Remastered)"
     },
     "Clone-Risen": {
@@ -41644,7 +41644,7 @@
     },
     "Rattle the Earth": {
       "name": "ラトル・ジ・アース/Rattle the Earth",
-      "description": "<p>あなたは地の底の岩石が持つ重力を込めて地面を打ち、地震を引き起こす。これは@UUID[Compendium.pf2e.spells-srd.Item.x7SPrsRxGb2Vy2nu]{アースクウェイク}の効果を持つが、あなたを起点とし、その範囲は@Template[cone|distance:60]またはあなたのキネティック・オーラと同じサイズの放出となる。あなたとあなたのスペースは、この地震の影響を受けない。亀裂の深さはわずか10フィートで、崩落のフラットチェックのDCは4高い。</p>\n<hr />\n<p><strong>レベル (16th)</strong> 亀裂の深さは20フィートで、フラットチェックのDCは2高い。</p>\n<p><strong>レベル (20th)</strong> 亀裂とフラットチェックは、呪文のものから変更されない。</p>",
+      "description": "<p>あなたは地の底の岩石が持つ重力を込めて地面を打ち、地震を引き起こす。これは@UUID[Compendium.pf2e.spells-srd.Item.x7SPrsRxGb2Vy2nu]{アースクウェイク}の効果を持つが、あなたを起点とし、その範囲は@Template[cone|distance:60]またはあなたのキネティック・オーラと同じサイズの放射となる。あなたとあなたのスペースは、この地震の影響を受けない。亀裂の深さはわずか10フィートで、崩落のフラットチェックのDCは4高い。</p>\n<hr />\n<p><strong>レベル (16th)</strong> 亀裂の深さは20フィートで、フラットチェックのDCは2高い。</p>\n<p><strong>レベル (20th)</strong> 亀裂とフラットチェックは、呪文のものから変更されない。</p>",
       "source": "Pathfinder Rage of Elements"
     },
     "Peafowl Strut": {
@@ -41941,7 +41941,7 @@
     },
     "Shatter Space": {
       "name": "シャッター・スペース/Shatter Space",
-      "description": "<p>あなたの魔法の圧倒的な力が現実を砕く。サイ・キャントリップの通常のアンプの記述の代わりに、このアンプを使用する。そのキャントリップは、発動に2アクション以上を要するものでなければならない。</p><hr /><p><strong>アンプ</strong> あなたまたはその呪文の対象1体が、引き裂かれたスペースの渦に囲まれる。これはオーラであり、あなたはその放出の半径を20フィートまでの範囲で選択する。オーラ内で自身のターンを開始するか、自身のターン中にオーラに入ったクリーチャーは、アンプされたサイ・キャントリップのランクごとに1d6の斬撃ダメージを受け、あなたの呪文DCに対して@Check[reflex|against:occult|basic|options:area-effect,inflicts:prone]セーヴを行う。そのクリーチャーがクリティカル失敗すると、引き裂かれたスペースによってそのクリーチャーはバランスを崩し、倒れて@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。オーラはあなたの次のターンの開始時まで持続する。あなたは、オーラを放つクリーチャー自身にそのオーラが作用するかどうかを選択できる。</p>",
+      "description": "<p>あなたの魔法の圧倒的な力が現実を砕く。サイ・キャントリップの通常のアンプの記述の代わりに、このアンプを使用する。そのキャントリップは、発動に2アクション以上を要するものでなければならない。</p><hr /><p><strong>アンプ</strong> あなたまたはその呪文の対象1体が、引き裂かれたスペースの渦に囲まれる。これはオーラであり、あなたはその放射の半径を20フィートまでの範囲で選択する。オーラ内で自身のターンを開始するか、自身のターン中にオーラに入ったクリーチャーは、アンプされたサイ・キャントリップのランクごとに1d6の斬撃ダメージを受け、あなたの呪文DCに対して@Check[reflex|against:occult|basic|options:area-effect,inflicts:prone]セーヴを行う。そのクリーチャーがクリティカル失敗すると、引き裂かれたスペースによってそのクリーチャーはバランスを崩し、倒れて@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。オーラはあなたの次のターンの開始時まで持続する。あなたは、オーラを放つクリーチャー自身にそのオーラが作用するかどうかを選択できる。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Push It": {
@@ -43910,7 +43910,7 @@
     },
     "Cranial Detonation": {
       "name": "クレーニアル・デトネーション/Cranial Detonation",
-      "description": "<p><strong>使用制限</strong> 1ラウンドに1回</p>\n<p><strong>トリガー</strong> あなたが呪文により、精神を持たないわけではない敵のヒットポイントを0に減少させる。該当する敵の数は1体以上でよい。</p><hr /><p>あなたの圧倒的なプシュケーがクリーチャーを倒すとき、あなたはそのクリーチャーの消えかけた意識を利用し、そのクリーチャーの頭部から精神エネルギーを爆発させる。あなたがヒットポイントを0に減少させた各敵は死亡し、その頭部が爆発する。爆発する各頭部は、その敵の周囲の@Template[emanation|distance:15]に衝撃波を発生させる。いずれかの放出内にいる各クリーチャーは、@Check[reflex|against:occult|basic|options:area-effect]を適用して@Damage[10d6[bludgeoning]|options:area-damage]ダメージを受ける。このダメージによって敵のヒットポイントが0に減少すると、その敵の頭部も爆発し、さらに多くのクリーチャーにダメージを与え、さらなる爆発を引き起こす可能性がある。同じクリーチャーがクレーニアル・デトネーションの1回の使用からダメージを受けることができるのは1回のみである。</p>",
+      "description": "<p><strong>使用制限</strong> 1ラウンドに1回</p>\n<p><strong>トリガー</strong> あなたが呪文により、精神を持たないわけではない敵のヒットポイントを0に減少させる。該当する敵の数は1体以上でよい。</p><hr /><p>あなたの圧倒的なプシュケーがクリーチャーを倒すとき、あなたはそのクリーチャーの消えかけた意識を利用し、そのクリーチャーの頭部から精神エネルギーを爆発させる。あなたがヒットポイントを0に減少させた各敵は死亡し、その頭部が爆発する。爆発する各頭部は、その敵の周囲の@Template[emanation|distance:15]に衝撃波を発生させる。いずれかの放射内にいる各クリーチャーは、@Check[reflex|against:occult|basic|options:area-effect]を適用して@Damage[10d6[bludgeoning]|options:area-damage]ダメージを受ける。このダメージによって敵のヒットポイントが0に減少すると、その敵の頭部も爆発し、さらに多くのクリーチャーにダメージを与え、さらなる爆発を引き起こす可能性がある。同じクリーチャーがクレーニアル・デトネーションの1回の使用からダメージを受けることができるのは1回のみである。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Command Corpse": {
@@ -46514,7 +46514,7 @@
     },
     "Torrential Backlash": {
       "name": "トレンシャル・バックラッシュ/Torrential Backlash",
-      "description": "<p><strong>必要条件</strong> あなたがカース・メイルストロームの状態にある。</p><hr /><p>あなたは禁断の術に頼り、自身の内から呪いを解き放って、周囲のすべてを自由に破壊させる。あなたのカース・メイルストロームの放出内にいる、あなた以外のすべてのクリーチャーは、@Damage[(@actor.level)d6[void]]{あなたのレベルごとに1d6の虚無ダメージ}を受け、@Check[fortitude|against:class-spell|basic]セーヴを行う。その後、あなたのカース・メイルストロームの状態は終了する。</p>",
+      "description": "<p><strong>必要条件</strong> あなたがカース・メイルストロームの状態にある。</p><hr /><p>あなたは禁断の術に頼り、自身の内から呪いを解き放って、周囲のすべてを自由に破壊させる。あなたのカース・メイルストロームの放射内にいる、あなた以外のすべてのクリーチャーは、@Damage[(@actor.level)d6[void]]{あなたのレベルごとに1d6の虚無ダメージ}を受け、@Check[fortitude|against:class-spell|basic]セーヴを行う。その後、あなたのカース・メイルストロームの状態は終了する。</p>",
       "source": "Pathfinder Dark Archive",
       "prerequisites": [
         {
@@ -47164,7 +47164,7 @@
     },
     "Plant Banner": {
       "name": "プラント・バナー/Plant Banner",
-      "description": "<p>あなたはバナーを立て、味方を奮い立たせて戦線を維持させる。あなたのマスの角に、あなたのバナーを立てる。あなたのバナーを中心とする@Template[type:burst|distance:30]内の各味方は、即座に4の一時的ヒットポイントを得る。4レベル時と以降4レベルごとに、各味方は追加で4の一時的ヒットポイントを得る。この一時的ヒットポイントは1ラウンド持続する。味方がその爆発内で自分のターンを開始するたびに、その味方の一時的ヒットポイントは更新され、さらに1ラウンド持続する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.KsUQjLQO62BY0lk4]{効果：プラント・バナー}</p>\n<p>あなたのバナーが立てられている間、あなたは聴覚による合図のみを使用して戦術能力の合図を送らなければならない。あなたのバナーが武器に取り付けられている場合、あなたのバナーが立てられている間、あなたはその武器を構えることができない。あなたのバナーが立てられている間、通常はあなたのバナーの周囲の放出内で発生する効果はすべて、代わりに10フィート大きい爆発内で発生する。そのため、@Template[type:emanation|distance:30]は@Template[type:burst|distance:40]となる。あなたのバナーが取り付けられている武器や棒は、あなたのレベル＋あなたの知力修正値に等しい追加の硬度を得る。</p>\n<p>あなたは、自分のバナーに隣接している間にこのアクションを再び使用して、バナーを回収できる。あなたがバナーを立てたマスに隣接する敵は、〈扱う〉アクションとしてあなたのバナーを取り外すことができる。これにより、この効果は終了し、あなたがバナーの回収に成功するまで、あなたとあなたの味方は、あなたのバナーの他の恩恵を一切得ることができなくなる。</p>",
+      "description": "<p>あなたはバナーを立て、味方を奮い立たせて戦線を維持させる。あなたのマスの角に、あなたのバナーを立てる。あなたのバナーを中心とする@Template[type:burst|distance:30]内の各味方は、即座に4の一時的ヒットポイントを得る。4レベル時と以降4レベルごとに、各味方は追加で4の一時的ヒットポイントを得る。この一時的ヒットポイントは1ラウンド持続する。味方がその爆発内で自分のターンを開始するたびに、その味方の一時的ヒットポイントは更新され、さらに1ラウンド持続する。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.KsUQjLQO62BY0lk4]{効果：プラント・バナー}</p>\n<p>あなたのバナーが立てられている間、あなたは聴覚による合図のみを使用して戦術能力の合図を送らなければならない。あなたのバナーが武器に取り付けられている場合、あなたのバナーが立てられている間、あなたはその武器を構えることができない。あなたのバナーが立てられている間、通常はあなたのバナーの周囲の放射内で発生する効果はすべて、代わりに10フィート大きい爆発内で発生する。そのため、@Template[type:emanation|distance:30]は@Template[type:burst|distance:40]となる。あなたのバナーが取り付けられている武器や棒は、あなたのレベル＋あなたの知力修正値に等しい追加の硬度を得る。</p>\n<p>あなたは、自分のバナーに隣接している間にこのアクションを再び使用して、バナーを回収できる。あなたがバナーを立てたマスに隣接する敵は、〈扱う〉アクションとしてあなたのバナーを取り外すことができる。これにより、この効果は終了し、あなたがバナーの回収に成功するまで、あなたとあなたの味方は、あなたのバナーの他の恩恵を一切得ることができなくなる。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Cloud Walk": {
@@ -50497,7 +50497,7 @@
     },
     "Spiritual Expansion Spell": {
       "name": "スピリチュアル・エクスパンション・スペル/Spiritual Expansion Spell",
-      "description": "<p>あなたのアパリションが顕現し、あなたの呪文のエネルギーを拡散させる。あなたが次に使用するアクションが、爆発、円錐、直線のいずれかの範囲を持ち、持続時間を持たない呪文の〈呪文の発動〉である場合、その呪文の範囲を拡大する。通常の半径が10フィート以上の爆発は、半径に5フィートを加える(半径がそれより小さい爆発は影響を受けない)。通常の長さが15フィート以下の円錐または直線は長さに5フィートを加え、それより長い円錐または直線は長さに10フィートを加える。</p>\n<p>あなたはまた、主要アパリションを呪文の形状の維持に専念させることで、この特技を使用して持続時間を持つ放出呪文の半径を5フィート拡大できる。アパリションをその呪文に専念させている間、あなたは変更後の呪文の持続時間が終了するまで、そのアパリションのヴェッセル呪文、アパリションのスキル、@UUID[Compendium.pf2e.spells-srd.Item.ckUOoqOM7Kg7VqxB]{アバター}形態を使用できない。</p>",
+      "description": "<p>あなたのアパリションが顕現し、あなたの呪文のエネルギーを拡散させる。あなたが次に使用するアクションが、爆発、円錐、直線のいずれかの範囲を持ち、持続時間を持たない呪文の〈呪文の発動〉である場合、その呪文の範囲を拡大する。通常の半径が10フィート以上の爆発は、半径に5フィートを加える(半径がそれより小さい爆発は影響を受けない)。通常の長さが15フィート以下の円錐または直線は長さに5フィートを加え、それより長い円錐または直線は長さに10フィートを加える。</p>\n<p>あなたはまた、主要アパリションを呪文の形状の維持に専念させることで、この特技を使用して持続時間を持つ放射呪文の半径を5フィート拡大できる。アパリションをその呪文に専念させている間、あなたは変更後の呪文の持続時間が終了するまで、そのアパリションのヴェッセル呪文、アパリションのスキル、@UUID[Compendium.pf2e.spells-srd.Item.ckUOoqOM7Kg7VqxB]{アバター}形態を使用できない。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Predatory Claws": {
