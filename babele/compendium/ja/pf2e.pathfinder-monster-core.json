@@ -609,7 +609,7 @@
       "publicNotes": "<p>Wererats tend to be selfishly opportunistic, avaricious, and paranoid as a result of their curse. Because wererats typically dwell in metropolitan areas where they can hide in plain sight, practically any city goer could be a wererat in disguise—from the quiet shopkeep to the city's criminal mastermind. The bustle of crowds and countless rat holes make ghettos and shantytowns favored homes for wererats, especially since in these poorer districts the wererat can kill out of greed or fear with little chance of the authorities noticing. In some cities, wererats operate entire thieves' guilds or organized crime rings, and membership requires willfully submitting to the wererat's cursed bite. Wererats look very similar to ratfolk when in hybrid form, apart from potential differences in size, but ratfolk have no love for wererats.</p>\n<hr />\n<p>Werecreatures are humanoids doomed to transform into animals and animalhumanoid hybrids under the light of the full moon. These shapechanging creatures are the result of an ancient primal curse that they can, in turn, transmit through their own bites. Their ability to lurk unseen in the wilds as well as among people, combined with the contagiousness of their condition, makes werecreatures a perennial cause of panicked suspicion.</p>"
     },
     "Ghoul Soldier": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "phoQ0yOkbf9saI2l": {
           "name": "顎"
@@ -628,7 +628,7 @@
           "description": "<p>10フィート。 @Check[fortitude|dc:15|options:area-effect,inflicts:sickened,inflicts:slowed]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Stench]</p>"
         },
         "fOC8WUEyTD05fnXv": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "Z7PO71C8UMa9vrP4": {
           "name": "コンシューム・フレッシュ/Consume Flesh",
@@ -1373,7 +1373,7 @@
       "publicNotes": "<p>The magic that flows through primal dragons can manifest more animalistic or bestial features in a given type of dragon. Notably among these are the massive paired horns of the horned dragon. While their bulky frames, natural coloration, and prominent ridged scales are all remarkable in their own way, it's the horns that are most obvious and striking at first glance. Horned dragons use their horns to impale their prey in a quick and brutal display of their might. They are generally contemplative and have a fixation on knowledge and self-discipline, traits belied by their bestial appearance. As a result, horned dragons are generally more open to speaking with outsiders.</p>\n<hr />\n<p>Dragons come in myriad forms, with many having magical abilities or connections to magic. Some dragons draw greater power from magic than others, allowing them to manifest abilities or alter their physiques with prolonged exposure to magic. These dragons become more powerful as they age and strengthen their connections with their magical origins. Scholars debate the classification of these dragons, with some preferring the name magical dragons and others using traditional dragons due to their connection to specific magical traditions. Regardless of their names, these dragons share a number of characteristics: their ability to tap into magical energies, intensified might and cunning as they grow older, and an inclination to hoard vast amounts of treasure and wealth.</p>"
     },
     "Greater Shadow": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "UluC5rRvQl0yriAj": {
           "name": "ディバイン・イネイト・スペルズ"
@@ -1382,7 +1382,7 @@
           "name": "シャドウ・ハンド"
         },
         "rn6en1AHFB9ns8VB": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "zadQdUq4eeiDSHSq": {
           "name": "シャドウ・スポーン/Shadow Spawn",
@@ -3078,7 +3078,7 @@
           "description": "<p>ゾンビは永続的に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態であり、リアクションを使用できない。</p>"
         },
         "Jcl5rz38QkHYDfHx": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "RhGXKyPEo0bWS5D1": {
           "name": "ゾンビ・ロット/Zombie Rot",
@@ -3707,7 +3707,7 @@
       "publicNotes": "<p>A guthallath is an enormous construct created long ago, probably as a war machine, by a long-forgotten empire. Nearly 100 feet tall, this massive stone statue typically resembles a stalwart warrior wearing only a loincloth and skullcap. Few have seen the entire body of a guthallath, though; most of the time, the relic is buried up to its neck, covered in moss, and stranded in a forgotten place. Yet every so often, one of these harbingers of destruction reactivates in response to some unknown stimulus or rallying call, and when this happens, woe to any who stand in its way.</p>\n<p>While a guthallath's ancient enemies are likely gone, it's still an engine of pure destruction, designed to rampage for weeks, even months. It's not intelligent enough to enjoy or regret its acts and cannot be reasoned with—it's also unaffected by most magic and unpredictable in how it selects its targets (and the creatures it spares).</p>"
     },
     "Revenant": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "h10snW2DCZ2hS7fP": {
           "name": "爪"
@@ -3725,7 +3725,7 @@
           "description": "<p>レヴナントを殺した者が死亡した場合、レヴナントは即座に滅びる。自分を殺した者を感知できないレヴナントは、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態および@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になるのを避けるため、24時間ごとに@Check[flat|dc:11]判定を行わなければならない。自分を殺した者を感知できるようになれば、レヴナントは即座に再び立ち上がる。アンデッドとなった殺害者は、最終的に滅ぼされるまでレヴナントの滅びのトリガーとはならない。レヴナントは自分を殺した者に対する判定とDCに+2のステータスボーナスを得る。</p>"
         },
         "BsWqKRfyrcDU8ksf": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "azVkPps7BUkHzups": {
           "name": "ベールフル・シュリーク/Baleful Shriek",
@@ -3768,7 +3768,7 @@
           "description": "<p>ダンピールの、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗}状態によるペナルティとヒットポイント減少は、その状態値が1低いものとして軽減される。</p>"
         },
         "C0y22etsAkFpPbDt": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "PuwbojJVdeWhRjeH": {
           "name": "ヴァンパイア・ロア/Vampire Lore"
@@ -4447,14 +4447,14 @@
       "publicNotes": "<p>Horses serve as mounts and beasts of burden in many societies. They are loyal and typically gentle creatures, and they are invaluable to those looking to travel long distances. Smaller folk, like gnomes and halflings, often utilize ponies as mounts, while horses are the favored steeds for humans and other Medium humanoids. Most horses that the average humanoid encounters are domesticated, though large herds can be found in the wild.</p>"
     },
     "Shadow Spawn": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "tokenName": "シャドウ",
       "items": {
         "x47iDfIE9albveGl": {
           "name": "シャドウ・ハンド"
         },
         "YzglqmBZyUccF3kd": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "0QWVJ7Of8cQNKp0N": {
           "name": "スリンク・イン・シャドウズ",
@@ -4915,7 +4915,7 @@
       "allSaves": "アーケインに対するすべてのセーヴにステータスボーナス+2"
     },
     "Wight": {
-      "hpDetails": "悪意を糧とする、虚無治癒",
+      "hpDetails": "悪意を糧とする、ボイド・ヒーリング",
       "items": {
         "u9tY2pkbZxNzmxoe": {
           "name": "爪"
@@ -4939,7 +4939,7 @@
           "description": "<p>ワイトが与えたcorrupting spiteの呪いによってクリーチャーがヒットポイントを失うたびに、そのワイトは3の一時的ヒットポイントを得る。</p>"
         },
         "anRs7G7U6p0N15yh": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "a4zniVDr4KnimCxI": {
           "name": "コラプティング・スパイト/Corrupting Spite",
@@ -5020,7 +5020,7 @@
           "description": "<p>すべてのヴァンパイアは以下の脆弱性を持つ。</p>\n<ul>\n<li><strong>強迫観念</strong>ヴァンパイアは奇妙で理解しがたい強迫観念を持つクリーチャーである。一般的なヴァンパイアは、棺の中に隠れて運ばれている場合を除き、自発的に流れる水を渡ることはできない。また、権限を持つ者から招待されない限り、私的な住居に入ることもできない。あなたの判断により、ヴァンパイアは異なる強迫観念を持つかもしれない。例えば、海賊のヴァンパイアは招待されない限り固い地面に足を踏み入れることができないかもしれない。ヴァンパイアは依然としてこれらのことを強制される可能性があり、嫌悪感を克服するのと同じように強迫観念を克服できるかもしれない。</li>\n<li><strong>嫌悪感</strong>ヴァンパイアは、振りかざされたニンニクや、ホーリーの神聖化を選べる神格の聖印から、自発的に10フィート以内に近づくことはできない。ニンニクや聖印を振りかざすには、クリーチャーはそれを行うために〈扱う〉を行わなければならず、それは1ラウンドの間、振りかざされた状態となる(〈盾を構える〉のと同様である)。もしヴァンパイアが意図せず嫌悪の対象から10フィート以内に近づいた場合、彼らは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、嫌悪の対象から10フィート以上離れるまで、その対象から逃げ出す。嫌悪の対象にさらされてから1ラウンドが経過した後、ヴァンパイアは1アクションとして@Check[will|dc:25]セーヴを行うことができる。これは精神集中のトレイトを持つ。成功すれば、彼らは[[/gmr 1d6 #rounds]]{1d6ラウンド}の間(クリティカル成功なら1時間の間)、嫌悪感を克服する。</li>\n<li><strong>杭</strong>ヴァンパイアの心臓に打ち込まれた木の杭は、そのヴァンパイアのHPを0にし、棺の中にいる時でさえ、0 HPを超えて回復することを防ぐ。ヴァンパイアに杭を打ち込むには3アクションが必要であり、ヴァンパイアが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態である場合にのみ有効である。杭が取り除かれれば、ヴァンパイアは再び0 HPを超えて回復できるようになり、もし棺の中にいれば、杭が取り除かれた時点で1時間の休息期間が始まる。杭が刺さった状態でヴァンパイアの首が切り落とされ、ホーリー・ウォーターが塗布されると、そのヴァンパイアは破壊される。</li><li><strong>日光</strong>直射日光にさらされると、ヴァンパイアは即座に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。ヴァンパイアが日光の下でターンを終了するたびに、スロウ状態の値は1増加し、日光の下から出るとこの状態は終了する。この方法でヴァンパイアがすべてのアクションを失った場合、彼らは破壊される。光に対する超自然的な嫌悪感のため、ヴァンパイアは影を落とさず、鏡に姿を映さない。\n</li>\n</ul>"
         },
         "yYXID6QLMJVxA2xM": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "hn5GBufYeA5C1oOg": {
           "name": "ドリンク・ブラッド/Drink Blood",
@@ -5196,7 +5196,7 @@
         },
         "1FR8UtVfDAC3RoWh": {
           "name": "モータシーン/Mortasheen",
-          "description": "<p>対象は、この病気が治癒するまで、モータシーンによって引き起こされた疲労状態から回復できない。モータシーンは動物および植物に対して難治トレイトを得る。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:28]</p>\n<hr />\n<p><strong>段階1</strong>悪影響のない保菌者(1日)；</p>\n<p><strong>段階2</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態および@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態(1日)</p>\n<p><strong>段階3</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態および疲労状態(1日)</p>\n<p><strong>段階4</strong>死亡</p>"
+          "description": "<p>対象は、この病気が治癒するまで、モータシーンによって引き起こされた疲労状態から回復できない。モータシーンは動物および植物に対して難治トレイトを得る。</p>\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:28]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のない保菌者(1日)；</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態および@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態(1日)</p>\n<p><strong>第3段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態および疲労状態(1日)</p>\n<p><strong>第4段階</strong>死亡</p>"
         },
         "sJmlL0pxIhzEUZxO": {
           "name": "蹂躙",
@@ -5360,7 +5360,7 @@
       "allSaves": "アーケインに対するすべてのセーヴにステータスボーナス+2"
     },
     "Zombie Hulk": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "u0GbWrE4hwJyEA08": {
           "name": "ハンク・オブ・ミート/Hunk Of Meat"
@@ -5373,7 +5373,7 @@
           "description": "<p>ゾンビは永続的にスロウ1状態であり、リアクションを使用することはできない。</p>"
         },
         "27wudVSiScZejHwt": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "iTAZj4rMOPRWWJDP": {
           "name": "コープス・スローイング/Corpse Throwing",
@@ -5901,7 +5901,7 @@
       "allSaves": "魔法に対するすべてのセーヴにステータスボーナス+1"
     },
     "Skeletal Champion": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "uoJMsbcXlm58cnei": {
           "name": "ロングソード/Longsword"
@@ -5919,7 +5919,7 @@
           "name": "シールド・ブロック"
         },
         "5EvbvNghD1THDwUR": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         }
       },
       "name": "スケルタル・チャンピオン/Skeletal Champion",
@@ -6410,7 +6410,7 @@
       "publicNotes": "<p>Also called a hamadryad, a dryad queen rules over an entire forest, or a portion of an incredibly large forest, leading and protecting all dryads within. Dryad queens often have strange relationships with powerful and deadly fey, working together in a dualistic way despite their differences, with the queen representing nature's wonders and the other fey representing nature's wrath.</p>\n<hr />\n<p>Nymphs are a family of fey that take the form of beautiful humanoids with elven features and have a deep association with the natural world. The most common of their kind are the dryads, which are spirits that embody great trees, but many other kinds of nymphs exist, including naiads, who watch over bodies of water. All nymphs are guardians of some element of nature, typically a specific tree or pond, or even-in the case of nymph queens-whole forests or massive bodies of water</p>\n<h2>Nymph Queens</h2>\n<p>Nymph queens are powerful nymphs who rule over entire regions of untouched wilderness, not just single trees or ponds. Every variety of nymph can have a queen. Naiad queens are among the most prominent, and more often interact with nearby mortals. Thus, some scholars refer to naiad queens as simply \"nymphs.\"</p>"
     },
     "Wraith": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "lYeYZZa66BG9v3KY": {
           "name": "レイス・タッチ/Wraith Touch"
@@ -6423,7 +6423,7 @@
           "description": "<p>日光の下では、レイスは@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる。</p>"
         },
         "cRpfBVlR934upDge": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "c8oIWV04qJhdiZ0C": {
           "name": "グリップ・オブ・フィアー/Grip of Fear",
@@ -7530,7 +7530,7 @@
       "allSaves": "オカルトに対するすべてのセーヴにステータスボーナス+2"
     },
     "Ghoul Stalker": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "XJHXZOImLOORwInT": {
           "name": "顎"
@@ -7543,7 +7543,7 @@
           "description": "<p>10フィート。 @Check[fortitude|dc:14|options:area-effect,inflicts:sickened,inflicts:slowed]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Stench]</p>"
         },
         "dSMYHVMIltxeN4ms": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "7RTjFlVzsxhjtwX4": {
           "name": "コンシューム・フレッシュ",
@@ -7690,7 +7690,7 @@
       "publicNotes": "<p>These distant cousins of creatures like adamantine dragons are a pale echo that lacks their relatives' power and intelligence. Desert drakes are nonetheless dangerous ambush predators, preying upon isolated desert travelers and outposts for food and supplies. Desert drakes' scales range in coloration from rust-brown to light tan and ocher shades, mimicking the colors of the dunes they call home.</p>\n<p>Like frost drakes, a rampage of desert drakes often claims a huge span of territory, watching over an expanse of desert from a perch in nearby mountains or a nest among weathered ruins. Any creature visible on the surface is liable to be targeted by the drakes, especially humanoid caravans. Rampages along trade routes quickly learn to leave a member watching over each oasis for new prey. During especially lean times, the drakes will even dig out subterranean prey like ankhravs, giant scorpions, or entire nests of giant ants.</p>\n<p>Desert drakes are among the lightest and most compact of the drakes, though this shouldn't be mistaken for frailty. Their swooped-back horns and feather-thin wings are adapted to make burrowing as easy as possible. Indeed, a desert drake's powerful neck makes wriggling through sand and other loose scree as easy as walking for it.</p>\n<hr />\n<p>Ravenous, bestial, and driven by instinct, drakes are draconic monsters who bear a fraction of the terrifying might of the primal dragons they share evolutionary roots with. While they're weaker, slower, and less inclined toward reason than dragons, drakes are nonetheless a menace to creatures and settlements around them. Their propensity for forming raiding parties—small social groups fittingly called \"rampages\"—makes them all the more dangerous; a single rampage of river drakes can quickly lay waste to a waterside village, and roving rampages of desert drakes are a plague to caravan traders.</p>\n<p>Drakes share a number of physical characteristics that unite them as one species despite their wide variety of habitats and abilities. For example, drakes lack forearms, leaving them with their formidable jaws and thickscaled tails to use in close combat. Most drakes would rather avoid this, however, preferring to use their magical breath to wreak havoc in wide swaths from comfortable distances while flying overhead. Finally, all drakes have small reservoirs of their ancestral draconic power that they can tap into to perform incredible feats of speed.</p>\n<p>Different species of drakes rarely come into conflict. Part of this is their distinct habitats, but drakes are open to negotiating simple agreements between rampages. This courtesy does not extend to dragonets, which drakes happily take as prey. Solitary tamed drakes are also excluded from such agreements and considered free game if their tamer isn't strong enough to protect them.</p>\n<h3>Drake Eggs</h3>\n<p>While drake hides aren't any more valuable than those of similarly sized creatures, drake eggs are prized commodities. They are used as components in powerful spells as well as eaten by various cultures, but the most common use for drake eggs is hatching and rearing drakes to serve as mounts and guardians.</p>\n<p>A typical drake lays a clutch of 2d4 eggs every 5 years. Eggs hatch within 3 to 6 weeks, during which time they must be kept in conditions appropriate to their natural environment, perhaps the most difficult aspect of drake husbandry. While it is generally easy for breeders to incubate the eggs of desert or jungle drakes (which require mildly warm temperatures to hatch) or river drakes (which must be submerged in running water), the eggs of flame and frost drakes require extreme temperatures in order to hatch, which can be difficult to replicate safely.</p>\n<p>A drake egg is an object with Hardness 3, 5 HP, and no Broken Threshold. The coloration of drake eggs varies only slightly from one species to the next. A creature must succeed at a @Check[nature|dc:20] check, or a relevant DC 20 Lore check, to identify the drake species of a specific egg.</p>\n<p>Once a drake hatches, they imprint on the first creature that they see. A creature imprinted on in this way can use Nature to Train and Command that drake. The market price of a drake egg varies depending on the type of drake and the exact legal situation. Because drakes are dangerous and intelligent creatures, many societies do not condone the trade of drake eggs and criminalize those who engage in it.</p>\n<p>It takes 2 years for a drake hatchling to grow to full size. A well-trained drake can make a fearsome mount or guardian, but many careless would-be drake trainers are devoured by their charges.</p>"
     },
     "Dybbuk": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "cpZes8po87QoRYMi": {
           "name": "オカルト・イネイト・スペルズ"
@@ -7709,7 +7709,7 @@
           "description": "<p>30フィート。 @Check[will|dc:33|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
         },
         "YnXG494wllYVpiYZ": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         }
       },
       "name": "ディブック/Dybbuk",
@@ -8728,7 +8728,7 @@
       "publicNotes": "<p>Malevolent balls of colored light, will-o'-wisps haunt lonely marshes and forests, where they lure unsuspecting travelers into danger. Will-o'-wisps can vary the color and illumination they shed, and delight in mimicking bobbing lanterns or distant fires to draw lost or disoriented travelers off of safe trails. They can extinguish their illumination entirely to become @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}, and they enjoy doing so once their victims are wholly lost and have realized that the bobbing light in the distance isn't, in fact, leading them to safety. Even invisible, however, a will-o'-wisp rarely ventures far from its target, as it feasts upon the panic and dread felt by its victims.</p>\n<p>Beneath its glow, a will-o'-wisp's body is a spongy ball approximately 1 foot in diameter and weighing less than 5 pounds. Although most will-o'-wisps are merely translucent, featureless orbs, gaining definition only in the shifting illumination they create, a few have dark mottling that makes them resemble a skull when viewed closely. Will-o'-wisps have no need for mundane nourishment, and in fact, lack the ability to consume matter of any kind; they find all the sustenance they need in the terror of nearby creatures. For this reason, they like to work alongside undead that produce terror in their victims. Will-o'-wisps are long-lived, if not effectively immortal, and they have good memories. A cowed or defeated will-o'-wisp can be a good source of lore and information, though acquiring such cooperation from such a sinister monster is no easy feat.</p>\n<p>Will-o'-wisps inhabit desolate swamps and forests and are generally active at twilight and after dark. They are therefore reluctant to lead victims into immediately fatal areas such as deadfalls, but instead prefer hazards where their victims suffer over a long time, such as pockets of stale or poisonous air, patches of quicksand, and dens of bigger monsters. According to will-o'-wisps, different types of fear have subtle differences in flavor. The lurking dread in the pit of the stomach that gnaws at those who slowly become aware of the fact that they're lost produces a much different taste than the sudden, stark terror of imminent death in the face of a towering monster. Because of this, will-o'-wisps try to vary the ways in which they induce terror in their prey, to ensure they don't tire of certain flavors of fear.</p>"
     },
     "Crawling Hand": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "HvL4pznzaaZwsFkA": {
           "name": "爪"
@@ -8740,7 +8740,7 @@
           "name": "ライフセンス(30フィート)"
         },
         "rCFV63sVu1lfxToK": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "gOjlMNwWXWNHohGo": {
           "name": "マーク・クォリー/Mark Quarry",
@@ -8850,7 +8850,7 @@
           "description": "<p><strong>トリガー</strong> 100フィート以内のクリーチャーが、遠隔攻撃を行うか、精神集中、手作業、移動のいずれかのトレイトを持つアクションを使用する。</p>\n<hr />\n<p><strong>効果</strong>グリム・リーパーはトリガーとなったクリーチャーに隣接するマスへテレポートし、それに対して近接の〈ストライク〉を行う。その〈ストライク〉が命中した場合、グリム・リーパーはそのトリガーとなったアクションを妨害する。</p>"
         },
         "YMwe0HIrPrtpRdsx": {
-          "name": "ヴォイド・ヒーリング/Void Healing",
+          "name": "ボイド・ヒーリング/Void Healing",
           "description": "<p>グリム・リーパーは、自身が生命ダメージを受けるかどうかを選択できる。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.NegativeHealing]</p>"
         },
         "TzBbRiqiSDZj6VdK": {
@@ -9160,7 +9160,7 @@
       "publicNotes": "<p>Ofalths reproduce asexually. When they first hatch from their leathery eggs, larval ofalths resemble a tendril of flesh supported by spindly legs, but they soon cocoon themselves in trash, to serve as both armor and camouflage.</p>\n<hr />\n<p>Found in castle dung heaps, city dumps, and sewers, ofalths are living amalgamations of wet detritus, sewage, and rubbish. They carry a disease called wretched weeps that causes the victim's blood to seep from its pores.</p>"
     },
     "Warsworn": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "vZOKYoSD979v70vq": {
           "name": "コープス・ウェイヴ/Corpse Wave"
@@ -9182,7 +9182,7 @@
           "name": "リアクティブ・ストライク"
         },
         "TKC7njhX3a3mq4eY": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "qaGJzO6SddpAXZKg": {
           "name": "アニメーテッド・ウェポンズ/Animated Weapons",
@@ -9223,7 +9223,7 @@
           "description": "<p>ゴースト・メイジの計画を完了させることで、それは死後の世界へ旅立つことができる。</p>\n<hr />\n<p>ゴーストが破壊された場合、それは[[/br 2d4 #days]]{2d4日}後に、自身が縛られている場所に完全に回復した状態で再形成される。ゴーストが永久に破壊されるのは、誰かがその存在理由を突き止め、その霊が安らかに眠ることを妨げている何らかの事柄を正した時のみである。</p>"
         },
         "juKKPoneZ4x5mqlo": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "YqWqB6EYv3yk0LPh": {
           "name": "フライトフル・モーン/Frightful Moan",
@@ -9397,7 +9397,7 @@
           "description": "<p>30フィート。</p>\n<p>オーラ内のクリーチャーが生命力呪文や能力を使用した場合、グレイブナイトは自動的にそれを打ち消そうと試みる。その際の打ち消し修正値は[[/r 1d20+17 #Counteract]]{+17}である。</p>"
         },
         "8R3jmOcyIfgNNdKr": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "1UmNfowZ4HWxS9rx": {
           "name": "デバステーティング・ブラスト/Devastating Blast",
@@ -9967,7 +9967,7 @@
       "allSaves": "ディバインに対するすべてのセーヴにステータスボーナス+2"
     },
     "Ghost Commoner": {
-      "hpDetails": "若返り、虚無治癒",
+      "hpDetails": "若返り、ボイド・ヒーリング",
       "items": {
         "nWtiD4ASp2FFsobD": {
           "name": "ゴーストリー・ハンド/Ghostly Hand"
@@ -9981,7 +9981,7 @@
           "description": "<p>その平民の死を招いた不正を正すことで、それは来世へ進むことができるようになる。</p>\n<hr />\n<p>ゴーストが破壊された場合、それは[[/br 2d4 #days]]{2d4日}後に自身が縛られている場所で完全に回復した状態で再形成される。ゴーストを永久に破壊できるのは、誰かがその存在理由を突き止め、その霊が安らぐことを妨げているものを正した場合のみである。</p>"
         },
         "gdGHPerbX8DzQ8D5": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "uYQrEbjjw3XIQ1cO": {
           "name": "フライトフル・モーン",
@@ -10264,7 +10264,7 @@
         },
         "PIjZTZsbQlriq5X3": {
           "name": "ジャイアント・センチピード毒液/Giant Centipede Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:14]</p><hr /><p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>段階1</strong> @Damage[1d4[poison]]ダメージ (1ラウンド)</p>\n<p><strong>段階2</strong> 1d4の毒ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態 (1ラウンド)</p>\n<p><strong>段階3</strong> 1d4の毒ダメージ、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態、および@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態 (1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:14]</p><hr /><p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d4[poison]]ダメージ (1ラウンド)</p>\n<p><strong>第2段階</strong> 1d4の毒ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態 (1ラウンド)</p>\n<p><strong>第3段階</strong> 1d4の毒ダメージ、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態、および@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態 (1ラウンド)</p>"
         }
       },
       "name": "ジャイアント・センチピード/Giant Centipede",
@@ -10441,7 +10441,7 @@
       "publicNotes": "<p>The fierce and unforgiving ifrits hail from the Plane of Fire, where they build metropolises and trade centers that draw extraplanar travelers. Many ifrits are tyrannical or warmongering, and most use their might to accomplish their goals.</p>\n<hr />\n<p>Before mortal history, genies were some of the first creations of the cosmos to possess free will. Formed of elemental matter, they traversed the Universe and the six elemental planes of air, earth, fire, metal, water, and wood. The genies who remained on each elemental plane found their matter replaced with those elements. Genies of metal and wood appear in <em>Pathfinder Rage of Elements</em>.</p>\n<h2>Genie Shuyookhs</h2>\n<p>Older, wiser, and more powerful genies possess greater power and are revered with the title of shuyookh (typically adjusted to \"sheikha\" if the genie is female or \"sheikh\" for a male). Generally at least 5 levels higher than a typical example of their kind, a shuyookh gains additional spells. The basics of shuyookhs appear here in sidebars and are detailed further in <em>Rage of Elements</em>.</p>\n<p>The most wondrous of their powers is their ability to grant wishes three times per year. This is not an innate ability but a ritual practice passed down over time in an attempt to replicate the wish-granting abilities of janns.</p>"
     },
     "Herexen": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "dYuJ14oybPHNyAOW": {
           "name": "ディバイン・プリペアード・スペルズ"
@@ -10453,7 +10453,7 @@
           "name": "ダガー"
         },
         "9kiCgRcrTLqrvzAj": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "VXQuJ8bq1mVA48Xh": {
           "name": "ヘレティックス・スマイト/Heretic's Smite",
@@ -10917,7 +10917,7 @@
       "publicNotes": "<p>When orcs raid, the strongest is chosen as the leader, backed up by their siblings and other immediate family. If leadership is contested, candidates vie for control with displays of physical prowess or stirring speeches.</p>\n<hr />\n<p>Many orcs are forged in the fires of violence and conflict, often from the moment they're born. As they live lives that are frequently cut brutally short, orcs revel in testing their strength against worthy foes, whether by challenging a higher-ranking member of their community for dominance, taming a powerful beast, or slaying a fearsome monster.</p>\n<p>Tall and powerful, with long arms and thickly muscled legs, many orcs top 7 feet in height. Their heavy limbs and broad, almost bow-legged stances combine with a tendency to slouch forward to create an almost contradictory set of circumstances where an orc can tower over other humanoids while simultaneously staring them in the eye. These features, alongside a tendency to scar easily, can make them seem quite intimidating.</p>\n<p>The half-orc dromaars, most commonly born of unions between orcs and humans, are often tested even more harshly than their full orc kin, but those who endure these tests can rise to positions of authority. \"An orc can have what an orc can hold\" is a saying that not only applies to an individual's ability to secure their own destiny and position, but is also likely the root of orcs referring to their communities as holds.</p>"
     },
     "Vampire Count": {
-      "hpDetails": "棺の修復、ファスト・ヒーリング7、虚無治癒",
+      "hpDetails": "棺の修復、ファスト・ヒーリング7、ボイド・ヒーリング",
       "items": {
         "JqajO4nisN5Ddc6s": {
           "name": "ディバイン・イネイト・スペルズ"
@@ -10948,7 +10948,7 @@
           "description": "<p>すべてのヴァンパイアは以下の脆弱性を持つ。</p>\n<ul>\n<li><strong>強迫観念</strong>ヴァンパイアは奇妙で理解しがたい強迫観念を持つクリーチャーである。一般的なヴァンパイアは、棺の中に隠れて運ばれている場合を除き、自発的に流れる水を渡ることはできない。また、権限を持つ者から招待されない限り、私的な住居に入ることもできない。あなたの判断により、ヴァンパイアは異なる強迫観念を持つかもしれない。例えば、海賊のヴァンパイアは招待されない限り固い地面に足を踏み入れることができないかもしれない。ヴァンパイアは依然としてこれらのことを強制される可能性があり、嫌悪感を克服するのと同じように強迫観念を克服できるかもしれない。</li>\n<li><strong>嫌悪感</strong>ヴァンパイアは、振りかざされたニンニクや、ホーリーの神聖化を選べる神格の聖印から、自発的に10フィート以内に近づくことはできない。ニンニクや聖印を振りかざすには、クリーチャーはそれを行うために〈扱う〉を行わなければならず、それは1ラウンドの間、振りかざされた状態となる(〈盾を構える〉のと同様である)。もしヴァンパイアが意図せず嫌悪の対象から10フィート以内に近づいた場合、彼らは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、嫌悪の対象から10フィート以上離れるまで、その対象から逃げ出す。嫌悪の対象にさらされてから1ラウンドが経過した後、ヴァンパイアは1アクションとして@Check[will|dc:25]セーヴを行うことができる。これは精神集中のトレイトを持つ。成功すれば、彼らは[[/gmr 1d6 #rounds]]{1d6ラウンド}の間(クリティカル成功なら1時間の間)、嫌悪感を克服する。</li>\n<li><strong>杭</strong>ヴァンパイアの心臓に打ち込まれた木の杭は、そのヴァンパイアのHPを0にし、棺の中にいる時でさえ、0 HPを超えて回復することを防ぐ。ヴァンパイアに杭を打ち込むには3アクションが必要であり、ヴァンパイアが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態である場合にのみ有効である。杭が取り除かれれば、ヴァンパイアは再び0 HPを超えて回復できるようになり、もし棺の中にいれば、杭が取り除かれた時点で1時間の休息期間が始まる。杭が刺さった状態でヴァンパイアの首が切り落とされ、ホーリー・ウォーターが塗布されると、そのヴァンパイアは破壊される。</li><li><strong>日光</strong>直射日光にさらされると、ヴァンパイアは即座に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。ヴァンパイアが日光の下でターンを終了するたびに、スロウ状態の値は1増加し、日光の下から出るとこの状態は終了する。この方法でヴァンパイアがすべてのアクションを失った場合、彼らは破壊される。光に対する超自然的な嫌悪感のため、ヴァンパイアは影を落とさず、鏡に姿を映さない。\n</li>\n</ul>"
         },
         "0w3FhoNrrNel3ZcH": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "QpzMidSalFaHGivw": {
           "name": "チェンジ・シェイプ",
@@ -12337,7 +12337,7 @@
       "publicNotes": "<p>Many elves learn the bow before even picking up their first blade. Because of this, many elves act as rangers at some point in their long lives.</p>\n<hr />\n<p>Elves are mysterious and intelligent, and graceful and cunning in battle.</p>"
     },
     "Skeletal Giant": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "4uWQE7ermpG8oEr3": {
           "name": "グレイブ/Glaive"
@@ -12346,7 +12346,7 @@
           "name": "ホーンズ"
         },
         "RdYqZ3Dt6i0ca94C": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "4gkC6A8D27Jzv7nH": {
           "name": "ブロード・スワイプ/Broad Swipe",
@@ -12492,7 +12492,7 @@
           "description": "<p>リッチが破壊されたとき、その魂は即座に彼らの<em>@UUID[Compendium.pf2e.equipment-srd.Item.NEbr7nKuiluJgBHT]{リッチ・ソウル・ケージ}</em>へと転移する。リッチは、その<em>魂の檻</em>が見つけ出され、破壊されない限り、永続的に破壊されることはない。</p>"
         },
         "Jxw7RvEERHGRzycq": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "m6CbK52GoU471gez": {
           "name": "ドレイン・ソウル・ケージ/Drain Soul Cage",
@@ -12963,7 +12963,7 @@
       "allSaves": "オカルトに対するすべてのセーヴにステータスボーナス+2"
     },
     "Giant Crawling Hand": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "4J4DJgMerRgq1mfr": {
           "name": "爪"
@@ -12979,7 +12979,7 @@
           "description": "<p><strong>トリガー</strong>ジャイアント・クローリング・ハンドが刺突または斬撃ダメージを受ける</p>\n<hr />\n<p><strong>効果</strong>ジャイアント・クローリング・ハンドに隣接するランダムなクリーチャー1体が、@Damage[4d6[void]]ダメージを与える邪悪な膿を浴びせられる。影響を受けたクリーチャーは@Check[reflex|dc:21]セーヴを行わなければならない。</p>\n<p><strong>クリティカル成功</strong>そのクリーチャーはダメージを受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受けるし、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは全てのダメージを受けるし、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受けるし、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調3}状態となる。</p>"
         },
         "u6T8tsZkOcFjvrzG": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "QACVidUBGQoHHpqW": {
           "name": "マーク・クォリー",
@@ -13058,7 +13058,7 @@
       "publicNotes": "<p>Widely regarded as the king of the dinosaurs, the tyrannosaurus is a massive predator with a wide mouth filled with viciously sharp teeth. Some tribes of giants have even trained tyrannosauruses as mounts or beasts of war.</p>\n<hr />\n<p>Remnants from the world's primeval era, these enormous reptilian animals still exist in large numbers in remote wildernesses or underground in magical Darklands caverns. Lizardfolk, orcs, giants, and other humanoids who live near dinosaurs use the animals as mounts, guards, or hunting beasts. Occasionally, rich nobles will collect dinosaurs to display them in menageries, which almost inevitably leads to cast-offs being nursed back to health by druids and other champions of nature. When dinosaurs establish themselves in regions outside their normal habitats, it's often the result of a large collection being released.</p>"
     },
     "Skeleton Guard": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "jL9PDQ27Dz6UAMOH": {
           "name": "シミター"
@@ -13070,7 +13070,7 @@
           "name": "ショートボウ"
         },
         "m25t326n1Ovt0t5U": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         }
       },
       "name": "スケルトン・ガード/Skeleton Guard",
@@ -13181,7 +13181,7 @@
       "publicNotes": "<p>The simplest of ogres are slabs of muscle with hateful eyes, misshapen visages, and malformed bodies. Always eager for mayhem and murder, ogre warriors are quick to turn on their kin when there's a shortage of smaller folk to torment, so those who lead ogres do their best to keep them constantly distracted with new opportunities for raids and ruin.</p>\n<hr />\n<p>For many societies, ogres embody brutish, amoral violence and greedy cruelty. Standing 10 feet tall and densely muscled, ogres are usually as strong as they are vicious. The worst ogres are sadists, enjoying remorseless murder, torture, and violence in all of its forms. Although they prefer to vent their violent urges on other humanoids—the smaller the better—ogre captivity can end in a horrifying fate for anyone unlucky enough to fall within their meaty grasp: becoming dinner. But for all their creativity in inflicting pain, ogres often forget that their playthings lack their own robust fortitude and high pain tolerance, and many of their captives die sooner than the ogres might prefer. Meanwhile, those who manage to survive captivity in an ogre's larder often emerge with lasting mental scars. A captive able to keep their wits about them, however, can sometimes trick the brutes by promising treasure, more plentiful food sources, or other crude amusements, taking advantage of an ogre's often-limited intellect to engineer opportunities to escape or gain revenge.</p>\n<p>Ogres are social creatures only in the most debased sense. They gather together in groups called families, though members are not always related by blood. The most powerful ogre in any family is the \"boss\"—usually the family's patriarch or matriarch—whom the other ogres in the family learn to quickly obey or risk being brutalized by the boss's loyal kin. Ogres lair in caves, crumbling ruins, or dilapidated shacks close enough to humanoid settlements or animal trails to make raiding easy. Their lairs are filthy and frequently contain all-too-recognizable evidence of their depravity, along with assorted treasures stolen from past captives.</p>"
     },
     "Vampire Mastermind": {
-      "hpDetails": "棺の修復、ファスト・ヒーリング10、虚無治癒",
+      "hpDetails": "棺の修復、ファスト・ヒーリング10、ボイド・ヒーリング",
       "items": {
         "6pmMLkbrsF7wRVrQ": {
           "name": "アーケインプリペアード・スペル"
@@ -13215,7 +13215,7 @@
           "description": "<p>すべてのヴァンパイアは以下の脆弱性を持つ。</p>\n<ul>\n<li><strong>強迫観念</strong>ヴァンパイアは奇妙で理解しがたい強迫観念を持つクリーチャーである。一般的なヴァンパイアは、棺の中に隠れて運ばれている場合を除き、自発的に流れる水を渡ることはできない。また、権限を持つ者から招待されない限り、私的な住居に入ることもできない。あなたの判断により、ヴァンパイアは異なる強迫観念を持つかもしれない。例えば、海賊のヴァンパイアは招待されない限り固い地面に足を踏み入れることができないかもしれない。ヴァンパイアは依然としてこれらのことを強制される可能性があり、嫌悪感を克服するのと同じように強迫観念を克服できるかもしれない。</li>\n<li><strong>嫌悪感</strong>ヴァンパイアは、振りかざされたニンニクや、ホーリーの神聖化を選べる神格の聖印から、自発的に10フィート以内に近づくことはできない。ニンニクや聖印を振りかざすには、クリーチャーはそれを行うために〈扱う〉を行わなければならず、それは1ラウンドの間、振りかざされた状態となる(〈盾を構える〉のと同様である)。もしヴァンパイアが意図せず嫌悪の対象から10フィート以内に近づいた場合、彼らは@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、嫌悪の対象から10フィート以上離れるまで、その対象から逃げ出す。嫌悪の対象にさらされてから1ラウンドが経過した後、ヴァンパイアは1アクションとして@Check[will|dc:25]セーヴを行うことができる。これは精神集中のトレイトを持つ。成功すれば、彼らは[[/gmr 1d6 #rounds]]{1d6ラウンド}の間(クリティカル成功なら1時間の間)、嫌悪感を克服する。</li>\n<li><strong>杭</strong>ヴァンパイアの心臓に打ち込まれた木の杭は、そのヴァンパイアのHPを0にし、棺の中にいる時でさえ、0 HPを超えて回復することを防ぐ。ヴァンパイアに杭を打ち込むには3アクションが必要であり、ヴァンパイアが@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態である場合にのみ有効である。杭が取り除かれれば、ヴァンパイアは再び0 HPを超えて回復できるようになり、もし棺の中にいれば、杭が取り除かれた時点で1時間の休息期間が始まる。杭が刺さった状態でヴァンパイアの首が切り落とされ、ホーリー・ウォーターが塗布されると、そのヴァンパイアは破壊される。</li><li><strong>日光</strong>直射日光にさらされると、ヴァンパイアは即座に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。ヴァンパイアが日光の下でターンを終了するたびに、スロウ状態の値は1増加し、日光の下から出るとこの状態は終了する。この方法でヴァンパイアがすべてのアクションを失った場合、彼らは破壊される。光に対する超自然的な嫌悪感のため、ヴァンパイアは影を落とさず、鏡に姿を映さない。\n</li>\n</ul>"
         },
         "VXAdFMEIJiPWyhRq": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "zEz9gGlpNBUnyF2Y": {
           "name": "チェンジ・シェイプ",
@@ -13702,13 +13702,13 @@
       "publicNotes": "<p>Where the typical boar is merely ill-tempered and generally unfriendly, the towering daeodon is legitimately hateful and ruthlessly violent. Although omnivorous, the daeodon (known in some regions simply as a giant boar) prefers to feed on flesh. While it is primarily a scavenger, the daeodon isn't adverse to attacking creatures it encounters while searching for easier meals, or to protect any perceived encroachment into its lair or feeding grounds. Particularly brave or skilled orcs are fond of using daeodons as mounts or war-trained battle beasts; orc cavalry mounted on daeodons is a fearsome force indeed.</p>\n<p>A typical adult daeodon is 10 feet long and 7 feet tall at the shoulder. It weighs approximately 2,000 pounds.</p>\n<hr />\n<p>While domesticated pigs are a staple of farm life, wild boars are much more dangerous. Foul-tempered warthogs are relatively common, while the lumbering, primeval beasts known as daeodons are less so. Voracious boars can ravage the countryside in which they live, making them a particular nuisance to farmers. Boars breed freely, and a pair of boars can rapidly grow to a large family.</p>"
     },
     "Skeletal Hulk": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "Zn0AZHlLWAhHykEg": {
           "name": "爪"
         },
         "HScepbVGbS75R0W3": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "Y1v59ZBvVAomH20U": {
           "name": "ブロード・スワイプ",
@@ -14095,13 +14095,13 @@
       "publicNotes": "<p>A minotaur is a large humanoid with bovine features such as horns, hooves, and a layer of hair that covers their entire body. Their head also resembles that of a bull or cow, though with eyes that brim with curiosity or fury, depending on the minotaur's temperament. Though often mistaken for aggressive brutes due to their size and reputation, many minotaurs are skilled artisans who spend much of their lives perfecting their craft. Minotaur communities tend to be insular and are found at the heart of a cunning labyrinth or within a tangle of underground caverns.</p>\n<p>The myth many minotaurs like to tell of their origin involves a stonemason living in ancient Iblydos. After accidentally insulting a hero-god, he was cursed to become the first minotaur. He then retreated into a series of caves beneath a temple he had built, but continued his work, sculpting stone statues for any who dared to brave the subterranean passages.</p>\n<p>Sometimes, a lone minotaur is compelled, exiled, or chooses to live alone within a maze, a warren, or old ruins. This solitude drives them to become a monstrous tormentor who delights in hunting any who stumble across their lair. They slowly close in on their prey, thrilling in the terror of the hunted becoming lost within corridors the minotaur knows all too well. Only then does the minotaur charge in for the kill, cutting foes down with powerful strikes or impaling them on their sharp horns. Unfortunately, the world tends to judge all minotaurs by the stories of these lone, vicious hunters.</p>"
     },
     "Shadow": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "x47iDfIE9albveGl": {
           "name": "シャドウ・ハンド"
         },
         "YzglqmBZyUccF3kd": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "0Qt9ULbGzJV8ZG3W": {
           "name": "シャドウ・スポーン",
@@ -14499,7 +14499,7 @@
       "publicNotes": "<p>The enormous greater nightmare is valued for its ability to invade other realities with its rider.</p>\n<hr />\n<p>Nightmares are flaming equine harbingers of death.</p>"
     },
     "Zombie Brute": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "wdsdNrRHG7tMUw5P": {
           "name": "拳"
@@ -14509,7 +14509,7 @@
           "description": "<p>ゾンビは永続的に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態であり、リアクションを使用できない。</p>"
         },
         "BOFFwI5nKDfABluP": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "Is4V63biDtNBVpi2": {
           "name": "プッシュ強化/Improved Push"
@@ -14712,7 +14712,7 @@
           "description": "<p><strong>トリガー</strong> 60フィート以内のクリーチャーが遠隔攻撃を行うか、精神集中、手作業、移動のいずれかのトレイトを持つアクションを使用する。</p>\n<hr />\n<p><strong>効果</strong>レッサー・デスはトリガーとなったクリーチャーに隣接するマスへテレポートし、それに対して近接の〈ストライク〉を行う。〈ストライク〉が命中した場合、レッサー・デスはそのトリガーとなったアクションを妨害する。</p>"
         },
         "ZeFESJTxEPFbLeiy": {
-          "name": "ヴォイド・ヒーリング",
+          "name": "ボイド・ヒーリング",
           "description": "<p>レッサー・デスは、生命ダメージを受けるかどうかを選択できる。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.NegativeHealing]</p>"
         },
         "UJUSN0sChxOuRWw8": {
@@ -14819,13 +14819,13 @@
       "publicNotes": "<p>A lizardfolk defender serves as a protector of the young, guardian of the settlement, and when no other options are available, a soldier in times of war. They eagerly rise to the defense of their kin but do not revel in battle. An iruxi defender would rather turn back intruders and allow them to flee with the knowledge they were beaten, in hopes that such word prevents further invasions, but they are not naive. Iruxis understand the need for revenge, and when they allow a foe to escape, they do not forget.</p>\n<hr />\n<p>Capable and adaptable predators, the reptilian beings known as lizardfolk are heirs to truly ancient civilizations. Their oral traditions cover thousands of years, and they revere the bones of their ancestors. Fossilized lizardfolk are even built into the walls of lizardfolk's stone and glass cities, to allow these predecessors to watch over their kin. Lizardfolk likewise have longstanding traditions of religious worship and astrology, with eyes on the past, the future, and the stars whenever they make a large decision. Their long history has taught them to be patient in all things, though this has seen them losing ground to hastier peoples in modern times.</p>\n<p>Lizardfolk refer to themselves as \"iruxi,\" though they have taken their common moniker among other peoples in stride. Most of their settlements are entirely communal, with hatchlings raised by anyone with the time and temperament for such a role. Iruxis dwell and thrive in all tropical and temperate biomes, but they are most at home in swamplands, coastal regions, and river lands. They are talented swimmers, and many of their major cities are partially submerged to take advantage of this fact, causing them to often be overlooked by others. Fish and aquatic plants make up a large part of their preferred diets.</p>"
     },
     "Skeletal Horse": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "UCRM8G3tekG92tUj": {
           "name": "フーフ"
         },
         "MQbK2a6aQPbnYNCw": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "ohwAZH20CeE3uGMp": {
           "name": "ギャロップ",
@@ -15077,7 +15077,7 @@
       "publicNotes": "<p>Hobgoblin generals serve as leaders of entire armies and rulers of hobgoblin settlements. A general does not permit the luxuries of rule to soften them. They lead their forces on the field of battle and view this opportunity to excel in a fight at the head of an army as the true reward for a life spent honing one's skills in battle.</p>\n<hr />\n<p>Hobgoblins may appear to outsiders to be the most civilized of goblinkind, but their civilization is hardly one of kindness and equality-instead, they revel in all that is militaristic, tyrannical, cruel, and destructive. Hobgoblins are singularly devoted to war, and their entire culture is built upon fostering and maintaining conflict while simultaneously proving their superiority in battle. Hobgoblins are highly organized, and they work efficiently and effectively in groups, whether that group is a small raiding party, a roving war band, or a fully regimented army. Hobgoblin rulers require little provocation before declaring war, and more often than not, such wars are waged to gain slaves or territory. Physically, hobgoblins stand about as tall as humans and have gray, ashen skin.</p>\n<p>Hobgoblin society is organized along military lines, and every hobgoblin is effectively a member of the army. Each hobgoblin in a community has a rank in the military hierarchy, and individuals are naturally ambitious and obsessed with advancement. Hobgoblins are constantly expected to prove that they're fearless, ruthless, cunning, and strong. Demonstrating such aptitudes is an individual hobgoblin's best hope for promotion through the ranks, but failure leads only to cruel exploitation at the hands of their superiors. Though brutal, hobgoblin society is a true meritocracy, and all hobgoblins, regardless of age, gender, or birth, wield authority and earn respect from their peers based on their skill in battle. Even those individuals who serve in non-combat roles in hobgoblin society-blacksmiths, builders, cooks, messengers, quartermasters, and the like-know that they perform vital jobs that support the larger hobgoblin army, though they rarely rise above the rank of common soldier. Everyone contributes to the larger whole, ensuring that hobgoblin society is the strongest and most efficient it can be, and anyone who fails to do so is culled from the army and this hobgoblin society as dead weight. Hobgoblins don't usually engage in trade with other races, or even with other hobgoblin tribes, preferring to take what they want by force.</p>"
     },
     "Banshee": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "n9emNHUVKTSFk58a": {
           "name": "ハンド"
@@ -15191,7 +15191,7 @@
       "allSaves": "オカルトに対するすべてのセーヴにステータスボーナス+2"
     },
     "Zombie Shambler": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "wOkHQN8ELSDh7T1f": {
           "name": "拳"
@@ -15205,7 +15205,7 @@
           "description": "<p>ゾンビは永続的に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態であり、リアクションを使用できない。</p>"
         },
         "q1OobVjFqRsc58KI": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "Qknp3UNQSMjNTUmL": {
           "name": "掴み"
@@ -15260,7 +15260,7 @@
       "publicNotes": "<p>Scourges of the upper Darklands, these enormous, mole-like monstrosities slice and burrow through solid stone with massive forearms and adamantine-strong claws. Shulns grow to about 20 feet long and have four tiny, nearly imperceptible eyes; a long, pale snout; four thick-muscled legs that end in long, serrated claws; and a stubby pink tail. As a young shuln matures, its unique metabolism produces adamantine that becomes infused throughout its skeletal system. In addition to making their claws and fangs nearly unbreakable, this unique physiological trait makes shulns unparalleled burrowers and highly sought by monster hunters who hope to harvest the precious material from their corpses.</p>\n<p>Shulns have a ravenous appetite and eat nearly anything they can catch, but their preferred diet consists almost entirely of large invertebrates, especially cave worms. They rely on tiny sensory whiskers that cover their snouts and allow them to detect subtle movements in the air and ground without the use of vision. When they detect suitable prey, shulns bite their target at the first opportunity, injecting it with a potent paralytic toxin present in their saliva. So strong is this poison that it's capable of subduing even the near-unstoppable cave worm, making shulns a valuable (if dangerous) companion to anyone making excursions into worm-infested regions of the Darklands. Shulns' notoriously ill-tempered dispositions and their knack for digging into areas of an underground settlement where digging ought not to occur make them frustrating creatures to keep around, but when the alternative is an unpredictable but deadly visit from an enormous, hungry cave worm, the annoyances are well worth the trouble.</p>\n<p>Encounters with much larger shuln-like entities on the Plane of Earth suggest that these creatures may have originated from there. The larger shulns still retain their elemental qualities, are quite a bit smarter, and have their own suite of earth-themed innate primal spells—but for all that, they still love the taste of cave worm.</p>"
     },
     "Mummy Guardian": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "ontgzVU2z1qYMBe0": {
           "name": "拳"
@@ -15274,7 +15274,7 @@
           "description": "<p><strong>トリガー</strong> 30フィート以内にいるクリーチャーが(錬金術アイテムやポーションを含む)飲食を行う。</p>\n<hr />\n<p><strong>効果</strong>その飲食物は、マミーが死ぬ前に与えられた腐食性の物質のように燃える。そのクリーチャーが@Check[fortitude|dc:24]セーヴに失敗した場合、飲食を終えた後に@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、マミーの30フィート以内にいる間は自身の不調状態を軽減できない。</p>"
         },
         "koQZhbeUGolCUc4q": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "uvteCuJBp9CEBvPJ": {
           "name": "チョーキング・ペイン/Choking Pain",
@@ -16364,7 +16364,7 @@
       "publicNotes": "<p>A manticore is a monstrous amalgamation of lion, dragon, and human with a penchant for feasting on human flesh. Its distinctive tail is festooned with large quills like those of a porcupine, which the manticore flings at prey by whipping its tail like a sling. These deadly spikes give the manticore the power to slaughter even well-armed warriors from the safety of the sky.</p>\n<p>Although the anthropomorphic face of the manticore suggests a keen intellect, most creatures of its kind are single-minded killers. They can be clever liars, however, and their voices have a strangely musical sound that has lured many unwitting travelers into an ambush. A manticore discovered by uneducated or spiteful humanoids can sometimes become the center of adoration and even worship. A manticore in this situation swiftly gives in to its laziness and allows its acolytes to bring it tribute in the form of food and treasure, feasting upon its own followers when offerings become scarce. Stronger humanoids who encounter a manticore can cow it through intimidation and violence, sometimes even forcing it into service as a mount. As long as the manticore is well fed with human flesh and its master leads it to victory, a manticore mount can prove surprisingly loyal.</p>\n<p>A manticore enjoys taking plunder from the corpses of its prey as trophies that flatter its vanity and testify to its strength. It has little interest in money, but sometimes accepts gold and jewels as tribute. Because manticores prefer lonely places in the wilderness far from humanoids, they remain content to enjoy their spoils alone rather than show them off to visitors.</p>"
     },
     "Skulltaker": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "items": {
         "Msmv4qRjU8FEJbcm": {
           "name": "ディバインイネイト・スペルズ"
@@ -16389,7 +16389,7 @@
           "description": "<p>10フィート。</p>\n<p>骨の破片の雲がスカルテイカーを取り囲む。クリーチャーがその放射内に移動するか、そこで自身のターンを開始すると、シャード・ストームはそのクリーチャーに@Damage[4d6[slashing],4d6[void]]{4d6 斬撃ダメージおよび4d6 虚無ダメージ}を与え、@Check[reflex|dc:40|basic]セーヴを行わせる。</p>\n<p>もしそのクリーチャーが虚無ダメージに対する耐性や完全耐性を持っているか、即死効果から守る効果、あるいは破滅状態や消耗状態から守る効果を受けている場合、そのクリーチャーはまず@Check[will|dc:40]セーヴに成功しなければならず、失敗すると、そのようなすべての恩恵が1分の間、抑制される。</p>"
         },
         "3w2NERtypkviX5vW": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "o6Y376tDDVyc2Cf8": {
           "name": "ボーンテイカー/Bonetaker",
@@ -16412,7 +16412,7 @@
       "allSaves": "生命力に対するすべてのセーヴィング・スローにステータスボーナス+1"
     },
     "Greater Herexen": {
-      "hpDetails": "虚無治癒",
+      "hpDetails": "ボイド・ヒーリング",
       "tokenName": "ヘレクセン",
       "items": {
         "dYuJ14oybPHNyAOW": {
@@ -16425,7 +16425,7 @@
           "name": "ダガー"
         },
         "9kiCgRcrTLqrvzAj": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "VXQuJ8bq1mVA48Xh": {
           "name": "ヘレティックス・スマイト",
@@ -16462,7 +16462,7 @@
           "description": "<p><strong>トリガー</strong>クリーチャーがポルターガイストの10フィート以内に近づいた時</p>\n<hr />\n<p><strong>効果</strong>ポルターガイストはトリガーとなったクリーチャーに対して念動力によるオブジェクトの〈ストライク〉を行う。</p>"
         },
         "sfMHUPWP5MmQUH7W": {
-          "name": "ヴォイド・ヒーリング"
+          "name": "ボイド・ヒーリング"
         },
         "v8X1W0LmbkWRpOS6": {
           "name": "フライトン/Frighten",

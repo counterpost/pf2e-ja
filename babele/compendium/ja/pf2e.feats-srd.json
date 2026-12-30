@@ -2276,7 +2276,7 @@
     },
     "Prayer-Touched Weapon": {
       "name": "プレイアタッチト・ウェポン/Prayer-Touched Weapon",
-      "description": "<p><strong>使用制限</strong> ターンごとに1回</p>\n<p><strong>必要条件</strong> あなたの直前のアクションが、キャントリップではないディバイン呪文の発動であった。</p>\n<hr />\n<p>あなたは、あなたが構えている武器を祈りと、あなたの神格から授かったディバインの力で包む。あなたのターンの終了時まで、その武器は追加で@Damage[1d6[vitality]]ダメージを与える。生命ダメージの通常のルールどおり、このダメージはアンデッドと虚無治癒を持つクリーチャーだけに害を与える。</p>",
+      "description": "<p><strong>使用制限</strong> ターンごとに1回</p>\n<p><strong>必要条件</strong> あなたの直前のアクションが、キャントリップではないディバイン呪文の発動であった。</p>\n<hr />\n<p>あなたは、あなたが構えている武器を祈りと、あなたの神格から授かったディバインの力で包む。あなたのターンの終了時まで、その武器は追加で@Damage[1d6[vitality]]ダメージを与える。生命ダメージの通常のルールどおり、このダメージはアンデッドとボイド・ヒーリングを持つクリーチャーだけに害を与える。</p>",
       "selfEffect": "効果: 祈りを受けた武器",
       "source": "Pathfinder Lost Omens Knights of Lastwall",
       "prerequisites": [
@@ -8847,7 +8847,7 @@
     },
     "Nudge the Scales": {
       "name": "ナッジ・ザ・スケールズ/Nudge the Scales",
-      "description": "<p>あなたは生と死の天秤に指を添え、生者かアンデッドかにかかわらずクリーチャーを癒す。30フィート以内のクリーチャー1体に@Damage[(2*(1+@actor.level))[healing]]ヒットポイントを回復させる。</p>\n<p>さらに、日課の準備の間に瞑想し、自分自身を天秤の片側に置くことができる。生または死を選択する。生に自分を合わせた場合、ほとんどの生きているクリーチャーと同様に、生命力の治癒の効果の対象となって癒される。死に自分を合わせた場合、虚無治癒能力を得、代わりに、虚無の効果や、アンデッド・クリーチャーのヒットポイントを回復させるその他の効果の対象となって癒される。</p>",
+      "description": "<p>あなたは生と死の天秤に指を添え、生者かアンデッドかにかかわらずクリーチャーを癒す。30フィート以内のクリーチャー1体に@Damage[(2*(1+@actor.level))[healing]]ヒットポイントを回復させる。</p>\n<p>さらに、日課の準備の間に瞑想し、自分自身を天秤の片側に置くことができる。生または死を選択する。生に自分を合わせた場合、ほとんどの生きているクリーチャーと同様に、生命力の治癒の効果の対象となって癒される。死に自分を合わせた場合、ボイド・ヒーリング能力を得、代わりに、虚無の効果や、アンデッド・クリーチャーのヒットポイントを回復させるその他の効果の対象となって癒される。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Such a Disgrace!": {
@@ -20061,7 +20061,7 @@
     },
     "Daywalker": {
       "name": "デイウォーカー/Daywalker",
-      "description": "<p>苦労して日光に身をさらした結果であれ、熱心な祈りや単なる幸運によるものであれ、あなたは太陽の光を通じて生命との親和性を高めた。自然の直射日光が当たる範囲内にいる間、あなたの虚無治癒は抑制され、あなたは生命力による治癒効果で治癒され、虚無エネルギーによって傷つくようになる。</p>",
+      "description": "<p>苦労して日光に身をさらした結果であれ、熱心な祈りや単なる幸運によるものであれ、あなたは太陽の光を通じて生命との親和性を高めた。自然の直射日光が当たる範囲内にいる間、あなたのボイド・ヒーリングは抑制され、あなたは生命力による治癒効果で治癒され、虚無エネルギーによって傷つくようになる。</p>",
       "source": "Pathfinder Lost Omens Ancestry Guide"
     },
     "Frightful Attrition": {
@@ -22393,7 +22393,7 @@
     },
     "Grudge Strike": {
       "name": "グラッジ・ストライク/Grudge Strike",
-      "description": "<p><strong>必要条件</strong>あなたが同調しているアパリションが、アパリションのスキルとしてヘラルドリー《専門知識》またはアンダーワールド《専門知識》を与える。</p><hr /><p>あなたは悪意ある怨念の霊的な力を導く。リーチ内のクリーチャー1体に対して近接の〈ストライク〉を行う。攻撃ロールに+2の状況ボーナスを得、対象に追加の@Damage[2d6[void]]ダメージを与える。対象がアンデッドであるか、その他の形で虚無治癒を持つ場合、この〈ストライク〉は代わりに追加の@Damage[2d6[vitality]]ダメージを与える。この能力は、生命ダメージを与える場合は生命力トレイトを、虚無ダメージを与える場合は虚無トレイトを得る。</p>",
+      "description": "<p><strong>必要条件</strong>あなたが同調しているアパリションが、アパリションのスキルとしてヘラルドリー《専門知識》またはアンダーワールド《専門知識》を与える。</p><hr /><p>あなたは悪意ある怨念の霊的な力を導く。リーチ内のクリーチャー1体に対して近接の〈ストライク〉を行う。攻撃ロールに+2の状況ボーナスを得、対象に追加の@Damage[2d6[void]]ダメージを与える。対象がアンデッドであるか、その他の形でボイド・ヒーリングを持つ場合、この〈ストライク〉は代わりに追加の@Damage[2d6[vitality]]ダメージを与える。この能力は、生命ダメージを与える場合は生命力トレイトを、虚無ダメージを与える場合は虚無トレイトを得る。</p>",
       "source": "Pathfinder War of Immortals"
     },
     "Rapid Switch": {
@@ -24813,7 +24813,7 @@
     },
     "Lesser Enhance Venom": {
       "name": "レッサー・エンハンス・ヴェノム/Lesser Enhance Venom",
-      "description": "<p>あなたの毒はより致命的になり、その量も増える。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.s4V7JWSMF9JPJAeX]{エンベノム}で塗布できるヴィシュカニャンの毒を、レッサー・ヴィシュカニャンの毒へと強化する。エンベノムの使用制限は1時間に1回となる。</p>\n<p><strong>レッサー・ヴィシュカニャンの毒(レベル1)</strong></p>\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|against:class-spell|traits:poison]</p>\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>段階1</strong> @Damage[1d6[poison]]ダメージ(1ラウンド)</p>\n<p><strong>段階2</strong> @Damage[1d6[poison]]ダメージ(1ラウンド)</p>\n<p><strong>段階3</strong> @Damage[2d6[poison]]ダメージ(1ラウンド)</p>",
+      "description": "<p>あなたの毒はより致命的になり、その量も増える。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.s4V7JWSMF9JPJAeX]{エンベノム}で塗布できるヴィシュカニャンの毒を、レッサー・ヴィシュカニャンの毒へと強化する。エンベノムの使用制限は1時間に1回となる。</p>\n<p><strong>レッサー・ヴィシュカニャンの毒(レベル1)</strong></p>\n<p><strong>セーヴィング・スロー</strong> @Check[fortitude|against:class-spell|traits:poison]</p>\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d6[poison]]ダメージ(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[1d6[poison]]ダメージ(1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[2d6[poison]]ダメージ(1ラウンド)</p>",
       "source": "Pathfinder Lost Omens Impossible Lands",
       "prerequisites": [
         {
@@ -25904,7 +25904,7 @@
     },
     "Stronger Debilitating Venom": {
       "name": "ストロンガー・デビリテーティング・ヴェノム/Stronger Debilitating Venom",
-      "description": "<p>あなたが〈エンベノム〉を行うときに選択できる衰弱効果に、以下のうち1つを加える。これらの衰弱効果は、記載されたとおりにすべての段階のダメージを減少させる。</p>\n<ul>\n<li><strong>不器用化</strong>(レベル13)ダメージ・ダイスを1個減少させる\n<p><strong>段階1</strong> 効果なし</p>\n<p><strong>段階2</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態</p>\n<p><strong>段階3</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態</p>\n</li>\n<li><strong>活力減退</strong>(レベル13)ダメージ・ダイスを3個減少させる\n<p><strong>段階1</strong> 効果なし</p>\n<p><strong>段階2</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態</p>\n<p><strong>段階3</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態</p>\n</li>\n<li><strong>吐き気</strong>(レベル13)ダメージ・ダイスを2個減少させる\n<p><strong>段階1</strong> 効果なし</p>\n<p><strong>段階2</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態</p>\n<p><strong>段階3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態</p>\n</li>\n<li><strong>弱体化</strong>(レベル13)ダメージ・ダイスを1個減少させる\n<p><strong>段階1</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態</p>\n<p><strong>段階2</strong> 衰弱1状態</p>\n<p><strong>段階3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態</p>\n</li>\n</ul>\n<p><strong>特殊</strong> あなたはこの特技を複数回選択でき、そのたびに異なる衰弱効果を選ぶ。</p>",
+      "description": "<p>あなたが〈エンベノム〉を行うときに選択できる衰弱効果に、以下のうち1つを加える。これらの衰弱効果は、記載されたとおりにすべての段階のダメージを減少させる。</p>\n<ul>\n<li><strong>不器用化</strong>(レベル13)ダメージ・ダイスを1個減少させる\n<p><strong>第1段階</strong> 効果なし</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態</p>\n<p><strong>第3段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態</p>\n</li>\n<li><strong>活力減退</strong>(レベル13)ダメージ・ダイスを3個減少させる\n<p><strong>第1段階</strong> 効果なし</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態</p>\n<p><strong>第3段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態</p>\n</li>\n<li><strong>吐き気</strong>(レベル13)ダメージ・ダイスを2個減少させる\n<p><strong>第1段階</strong> 効果なし</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態</p>\n<p><strong>第3段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態</p>\n</li>\n<li><strong>弱体化</strong>(レベル13)ダメージ・ダイスを1個減少させる\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態</p>\n<p><strong>第2段階</strong> 衰弱1状態</p>\n<p><strong>第3段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態</p>\n</li>\n</ul>\n<p><strong>特殊</strong> あなたはこの特技を複数回選択でき、そのたびに異なる衰弱効果を選ぶ。</p>",
       "source": "Pathfinder Lost Omens Impossible Lands",
       "prerequisites": [
         {
@@ -47908,7 +47908,7 @@
     },
     "Debilitating Venom": {
       "name": "デビリテーティング・ヴェノム/Debilitating Venom",
-      "description": "<p>あなたの毒液はとりわけ強力であり、さまざまな形で対象に影響を与える。あなたがこの特技を得たとき、以下の弱体化から1つを選択する。あなたがエンベノムを使用するとき、あなたは自分の毒液に弱体化を適用し、その効果を調整することを選択できる。毒液の各段階への変更は以下に記載されている。あなたは自分の毒液に1つの弱体化のみを適用できる。</p>\n<ul>\n<li><strong>妨害</strong>(レベル5)\n<p><strong>段階1</strong> 移動速度への–5フィートのステータスペナルティ</p>\n<p><strong>段階2</strong> 移動速度への–5フィートのステータスペナルティ</p>\n<p><strong>段階3</strong> 移動速度への–10フィートのステータスペナルティ</p>\n</li>\n<li><strong>よろめき</strong>(レベル5)\n<p><strong>段階1</strong> 調整なし</p>\n<p><strong>段階2</strong> @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態</p>\n<p><strong>段階3</strong> 無防備状態および移動速度への–5フィートのペナルティ</p>\n</li>\n</ul>\n<p><strong>特殊</strong> あなたはこの特技を2回目に選択して、もう一方の弱体化を得ることができる。</p>",
+      "description": "<p>あなたの毒液はとりわけ強力であり、さまざまな形で対象に影響を与える。あなたがこの特技を得たとき、以下の弱体化から1つを選択する。あなたがエンベノムを使用するとき、あなたは自分の毒液に弱体化を適用し、その効果を調整することを選択できる。毒液の各段階への変更は以下に記載されている。あなたは自分の毒液に1つの弱体化のみを適用できる。</p>\n<ul>\n<li><strong>妨害</strong>(レベル5)\n<p><strong>第1段階</strong> 移動速度への–5フィートのステータスペナルティ</p>\n<p><strong>第2段階</strong> 移動速度への–5フィートのステータスペナルティ</p>\n<p><strong>第3段階</strong> 移動速度への–10フィートのステータスペナルティ</p>\n</li>\n<li><strong>よろめき</strong>(レベル5)\n<p><strong>第1段階</strong> 調整なし</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態</p>\n<p><strong>第3段階</strong> 無防備状態および移動速度への–5フィートのペナルティ</p>\n</li>\n</ul>\n<p><strong>特殊</strong> あなたはこの特技を2回目に選択して、もう一方の弱体化を得ることができる。</p>",
       "source": "Pathfinder Lost Omens Impossible Lands",
       "prerequisites": [
         {
@@ -48504,7 +48504,7 @@
     },
     "Retaliatory Cleansing": {
       "name": "リタリエートリー・クレンジング/Retaliatory Cleansing",
-      "description": "<p><strong>トリガー</strong>隣接するクリーチャーの〈ストライク〉によってダメージを受ける。</p>\n<p><strong>必要条件</strong>あなたは片手にホーリー・ウォーター、または生命ダメージを与えるボムを持っている。</p>\n<hr />\n<p>あなたは攻撃の前に手をひねり、敵の攻撃がその必要なホーリー・ウォーターやボムを確実に粉砕するようにする。そのクリーチャーはホーリー・ウォーターや必要なボムによる命中ダメージと飛散ダメージを受ける。これには、ウェポン・スペシャライゼーションやカルキュレーテッド・スプラッシュのように、あなたがボムを投げる際に追加または適用するような追加効果は含まれない。あなたはホーリー・ウォーターや必要なボムを浴びるが、生命ダメージはアンデッドと虚無治癒を持つクリーチャーのみに害を与えるため、あなたがダメージを受ける可能性は低い。</p>",
+      "description": "<p><strong>トリガー</strong>隣接するクリーチャーの〈ストライク〉によってダメージを受ける。</p>\n<p><strong>必要条件</strong>あなたは片手にホーリー・ウォーター、または生命ダメージを与えるボムを持っている。</p>\n<hr />\n<p>あなたは攻撃の前に手をひねり、敵の攻撃がその必要なホーリー・ウォーターやボムを確実に粉砕するようにする。そのクリーチャーはホーリー・ウォーターや必要なボムによる命中ダメージと飛散ダメージを受ける。これには、ウェポン・スペシャライゼーションやカルキュレーテッド・スプラッシュのように、あなたがボムを投げる際に追加または適用するような追加効果は含まれない。あなたはホーリー・ウォーターや必要なボムを浴びるが、生命ダメージはアンデッドとボイド・ヒーリングを持つクリーチャーのみに害を与えるため、あなたがダメージを受ける可能性は低い。</p>",
       "source": "Pathfinder Lost Omens Knights of Lastwall"
     },
     "Pelagic Aptitude": {

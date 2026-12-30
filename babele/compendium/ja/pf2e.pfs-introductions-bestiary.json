@@ -1,0 +1,317 @@
+{
+  "label": "PFS入門シナリオのクリーチャー",
+  "mapping": {
+    "tokenName": "prototypeToken.name",
+    "publicNotes": "system.details.publicNotes",
+    "privateNotes": "system.details.privateNotes",
+    "blurb": "system.details.blurb",
+    "description": "system.details.description",
+    "ac": "system.attributes.ac.details",
+    "hp": "system.attributes.hp.details",
+    "acDetails": "system.attributes.ac.details",
+    "hpDetails": "system.attributes.hp.details",
+    "allSaves": "system.attributes.allSaves.value",
+    "stealth": "system.attributes.stealth.details",
+    "disable": "system.details.disable",
+    "reset": "system.details.reset",
+    "routine": "system.details.routine",
+    "di": "system.traits.di.custom",
+    "dr": "system.traits.dr.custom",
+    "dv": "system.traits.dv.custom",
+    "ci": "system.traits.ci.custom",
+    "skillSpecialAcrobatics": "system.skills.acrobatics.special",
+    "skillSpecialAthletics": "system.skills.athletics.special",
+    "skillSpecialCrafting": "system.skills.crafting.special",
+    "skillSpecialDeception": "system.skills.deception.special",
+    "skillSpecialDiplomacy": "system.skills.diplomacy.special",
+    "skillSpecialStealth": "system.skills.stealth.special",
+    "skillSpecialSurvival": "system.skills.survival.special",
+    "gender": "system.details.gender.value",
+    "ethnicity": "system.details.ethnicity.value",
+    "familiarType": "system.details.creature.value",
+    "appearance": "system.details.biography.appearance",
+    "backstory": "system.details.biography.backstory",
+    "items": {
+      "path": "items",
+      "converter": "fromPack"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "Befuddled Thoughts": {
+      "name": "ビファドルド・ソウツ/Befuddled Thoughts",
+      "description": "<p>牙のある頭蓋骨のルーンが、永遠の命について、甘く蜜のような口調で語り始める。</p>",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirit|traits:complex,haunt]（訓練済み）で霊を祓うか、@Check[religion|dc:21|name:Sever Spiritual Connection|traits:complex,haunt]または@Check[occultism|dc:21|name:Sever Spiritual Connection|traits:complex,haunt]（訓練済み）で<em>ハンガーズ・コール</em>と寺院とのつながりを断ち切るか、@Check[athletics|dc:21|name:Crack the Wall|traits:complex,haunt]で壁の数か所にひびを入れる。ハーントを無力化するには、合計3回の成功が必要である。</p>",
+      "reset": "<p>このモザイクは、すべての生きているクリーチャーが階段の見えない所へ出てから2ラウンド後に、その手順を停止する。6時間後、このハーントは再び発動する準備が整う。</p>",
+      "routine": "<p>（3アクション）脈打つ赤いエネルギーの球が壁から飛び出し、部屋の中で虚無のエネルギーとなって爆発する。部屋の中にいる者は全員、@Damage[(1d10+4)[void]]ダメージ（@Check[reflex|dc:20|basic|name:Avoid the Energy|traits:complex,haunt,void]セーヴ）を受ける。</p>",
+      "items": {
+        "7I3VRoq3OcchxAAS": {
+          "name": "ハンガーズ・ポゼッション/Hunger's Possession",
+          "description": "<p><strong>トリガー</strong><em>ハンガーズ・コール</em>を身につけた生きているクリーチャーが、出口の階段から30フィート以内に移動する</p>\n<hr />\n<p><strong>効果</strong>姿の見えない声が、レリックを捨てて立ち去れと告げ、そのクリーチャーの心はぼんやりと霧に包まれたようになる。そのクリーチャーは@Check[will|dc:20|name:Resist Hunger's Possession|traits:haunt,complex]セーヴを試みなければならない。その後、ハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n<p><strong>失敗</strong>対象は1分間、目が眩んだ状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は自分の心を制御できなくなり、自身の次のラウンドに、<em>ハンガーズ・コール</em>を床に置き、レリックから離れる方向へ自身の移動速度分だけ移動しなければならない。これにより、レリックはエリアD1へ自らを瞬間移動させる。アクションが残っている場合、対象はそれらのアクションを失う。対象は、自身のターンの終了時に、自分の心の制御を取り戻す。</p>"
+        }
+      }
+    },
+    "Ghoul (PFS Intro 2)": {
+      "name": "グール（PFSイントロ2）/Ghoul (PFS Intro 2)",
+      "tokenName": "グール",
+      "publicNotes": "<p>グールは、墓地に出没して死体を食らう、飢えたアンデッドである。</p>\n<hr />\n<p>寂しい墓地や荒れ果てた地下墓所のような不吉な場所で、グールとして知られる肉を食らうアンデッドほど、どこにでもいるクリーチャーは少ない。</p>",
+      "hp": "ボイド・ヒーリング",
+      "hpDetails": "ボイド・ヒーリング",
+      "items": {
+        "XJHXZOImLOORwInT": {
+          "name": "顎/Jaws"
+        },
+        "A97t9GcQF8k7V7By": {
+          "name": "爪/Claw"
+        },
+        "6fGqptenx9qEegwS": {
+          "name": "ボイド・ヒーリング/Void Healing",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "Ev6vuAb8rqAKu6ss": {
+          "name": "コンシューム・フレッシュ/Consume Flesh",
+          "description": "<p><strong>必要条件</strong>グールが、過去1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>グールはその死体の一部を貪り食い、@Damage[1d6[healing]]ヒットポイントを回復する。</p>\n<p>グールは特定の1つの死体からヒットポイントを回復できるのは1回のみである。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "TwoYirIOl1z1WbOZ": {
+          "name": "グール・フィーバー/Ghoul Fever",
+          "description": "<p><strong>セーヴィング・スロー</strong>@Check[fortitude|dc:15]</p>\n<hr />\n<p><strong>第1段階</strong>悪影響のないキャリアー（1日）</p>\n<p><strong>第2段階</strong>@Damage[3d8[void]]ダメージ、およびすべての回復から得られるヒットポイントが半分になる（1日）</p>\n<p><strong>第3段階</strong>段階2と同じ（1日）</p>\n<p><strong>第4段階</strong>@Damage[3d8[void]]ダメージ、および回復から恩恵を得られない（1日）</p>\n<p><strong>第5段階</strong>段階4と同じ（1日）</p>\n<p><strong>第6段階</strong>死亡し、次の真夜中に@UUID[Compendium.pf2e.pathfinder-bestiary.Actor.LHHgGSs0ELCR4CYK]{グール}として立ち上がる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "rLNDBZSXuC3QhpxX": {
+          "name": "パラリシス/Paralysis",
+          "description": "<p>グールの攻撃によって命中を受けた、エルフ以外のすべての生きたクリーチャーは、@Check[fortitude|dc:15|options:inflicts:paralyzed]セーヴに成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態になる。そのクリーチャーは自身の各ターンの終了時に新しいセーヴを行うことができ、そのようなセーヴを行うたびにDCは累積的に1ずつ減少する。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "OVvzGRkQ4BEgGtYw": {
+          "name": "スウィフト・リープ/Swift Leap",
+          "description": "<p>グールは自身の移動速度の半分まで跳躍する。この移動はリアクションを誘発しない。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        }
+      }
+    },
+    "Swampy Quicksand": {
+      "name": "スワンピー・クイックサンド/Swampy Quicksand",
+      "description": "<p>幅15フィートの水と砂の区画が、その上に足を踏み入れたクリーチャーを沈めようとする。</p>",
+      "stealth": "<p>（訓練済み）、または表面が乱されている場合はDC0で最低習熟度なし。</p>",
+      "disable": "<p>@Check[survival|dc:16|name:Disturb Surface|traits:environmental]（訓練済み）で表面を乱す</p>",
+      "reset": "<p>このハザードは依然として中に入った者を沈めるが、表面は24時間かけて落ち着くまで、再び隠れている状態にはならない。</p>",
+      "routine": "<p>（1アクション）自身のイニシアチブで、この流砂は、その中にいる各クリーチャーを引きずり下ろす。腰まで沈んでいたクリーチャーは首まで沈み、首まで沈んでいたクリーチャーは引き込まれ、窒息を避けるために息を止めなければならない。</p>\n<p>流砂の中のクリーチャーは、〈水泳〉のための@Check[athletics|dc:18|name:Swim out of Quicksand|traits:action:swim,environmental]判定を試みて、首まで、またはそれより深く沈んでいる場合は1段階体を引き上げ、腰までしか沈んでいない場合は5フィート移動することができる。クリティカル失敗の場合、そのクリーチャーは1段階引きずり下ろされる。流砂から〈水泳〉で抜け出したクリーチャーは、このハザードから逃れ、流砂に隣接するスペースで伏せている状態となる。他のクリーチャーは、通常はロープや類似の補助具を使って、そのクリーチャーを〈援護〉するか、自分自身の@Check[athletics|dc:18|name:Aid Another Creature in Quicksand]判定でそのクリーチャーを引き出そうと試みることができる。この判定は、流砂の中のクリーチャーが判定を試みた場合と同じ結果になる。</p>",
+      "items": {
+        "U7YTe3fsfiaFtVPC": {
+          "name": "サブマージ/Submerge",
+          "description": "<p><strong>トリガー</strong>超大型以下のクリーチャーが流砂の上を歩く</p>\n<hr />\n<p><strong>効果</strong>トリガーしたクリーチャーは腰まで流砂に沈む。流砂がまだイニシアチブをロールしていない場合、イニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Spite of the Righteous": {
+      "name": "スパイト・オブ・ザ・ライチャス/Spite of the Righteous",
+      "description": "<p>聖印から血を滴らせ、負のエネルギーで脈打つ幽霊のような戦士の姿が壁から歩み出て、あらゆる生きているクリーチャーを殺そうとする。</p>",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirit|traits:complex,haunt]（訓練済み）で霊を祓うか、@Check[religion|dc:21|name:Sever Spiritual Connection|traits:complex,haunt]または@Check[occultism|dc:21|name:Sever Spiritual Connection|traits:complex,haunt]（訓練済み）で<em>ハンガーズ・コール</em>と寺院とのつながりを断ち切るか、@Check[thievery|dc:21|name:Scratch Eyes out of the Mural|traits:complex,haunt]（訓練済み）で壁画の目を削り取る。ハーントを無力化するには、合計3回の成功が必要である。</p>",
+      "reset": "<p>幽霊の戦士は、すべての生きているクリーチャーが階段の見えない所へ出てから2ラウンド後に、壁に戻って停止する。6時間後、このハーントは再び発動する準備が整う。</p>",
+      "routine": "<p>（3アクション）戦士の刃が、出口の階段から見えるあらゆる生きているクリーチャーの体を薙ぎ払い、それぞれのクリーチャーは@Damage[(1d10+4)[slashing]]ダメージ（@Check[fortitude|dc:20|basic|name:Avoid the Warrior's Blade|traits:complex,haunt,slashing]セーヴ）を受ける。範囲内のアンデッド・クリーチャーは、5の一時的ヒットポイントを得る。</p>",
+      "items": {
+        "OsRJ9mpFyuDME5oa": {
+          "name": "レーシング・ブラッド/Racing Blood",
+          "description": "<p><strong>トリガー</strong><em>ハンガーズ・コール</em>を身につけた生きているクリーチャーが、出口の階段から30フィート以内に移動する</p>\n<hr />\n<p><strong>効果</strong>対象の心臓が抑えようもなく早鐘を打ち、その体の中で血が激しく脈打つ。そのクリーチャーは@Check[will|dc:20|name:Resist Racing Blood|traits:complex]セーヴを試みなければならない。その後、ハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様で、さらに対象の移動速度は1分間、10減少する。</p>"
+        }
+      }
+    },
+    "Cheerful Tune": {
+      "name": "チアフル・チューン/Cheerful Tune",
+      "description": "<p>陽気な、歌詞のない曲が部屋に満ち、全員に仕事に取りかかるよう強いる。</p>",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirits|traits:complex,haunt]（訓練済み）で霊たちを祓うか、@Check[intimidation|dc:21|name:Take a Break|traits:complex,haunt]で霊たちに休憩の時間だと納得させる。ハーントを無力化するには、合計3回の成功が必要である。</p>",
+      "reset": "<p>幽霊の労働者たちは、すべての生きているクリーチャーが部屋を出てから2ラウンド後に手順を停止し、6時間後にリセットされる。</p>",
+      "routine": "<p>（3アクション）幽霊の労働者たちが部屋に現れ、範囲内の者を誰彼かまわず磨き、こすり、洗浄用の薬品を浴びせ始める。部屋の中の各クリーチャーは、@Damage[(1d4+2)[slashing]]と@Damage[(1d4+2)[acid]]ダメージ（@Check[reflex|dc:20|basic|name:Avoid Workers|traits:haunt,complex]セーヴ。両方に対して1回ロールする）を受ける。</p>",
+      "items": {
+        "0kWS6tRTbUUXlA6N": {
+          "name": "ノーズ・トゥ・ザ・グラインドストーン/Nose to the Grindstone",
+          "description": "<p><strong>トリガー</strong>生きているクリーチャーが、北の壁の中央にある笑顔から10フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>口笛の音は痛みを伴う高さまで大きくなり、@Damage[(1d8+4)[sonic]]ダメージを与える。影響を受けたクリーチャーは@Check[will|dc:20|traits:damaging-effect]セーヴを試みなければならない。その後、ハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象はダメージを受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは完全なダメージを受け、1分間、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態となり、2分間、聴覚喪失状態となる。</p>"
+        }
+      }
+    },
+    "Swamp Ooze": {
+      "name": "スワンプ・ウーズ/Swamp Ooze",
+      "publicNotes": "<p>汚水やその他の堆積物からなるこれらの不定形の塊は、大小の都市の地下にある不潔な暗渠を進んでいく。</p>\n<hr />\n<p>スライム、モールド、その他のウーズは、じめじめしたダンジョンや薄暗い森で見つかることがある。必ずしも邪悪ではないが、巨大な大きさに成長し、飽くことのない食欲を持つものもいる。</p>",
+      "skillSpecialStealth": [
+        {
+          "base": 4,
+          "label": "沼地において"
+        }
+      ],
+      "items": {
+        "YXsM6AcguDWAwVIt": {
+          "name": "偽足/Pseudopod"
+        },
+        "VwrlDdZczBGO5Ps4": {
+          "name": "モーション・センス60フィート/Motion Sense 60 feet",
+          "description": "<p>スワンプ・ウーズは、振動と空気の動きを通じて、近くの動きを感知できる。</p>"
+        },
+        "mdqK7RuSjtezVyS8": {
+          "name": "スワンプ・ウェーブ/Swamp Wave",
+          "description": "<p><strong>使用制限</strong>1分に1回</p>\n<hr />\n<p><strong>効果</strong>スワンプ・ウーズは、鋭い残骸に満ちた沼の泥の波を放ち、@Template[emanation|distance:20]内のすべてのクリーチャーを覆う。範囲内の各クリーチャーは、@Check[reflex|dc:17|options:area-effect,damaging-effect]セーヴに成功しなければならず、失敗すると@Damage[1d4[piercing]|options:area-damage]ダメージを受け、1分間、自身の移動速度に-10フィートのペナルティを受ける（クリティカル失敗の場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態にもなる）。</p>\n<p>クリーチャーは〈扱う〉アクションを消費して誰かの汚れを落とすことができ、1回のアクションごとに移動速度ペナルティを5フィート減少させる。</p>"
+        }
+      }
+    },
+    "Sun-Scorched Shadow Drake": {
+      "name": "サンスコーチト・シャドウ・ドレイク/Sun-Scorched Shadow Drake",
+      "publicNotes": "<p>シャドウ・ドレイクは、一般にドレイクの中で最も小さく、最も力の弱い部類に入る。ほとんどはイエネコほどの体高と体長で、炭色の鱗と、影と見間違えるほどに透き通った皮膜の翼を持つ。光るものに引き寄せられるシャドウ・ドレイクは、欺瞞、連携、さらには初歩的なトラップまで用いて、不正に手に入れた獲物を持ち去る機会を作り出す。シャドウ・ドレイクはアンブラル・ドラゴンに特別な魅力と憧れを感じている。これは、ドレイクとドラゴンの通例から見ると、際立った例外である。</p>",
+      "items": {
+        "C6LpIB1Gy5mjBk2G": {
+          "name": "顎/Jaws"
+        },
+        "i1qGIf7bGKRu3RUq": {
+          "name": "尾/Tail"
+        },
+        "hg3lMJ6qrkw8WpZ3": {
+          "name": "ライト・ブラインドネス/Light Blindness"
+        },
+        "QNy9Hrx2ib5tkQKt": {
+          "name": "シャドウ・ブレンド/Shadow Blend",
+          "description": "<p>シャドウ・ドレイクの姿は、周囲の影に合わせて反射的に移ろい、溶け込む。シャドウ・ドレイクは、各ラウンドに追加のリアクションを1回得るが、このリアクションはシャドウ・イベードにのみ使用できる。</p>"
+        },
+        "0VNX7MbrCqRSKYkE": {
+          "name": "シャドウ・イベード/Shadow Evade",
+          "description": "<p><strong>トリガー</strong>シャドウ・ドレイクが薄暗い光の範囲内にいる間に、クリーチャーがシャドウ・ドレイクを攻撃する</p>\n<hr />\n<p><strong>効果</strong>シャドウ・ドレイクは、自身の位置をさらに見えにくくする。攻撃者は、シャドウ・ドレイクに影響を与えるために、トリガーとなった攻撃に対してドレイクが@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態であるかのように、@Check[flat|dc:11]に成功しなければならない。</p>"
+        },
+        "wnZi8QCOMG86Db4l": {
+          "name": "ドラコニック・フレンジー/Draconic Frenzy",
+          "description": "<p>シャドウ・ドレイクは、顎の〈ストライク〉を1回と尾の〈ストライク〉を2回、任意の順序で行う。</p>"
+        },
+        "usIKpszaYrCWfN8r": {
+          "name": "シャドウ・ブレス/Shadow Breath",
+          "description": "<p>シャドウ・ドレイクは、極寒の黒い影の雲となって爆発する、黒い液体の球を吐き出す。この攻撃の射程は40フィートで、@Template[burst|distance:5]{半径5フィートの爆発}となって爆発する。爆発内のクリーチャーは、@Damage[2d6[cold]|options:area-damage]ダメージ（@Check[reflex|dc:16|basic|options:area-effect]セーヴ）を受ける。この影の爆発は、トーチやランタン、またはそれより小さい非魔法の光源も消し、[[/r 1d20+8 #Counteract Light]]{+8}の打ち消し修正値で、魔法の光の打ち消しを試みる。</p>\n<p>シャドウ・ドレイクは、[[/gmr 1d6 #Recharge Shadow Breath]]ラウンドの間、シャドウ・ブレスを再び使用できない。</p>"
+        },
+        "5IixHzakyftZgS0g": {
+          "name": "スピード・サージ/Speed Surge",
+          "description": "<p><strong>使用制限</strong>1日3回</p>\n<hr />\n<p><strong>効果</strong>シャドウ・ドレイクは、〈ストライド〉または〈飛行〉を2回行う。</p>"
+        }
+      }
+    },
+    "Blood Hunger": {
+      "name": "ブラッド・ハンガー/Blood Hunger",
+      "description": "<p>牙のある頭蓋骨のルーンから、開いた傷口のように血が流れ出す。</p>",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>@Check[religion|dc:20|name:Exorcise Spirit|traits:complex,haunt]（訓練済み）で霊を祓うか、@Check[religion|dc:21|name:Sever Spiritual Connection|traits:complex,haunt]または@Check[occultism|dc:21|name:Sever Spiritual Connection|traits:complex,haunt]（訓練済み）で<em>ハンガーズ・コール</em>と寺院とのつながりを断ち切るか、@Check[crafting|dc:21|name:Break up the Mural|traits:complex,haunt]（訓練済み）で壁画の模様を崩す。ハーントを無力化するには、合計3回の成功が必要である。</p>",
+      "reset": "<p>このモザイクは、すべての生きているクリーチャーが階段の見えない所へ出てから2ラウンド後に、その手順を停止する。6時間後、このハーントは再び発動する準備が整う。</p>",
+      "routine": "<p>（3アクション）血まみれのモザイクは、東の壁から10フィート以内にいる者すべてに色ガラスの破片を浴びせ、それぞれの者は@Damage[1d10[slashing]]ダメージに加えて@Damage[1[bleed]]ダメージ（@Check[reflex|dc:20|basic|name:Avoid the Glass Shards|traits:complex,haunt,slashing]セーヴ。クリティカル成功した場合、出血ダメージを無効にする）を受ける。</p>",
+      "items": {
+        "JsNsn20QeaTd0P3Q": {
+          "name": "ハンガーズ・ポゼッション/Hunger's Possession",
+          "description": "<p><strong>トリガー</strong><em>ハンガーズ・コール</em>を身につけた生きているクリーチャーが、出口の階段から30フィート以内に移動する</p>\n<hr />\n<p><strong>効果</strong>ささやく声が、トリガーとなったクリーチャーの心を、生者の血を求める衝動で満たす。そのクリーチャーは@Check[will|dc:20|name:Resist Hunger's Possession|traits:mental,occult,haunt,complex]セーヴを試みなければならない。その後、ハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は自分の心を制御できなくなり、自身の次のラウンドに、最も近い味方のところへ移動し、素手の噛みつき攻撃を行わなければならない。その味方は、この攻撃に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。この噛みつきは@Damage[1d4[piercing]]ダメージを与え、クリティカルヒットは追加の@Damage[1[bleed]]ダメージを与える。対象は、自身のターンの終了時に、自分の心の制御を取り戻す。</p>"
+        }
+      }
+    },
+    "Ancient Summoning Rune": {
+      "name": "エンシェント・サモニング・ルーン/Ancient Summoning Rune",
+      "description": "<p>半径10フィートの、不可視の魔法の感覚器の雲が、部屋の中央の柱を取り囲んでいる。</p>",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>@Check[acrobatics|dc:15|name:Approach the Rune|traits:magical,trap]でトラップを起動させずに近づき、続いて@Check[thievery|dc:17|name:Erase the Rune|traits:action:disable-a-device,magical,trap]（訓練済み）でルーンを消すか、@Check[athletics|dc:19|name:Remove Stones|traits:magical,trap]で魔法を乱すのに十分な数の石を柱から取り除くか、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}（1ランク、打ち消しDC15）でルーンを打ち消す。</p>",
+      "reset": "<p>トラップは毎日夜明けにリセットされる。</p>",
+      "items": {
+        "wz43EsdDh8PtPAEO": {
+          "name": "サモン・ウィーク・モンスター/Summon Weak Monster",
+          "description": "<p><strong>トリガー</strong>クリーチャーが魔法のセンサーの雲の中に入る</p>\n<hr />\n<p><strong>効果</strong>このトラップは、以前にエリアBで遭遇したクリーチャーのうち1体を、弱体化の調整を加えて召喚する。そのクリーチャーはイニシアチブをロールし、7ラウンドの間とどまる。その後、呪文は終了し、クリーチャーは消える。持続時間が終わる前にクリーチャーがトラップを無力化した場合も、召喚されたクリーチャーは消える。ほとんどの召喚されたクリーチャーとは異なり、召喚されたクリーチャーは、各ラウンドに3アクションを使用でき、リアクションを使用できる。</p>"
+        }
+      }
+    },
+    "Rain In Cloudy Day": {
+      "name": "レイン・イン・クラウディ・デイ/Rain In Cloudy Day",
+      "items": {
+        "Bct7DIqSYhslA3RY": {
+          "name": "オカルト・フォーカス呪文/Focus Occult Spells"
+        },
+        "X5G4TFFAj9hUK1Kg": {
+          "name": "プライマル生得呪文/Innate Primal Spells"
+        },
+        "KMsNRmaRqHL8QhGx": {
+          "name": "スピーク・ウィズ・プランツ/Speak with Plants",
+          "description": "<p>あなたは植物に質問し、その答えを受け取ることができるが、この呪文は植物を通常より友好的にしたり知的にしたりはしない。ほとんどの普通の植物は、周囲の世界について独特の見方をしているため、クリーチャーについての細部を認識せず、自身のすぐ近くを越えた世界について何も知らない。狡猾な植物のモンスターは、言葉少なで言い逃れをする傾向があり、知性の低いものはしばしばたわいのないことを言う。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "スピーク・ウィズ・プランツ"
+        },
+        "go8OYLlIsSahxq0e": {
+          "name": "カウンター・パフォーマンス/Counter Performance",
+          "description": "<p><strong>トリガー</strong>あなた、または60フィート以内にいる味方が、聴覚または視覚効果に対するセーヴィング・スローを行う。</p>\n<hr />\n<p>あなたの演技は、あなたとあなたの味方を守る。あなたが知っている種類の《芸能》判定をロールする：トリガーが聴覚だった場合は聴覚の演技、視覚のトリガーの場合は視覚の演技である。範囲内のあなたと味方は、あなたの《芸能》判定とセーヴィング・スローのうち、良い方の結果を使用できる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "カウンター・パフォーマンス"
+        },
+        "RyFDgiy7yHMjZfrq": {
+          "name": "インスパイア・カレッジ/Inspire Courage",
+          "description": "<p>あなたは励ましの言葉や旋律で、あなた自身とあなたの味方を鼓舞する。あなたと範囲内のすべての味方は、攻撃ロール、ダメージロール、および恐怖効果に対するセーヴに+1のステータスボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.beReeFroAx24hj83]{呪文効果：カレイジャス・アンセム}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "カレイジャス・アンセム"
+        },
+        "cuIO5yrbqlbeRoTo": {
+          "name": "拳/Fist"
+        },
+        "wZ1AstdLPhm6Qgw9": {
+          "name": "スポア・ポッド/Spore Pod"
+        },
+        "PSd8ZUnIEeTZZ3Qc": {
+          "name": "ヴァーダント・バースト/Verdant Burst",
+          "description": "<p>レイン・イン・クラウディ・デイが死ぬと、その体からプライマルのエネルギーの爆発が起こり、@Template[emanation|distance:30]内の植物クリーチャーそれぞれの@Damage[2d8[healing]]ヒットポイントを回復する。この範囲は菌類で満たされ、移動困難地形となる。その地形がこの菌類の生育に適した環境でない場合、菌類は24時間後に枯れる。</p>"
+        },
+        "f4Bxn2vuVItRYQrZ": {
+          "name": "チェンジ・シェイプ/Change Shape",
+          "description": "<p>レイン・イン・クラウディ・デイは、小型の巨大なキノコ、または一群の菌類に変身する。このアビリティは、それ以外の点では@UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{ワン・ウィズ・プランツ}の効果を使用する。</p>"
+        },
+        "Ln8ZtQy8JZzqvbgp": {
+          "name": "スポア・クラウド/Spore Cloud",
+          "description": "<p>レイン・イン・クラウディ・デイは、@Template[emanation|distance:15]内にいる菌類でないクリーチャーの目と喉を刺激する胞子の雲を放つことができる。各クリーチャーは、@Check[fortitude|dc:16|options:area-effect,damaging-effect]セーヴに成功しなければならず、失敗すると@Damage[1[persistent,poison]|options:area-damage]ダメージを受ける。クリーチャーは、継続ダメージが続く限り視界が狭まり、20フィート（クリティカル失敗の場合は10フィート）以内しか見ることができない。</p>"
+        },
+        "Qo6Zya98KMBBIXlg": {
+          "name": "スポアズ/Spores",
+          "description": "<p>レイン・イン・クラウディ・デイのスポア・ポッドの〈ストライク〉からダメージを受けたクリーチャーは、レイン・イン・クラウディ・デイのスポア・クラウドのアビリティと同じDCと効果のセーヴィング・スローを試みなければならない。</p>"
+        },
+        "sgeuc2q697WrSku2": {
+          "name": "パスファインダー協会《専門知識》/Pathfinder Society Lore"
+        }
+      }
+    },
+    "Spiked Pit": {
+      "name": "スパイクト・ピット/Spiked Pit",
+      "description": "<p>木製の落とし戸が、10フィート四方で深さ20フィートの落とし穴を覆っている。落とし穴の底には鋭い棘が並んでいる。</p>",
+      "stealth": "<p>（訓練済み、または落とし戸が無力化されているか破損状態の場合は0）</p>",
+      "disable": "<p>@Check[thievery|dc:14|name:Remove Trap Door|traits:mechanical,trap]で落とし戸を取り除く</p>",
+      "reset": "<p>クリーチャーは依然としてトラップに落ちる可能性があるが、トラップが再び隠れている状態に戻るには、落とし戸を手動でリセットする必要がある。</p>",
+      "items": {
+        "Dtg1uXMVG1kcNoI2": {
+          "name": "落とし穴/Pitfall",
+          "description": "<p><strong>トリガー</strong>クリーチャーが落とし戸の上を歩く</p>\n<hr />\n<p><strong>効果</strong>トリガーとなったクリーチャーは落下し、@Damage[10[bludgeoning]|options:fall-damage]ダメージに加えて、落とし穴の底にある鋭い器具から@Damage[2d6[piercing]]ダメージを受ける。そのクリーチャーは、落下を避けるために@UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{〈縁にしがみつく〉}リアクションを使用できる。</p>"
+        }
+      }
+    },
+    "Encouraging Supervision": {
+      "name": "エンカレッジング・スーパービジョン/Encouraging Supervision",
+      "description": "<p>壁にあるアズラントの監督官の顔が動き出し、仕事への態度が悪いと、部屋にいる者を叱り始める。</p>",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>@Check[deception|dc:20|name:Fake a Smile|traits:complex,haunt]で陽気で前向きな態度を装うか、@Check[crafting|dc:21|name:Show Skill at a Task|traits:complex,haunt]（訓練済み）で作業の腕前を見せる。ハーントを無力化するには、3回の判定の成功が必要である。</p>",
+      "reset": "<p>幽霊の声は、すべての生きているクリーチャーが部屋を出てから2ラウンド後に手順を停止し、6時間後にリセットされる。</p>",
+      "routine": "<p>（3アクション）監督官の声が部屋に満ち、中にいる全員に笑顔を見せるよう強いる。部屋の中の各クリーチャーは、@Damage[(1d8+4)[mental]]ダメージを受け、@Check[will|dc:20|name:Try Not to Smile too Hard|traits:complex,haunt]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象はダメージを受けない。</p>\n<p><strong>成功</strong>対象は半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは完全なダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは、完全なダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗}状態となる。</p>",
+      "items": {
+        "krjZ9lqVkGcDTbNl": {
+          "name": "スマイル！　スマイル！/Smile! Smile!",
+          "description": "<p><strong>トリガー</strong>生きているクリーチャーが、北の壁の中央にある笑顔から10フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>その顔は、笑顔を作って仕事に戻れと、クリーチャーにアズラント語で怒鳴る。そのクリーチャーは、@Damage[(1d8+4)[mental]]ダメージを受け、@Check[will|dc:20|name:Resist Loud Yelling|traits:complex,haunt]セーヴを試みなければならない。その後、ハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象はダメージを受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは完全なダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは、完全なダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>"
+        }
+      }
+    },
+    "Cleaning Agents": {
+      "name": "クリーニング・エージェンツ/Cleaning Agents",
+      "description": "<p>溶剤と洗剤が天井から噴き出し、壁を流れ落ちて、危険な形で混ざり合う。</p>",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>@Check[engineering-lore|dc:20|name:Disable Control Panel|traits:mechanical,complex]{エンジニアリング《専門知識》}（訓練済み）または@Check[thievery|dc:20|name:Disable Control Panel|traits:mechanical,complex]（訓練済み）で制御盤を停止させるか、@Check[athletics|dc:21|name:Plug the Spouts|traits:mechanical,complex]または@Check[acrobatics|dc:21|name:Plug the Spouts|traits:mechanical,complex]で薬品を放出する噴出口を塞ぐ。トラップを無力化するには、3回の成功が必要である。</p>",
+      "reset": "<p>このトラップは、1分後に停止し、1時間後にリセットされる。</p>",
+      "routine": "<p>（3アクション）このトラップは、苛性の蒸気の雲で部屋を満たし、範囲内のすべてのクリーチャーに@Damage[(2d6+2)[acid]]ダメージ（@Check[fortitude|dc:20|basic|name:Cleaning Agent|traits:acid]）を与える。</p>",
+      "items": {
+        "BoGoZuSpMu8ehH3i": {
+          "name": "ディコンタミネーション・スプレー/Decontamination Spray",
+          "description": "<p><strong>トリガー</strong>クリーチャーが部屋に入る。</p>\n<hr />\n<p><strong>効果</strong>このトラップは、トリガーとなったクリーチャーに洗浄用の薬品を噴きかけ、@Damage[(1d8+4)[acid]]ダメージを与える。そのクリーチャーは@Check[reflex|dc:20|traits:acid,damaging-effect]セーヴを試みなければならない。その後、トラップはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは完全なダメージを受け、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受け、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2955 @@
+{
+  "label": "モンスターの効果",
+  "mapping": {
+    "description": "system.description.value",
+    "gm": "system.description.gm",
+    "name": "name",
+    "rules": {
+      "path": "system.rules",
+      "converter": "translateRules"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "Effect: Swarming Bites": {
+      "name": "効果：スウォーミング・バイツ/Effect: Swarming Bites",
+      "description": "<p>あなたはぎこちない1状態となる。影響を受けている間に精神集中または操作のアクションを試みる場合、あなたは@Check[flat|dc:5|showDC:all]に成功しなければならず、失敗するとそのアクションは失われる。判定は、アクションを費やした後、効果が適用される前にロールすること。</p>"
+    },
+    "Effect: Drain Blood": {
+      "name": "効果：ドレイン・ブラッド/Effect: Drain Blood",
+      "description": "<p>あなたは4d4の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Consume Memories": {
+      "name": "効果：コンシューム・メモリーズ/Effect: Consume Memories",
+      "description": "<p>ヴォルダカイは、貪った記憶の結果として、1分間、すべてのスキル判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Oceanic Armor": {
+      "name": "効果：オーシャニック・アーマー/Effect: Oceanic Armor",
+      "description": "<p>そのクリーチャーは、ACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Triumphant Roar": {
+      "name": "効果：トライアンファント・ロアー/Effect: Triumphant Roar",
+      "description": "<p>〈怯ませる〉ためのあなたの《威圧》判定の成功1回につき、あなたは4の一時的ヒットポイント（クリティカル成功の場合は8）を得る。</p>"
+    },
+    "Effect: Nature's Infusion": {
+      "name": "効果：ネイチャーズ・インフュージョン/Effect: Nature's Infusion",
+      "description": "<p>ブロダイウェズは15の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Despair": {
+      "name": "効果：ディスペア/Effect: Despair",
+      "description": "<p>生きているクリーチャーは、絶望のオーラの中にいる間、恐れている1状態となる。それらのクリーチャーは、その範囲内にいる間はこの恐怖から自然に回復することができないが、範囲を離れると即座に回復する。</p>"
+    },
+    "Effect: Engulf and Swallow Whole": {
+      "name": "効果：エンガルフとスワロー・ホール/Effect: Engulf and Swallow Whole",
+      "description": "<p>@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.zU3Ovaet4xQ5Gmvy]{エンガルフ}または@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.uJSseLa57HZYSMUu]{スワロー・ホール}によって付与される。</p>\n<p>あなたは掴まれている状態かつスロウ1状態となり、息を止めなければ窒息し始める。あなたは、素手攻撃、またはバルクが軽以下の武器によってのみ発生源を攻撃でき、発生源はその攻撃に対して無防備状態となる。発生源が、単一の攻撃または呪文から、記載された破裂値以上の刺突または斬撃ダメージを受けた場合、あなたは切り開いて自由になる。</p>"
+    },
+    "Effect: Resonance": {
+      "name": "効果：レゾナンス/Effect: Resonance",
+      "description": "<p>あなたは、選択したトレイトを持つ効果の攻撃ロールとダメージロールに+1のステータスボーナスを得る。エレメンタルのトレイトと選択したトレイトを持つクリーチャーは、すべての攻撃ロールとダメージロールにこのボーナスを得る。</p>"
+    },
+    "Effect: Absorb Memories": {
+      "name": "効果：アブソーブ・メモリーズ/Effect: Absorb Memories",
+      "description": "<p>そのクリーチャーは、すべてのスキル判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Fanatical Frenzy": {
+      "name": "効果：ファナティカル・フレンジー/Effect: Fanatical Frenzy",
+      "description": "<p>あなたは、攻撃ロールに+1のステータスボーナス、ダメージロールに+2のステータスボーナスを得て、ACに-2のペナルティを受ける。</p>"
+    },
+    "Effect: Darivan's Bloodline Magic": {
+      "name": "効果：ダリヴァンズ・ブラッドライン・マジック/Effect: Darivan's Bloodline Magic",
+      "description": "<p>ダリヴァンのブラッドライン・マジックが発動すると、ダリヴァンの動きは超自然的に優雅で気を散らすものとなり、ダリヴァンの《交渉》判定に1ラウンドの間+1のステータスボーナスを与えるか、対象1体の意志セーヴに1ラウンドの間-1のステータスペナルティを課す。</p>"
+    },
+    "Effect: Deny Fate": {
+      "name": "効果：ディナイ・フェイト/Effect: Deny Fate",
+      "description": "<p>あなたがイニシアチブをロールするとき、あなたは自動的に1をロールする。</p>"
+    },
+    "Effect: Sacrifice Armor": {
+      "name": "効果：サクリファイス・アーマー/Effect: Sacrifice Armor",
+      "description": "<p>スクラップボーンのACは24時間低下する。この方法でスクラップボーンのACを16未満に減少させることはできない。</p>"
+    },
+    "Effect: Divine Frenzy": {
+      "name": "効果：ディバイン・フレンジー/Effect: Divine Frenzy",
+      "description": "<p>あなたは、《知覚》判定と意志セーヴに-2のペナルティを受け、あなたの呪文DCと呪文攻撃修正値に+2のステータスボーナスを得る。あなたは、〈呪文の発動〉または〈見回す〉を行っている場合を除き、精神集中のトレイトを持つアクションを使用できない。</p>"
+    },
+    "Effect: Asper's Elemental Aura": {
+      "name": "効果：アズパーズ・エレメンタル・オーラ/Effect: Asper's Elemental Aura",
+      "description": "<p>あなたは、選択した元素のダメージ（風の場合は電撃、火の場合は火炎、水の場合は冷気）への耐性10を得る。風の場合、あなたは自身の移動速度を2倍にする。火の場合、あなたから30フィート以内で火炎ダメージを受けたあらゆるクリーチャーは、追加の2d10継続火炎ダメージを受ける。水の場合、あなたはファスト・ヒーリング20を得る。</p>"
+    },
+    "Effect: Stay Strong!": {
+      "name": "効果：ステイ・ストロング！/Effect: Stay Strong!",
+      "description": "<p>あなたは、そのセーヴに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Technology Control": {
+      "name": "効果：テクノロジー・コントロール/Effect: Technology Control",
+      "description": "<p>対象は、通常なら攻撃しないクリーチャーに対する自身の攻撃ロールとDCに-2の状況ペナルティを受ける。</p>\n<hr />\n<p><em>注：この効果は、有効な間、すべてのロールとDCにペナルティを適用する。</em></p>"
+    },
+    "Effect: Manipulate Luck (Good)": {
+      "name": "効果：マニピュレート・ラック（幸運）/Effect: Manipulate Luck (Good)",
+      "description": "<p>影響を受けたクリーチャーは、次の1分以内に行う1回のd20ロールを2回ロールし、高い方の結果を使用できる。</p>"
+    },
+    "Effect: Hunter's Onslaught": {
+      "name": "効果：ハンターズ・オンスロート/Effect: Hunter's Onslaught",
+      "description": "<p>あなたは、マークしたクリーチャーに気を取られた状態となり、オンスロートが続く間持続する10の一時的ヒットポイントを得る。あなたは、マークした敵に対するダメージロールに+8のステータスボーナスを得て、ハンターの周囲30フィートのオーラ内の味方は、そのボーナスの半分を得る。</p>"
+    },
+    "Effect: Felling Assault": {
+      "name": "効果：フェリング・アサルト/Effect: Felling Assault",
+      "description": "<p>あなたは、その対象に対する以後のすべての近接の〈ストライク〉に、ノックダウン強化を得る。</p>"
+    },
+    "Effect: Venator's Mark": {
+      "name": "効果：ヴェネーターズ・マーク/Effect: Venator's Mark",
+      "description": "<p>あなたは、イーオンに対するすべての攻撃と、イーオンの効果に対するセーヴィング・スローに-1のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Skin Net": {
+      "name": "効果：スキン・ネット/Effect: Skin Net",
+      "description": "<p>あなたは移動速度に–10フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Harmonizing Aura (Allies)": {
+      "name": "効果：ハーモナイジング・オーラ（味方）/Effect: Harmonizing Aura (Allies)",
+      "description": "<p>そのクリーチャーは、音波のダメージロールに+2のステータスボーナスを得て、ACと、音波および聴覚の効果に対するすべてのセーヴに+1のステータスボーナスを得る。</p>",
+      "rules": [
+        {
+          "label": "ハーモナイジング・オーラ"
+        },
+        {
+          "label": "ハーモナイジング・オーラ"
+        }
+      ]
+    },
+    "Effect: Fed by Water": {
+      "name": "効果：フェッド・バイ・ウォーター/Effect: Fed by Water",
+      "description": "<p>あなたは一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Adaptive Strike": {
+      "name": "効果：アダプティブ・ストライク/Effect: Adaptive Strike",
+      "description": "<p>そのクリーチャーの近接の〈ストライク〉は、アダマンティン、コールド・アイアン、シルバーのいずれかとみなされる。</p>"
+    },
+    "Effect: Lantern of Hope": {
+      "name": "効果：ランタン・オブ・ホープ/Effect: Lantern of Hope",
+      "description": "<p>そのクリーチャーは、ダメージロールと、@UUID[Compendium.pf2e.spells-srd.Item.GaRQlC9Yw1BGKHfN]{ウェーブ・オブ・ディスペア}に対するセーヴィング・スローに+1のステータスボーナスを得る。</p>",
+      "rules": [
+        {
+          "label": "ランタン・オブ・ホープ（対ウェーブ・オブ・ディスペア）"
+        }
+      ]
+    },
+    "Effect: Hampering Fusillade": {
+      "name": "効果：ハンパリング・フューシレード/Effect: Hampering Fusillade",
+      "description": "<p>あなたは移動速度に–10フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Near-Death Experience": {
+      "name": "効果：ニアデス・エクスペリエンス/Effect: Near-Death Experience",
+      "description": "<p>あなたは、自身の回復判定のDCを2減少させる。</p>"
+    },
+    "Effect: Field of Unholy Undeath": {
+      "name": "効果：フィールド・オブ・アンホーリー・アンデス/Effect: Field of Unholy Undeath",
+      "description": "<p>オーラ内のアンデッドの味方は、攻撃ロールとセーヴィング・スローに+1のステータスボーナスを得る。その味方がボイド・ヒーリングを持つ場合、ファスト・ヒーリング5も得る。</p>"
+    },
+    "Effect: Aura of Corruption": {
+      "name": "効果：オーラ・オブ・コラプション/Effect: Aura of Corruption",
+      "description": "<p>そのクリーチャーは、他のクリーチャーよりも植物クリーチャーに特に害または不都合を与えるあらゆる効果に関して、植物であるかのように扱われるが、植物クリーチャーであることの恩恵は得ない。</p>"
+    },
+    "Effect: Claim Corpse - Skeletal": {
+      "name": "効果：クレイム・コープス - スケレタル/Effect: Claim Corpse - Skeletal"
+    },
+    "Effect: Aura of Disquietude": {
+      "name": "効果：オーラ・オブ・ディスクワイエチュード/Effect: Aura of Disquietude",
+      "description": "<p>オーラによって恐れている状態となったクリーチャーは、挟撃を行うことができない。</p>"
+    },
+    "Effect: Demon-Touched Weapon": {
+      "name": "効果：デーモンタッチト・ウェポン/Effect: Demon-Touched Weapon",
+      "description": "<p>シェンガは、自身の近接の〈ストライク〉で追加の1d6出血ダメージを与える。</p>"
+    },
+    "Effect: Fanatical Frenzy (Legacy)": {
+      "name": "効果：ファナティカル・フレンジー（レガシー）/Effect: Fanatical Frenzy (Legacy)",
+      "description": "<p>あなたは、攻撃ロールに+1のステータスボーナス、ダメージロールに+2のステータスボーナスを得て、ACに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Blood Rage": {
+      "name": "効果：ブラッド・レイジ/Effect: Blood Rage",
+      "description": "<p>あなたは、20の一時的ヒットポイントと、近接攻撃ロールへの+1のステータスボーナスを得るが、自身のACに-2のペナルティを受ける。</p>"
+    },
+    "Effect: Primal Sink": {
+      "name": "効果：プライマル・シンク/Effect: Primal Sink",
+      "description": "<p>あなたは、攻撃ロール、セーヴィング・スロー、スキル判定、および樹液のセーヴィング・スローDCに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Lightning-Struck Curse": {
+      "name": "効果：ライトニングストラック・カース/Effect: Lightning-Struck Curse",
+      "description": "<p>あなたは、持っている電撃への耐性をすべて失う。</p>"
+    },
+    "Effect: Bond in Light": {
+      "name": "効果：ボンド・イン・ライト/Effect: Bond in Light",
+      "description": "<p>そのクリーチャーは、20フィートの放射内を明るい光で、40フィートまでを薄暗い光で照らし、ファスト・ヒーリング10を持つ。</p>"
+    },
+    "Effect: Feel No Pain": {
+      "name": "効果：フィール・ノー・ペイン/Effect: Feel No Pain",
+      "description": "<p>そのスウォームは10の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Bittersweet Dreams": {
+      "name": "効果：ビタースウィート・ドリームズ/Effect: Bittersweet Dreams",
+      "description": "<p>そのクリーチャーは、自身のセーヴの結果に応じて、攻撃ロール、セーヴィング・スロー、スキル判定にステータスペナルティを受ける。</p>"
+    },
+    "Effect: Fed by Wood": {
+      "name": "効果：フェッド・バイ・ウッド/Effect: Fed by Wood",
+      "description": "<p>そのクリーチャーの顎による火炎ダメージは、ダイス1個分増加する。</p>"
+    },
+    "Effect: Enliven Foliage": {
+      "name": "効果：エンライブン・フォリエージ/Effect: Enliven Foliage",
+      "description": "<p>あなたは移動速度に–10フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Blood Magic": {
+      "name": "効果：ブラッド・マジック/Effect: Blood Magic",
+      "description": "<p>そのクリーチャーは、意志セーヴィング・スローに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Undead Mastery": {
+      "name": "効果：アンデッド・マスタリー/Effect: Undead Mastery",
+      "description": "<p>そのクリーチャーは、攻撃ロール、ダメージロール、AC、セーヴ、スキル判定に+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Cataclysm Brand": {
+      "name": "効果：カタクリズム・ブランド/Effect: Cataclysm Brand",
+      "description": "<p>あなたの〈ストライク〉は、追加の1d10火炎ダメージを与える。</p>"
+    },
+    "Effect: Tooth Tug": {
+      "name": "効果：トゥース・タグ/Effect: Tooth Tug",
+      "description": "<p>あなたは、魅力に基づくスキル判定に-1のステータスペナルティを受け、その呪文が無詠唱のトレイトを持つ場合を除き、〈呪文の発動〉を行うためにDC5のフラットチェックに成功しなければならない。</p>"
+    },
+    "Effect: Apprentice's Ambition": {
+      "name": "効果：アプレンティスズ・アンビション/Effect: Apprentice's Ambition",
+      "description": "<p>その見習いは、攻撃ロール、ダメージロール、セーヴィング・スロー、スキル判定に+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Bastion Aura": {
+      "name": "効果：バスティオン・オーラ/Effect: Bastion Aura",
+      "description": "<p>オーラ内のすべての善属性のクリーチャーは、範囲内にとどまる限りファスト・ヒーリング30を持ち、攻撃ロールとダメージロールに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Vomit Tar": {
+      "name": "効果：ヴォミット・タール/Effect: Vomit Tar",
+      "description": "<p>そのクリーチャーは、スロウ1状態となり、火炎に対する弱点5を得る。</p>"
+    },
+    "Effect: Fold Form": {
+      "name": "効果：フォールド・フォーム/Effect: Fold Form",
+      "description": "<p>キンザルクは、自身の体を素早く広げて折り直し、アニマル・フォームの選択肢から選んだ新しい形になる。これにより、キンザルクは選択した形態の移動速度と〈ストライク〉を得るが、その他の恩恵は得ない。キンザルクの攻撃ボーナスは変わらず、ダメージボーナスは+3となる。</p>"
+    },
+    "Effect: Guard's Parry (Liege)": {
+      "name": "効果：ガーズ・パリィ（主君）/Effect: Guard's Parry (Liege)",
+      "description": "<p>主君は、トリガーとなった攻撃に対するACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Tumultuous Stomach": {
+      "name": "効果：タマルチュアス・ストマック/Effect: Tumultuous Stomach",
+      "description": "<p>あなたは呑み込まれ、攻撃ロールに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Hobgoblin Phalanx": {
+      "name": "効果：ホブゴブリン・ファランクス/Effect: Hobgoblin Phalanx",
+      "description": "<p>その連隊は、ACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Invoke Rune": {
+      "name": "効果：インボーク・ルーン/Effect: Invoke Rune",
+      "description": "<p>呼び起こされたルーンの輝く写しが、そのジャイアントが持つ武器1つに現れ、その武器に、ジャイアントが選択した効果1つを与える。</p>"
+    },
+    "Effect: Vitriolic Miasma": {
+      "name": "効果：ヴィトリオリック・ミアズマ/Effect: Vitriolic Miasma",
+      "description": "<p>あなたは、毒の効果に対するセーヴに-2の状況ペナルティを受け、毒ダメージに対する弱点10を得る。</p>"
+    },
+    "Effect: Caustic Drool": {
+      "name": "効果：コースティック・ドゥルール/Effect: Caustic Drool",
+      "description": "<p>アビサル・ウォーハウンドの顎の〈ストライク〉は、攻撃の成功時に追加で2の酸ダメージ、クリティカル成功時には4の酸ダメージを与える。</p>"
+    },
+    "Effect: Commander's Aura": {
+      "name": "効果：コマンダーズ・オーラ/Effect: Commander's Aura",
+      "description": "<p>そのクリーチャーは、攻撃ロール、ダメージロール、AC、セーヴ、スキル判定に+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Mangling Rend": {
+      "name": "効果：マングリング・レンド/Effect: Mangling Rend",
+      "description": "<p>対象は、自身の次のターンの終了時まで、すべての移動速度に-20フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Mist Cloud": {
+      "name": "効果：ミスト・クラウド/Effect: Mist Cloud",
+      "description": "<p>オーラ内のクリーチャーは、視認困難状態となる。</p>"
+    },
+    "Effect: Invigorating Passion": {
+      "name": "効果：インビゴレーティング・パッション/Effect: Invigorating Passion",
+      "description": "<p>そのクリーチャーは、攻撃ロールへの+1のステータスボーナスと、10の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Conductive Downpour": {
+      "name": "効果：コンダクティブ・ダウンポア/Effect: Conductive Downpour",
+      "description": "<p>オーラ内のクリーチャーは、電撃に対する弱点10を得る。</p>"
+    },
+    "Effect: Flesh Mutation": {
+      "name": "効果：フレッシュ・ミューテーション/Effect: Flesh Mutation",
+      "description": "<p>あなたは、結果に応じた変異の影響を受ける。</p>\n<p><strong>1 スポンジ状の肉</strong>あなたは、物理ダメージに対する弱点5を持つ。</p>\n<p><strong>2 苛性の血</strong>あなたは、通常の方法では取り除けないが、変異が終わると終了する、2d4の継続酸ダメージを受ける。</p>\n<p><strong>3 芽生える目</strong>あなたは目が眩んだ状態となるが、挟撃に対する完全耐性も得る。</p>\n<p><strong>4 変異した精神</strong>あなたは混乱状態となる。あなたは状態の説明のとおり回復することもできるが、回復した場合、変異が終わるまで無防備状態のままとなる。</p>"
+    },
+    "Effect: Death Gasp (Etioling)": {
+      "name": "効果：デス・ガスプ（エティオリング）/Effect: Death Gasp (Etioling)",
+      "description": "<p>そのクリーチャーは、アンデッドと非実体のトレイト、25フィートの飛行移動速度、すべてのダメージへの耐性10（フォース、ゴースト・タッチ、生命力を除く。非魔法のものに対してはこの耐性を2倍にする）を得て、出血、死の効果、病気、麻痺、毒、睡眠に対する完全耐性を得る。</p>"
+    },
+    "Effect: Dirty Bomb": {
+      "name": "効果：ダーティ・ボム/Effect: Dirty Bomb",
+      "description": "<p>そのクリーチャーは、ケミストのクルード・ボムに対する頑健セーヴに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: War Leader": {
+      "name": "効果：ウォー・リーダー/Effect: War Leader",
+      "description": "<p>そのクリーチャーは、攻撃ロールとスキル判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Breach the Outer Rifts": {
+      "name": "効果：ブリーチ・ジ・アウター・リフツ/Effect: Breach the Outer Rifts",
+      "description": "<p>その武器は追加の2d6ダメージを与える。種別を決定するために1d20をロールする：1〜7 酸、8〜9 冷気、10〜11 電撃、12〜18 火炎、19〜20 虚無。</p>"
+    },
+    "Effect: Diabolic Certitude": {
+      "name": "効果：ディアボリック・サーティテュード/Effect: Diabolic Certitude",
+      "description": "<p>グレドレスは、地獄の優越性を公然と唱えると、1日の間、スキル判定、AC、セーヴに+1のステータスボーナスを得る。これらのボーナスは、デヴィルに対しては適用されない。</p>"
+    },
+    "Effect: Burned Fingers": {
+      "name": "効果：バーンド・フィンガーズ/Effect: Burned Fingers",
+      "description": "<p>あなたは、《盗賊術》判定に-1の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Lurker's Glow (Critical Failure)": {
+      "name": "効果：ラーカーズ・グロー（クリティカル失敗）/Effect: Lurker's Glow (Critical Failure)",
+      "description": "<p>そのクリーチャーは、この効果の持続時間の間、20フィートの放射内に明るい光を放つ。</p>"
+    },
+    "Effect: Venomous Aura": {
+      "name": "効果：ヴェノマス・オーラ/Effect: Venomous Aura",
+      "description": "<p>あなたは、毒に対する弱点10（クリティカル失敗の場合は弱点15）を得る。</p>"
+    },
+    "Effect: Sting of the Lash": {
+      "name": "効果：スティング・オブ・ザ・ラッシュ/Effect: Sting of the Lash",
+      "description": "<p>そのクリーチャーは5の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Beacon of the Rowan Guard": {
+      "name": "効果：ビーコン・オブ・ザ・ローワン・ガード/Effect: Beacon of the Rowan Guard",
+      "description": "<p>放射内にいる間、エレメンタルのトレイトと、植物または木のいずれかのトレイトを持つクリーチャーは、ファスト・ヒーリング10と、すべての攻撃ロールとダメージロールへの+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Powder Burst": {
+      "name": "効果：パウダー・バースト/Effect: Powder Burst",
+      "description": "<p>《知覚》判定と、精神の効果に対するセーヴに-2のステータスペナルティ。</p>"
+    },
+    "Effect: Air Bubble": {
+      "name": "効果：エア・バブル/Effect: Air Bubble",
+      "description": "<p>その乗り物は、物理的な遠隔攻撃に対するACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Destructive Vengeance": {
+      "name": "効果：デストラクティヴ・ヴェンジェンス/Effect: Destructive Vengeance",
+      "description": "<p>そのチャンピオンは、トリガーとなったクリーチャーに対する自身の〈ストライク〉で、追加の2のスピリットまたは虚無ダメージを与える。</p>"
+    },
+    "Effect: Graveknight's Curse": {
+      "name": "効果：グレイブナイツ・カース/Effect: Graveknight's Curse",
+      "description": "<p>そのクリーチャーの移動速度は10減少する。</p>"
+    },
+    "Effect: Regain Anonymity": {
+      "name": "効果：リゲイン・アノニミティ/Effect: Regain Anonymity",
+      "description": "<p>あなたは3d6の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Distracting Giggle": {
+      "name": "効果：ディストラクティング・ギグル/Effect: Distracting Giggle",
+      "description": "<p>あなたは意志セーヴに–1のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Invigorating Spores": {
+      "name": "効果：インビゴレーティング・スポアズ/Effect: Invigorating Spores",
+      "description": "<p>あなたは、自身のレベルに等しい一時的ヒットポイントを得て、殴打、刺突、斬撃ダメージへの、自身のレベルの半分に等しい耐性を得る。</p>"
+    },
+    "Effect: Belief Fortification": {
+      "name": "効果：ビリーフ・フォーティフィケーション/Effect: Belief Fortification",
+      "description": "<p>ガーホルディオンの派閥の一員は、オーラ内にいる間、感情の効果に対するセーヴィング・スローに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Spray Toxic Oil": {
+      "name": "効果：スプレー・トキシック・オイル/Effect: Spray Toxic Oil",
+      "description": "<p>そのクリーチャーは火炎に対する弱点5を得る。また、そのクリーチャーが、構えている武器による攻撃ロールにクリティカル失敗するたびに、そのクリーチャーは武器を落とす。</p>"
+    },
+    "Effect: Reactive Detach": {
+      "name": "効果：リアクティブ・ディタッチ/Effect: Reactive Detach",
+      "description": "<p>サルコヴァルトは、トリガーとなった斬撃ダメージへの耐性5を得る。</p>"
+    },
+    "Effect: Drain Life (Wight Spell Sniper)": {
+      "name": "効果：ドレイン・ライフ（ワイト・スペル・スナイパー）/Effect: Drain Life (Wight Spell Sniper)",
+      "description": "<p>あなたは2d6の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Radiate Cold": {
+      "name": "効果：レーディエート・コールド/Effect: Radiate Cold",
+      "description": "<p><strong>成功</strong>あなたは、自身の移動速度に-5フィートのステータスペナルティを受ける。</p>\n<p><strong>失敗</strong>あなたは、自身の移動速度に-10フィートのステータスペナルティを受け、衰弱1状態となる。</p>\n<p><strong>クリティカル失敗</strong>あなたは移動不能状態かつ衰弱2状態となる。</p>"
+    },
+    "Effect: Siphon Life": {
+      "name": "効果：サイフォン・ライフ/Effect: Siphon Life",
+      "description": "<p>あなたは一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Graceless Domain": {
+      "name": "効果：優雅さなき領域/Effect: Graceless Domain",
+      "description": "<p><strong>失敗</strong>各ラウンドに最初に《運動》、《軽業》、または《芸能》のスキル判定をロールするとき、あなたは2回ロールし、悪い方の結果を採用しなければならない。</p>\n<p><strong>クリティカル失敗</strong>《運動》、《軽業》、または《芸能》のスキル判定をロールするたびに、あなたは2回ロールし、悪い方の結果を採用しなければならない。</p>"
+    },
+    "Effect: Dirty Fighting (Critical Success)": {
+      "name": "効果：ダーティ・ファイティング（クリティカル成功）/Effect: Dirty Fighting (Critical Success)",
+      "description": "<p>あなたは攻撃ロールに-2の状況ペナルティを受ける。あなたがトループである場合は、ダメージを与える効果のあなたのDCに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Crush Chitin": {
+      "name": "効果：クラッシュ・カイチン/Effect: Crush Chitin",
+      "description": "<p>あなたは、ACに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Interpose": {
+      "name": "効果：インターポーズ/Effect: Interpose",
+      "description": "<p>そのクリーチャーは、ACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Harrowing Misfortune": {
+      "name": "効果：ハロウイング・ミスフォーチュン/Effect: Harrowing Misfortune",
+      "description": "<p>そのクリーチャーは、カードのスートによって決まる特定の種類の次のロールを2回ロールし、低い方の結果を採用しなければならない。スートとその効果は次のとおりである：ハンマー（近接攻撃ロール）、キー（反応セーヴ）、シールド（頑健セーヴ）、ブック（スキル判定）、スター（意志セーヴ）、クラウン（呪文攻撃ロール）。</p>"
+    },
+    "Effect: Volcanic Purge": {
+      "name": "効果：ボルカニック・パージ/Effect: Volcanic Purge",
+      "description": "<p>あなたは、この継続火炎ダメージを受けている限り、自身の移動速度に-10フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Asp Stance (Irabel)": {
+      "name": "効果：アスプ・スタンス（イラベル）/Effect: Asp Stance (Irabel)",
+      "description": "<p>イラベルがアスプ・スタンスを取っている間、イラベルの〈ストライク〉は刺突ダメージを与え、イラベルはACに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Viscous Breath": {
+      "name": "効果：ヴィスカス・ブレス/Effect: Viscous Breath",
+      "description": "<p>オーラ内のクリーチャーは、自身が試みる非魔法の物理攻撃に-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Focused Assault": {
+      "name": "効果：フォーカスト・アサルト/Effect: Focused Assault",
+      "description": "<p>そのクリーチャーは、構えているロングソードの数に応じて追加のダメージを与える。</p>"
+    },
+    "Effect: Brutal Rally": {
+      "name": "効果：ブルータル・ラリー/Effect: Brutal Rally",
+      "description": "<p>あなたは、攻撃ロールに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Alter Dweomer": {
+      "name": "効果：オルター・デューマー/Effect: Alter Dweomer",
+      "description": "<ul><li><p><strong>ディバイン</strong>あなたは、すべてのスキル判定に+1のステータスボーナスを得る。</p></li><li><p><strong>オカルト</strong>あなたは不可視状態となる。</p></li><li><p><strong>プライマル</strong>あなたは10の一時的ヒットポイントを得る。</p></li></ul>"
+    },
+    "Effect: Countered by Water": {
+      "name": "効果：カウンタード・バイ・ウォーター/Effect: Countered by Water",
+      "description": "<p>そのクリーチャーは攻撃ロールに-1の状況ペナルティを受け、その顎の〈ストライク〉は火炎ダメージを与えない。</p>"
+    },
+    "Effect: Recount Epic": {
+      "name": "効果：リカウント・エピック/Effect: Recount Epic",
+      "description": "<p>あなたは、《軽業》、《運動》、《芸能》の判定に+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Splintered Ground": {
+      "name": "効果：スプリンタード・グラウンド/Effect: Splintered Ground",
+      "description": "<p>そのクリーチャーは、すべての移動速度に-10フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Awaken Sword": {
+      "name": "効果：アウェイクン・ソード/Effect: Awaken Sword",
+      "description": "<p>ハンティング・ソードの〈ストライク〉は、リーチのトレイトを得て、追加の2d6斬撃ダメージを与える。</p>"
+    },
+    "Effect: Funereal Dirge": {
+      "name": "効果：フューネリアル・ダージ/Effect: Funereal Dirge",
+      "description": "<p>そのクリーチャーは、ドレイン・ライフに対するセーヴィング・スローに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Siphon Life (Zyphaniss)": {
+      "name": "効果：サイフォン・ライフ（ジファニス）/Effect: Siphon Life (Zyphaniss)",
+      "description": "<p>あなたは20の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Spinning Shield": {
+      "name": "効果：スピニング・シールド/Effect: Spinning Shield",
+      "description": "<p>レイーネは、自身のフレイルをあらゆる方向に素早く回転させ、自身の次のターンの開始時まで、自身のACと反応セーヴに+2の状況ボーナスを得る。このアビリティが有効な間にリアクティブ・ストライクを使用した場合、レイーネはそのダメージに1d10を加える。</p>"
+    },
+    "Effect: Quicken the Rot": {
+      "name": "効果：クイッケン・ザ・ロット/Effect: Quicken the Rot",
+      "description": "<p>あなたは30の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Aura of Smoke": {
+      "name": "効果：オーラ・オブ・スモーク/Effect: Aura of Smoke",
+      "description": "<p>オーラ内のすべてのクリーチャーは、視認困難状態となる。</p>"
+    },
+    "Effect: Read the Cards": {
+      "name": "効果：リード・ザ・カーズ/Effect: Read the Cards",
+      "description": "<p>スートを決定するために1d6をロールする。ハロウキンは、1分間そのスートの効果を得る。そのスートがハロウキンのスートと一致する場合、値は2倍になる。</p>\n<p><strong>ハンマー</strong>ハロウキンは、ダメージロールに+2のステータスボーナスを得る。</p>\n<p><strong>キー</strong>ハロウキンは、ACに+1のステータスボーナスを得る。</p>\n<p><strong>シールド</strong>ハロウキンは、ファスト・ヒーリング5を得る。</p>\n<p><strong>ブック</strong>ハロウキンは、スキル判定に+1のステータスボーナスを得る。</p>\n<p><strong>スター</strong>ハロウキンは、セーヴィング・スローに+1のステータスボーナスを得る。</p>\n<p><strong>クラウン</strong>ハロウキンは、次の1分以内に判定を1回再ロールし、高い方の結果を採用できる。これは幸運の効果である。</p>"
+    },
+    "Effect: Black Cat Curse": {
+      "name": "効果：ブラック・キャット・カース/Effect: Black Cat Curse",
+      "description": "<p>あなたが攻撃ロールまたはセーヴィング・スローを試みるたびに、あなたは2回ロールし、低い方の結果を使用しなければならない。</p>"
+    },
+    "Effect: Watchful Presence": {
+      "name": "効果：ウォッチフル・プレゼンス/Effect: Watchful Presence",
+      "description": "<p>あなたは、《知覚》判定に+2のステータスボーナスを得るが、恐怖の効果に対するセーヴィング・スローに-2のペナルティを受ける。</p>"
+    },
+    "Effect: Consecration Vulnerability": {
+      "name": "効果：コンセクレーション・ヴァルネラビリティ/Effect: Consecration Vulnerability",
+      "description": "<p>あなたは、ホーリーに対する弱点30を得る。</p>"
+    },
+    "Effect: Scent of Blood": {
+      "name": "効果：セント・オブ・ブラッド/Effect: Scent of Blood",
+      "description": "<p>あなたは、10の一時的ヒットポイントと、自身の素手攻撃のダメージロールへの+4のステータスボーナスを得るが、無防備状態となる。</p>"
+    },
+    "Effect: Surgical Rend": {
+      "name": "効果：サージカル・レンド/Effect: Surgical Rend",
+      "description": "<p>そのクリーチャーのヒットポイントが最大まで回復し、傷が塞がるまで、そのクリーチャーに対する〈ストライク〉は追加の1d6精密ダメージを与える。</p>"
+    },
+    "Effect: Serpent Mode": {
+      "name": "効果：サーペント・モード/Effect: Serpent Mode",
+      "description": "<p>クロックワーク・サーペントは、別のモードに変形する。1d3をロールし、下の選択肢を参照すること。</p>\n<p><strong>1コブラ・モード</strong>クロックワーク・サーペントは威嚇のフードを使用できる。</p>\n<p><strong>2コンストリクター・モード</strong>クロックワーク・サーペントはとぐろによる〈ストライク〉を使用でき、締め付けを行うことができる。</p>\n<p><strong>3ガラガラヘビ・モード</strong>クロックワーク・サーペントは粉砕のガラガラ音を使用できる。</p>"
+    },
+    "Effect: War Cry": {
+      "name": "効果：ウォー・クライ/Effect: War Cry",
+      "description": "<p>あなたは、自身の〈ストライク〉で追加の1d6ダメージを与える。</p>"
+    },
+    "Effect: Sinful Bite": {
+      "name": "効果：シンフル・バイト/Effect: Sinful Bite",
+      "description": "<p>あなたは移動速度に–10フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Hunt Will": {
+      "name": "効果：ハント・ウィル/Effect: Hunt Will",
+      "description": "<p>そのスティードは、獲物を〈見回す〉ための《知覚》判定と、獲物を〈追跡〉するための《生存術》判定に+2の状況ボーナスを得る。スティードが1ラウンドの中で、指定した獲物に最初に命中したとき、スティードは追加の1d8精密ダメージを与える。</p>"
+    },
+    "Effect: Bully's Rage": {
+      "name": "効果：ブリーズ・レイジ/Effect: Bully's Rage",
+      "description": "<p>そのブリーは、自身のターンの終了時まで、《威圧》判定とダメージに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Queen's Presence": {
+      "name": "効果：クイーンズ・プレゼンス/Effect: Queen's Presence",
+      "description": "<p>あなたは、感情の効果に対するセーヴィング・スローに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Countered by Fire": {
+      "name": "効果：カウンタード・バイ・ファイア/Effect: Countered by Fire",
+      "description": "<p>あなたは攻撃ロールとACに-1の状況ペナルティを受け、あなたの顎の〈ストライク〉は電撃ダメージを与えない。</p>"
+    },
+    "Effect: Phantom Hands": {
+      "name": "効果：ファントム・ハンズ/Effect: Phantom Hands",
+      "description": "<p>あなたは、自身のイニシアチブに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Incessant Yammering": {
+      "name": "効果：インセサント・ヤマリング/Effect: Incessant Yammering",
+      "description": "<p>あなたは、《知覚》判定と意志セーヴに-1のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Hellfire": {
+      "name": "効果：ヘルファイア/Effect: Hellfire",
+      "description": "<p>あなたは、命中に+1のステータスボーナスを得て、命中時に追加の1d4火炎ダメージを与える。</p>"
+    },
+    "Effect: Swig (Clumsy)": {
+      "name": "効果：スウィグ（ぎこちない）/Effect: Swig (Clumsy)",
+      "description": "<p>あなたは、近接ダメージロールと恐怖に対するセーヴィング・スローに+2のアイテムボーナスを得るが、ぎこちない1状態となる。</p>"
+    },
+    "Effect: Paracountess's Parry": {
+      "name": "効果：パラカウンテスズ・パリィ/Effect: Paracountess's Parry",
+      "description": "<p>ヴォーレアは、アーケインのエネルギーに包まれた自身のカットラスの幅広い柄を、身を守るために防御の姿勢で掲げる。ヴォーレアは、自身の次のターンの開始時まで、自身のACへの+2の状況ボーナスと、物理ダメージ（シルバーを除く）への耐性5を得る。</p>"
+    },
+    "Effect: Noxious Smog": {
+      "name": "効果：ノクシャス・スモッグ/Effect: Noxious Smog",
+      "description": "<p>オーラ内のクリーチャーは、視認困難状態となる。</p>"
+    },
+    "Effect: Guardian's Aegis": {
+      "name": "効果：ガーディアンズ・イージス/Effect: Guardian's Aegis",
+      "description": "<p>そのクリーチャーは、魔法の効果に対するセーヴに+1のステータスボーナスを得る。その効果がフィーンドによるものである場合、ボーナスは+2に増加する。</p>"
+    },
+    "Effect: Surge Forward": {
+      "name": "効果：サージ・フォワード/Effect: Surge Forward",
+      "description": "<p>あなたは、ドレデッド・ダウンポアのイベントの間に課題を乗り越えるための次のスキル判定に-1の状況ペナルティを受ける。クリティカル失敗の場合、このペナルティは-2となる。</p>"
+    },
+    "Effect: Blade Barrage": {
+      "name": "効果：ブレード・バラージ/Effect: Blade Barrage",
+      "description": "<p>成功した〈ストライク〉1回につき、ダメージに累積する+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Inhale Light": {
+      "name": "効果：インヘール・ライト/Effect: Inhale Light",
+      "description": "<p>トーチイーターは、10フィートのリーチ、移動速度への+5フィートのステータスボーナス、ファスト・ヒーリング2を得る。トーチイーターの物理ダメージへの耐性は2に減少する。</p>"
+    },
+    "Effect: Unsettled Aura": {
+      "name": "効果：不安のオーラ/Effect: Unsettled Aura",
+      "description": "<p>ゴスレグは、思考するクリーチャーの精神を不安にさせる不協和のエネルギーの場を放つ。ゴスレグから30フィート以内にいるマインドレスでないクリーチャーは、意志セーヴに-1のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Susceptible to Mockery (Critical Failure)": {
+      "name": "効果：嘲弄の影響を受けやすい（クリティカル失敗）/Effect: Susceptible to Mockery (Critical Failure)",
+      "description": "<p>そのクリーチャーは、敵に対する〈ストライク〉とダメージロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Song of Freedom": {
+      "name": "効果：ソング・オブ・フリーダム/Effect: Song of Freedom",
+      "description": "<p>そのトループの意志セーヴは、すべての精神の効果に対して+29に増加する。</p>"
+    },
+    "Effect: Disturbing Vision": {
+      "name": "効果：ディスタービング・ビジョン/Effect: Disturbing Vision",
+      "description": "<p>幻視は[[/gmr 1d4 #rounds]]{1d4ラウンド}の間続き、その間、範囲内のすべての悪属性のクリーチャーは、すべての判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Claim Corpse - Fleshy": {
+      "name": "効果：クレイム・コープス - フレッシー/Effect: Claim Corpse - Fleshy"
+    },
+    "Effect: Champion's Aura (Champion of Asmodeus)": {
+      "name": "効果：チャンピオンズ・オーラ（アスモデウスのチャンピオン）/Effect: Champion's Aura (Champion of Asmodeus)",
+      "description": "<p>チャンピオンのオーラ内の敵は、恐怖に対するセーヴィング・スローに-1の状況ペナルティを受ける。さらに、チャンピオンのオーラ内で自身のターンを終了した敵は、自身の恐れている状態の値を1未満に減少させることができない。</p>"
+    },
+    "Effect: Revealing Hypothesis": {
+      "name": "効果：リビーリング・ハイポセシス/Effect: Revealing Hypothesis",
+      "description": "<p>対象のクリーチャーに対するあなたの〈ストライク〉は、追加の2d6精密ダメージを与える。</p>"
+    },
+    "Effect: Winter's Bite": {
+      "name": "効果：ウィンターズ・バイト/Effect: Winter's Bite",
+      "description": "<p>あなたは、冷気に対する弱点を得る。</p>"
+    },
+    "Effect: Close Ranks": {
+      "name": "効果：クローズ・ランクス/Effect: Close Ranks",
+      "description": "<p>あなたは、ACと反応セーヴに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Steadfast Formation": {
+      "name": "効果：ステッドファスト・フォーメーション/Effect: Steadfast Formation",
+      "description": "<p>あなたはACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Bravado Aversion": {
+      "name": "効果：ブラバード・アバージョン/Effect: Bravado Aversion",
+      "description": "<p>ガルガルセズルは、出し抜かれることに耐えられない。各ラウンドに最初にクリーチャーがガルガルセズルに〈怯ませる〉、〈押し出す〉、または〈足払い〉を成功させたとき、ガルガルセズルは@Damage[1d6[mental]]ダメージを受ける。</p>"
+    },
+    "Effect: Grab Debris": {
+      "name": "効果：グラブ・デブリ/Effect: Grab Debris",
+      "description": "<p>スクラウンジフェザーは、トスト・スクラップスを使用して残骸を捨てるか、残骸を〈手放す〉まで、記載されたアビリティを使用できるようになる。スクラウンジフェザーは、くちばしを使ってグラブ・デブリを行っている間、くちばしの攻撃を使用できない。</p><ol><li><p><strong>鎧の破片</strong>スクラウンジフェザーは、自身のACに+2の状況ボーナスを得る。</p></li><li><p><strong>砕けた刃</strong>スクラウンジフェザーは、攻撃修正値+12で2d10+6の斬撃ダメージを与える、壊れた刃の近接の〈ストライク〉を得る。</p></li><li><p><strong>不発のボム</strong>スクラウンジフェザーがトスト・スクラップスでこれを投げるとき、すべてのダメージは火炎ダメージとなり、そのボムは3の火炎飛散ダメージも与える。</p></li><li><p><strong>故障したワンド</strong>スクラウンジフェザーは、攻撃修正値+14で2d6+6のフォースダメージを与える、魔法の矢の遠隔の〈ストライク〉を得る。</p></li></ol>"
+    },
+    "Effect: Bloom Regeneration": {
+      "name": "効果：ブルーム・リジェネレーション/Effect: Bloom Regeneration",
+      "description": "<p>次の4ラウンドの間、そのクリーチャーはリジェネレーション10を得る。このリジェネレーションは、コールド・アイアンまたはホーリーによって停止させることができる。</p>"
+    },
+    "Effect: Brand of the Impenitent": {
+      "name": "効果：ブランド・オブ・ジ・インペニテント/Effect: Brand of the Impenitent",
+      "description": "<p>そのクリーチャーは、ACとセーヴに-1のステータスペナルティを受け、その耐性は2減少し、ホーリーに対する弱点2を得る。</p>"
+    },
+    "Effect: Aura of Reflection": {
+      "name": "効果：オーラ・オブ・リフレクション/Effect: Aura of Reflection",
+      "description": "<p>あなたは目が眩んだ状態となり、ニンコンダのアビリティに対する意志セーヴに-2のペナルティを受ける。</p>"
+    },
+    "Effect: Lawbringer": {
+      "name": "効果：ローブリンガー/Effect: Lawbringer",
+      "description": "<p>そのシールドマーシャルは、審判のために敵1体をマークする。</p>"
+    },
+    "Effect: Defensive Slam": {
+      "name": "効果：ディフェンシブ・スラム/Effect: Defensive Slam",
+      "description": "<p>そのクリーチャーは、ACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Uncanny Tinker": {
+      "name": "効果：アンキャニー・ティンカー/Effect: Uncanny Tinker",
+      "description": "<p>そのクリーチャーは、攻撃ロールに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Vitality of Hell": {
+      "name": "効果：バイタリティ・オブ・ヘル/Effect: Vitality of Hell",
+      "description": "<p>あなたは、1ラウンドの間持続する1d6の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Divine Weapon (Chelaxian Cleric)": {
+      "name": "効果：ディバイン・ウェポン（チェリアックスのクレリック）/Effect: Divine Weapon (Chelaxian Cleric)",
+      "description": "<p>チェリアックスのクレリックの〈ストライク〉は、アンホーリーのトレイトを得て、追加の1d4スピリットダメージを与える。このダメージは、ホーリーのトレイトを持つクリーチャーに対しては2d4に増加する。</p>"
+    },
+    "Effect: Align the Stars (Ephemeral)": {
+      "name": "効果：アライン・ザ・スターズ（一時）/Effect: Align the Stars (Ephemeral)",
+      "description": "<p>一時的な効果</p>\n<p>あなたは、ダメージロールに+4の状況ボーナスを得る。</p>"
+    },
+    "Effect: Whisper Earworm (Critical Failure)": {
+      "name": "効果：ウィスパー・イヤーワーム（クリティカル失敗）/Effect: Whisper Earworm (Critical Failure)",
+      "description": "<p>あなたは混濁2状態となり、アンホーリーのクリーチャーの効果に対する意志セーヴに-4のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Drain Luck (Success)": {
+      "name": "効果：ドレイン・ラック（成功）/Effect: Drain Luck (Success)",
+      "description": "<p>ドレイン・ラックによって付与される。</p>\n<p>あなたは、すべての判定を2回ロールし、悪い方の結果を採用しなければならない。</p>"
+    },
+    "Effect: Predator's Advantage": {
+      "name": "効果：プレデターズ・アドバンテージ/Effect: Predator's Advantage",
+      "description": "<p>あなたは、デイノニクス・パックの顎と爪に対する反応セーヴに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Protean Anatomy": {
+      "name": "効果：プロティアン・アナトミー/Effect: Protean Anatomy",
+      "description": "<p>そのクリーチャーは、自身のプロティアン・アナトミーに応じて、酸、電撃、音波のいずれかへの耐性を得る。</p>"
+    },
+    "Effect: Crystalline Dust Form": {
+      "name": "効果：クリスタライン・ダスト・フォーム/Effect: Crystalline Dust Form",
+      "description": "<p>そのクリーチャーは、40フィートの飛行移動速度を得る。</p>"
+    },
+    "Effect: Numbing Strike": {
+      "name": "効果：ナミング・ストライク/Effect: Numbing Strike",
+      "description": "<p>あなたはぎこちない1状態となり、自身のすべての移動速度に-10フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Dire Warning": {
+      "name": "効果：ダイア・ウォーニング/Effect: Dire Warning",
+      "description": "<p>そのクリーチャーは、攻撃ロールとダメージロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Spell Effect: Courageous Anthem (Kanya)": {
+      "name": "呪文効果：カレイジャス・アンセム（カンヤ）/Spell Effect: Courageous Anthem (Kanya)",
+      "description": "<p>カンヤの@UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{カレイジャス・アンセム}によって付与される。</p>\n<p>あなたは、攻撃ロール、ダメージロール、恐怖の効果に対するセーヴに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Blood Siphon (Critical Failure)": {
+      "name": "効果：ブラッド・サイフォン（クリティカル失敗）/Effect: Blood Siphon (Critical Failure)",
+      "description": "<p>そのクリーチャーは、ACとセーヴに+2のステータスボーナスを得て、クイック状態となる。その追加のアクションは、〈ストライク〉を行うためにのみ使用できる。</p>"
+    },
+    "Effect: Inspirational Presence": {
+      "name": "効果：インスピレーショナル・プレゼンス/Effect: Inspirational Presence",
+      "description": "<p>オーラ内にいるその教師の生徒は、〈思い出す〉に+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Goblin Song": {
+      "name": "効果：ゴブリン・ソング/Effect: Goblin Song",
+      "description": "<p>そのクリーチャーは、《知覚》判定と意志セーヴに-1のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Pest Haven": {
+      "name": "効果：ペスト・ヘイブン/Effect: Pest Haven",
+      "description": "<p>スキンスティッチとスペースを共有する動物のスウォームは、ファスト・ヒーリング3を得る。</p>"
+    },
+    "Effect: Droning Wings": {
+      "name": "効果：唸る翼/Effect: Droning Wings",
+      "description": "<p>コロクサスは、音波ダメージに対する完全耐性を得る。</p>"
+    },
+    "Effect: Gleaming Armor": {
+      "name": "効果：グリーミング・アーマー/Effect: Gleaming Armor",
+      "description": "<p>あなたは、ACへの+2のステータスボーナスと、酸、冷気、電撃、火炎、音波ダメージへの耐性を得る。</p>"
+    },
+    "Effect: Slithering Vine": {
+      "name": "効果：スリザリング・ヴァイン/Effect: Slithering Vine",
+      "description": "<p>ステレモラは、自身のターンの終了時まで、自身の蔓の〈ストライク〉のリーチを10フィート増加させる。</p>"
+    },
+    "Effect: One for All": {
+      "name": "効果：ワン・フォー・オール/Effect: One for All",
+      "description": "<p>あなたは、ACに+1の状況ボーナスを得る。あなたが複数のクリーチャーのワン・フォー・オールのアビリティから恩恵を受ける場合、ボーナスは+1の代わりに+2となる。</p>"
+    },
+    "Effect: Depth Charge": {
+      "name": "効果：デプス・チャージ/Effect: Depth Charge",
+      "description": "<p>あなたは、〈バランスを取る〉ための《軽業》判定と〈水泳〉のための《運動》判定に-2の状況ペナルティを受ける。あなたがセーヴにクリティカル失敗した場合、あなたは聴覚喪失状態にもなる。</p>"
+    },
+    "Effect: Mark of Fate (Asmodeus)": {
+      "name": "効果：マーク・オブ・フェイト（アスモデウス）/Effect: Mark of Fate (Asmodeus)",
+      "description": "<p>あなたは、アンホーリーに対する弱点15を得て、アスモデウスの信者に対する魅力に基づくスキル判定に-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Curse of Boiling Blood": {
+      "name": "効果：カース・オブ・ボイリング・ブラッド/Effect: Curse of Boiling Blood",
+      "description": "<p>あなたは、火炎に対する弱点20を得て、スロウ1状態となる。</p>"
+    },
+    "Effect: Bound in Death": {
+      "name": "効果：バウンド・イン・デス/Effect: Bound in Death",
+      "description": "<p>あなたの近接の〈ストライク〉は、1d6の継続虚無ダメージを与える。</p>"
+    },
+    "Effect: Warshard Healing": {
+      "name": "効果：ウォーシャード・ヒーリング/Effect: Warshard Healing",
+      "description": "<p>あなたはファスト・ヒーリング5を得る。</p>"
+    },
+    "Effect: Resin Crust": {
+      "name": "効果：レジン・クラスト/Effect: Resin Crust",
+      "description": "<p>あなたは、自身の移動速度にペナルティを受ける（クリティカル失敗の場合、あなたはぎこちない1状態にもなる）。あなたは、移動速度のペナルティを受けている限り、不調1状態となる。</p>"
+    },
+    "Effect: Snack": {
+      "name": "効果：スナック/Effect: Snack",
+      "description": "<p>あなたは、攻撃ロールとセーヴィング・スローに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Break the Weak Link": {
+      "name": "効果：ブレイク・ザ・ウィーク・リンク/Effect: Break the Weak Link",
+      "description": "<p>オーラ内のすべての敵のトループは、感情の効果に対するセーヴに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Accelerating Inquest": {
+      "name": "効果：アクセラレーティング・インクエスト/Effect: Accelerating Inquest",
+      "description": "<p>あなたは、対象のクリーチャーに対するACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Mammoth Land Star Limbs": {
+      "name": "効果：マンモス・ランド・スター・リムズ/Effect: Mammoth Land Star Limbs",
+      "description": "<p>マンモス・ランド・スターが現在持っている肢の数。</p>"
+    },
+    "Effect: Banner Bearer": {
+      "name": "効果：バナー・ベアラー/Effect: Banner Bearer",
+      "description": "<p>範囲内のすべての味方は、デヴィルとヘルナイトに対するセーヴとDCに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Grasping Tendrils": {
+      "name": "効果：グラスピング・テンドリルズ/Effect: Grasping Tendrils",
+      "description": "<p>アカタは、グラスピング・テンドリルズの範囲内の対象に対する攻撃ロールに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Inspiring Appearance": {
+      "name": "効果：インスパイアリング・アピアランス/Effect: Inspiring Appearance",
+      "description": "<p>あなたは、《製作》と《芸能》の判定に+1の状況ボーナスを得て、発生源に対する意志セーヴに-1の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Leader's Command": {
+      "name": "効果：リーダーズ・コマンド/Effect: Leader's Command",
+      "description": "<p>そのクリーチャーは、リーダーが選択した、攻撃ロールへの+2のステータスボーナスまたは自身の移動速度への+10フィートのステータスボーナスを得る。</p>"
+    },
+    "Effect: Air of Authority": {
+      "name": "効果：エア・オブ・オーソリティ/Effect: Air of Authority",
+      "description": "<p>あなたは、あなたに〈強要する〉または〈怯ませる〉を行おうとする発生源の試みに対する自身の意志DCに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Aura of Sophistry (Holy)": {
+      "name": "効果：オーラ・オブ・ソフィストリー（ホーリー）/Effect: Aura of Sophistry (Holy)",
+      "description": "<p>あなたは、〈思い出す〉ための判定への+1のステータスボーナスと、精神ダメージへの耐性4を得る。</p>"
+    },
+    "Effect: Void Tendrils": {
+      "name": "効果：ボイド・テンドリルズ/Effect: Void Tendrils",
+      "description": "<p>あなたが生命力の効果によって治癒されるとき、その治癒は15減少する。</p>"
+    },
+    "Effect: Warded Casting": {
+      "name": "効果：ウォーデッド・キャスティング/Effect: Warded Casting",
+      "description": "<p>エマリザは、20の一時的ヒットポイントと、酸、冷気、電撃、火炎のいずれかのダメージへの耐性20を得る。</p>"
+    },
+    "Effect: Entangling Train": {
+      "name": "効果：エンタングリング・トレイン/Effect: Entangling Train",
+      "description": "<p>そのクリーチャーは、自身の移動速度に-15フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Enraging Whistle": {
+      "name": "効果：エンレージング・ホイッスル/Effect: Enraging Whistle",
+      "description": "<p>動物は、攻撃とダメージに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Moon Frenzy": {
+      "name": "効果：ムーン・フレンジー/Effect: Moon Frenzy",
+      "description": "<p>そのクリーチャーは、サイズが1段階大きくなり、リーチが5フィート増加し、顎の〈ストライク〉（または類似の〈ストライク〉）のダメージが2増加する。</p>"
+    },
+    "Effect: Rage of the Sky Father": {
+      "name": "効果：レイジ・オブ・ザ・スカイ・ファーザー/Effect: Rage of the Sky Father",
+      "description": "<p>あなたは、電撃のトレイトと、電撃ダメージに対する完全耐性を得て、あなたの攻撃は追加の1d6電撃ダメージを与える。</p>"
+    },
+    "Effect: Zinba Restoration": {
+      "name": "効果：ジンバ・レストレーション/Effect: Zinba Restoration",
+      "description": "<p>そのクリーチャーは、1分間ファスト・ヒーリング5を得る。</p>"
+    },
+    "Effect: Guildmaster's Lead": {
+      "name": "効果：ギルドマスターズ・リード/Effect: Guildmaster's Lead",
+      "description": "<p>そのコッパー・ハンドの一員は、最初にダメージを与えたとき、追加の1d6精密ダメージを与える。</p>"
+    },
+    "Effect: Gift of Hospitality": {
+      "name": "効果：ギフト・オブ・ホスピタリティ/Effect: Gift of Hospitality",
+      "description": "<p>そのクリーチャーは、《社会》と《交渉》の判定に+2のステータスボーナスを得る。</p>\n<p>対象が敵対的に行動するか、フェイドハーンがその受け手との関係を絶った場合、この贈り物は終了する。</p>"
+    },
+    "Effect: Sheriff's Blessing": {
+      "name": "効果：シェリフズ・ブレッシング/Effect: Sheriff's Blessing",
+      "description": "<p>あなたは、恐怖の効果に対するすべてのセーヴィング・スローに+1のステータスボーナスを得る。ランク2の時点で、あなたは、恐怖の効果に対するセーヴィング・スローの成功を、代わりにクリティカル成功として扱う。</p>"
+    },
+    "Effect: Song of the Skies": {
+      "name": "効果：ソング・オブ・ザ・スカイズ/Effect: Song of the Skies",
+      "description": "<p>あなたは、60フィートの飛行移動速度を得る。</p>"
+    },
+    "Effect: Capture Magic": {
+      "name": "効果：キャプチャー・マジック/Effect: Capture Magic",
+      "description": "<p>そのメイガスは、自身の次のターンの終了時まで、アーケイン・カスケードによる追加ダメージと耐性に+2のステータスボーナスを得る。</p>",
+      "rules": [
+        {
+          "label": "キャプチャー・マジック"
+        }
+      ]
+    },
+    "Effect: Distracting Frolic": {
+      "name": "効果：ディストラクティング・フローリック/Effect: Distracting Frolic",
+      "description": "<p>対象の味方は、そのセーヴを2回ロールし、良い方の結果を採用できる。</p>"
+    },
+    "Effect: Red Tape": {
+      "name": "効果：レッド・テープ/Effect: Red Tape",
+      "description": "<p>あなたは、言語依存の効果に対するセーヴィング・スローに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Drain Luck (Critical Failure)": {
+      "name": "効果：ドレイン・ラック（クリティカル失敗）/Effect: Drain Luck (Critical Failure)",
+      "description": "<p>ドレイン・ラックによって付与される。</p>\n<p>あなたは、すべての判定を2回ロールし、悪い方の結果を採用しなければならない。</p>"
+    },
+    "Effect: Divine Aegis": {
+      "name": "効果：ディバイン・イージス/Effect: Divine Aegis",
+      "description": "<p>あなたは、ディバインでない魔法の効果に対するセーヴィング・スローに+1の状況ボーナスを得て、ディバインの効果に対するセーヴに-1の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Eat a Pickle": {
+      "name": "効果：イート・ア・ピクルス/Effect: Eat a Pickle",
+      "description": "<p>あなたは4の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Stoke the Fervent": {
+      "name": "効果：ストーク・ザ・ファーベント/Effect: Stoke the Fervent",
+      "description": "<p>その呼びかけを聞いた味方はそれぞれ、攻撃ロール、ダメージロール、セーヴィング・スローに+1のステータスボーナスを得て、ACに-1のステータスペナルティを受ける。影響を受けた味方は、可能であれば、各ラウンドに自身のアクションの少なくとも1つを〈ストライク〉に使用しなければならない（たとえ味方、物体、または虚空を攻撃することになるとしても）。</p>\n<p><em>この効果の持続時間は、[[/gmr 2d4 #rounds]]{2d4ラウンド}の平均に設定されている。効果を追加したときに、持続時間を正しい値に設定すること。</em></p>"
+    },
+    "Effect: A Thousand Cuts": {
+      "name": "効果：ア・サウザンド・カッツ/Effect: A Thousand Cuts",
+      "description": "<p>あなたは、継続出血ダメージの影響を受けている間、斬撃ダメージに対する弱点2を得る。</p>"
+    },
+    "Effect: Thesis Shield": {
+      "name": "効果：スィーシス・シールド/Effect: Thesis Shield",
+      "description": "<p>あなたは、ACに+2の状況ボーナスを得て、視認困難状態となる。</p>"
+    },
+    "Effect: Restorative Halo": {
+      "name": "効果：レストレーティブ・ヘイロー/Effect: Restorative Halo",
+      "description": "<p>あなたは、発生源のレベルの半分に等しいファスト・ヒーリングを得る。</p>"
+    },
+    "Effect: Field of Slaughter (Bleed)": {
+      "name": "効果：フィールド・オブ・スローター（出血）/Effect: Field of Slaughter (Bleed)",
+      "description": "<p>オーラ内でのクリティカルヒットは、3d6の継続出血ダメージを与える。</p>"
+    },
+    "Effect: Yobnobby Overdrive": {
+      "name": "効果：ヨブノビー・オーバードライブ/Effect: Yobnobby Overdrive",
+      "description": "<p>ヨブノビーは、自身の〈ストライク〉で追加のダメージを与える。</p>"
+    },
+    "Effect: Near-Death Experience Healing": {
+      "name": "効果：ニアデス・エクスペリエンス・ヒーリング/Effect: Near-Death Experience Healing",
+      "description": "<p>あなたはファスト・ヒーリングを得る。</p>"
+    },
+    "Effect: Follow Me": {
+      "name": "効果：フォロー・ミー/Effect: Follow Me",
+      "description": "<p>あなたは、《欺瞞》と《隠密》の判定に+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Tenacious Flames": {
+      "name": "効果：テネーシャス・フレイムズ/Effect: Tenacious Flames",
+      "description": "<p>放射内のクリーチャーは、継続火炎ダメージから回復することができない。</p>"
+    },
+    "Effect: Shields Up!": {
+      "name": "効果：シールズ・アップ！/Effect: Shields Up!",
+      "description": "<p>あなたは、ACと反応セーヴに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Inspired Feast": {
+      "name": "効果：インスパイアード・フィースト/Effect: Inspired Feast",
+      "description": "<p>そのクリーチャーは、攻撃ロールに+1のステータスボーナス、ダメージロールに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Frill Defense": {
+      "name": "効果：フリル・ディフェンス/Effect: Frill Defense",
+      "description": "<p>あなたはACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Ride the Moonbeams": {
+      "name": "効果：ライド・ザ・ムーンビームズ/Effect: Ride the Moonbeams",
+      "description": "<p>あなたは、25フィートの飛行移動速度を得る。</p>"
+    },
+    "Effect: Haunting Wail": {
+      "name": "効果：ハーンティング・ウェイル/Effect: Haunting Wail",
+      "description": "<p>あなたは、音波に対する弱点10を得る。</p>"
+    },
+    "Effect: Bloodline Magic (Stirvyn Banyan)": {
+      "name": "効果：ブラッドライン・マジック（スターヴィン・バニヤン）/Effect: Bloodline Magic (Stirvyn Banyan)",
+      "description": "<p>スターヴィンが血脈呪文を発動すると、祖先の記憶の奔流が、スターヴィンまたはその呪文の対象のスキル判定に、1ラウンドの間+1のステータスボーナスを与える。</p>"
+    },
+    "Effect: Harrow Burst": {
+      "name": "効果：ハロウ・バースト/Effect: Harrow Burst",
+      "description": "<p>セーヴに失敗したクリーチャーは、カードのスートを決定するために1d6をロールする：1＝ハンマー（筋力）、2＝キー（敏捷力）、3＝シールド（耐久力）、4＝ブック（知力）、5＝スター（判断力）、6＝クラウン（魅力）。そのクリーチャーは、1ラウンドの間、その能力値に関連するすべての判定に-1のステータスペナルティを受ける（クリティカル失敗の場合は-2のステータスペナルティ）。</p>"
+    },
+    "Effect: Temper Armament": {
+      "name": "効果：テンパー・アーマメント/Effect: Temper Armament",
+      "description": "<p>鎧または盾を鍛えると、その硬度が1増加する。武器を鍛えると、その武器のダメージロールに+1の状況ボーナスが与えられる。</p>"
+    },
+    "Effect: Heat Surge": {
+      "name": "効果：ヒート・サージ/Effect: Heat Surge",
+      "description": "<p>あなたのインターナル・ファーニスのダメージは10d8に増加する。</p>"
+    },
+    "Effect: Remember, You're Under Oath": {
+      "name": "効果：リメンバー、ユーアー・アンダー・オース/Effect: Remember, You're Under Oath",
+      "description": "<p>あなたは、〈嘘をつく〉ための《欺瞞》判定にステータスペナルティを受ける。</p>"
+    },
+    "Effect: Defensive Slice": {
+      "name": "効果：ディフェンシブ・スライス/Effect: Defensive Slice",
+      "description": "<p>バロン・ドレレフは、武器を構えて防御の態勢を取り、その後、近接の〈ストライク〉を試みる。ドレレフは、自身の次のターンの開始時まで、（これを含む）すべての〈ストライク〉に-2のステータスペナルティを受け、自身のACに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Obvious Flattery": {
+      "name": "効果：オブビアス・フラッタリー/Effect: Obvious Flattery",
+      "description": "<p>あなたは、トリガーとなった攻撃に対するACに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Glowing Spores": {
+      "name": "効果：グローイング・スポアズ/Effect: Glowing Spores",
+      "description": "<p>そのクリーチャーは、《隠密》判定に-4のペナルティを受ける。</p>"
+    },
+    "Effect: Still Got It!": {
+      "name": "効果：スティル・ゴット・イット！/Effect: Still Got It!",
+      "description": "<p>その引退したクリーチャーは、遭遇の終了時まで持続する、自身のレベルに等しい一時的ヒットポイントを得る。また、その引退したクリーチャーは、遭遇の終了時まで、腕が鈍っていることの効果を抑制する。</p>"
+    },
+    "Effect: Dual Mind": {
+      "name": "効果：デュアル・マインド/Effect: Dual Mind",
+      "description": "<p>あなたはぎこちない2状態となり、自身の移動速度に-10フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Commanding Shout": {
+      "name": "効果：コマンディング・シャウト/Effect: Commanding Shout",
+      "description": "<p>ゴルム信徒の歩兵隊のファイア・クロスボウズ！とレイズ・ソーズ！のアクションのセーヴDCはDC33に増加し、歩兵隊は自身のセーヴィング・スローに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Super Qi Blast": {
+      "name": "効果：スーパー・気の爆発/Effect: Super Qi Blast",
+      "description": "<p>あなたが次に発動する2アクション版の<em>気の爆発</em>は、円錐のサイズが120フィートに増加し、ダメージが16d6に増加する。また、あなたはサイズ分類が1段階大きくなり、自身の近接の〈ストライク〉で追加の+9ダメージを与える。</p>"
+    },
+    "Effect: Word of Heroism": {
+      "name": "効果：ワード・オブ・ヒロイズム/Effect: Word of Heroism",
+      "description": "<p>あなたは攻撃ロール、《知覚》判定、セーヴィング・スロー、およびスキル判定にステータスボーナスを得る。</p>"
+    },
+    "Effect: Damned Restoration": {
+      "name": "効果：ダムド・レストレーション/Effect: Damned Restoration",
+      "description": "<p>あなたは、ダメージロールに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Play Scape": {
+      "name": "効果：プレイ・スケープ/Effect: Play Scape",
+      "description": "<p>あなたの〈ストライク〉とその他のダメージを与える効果は、非致死のトレイトを得る。</p>"
+    },
+    "Effect: Elemental Field": {
+      "name": "効果：エレメンタル・フィールド/Effect: Elemental Field",
+      "description": "<p>あなたは、電撃の呪文に対するセーヴに-1のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Sandstorm": {
+      "name": "効果：サンドストーム/Effect: Sandstorm",
+      "description": "<p>そのクリーチャーは、《知覚》判定に-4の状況ペナルティを受ける。</p>"
+    },
+    "Stance: Hunter's Precision": {
+      "name": "構え：ハンターズ・プレシジョン/Stance: Hunter's Precision",
+      "description": "<p>あなたの〈ストライク〉は追加の2d8精密ダメージを与え、あなたの遠隔武器の〈ストライク〉の射程単位は通常より20フィート長くなる。武器の〈ストライク〉がクリティカルヒットした場合、対象は2d6の継続出血ダメージも受ける。</p>"
+    },
+    "Effect: Drain Luck": {
+      "name": "効果：ドレイン・ラック/Effect: Drain Luck",
+      "description": "<p>そのクリーチャーは、すべての判定にステータスペナルティを受ける。</p>"
+    },
+    "Effect: Timely Advice": {
+      "name": "効果：タイムリー・アドバイス/Effect: Timely Advice",
+      "description": "<p>あなたは、トリガーとなったロールに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Artificer's Command": {
+      "name": "効果：アーティフィサーズ・コマンド/Effect: Artificer's Command",
+      "description": "<p>そのクリーチャーは、攻撃ロール、ダメージロール、セーヴィング・スローに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Steward of the Faithful": {
+      "name": "効果：スチュワード・オブ・ザ・フェイスフル/Effect: Steward of the Faithful",
+      "description": "<p>オーラ内にいる、ファラズマを崇拝する味方はそれぞれ、虚無への耐性5と、意志セーヴ、《交渉》判定、《医術》判定への+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Bloodletting": {
+      "name": "効果：ブラッドレッティング/Effect: Bloodletting",
+      "description": "<p>ファーザー・スキンソーは40の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Mark for Death": {
+      "name": "効果：マーク・フォー・デス/Effect: Mark for Death",
+      "description": "<p>あなたは、クリーチャー1体を死すべき者としてマークした。</p>"
+    },
+    "Effect: Cooperative Hunting": {
+      "name": "効果：コオペラティブ・ハンティング/Effect: Cooperative Hunting",
+      "description": "<p>あなたは、自身の次の〈ストライク〉の攻撃ロールに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Ensnare": {
+      "name": "効果：エンスネア/Effect: Ensnare",
+      "description": "<p>そのクリーチャーは、自身の移動速度に-10フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Fettering Fedora": {
+      "name": "効果：フェタリング・フェドーラ/Effect: Fettering Fedora",
+      "description": "<p>そのクリーチャーは、自身の移動速度に-10フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Clinging Suckers": {
+      "name": "効果：クリンギング・サッカーズ/Effect: Clinging Suckers",
+      "description": "<p>あなたが中型以下である場合、あなたは自身の移動速度に-5フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Spill Secrets": {
+      "name": "効果：スピル・シークレッツ/Effect: Spill Secrets",
+      "description": "<p>あなたは、マークしたクリーチャーに対するACとセーヴィング・スローに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Tar Vomit (Speed Penalty)": {
+      "name": "効果：タール・ヴォミット（移動速度ペナルティ）/Effect: Tar Vomit (Speed Penalty)",
+      "description": "<p>あなたは移動速度にステータスペナルティを受ける。</p>"
+    },
+    "Effect: Festive Rampage": {
+      "name": "効果：フェスティブ・ランペイジ/Effect: Festive Rampage",
+      "description": "<p>あなたは、すべてのダメージ（コールド・アイアンを除く）への耐性10を得る。</p>"
+    },
+    "Effect: Noxious Exhalation": {
+      "name": "効果：ノクシャス・エクスヘイレーション/Effect: Noxious Exhalation",
+      "description": "<p>そのクリーチャーは、精神に対する弱点10を得て、意志セーヴに-1のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Extract Bones": {
+      "name": "効果：エクストラクト・ボーンズ/Effect: Extract Bones",
+      "description": "<p>あなたは50の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Sticky Spores": {
+      "name": "効果：スティッキー・スポアズ/Effect: Sticky Spores",
+      "description": "<p>そのクリーチャーは、自身のすべての移動速度に-10フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Profane Gift": {
+      "name": "効果：プロフェイン・ギフト/Effect: Profane Gift",
+      "description": "<p>そのクリーチャーは、攻撃ロール、スキル判定、セーヴィング・スローに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Dirty Fighting (Success)": {
+      "name": "効果：ダーティ・ファイティング（成功）/Effect: Dirty Fighting (Success)",
+      "description": "<p>あなたは攻撃ロールに-2の状況ペナルティを受ける。あなたがトループである場合は、ダメージを与える効果のあなたのDCに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Master of the Bath": {
+      "name": "効果：マスター・オブ・ザ・バス/Effect: Master of the Bath",
+      "description": "<p>あなたは、病気に対する頑健セーヴに+2のステータスボーナスまたは-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Sea Chantey": {
+      "name": "効果：シー・シャンティ/Effect: Sea Chantey",
+      "description": "<p>60フィート以内のすべてのフィーンドは、攻撃ロール、ダメージロール、恐怖の効果に対するセーヴに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Pulse of Rage": {
+      "name": "効果：パルス・オブ・レイジ/Effect: Pulse of Rage",
+      "description": "<p>そのクリーチャーは、ACに-1のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Thaw the Heart": {
+      "name": "効果：ソー・ザ・ハート/Effect: Thaw the Heart",
+      "description": "<p>あなたは、自身の感情に対する完全耐性を失い、スロウ1状態となる。</p>"
+    },
+    "Effect: Flight Commander of Dis": {
+      "name": "効果：フライト・コマンダー・オブ・ディス/Effect: Flight Commander of Dis",
+      "description": "<p>あなたは、自身の飛行移動速度に+20フィートのステータスボーナスを得る。</p>"
+    },
+    "Effect: Emotion Vulnerability": {
+      "name": "効果：エモーション・ヴァルネラビリティ/Effect: Emotion Vulnerability",
+      "description": "<p>ファーネリコは、精神に対する弱点15を得る。</p>"
+    },
+    "Effect: Adaptive Defense": {
+      "name": "効果：アダプティブ・ディフェンス/Effect: Adaptive Defense",
+      "description": "<p>あなたは、トリガーとなったダメージへの耐性20を得る。</p>"
+    },
+    "Effect: Assured Fate": {
+      "name": "効果：アシュアード・フェイト/Effect: Assured Fate",
+      "description": "<p>イニシアチブをロールするとき、あなたは、13＋自身のイニシアチブ修正値に等しい結果を得ることを選択できる。</p>"
+    },
+    "Effect: Biggest Fan!": {
+      "name": "効果：ビゲスト・ファン！/Effect: Biggest Fan!",
+      "description": "<p>あなたは1d6の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Bully the Departed": {
+      "name": "効果：ブリー・ザ・ディパーテッド/Effect: Bully the Departed",
+      "description": "<p>あなたは、リジェネレーション15（フォースまたはホーリーによって停止）を得て、自身の〈ストライク〉で追加の1d8スピリットダメージを与える。</p>"
+    },
+    "Effect: Impaling Chain": {
+      "name": "効果：インペーリング・チェイン/Effect: Impaling Chain",
+      "description": "<p>対象は串刺しにされてその場に固定され、鎖によって掴まれている状態となる。そのクリーチャーは、自由になるまで継続出血ダメージから回復することができない。</p>"
+    },
+    "Effect: Spear Parry": {
+      "name": "効果：スピア・パリィ/Effect: Spear Parry",
+      "description": "<p>あなたは、あなたの次のターンの開始時まで、ACに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Blood in the Water": {
+      "name": "効果：ブラッド・イン・ザ・ウォーター/Effect: Blood in the Water",
+      "description": "<p>あなたは、9の一時的ヒットポイントと、自身の〈ストライク〉のダメージロールへの+4のステータスボーナスを得る。</p>"
+    },
+    "Effect: Dematerialize": {
+      "name": "効果：デマテリアライズ/Effect: Dematerialize",
+      "description": "<p>あなたは、非実体のトレイト、自身のレベルの半分に等しいすべてのダメージへの耐性（フォース、ゴースト・タッチ、スピリットを除く。非魔法のダメージに対しては2倍）、精密ダメージに対する完全耐性を得る。</p>\n<p>あなたが、ACに状況ボーナスを持つクリーチャーに対して〈ストライク〉を試みる場合、そのボーナスを2減少させる。</p>"
+    },
+    "Effect: Pollution Infusion": {
+      "name": "効果：ポリューション・インフュージョン/Effect: Pollution Infusion"
+    },
+    "Effect: Words of Encouragement": {
+      "name": "効果：ワーズ・オブ・エンカレッジメント/Effect: Words of Encouragement",
+      "description": "<p>あなたは、自身が受けている状況ペナルティとステータスペナルティをすべて無視する。</p>"
+    },
+    "Effect: Hallucinogenic Pollen": {
+      "name": "効果：ハルシノジェニック・ポレン/Effect: Hallucinogenic Pollen",
+      "description": "<p>あなたは、《知覚》判定と精神の効果に対するセーヴに-2のステータスペナルティを受ける。クリティカル失敗の場合、ペナルティは代わりに-4となる。</p>"
+    },
+    "Effect: Inextinguishable Aura": {
+      "name": "効果：インエクスティングイッシャブル・オーラ/Effect: Inextinguishable Aura",
+      "description": "<p>継続火炎ダメージを終了させるためのフラットチェックを試みるとき、あなたは2回ロールし、最も悪い結果を採用しなければならない。</p>"
+    },
+    "Effect: Rime Shield": {
+      "name": "効果：ライム・シールド/Effect: Rime Shield",
+      "description": "<p>あなたは、ACへの+2の状況ボーナスと一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Ancestral Response": {
+      "name": "効果：アンセストラル・レスポンス/Effect: Ancestral Response",
+      "description": "<p>そのクリーチャーは、セーヴィング・スローに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Fickle Prophecy": {
+      "name": "効果：フィックル・プロフェシー/Effect: Fickle Prophecy",
+      "description": "<p>あなたは1d8+4の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Troop Harrowing": {
+      "name": "効果：トループ・ハロウイング/Effect: Troop Harrowing",
+      "description": "<p>あなたは、呪文に対する自身のセーヴィング・スローまたはACにステータスペナルティを受ける。</p>"
+    },
+    "Effect: Blistering Touch": {
+      "name": "効果：ブリスタリング・タッチ/Effect: Blistering Touch",
+      "description": "<p>そのアウロカンは、自身を動かす蒸気の一部を体内に送り込み、金属の骨組みを熱する。次の1分間、アウロカンの近接の〈ストライク〉は追加の1d6火炎ダメージを与える。</p>"
+    },
+    "Effect: Fiery Form": {
+      "name": "効果：ファイアリー・フォーム/Effect: Fiery Form",
+      "description": "<p>ブラッド・ハグは、火炎のトレイトと60フィートの飛行移動速度を得て、火炎に対する完全耐性を得て、トーチのように光を放つ。</p>"
+    },
+    "Effect: Tip the Scales": {
+      "name": "効果：ティップ・ザ・スケールズ/Effect: Tip the Scales",
+      "description": "<p>あなたは、自身の次のターンの終了時までに行う次のd20ロールを2回ロールし、良い方の結果を採用する。</p>"
+    },
+    "Effect: Barbed Net": {
+      "name": "効果：バーブド・ネット/Effect: Barbed Net",
+      "description": "<p>あなたはぎこちない1状態となり、自身の移動速度に-10フィートの状況ペナルティを受ける。その〈ストライク〉がクリティカル成功だった場合、あなたは移動不能状態にもなる。</p>"
+    },
+    "Effect: Swig": {
+      "name": "効果：スウィグ/Effect: Swig",
+      "description": "<p>あなたは、近接ダメージロールと恐怖に対するセーヴィング・スローに+2のアイテムボーナスを得るが、無防備状態となる。</p>"
+    },
+    "Effect: Fox's Wager": {
+      "name": "効果：フォックスィズ・ウェイジャー/Effect: Fox's Wager",
+      "description": "<p>対象は、コンストラクト、物体、ヒューマノイドが建造した構造物に対する攻撃ロールに+1のステータスボーナス、ダメージに+5のステータスボーナスを得る。また、対象は、ヒューマノイドに対する《隠密》判定に+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Splintered Ground (Critical Failure)": {
+      "name": "効果：スプリンタード・グラウンド（クリティカル失敗）/Effect: Splintered Ground (Critical Failure)",
+      "description": "<p>そのクリーチャーは、すべての移動速度に-15フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Lantern of Hope (Gestalt)": {
+      "name": "効果：ランタン・オブ・ホープ（ゲシュタルト）/Effect: Lantern of Hope (Gestalt)",
+      "description": "<p>そのクリーチャーは、ダメージロールと、@UUID[Compendium.pf2e.spells-srd.Item.GaRQlC9Yw1BGKHfN]{ウェーブ・オブ・ディスペア}に対するセーヴィング・スローに+3のステータスボーナスを得る。</p>",
+      "rules": [
+        {
+          "label": "ランタン・オブ・ホープ（対クラッシング・ディスペア）"
+        }
+      ]
+    },
+    "Effect: Wrath of Spurned Hospitality": {
+      "name": "効果：ラス・オブ・スパーンド・ホスピタリティ/Effect: Wrath of Spurned Hospitality",
+      "description": "<p>そのニクテラは、自身の拳の〈ストライク〉の攻撃ロールとダメージロールに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Light of Truth": {
+      "name": "効果：ライト・オブ・トゥルース/Effect: Light of Truth",
+      "description": "<p>この光の影響を受けているクリーチャーに対して、ゾアエムとその味方は、ダメージロールと〈思い出す〉判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Curse of Endless Storms": {
+      "name": "効果：カース・オブ・エンドレス・ストームズ/Effect: Curse of Endless Storms",
+      "description": "<p>あなたは、電撃に対する弱点20を得る。</p>"
+    },
+    "Effect: Prepare Fangs": {
+      "name": "効果：プリペア・ファングズ/Effect: Prepare Fangs",
+      "description": "<p>ダガーは、カウンターの値に等しい追加の毒ダメージを与える。</p>"
+    },
+    "Effect: Song of the Swamp": {
+      "name": "効果：沼地の歌/Effect: Song of the Swamp",
+      "description": "<p>そのクリーチャーは、ダメージロールと恐怖に対するセーヴに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Clinging Smoke": {
+      "name": "効果：クリンギング・スモーク/Effect: Clinging Smoke",
+      "description": "<p><strong>成功</strong>あなたは、すべての移動速度に-5フィートのステータスペナルティを受ける。</p>\n<p><strong>失敗</strong>成功と同様だが、移動速度へのペナルティは-10フィートとなり、あなたはぎこちない1状態にもなる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、あなたはスロウ1状態にもなる。</p>"
+    },
+    "Effect: Liquefy": {
+      "name": "効果：リクイファイ/Effect: Liquefy",
+      "description": "<p>あなたは火炎への耐性を得る。</p>"
+    },
+    "Effect: Sepulchral Drain": {
+      "name": "効果：セパルクラル・ドレイン/Effect: Sepulchral Drain",
+      "description": "<p>そのクリーチャーは、虚無ダメージに対する弱点2を得る。</p>"
+    },
+    "Effect: Spiteful Eye": {
+      "name": "効果：スパイトフル・アイ/Effect: Spiteful Eye",
+      "gmnote": "<p>ナイト・オブ・マリスは、反応セーヴィング・スローに-2の状況ペナルティを受け、その〈ストライク〉は追加の1d6精神ダメージを与える。</p>"
+    },
+    "Effect: Never off the Hook": {
+      "name": "効果：ネバー・オフ・ザ・フック/Effect: Never off the Hook",
+      "description": "<p>あなたは、あなたに〈怯ませる〉または〈強要する〉を行おうとする発生源の試みに対する自身の意志DCに-3の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Accursed Breath (Critical Failure)": {
+      "name": "効果：呪われし息吹（クリティカル失敗）/Effect: Accursed Breath (Critical Failure)",
+      "description": "<p>あなたは、すべての判定に-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Hurtful Critique": {
+      "name": "効果：ハートフル・クリティーク/Effect: Hurtful Critique",
+      "description": "<p>そのクリーチャーは、攻撃ロールに-1の状況ペナルティを受ける（クリティカル失敗の場合は-2）。</p>"
+    },
+    "Effect: Brimstone Blessing": {
+      "name": "効果：ブリムストーン・ブレッシング/Effect: Brimstone Blessing",
+      "description": "<p>そのトライデントは、追加の2d6火炎ダメージを与え、アンホーリーのトレイトと、リターニングのルーンの効果を得る。</p>"
+    },
+    "Effect: Aura Forte": {
+      "name": "効果：オーラ・フォルテ/Effect: Aura Forte",
+      "description": "<p>あなたは、感情の効果に対するセーヴィング・スロー、攻撃ロール、武器のダメージロールに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Vent Energy": {
+      "name": "効果：ヴェント・エナジー/Effect: Vent Energy",
+      "description": "<p>ハドリネックスの武器腕の〈ストライク〉は、エネルギー腺のダメージ種別に応じた、追加の2d6エネルギーダメージを与える。</p>"
+    },
+    "Effect: Putrid Blast": {
+      "name": "効果：ピュートリッド・ブラスト/Effect: Putrid Blast",
+      "description": "<p>クリーチャーは、1分間、ズルガスの胆汁に対する頑健セーヴに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Bark Orders": {
+      "name": "効果：バーク・オーダーズ/Effect: Bark Orders",
+      "description": "<p>ソートスケイル族長から30フィート以内にいるすべてのコボルドの味方は、族長の次のターンの開始時まで、攻撃ロールと恐怖の効果に対するセーヴィング・スローに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Alchemical Embalming": {
+      "name": "効果：アルケミカル・エンバーミング/Effect: Alchemical Embalming",
+      "description": "<p>あなたは、自身のすべての移動速度に-10フィートのペナルティを受ける。</p>"
+    },
+    "Effect: Eye Pluck": {
+      "name": "効果：アイ・プラック/Effect: Eye Pluck",
+      "description": "<p>あなたは、視覚に基づくすべての《知覚》判定に-4の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Grasp of the Deep": {
+      "name": "効果：グラスプ・オブ・ザ・ディープ/Effect: Grasp of the Deep",
+      "description": "<p>そのクリーチャーは、冷気に対する弱点10を得て、頑健セーヴに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Void Shroud": {
+      "name": "効果：ボイド・シュラウド/Effect: Void Shroud",
+      "description": "<p>放射内の生きているクリーチャーは、恐怖と死の効果に対するセーヴに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Conduct": {
+      "name": "効果：コンダクト/Effect: Conduct",
+      "description": "<p>コンサート・フロッグと、60フィート以内のすべての味方は、コンサート・フロッグの次のターンの開始時まで、次の3つの効果のうち1つを得る。</p>\n<ul>\n<li><strong>赤</strong>自身の移動速度に+10フィートのステータスボーナスを与える。</li>\n<li><strong>青</strong>ACと頑健セーヴィング・スローに+1のステータスボーナスを与える。</li>\n<li><strong>黄</strong>味方は、攻撃ロールに+1のステータスボーナスを得て、成功した近接の〈ストライク〉で追加の1d4音波ダメージを与える。</li>\n</ul>"
+    },
+    "Effect: Feed": {
+      "name": "効果：フィード/Effect: Feed",
+      "description": "<p>そのクリーチャーは、フィードのアビリティを使用した回数に応じて、自身の判定とDCにステータスボーナスを得る。</p>"
+    },
+    "Effect: Aura of Righteousness": {
+      "name": "効果：オーラ・オブ・ライチャスネス/Effect: Aura of Righteousness",
+      "description": "<p>あなたは、アンホーリーのクリーチャーに対するACに+2のステータスボーナス、アンホーリーのクリーチャーに対するダメージロールに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Decreed Strikes": {
+      "name": "効果：ディクリード・ストライクス/Effect: Decreed Strikes",
+      "description": "<p>そのシグニファーの〈ストライク〉は、追加の1d6スピリットダメージを与え、ディバインのトレイトを得る。</p>"
+    },
+    "Effect: Draining Bite": {
+      "name": "効果：ドレイニング・バイト/Effect: Draining Bite",
+      "description": "<p>あなたは10の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Commanding Aura (Quara)": {
+      "name": "効果：コマンディング・オーラ（クアラ）/Effect: Commanding Aura (Quara)",
+      "description": "<p>@UUID[Compendium.pf2e.abomination-vaults-bestiary.Actor.JrowrtDilEG8dN2s]{クアラ・オルシェンディエル}によって付与される。</p>\n<p>クアラの周囲にいるドラウは、クアラの存在に勇気づけられる。オーラ内にいる、クアラの味方のドラウは、攻撃ロールとスキル判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Wild Calm": {
+      "name": "効果：ワイルド・カーム/Effect: Wild Calm",
+      "description": "<p>あなたは、感情の効果に対するセーヴに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Shroud of Burning Pages": {
+      "name": "効果：シュラウド・オブ・バーニング・ページズ/Effect: Shroud of Burning Pages",
+      "description": "<p>あなたは視認困難状態となり、《知覚》判定に-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Bodyguard's Defense": {
+      "name": "効果：ボディガーズ・ディフェンス/Effect: Bodyguard's Defense",
+      "description": "<p>あなたはACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Eldritch Interference (Critical Failure)": {
+      "name": "効果：エルドリッチ・インターフィアランス（クリティカル失敗）/Effect: Eldritch Interference (Critical Failure)",
+      "description": "<p><strong>クリティカル失敗</strong>ダメージを与えるかヒットポイントを回復する〈呪文の発動〉を行うとき、あなたは、その呪文のダメージまたは治癒に、呪文のランクに等しいステータスペナルティを受ける。</p>"
+    },
+    "Effect: Drain Luck (Failure)": {
+      "name": "効果：ドレイン・ラック（失敗）/Effect: Drain Luck (Failure)",
+      "description": "<p>ドレイン・ラックによって付与される。</p>\n<p>あなたは、すべての判定を2回ロールし、悪い方の結果を採用しなければならない。</p>"
+    },
+    "Effect: Pinpoint Weakness": {
+      "name": "効果：ピンポイント・ウィークネス/Effect: Pinpoint Weakness",
+      "description": "<p>ツィマーンは、30フィート以内のクリーチャー1体の弱点を指摘する。ツィマーンと、ツィマーンを見て聞くことができるすべての味方は、ツィマーンの次のターンの開始時まで、そのクリーチャーに対する自身の攻撃ロールとダメージロールに+1のステータスボーナスを得る。</p>",
+      "rules": [
+        {
+          "label": "ピンポイント・ウィークネス"
+        }
+      ]
+    },
+    "Effect: Thatchling's Curse (Critical Failure)": {
+      "name": "効果：サッチリングズ・カース（クリティカル失敗）/Effect: Thatchling's Curse (Critical Failure)",
+      "description": "<p>あなたは、自身の移動速度に-5フィートのステータスペナルティを受ける。</p>\n<p>さらに、〈位置を定める〉または〈追跡〉のための《生存術》判定を試みるとき、あなたは、自身のロールの結果よりも1段階悪い成功段階の結果を使用する。</p>"
+    },
+    "Effect: Infernal Wound": {
+      "name": "効果：インファーナル・ウーンド/Effect: Infernal Wound",
+      "description": "<p>出血を止めるためのフラットチェックは、DC20から始まる。出血しているクリーチャーまたは味方が回復をうまく補助した場合にのみ、DCは15に減少する。</p>"
+    },
+    "Effect: Flammable": {
+      "name": "効果：可燃性/Effect: Flammable",
+      "description": "<p>燃えている間、バケネコの〈ストライク〉は追加の1d6火炎ダメージを与える。</p>"
+    },
+    "Effect: Create Opening": {
+      "name": "効果：クリエイト・オープニング/Effect: Create Opening",
+      "description": "<p>あなたは、あなたに対して行われる次の〈ストライク〉に対するACに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Pray to the Rotting God": {
+      "name": "効果：プレイ・トゥ・ザ・ロッティング・ゴッド/Effect: Pray to the Rotting God",
+      "description": "<p>あなたは、攻撃ロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Spotlight": {
+      "name": "効果：スポットライト/Effect: Spotlight",
+      "description": "<p>対象は、《芸能》判定への+2のステータスボーナスと、精神ダメージへの耐性10を得る。</p>"
+    },
+    "Effect: Reminder of Doom": {
+      "name": "効果：リマインダー・オブ・ドゥーム/Effect: Reminder of Doom",
+      "description": "<p>そのクリーチャーは、攻撃ロールとダメージロールに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Repentant Defiance": {
+      "name": "効果：リペンタント・デファイアンス/Effect: Repentant Defiance",
+      "description": "<p>あなたは、物理ダメージへの耐性3を得る。</p>"
+    },
+    "Effect: Exalt the Little Ones": {
+      "name": "効果：イグゾルト・ザ・リトル・ワンズ/Effect: Exalt the Little Ones",
+      "description": "<p>動物のトレイトを持つクリーチャーは、攻撃ロール、ダメージロール、セーヴィング・スローに+1のステータスボーナスを得る。それらの動物がスウォームのトレイトを持つ場合、そのダメージを与えるアクションに抵抗するためのセーヴィング・スローDCは、+1のステータスボーナスを得る。このボーナスは、レベルが2以下の味方については+2に増加する。</p>"
+    },
+    "Effect: Nymph Queen's Inspiration": {
+      "name": "効果：ニンフ・クイーンズ・インスピレーション/Effect: Nymph Queen's Inspiration",
+      "description": "<p>そのクリーチャーは、すべての《製作》判定、《芸能》判定、意志セーヴに+1のステータスボーナスを得る。</p>\n<p>バードは追加の恩恵を受ける：</p>\n<ul>\n<li><strong>エニグマのミューズ：</strong>すべての《専門知識》判定に+1のステータスボーナス<em>（含まれていない）</em></li>\n<li><strong>マエストロのミューズ：</strong>コンポジションの効果を決定するための《芸能》判定に+2のステータスボーナス</li>\n<li><strong>ポリマスのミューズ：</strong>未訓練のスキル判定に+4のステータスボーナス</li>\n<li><strong>その他のミューズ：</strong>フェイに対する意志セーヴに+2のステータスボーナス</li>\n</ul>"
+    },
+    "Effect: Despoiler": {
+      "name": "効果：デスポイラー/Effect: Despoiler",
+      "description": "<p>あなたは、毒、病気、薬物に対するすべてのセーヴィング・スローに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Word of Advice": {
+      "name": "効果：ワード・オブ・アドバイス/Effect: Word of Advice",
+      "description": "<p>あなたの〈ストライク〉は、追加の火炎ダメージを与える。</p>"
+    },
+    "Effect: Parry Dance": {
+      "name": "効果：パリィ・ダンス/Effect: Parry Dance",
+      "description": "<p>そのレイクは、自身の次のターンの終了時まで、ACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Rapid Evolution - Husk": {
+      "name": "効果：ラピッド・エボリューション - ハスク/Effect: Rapid Evolution - Husk",
+      "description": "<p>そのクリーチャーは、トリガーとなった種別に対応する物理ダメージへの耐性を得る。</p>"
+    },
+    "Effect: Thatchling's Curse (Success)": {
+      "name": "効果：サッチリングズ・カース（成功）/Effect: Thatchling's Curse (Success)",
+      "description": "<p>あなたは、自身の移動速度に-5フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Viscous Trap": {
+      "name": "効果：ヴィスカス・トラップ/Effect: Viscous Trap",
+      "description": "<p>そのクリーチャーは、すべての移動速度に-15フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Share Pain": {
+      "name": "効果：シェア・ペイン/Effect: Share Pain",
+      "description": "<p>そのクリーチャーは、自身のセーヴの結果に応じて、自身の移動速度にステータスペナルティを受ける。</p>"
+    },
+    "Effect: Roast": {
+      "name": "効果：ロースト/Effect: Roast",
+      "description": "<p>ローストを受けたクリーチャーは、サーブに対する頑健セーヴに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Pallid Curse (Failure)": {
+      "name": "効果：パリッド・カース（失敗）/Effect: Pallid Curse (Failure)",
+      "description": "<p>あなたは不調2状態となり、虚無に対する弱点5（クリティカル失敗の場合は弱点10）を得る。</p>"
+    },
+    "Effect: Denounce": {
+      "name": "効果：ディナウンス/Effect: Denounce",
+      "description": "<p>レフラネクの次のターンの開始時まで、レフラネクまたはその味方がそのクリーチャーに対して行う〈ストライク〉は、追加の1d4精密ダメージを与える。</p>"
+    },
+    "Effect: Extend Neck": {
+      "name": "効果：エクステンド・ネック/Effect: Extend Neck",
+      "description": "<p>あなたの顎の〈ストライク〉のリーチは、20フィートに増加する。</p>"
+    },
+    "Effect: Stoke the Fervent (High Tormentor)": {
+      "name": "効果：ストーク・ザ・ファーベント（ハイ・トーメンター）/Effect: Stoke the Fervent (High Tormentor)",
+      "description": "<p>その呼びかけを聞いた味方はそれぞれ、攻撃ロールとダメージロールに+4のステータスボーナス、セーヴィング・スローに+2のステータスボーナスを得て、ACに-2のステータスペナルティを受ける。影響を受けた味方は、可能であれば、各ラウンドに自身のアクションの少なくとも1つを〈ストライク〉に使用しなければならない（たとえ味方、物体、または虚空を攻撃することになるとしても）。</p>\n<p><em>この効果の持続時間は、[[/gmr 2d4 #rounds]]{2d4ラウンド}の平均に設定されている。効果を追加したときに、持続時間を正しい値に設定すること。</em></p>"
+    },
+    "Effect: Siphoning Grip": {
+      "name": "効果：サイフォニング・グリップ/Effect: Siphoning Grip",
+      "description": "<p>あなたは一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Soul Lock (Healing)": {
+      "name": "効果：ソウル・ロック（治癒）/Effect: Soul Lock (Healing)",
+      "description": "<p>そのカコデーモンは、1分間ファスト・ヒーリング5を得る。</p>"
+    },
+    "Effect: Chaotic Spawning": {
+      "name": "効果：カオティック・スポーニング/Effect: Chaotic Spawning",
+      "description": "<p>そのヴェスカヴォール・スウォームは、超大型かつクイック状態となる。スウォームは、各ラウンドの追加のアクションを、ラベナス・バイツのアクションにのみ使用できる。</p>"
+    },
+    "Effect: Five Color Dance": {
+      "name": "効果：ファイブ・カラー・ダンス/Effect: Five Color Dance",
+      "description": "<p>あなたが着用しているか持っている衣服と装備は、硬度が3、ヒットポイントが20、破損値が10増加する。</p>"
+    },
+    "Effect: Feast on Illness": {
+      "name": "効果：フィースト・オン・イルネス/Effect: Feast on Illness",
+      "description": "<p>ファーネリコは30の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Aura of Sophistry (Unholy)": {
+      "name": "効果：オーラ・オブ・ソフィストリー（アンホーリー）/Effect: Aura of Sophistry (Unholy)",
+      "description": "<p>あなたは、@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{〈思い出す〉}ための判定に-1のペナルティを受け、〈思い出す〉を行うときに@UUID[Compendium.pf2e.feats-srd.Item.1Bt7uCW2WI4sM84P]{デュビアス・ナレッジ}の特技の効果を得る。影響を受けたクリーチャーが〈思い出す〉を行うたびに、そのクリーチャーは、[[/gmr 1d4 #rounds]]{1d4ラウンド}の間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となり、精神ダメージに対する弱点4を得る。</p>"
+    },
+    "Effect: Swell": {
+      "name": "効果：スウェル/Effect: Swell",
+      "description": "<p>そのクリーチャーは超大型サイズに成長し、リーチが15フィートに増加する。また、12の一時的ヒットポイント、殴打への耐性5、ダメージロールへの+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Shackling Cold": {
+      "name": "効果：シャックリング・コールド/Effect: Shackling Cold",
+      "description": "<p>あなたは、自身の移動速度に-10の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Subservience Kill": {
+      "name": "効果：サブサービエンス・キル/Effect: Subservience Kill",
+      "description": "<p>あなたは、グラスピング・クローズに対する反応セーヴに-1の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Word of Caution": {
+      "name": "効果：ワード・オブ・コーション/Effect: Word of Caution",
+      "description": "<p>あなたは、発生源のパワフル・アタランスに対する完全耐性と、その他すべてのダメージへの耐性を得る。</p>"
+    },
+    "Effect: Entangling Slime": {
+      "name": "効果：エンタングリング・スライム/Effect: Entangling Slime",
+      "description": "<p>あなたはぎこちない1状態となり、移動速度に-5フィートのペナルティを受ける。</p>"
+    },
+    "Effect: Blasphemous Utterances": {
+      "name": "効果：ブラスフェマス・アタランシズ/Effect: Blasphemous Utterances",
+      "description": "<p>そのクリーチャーは、精神の効果に対するセーヴに-2の状況ペナルティを受ける。</p>\n<p>そのクリーチャーは、@Check[flat|dc:10]判定に成功しない限り、精神集中のトレイトを持つアクションを行うことができない。この判定に失敗すると、そのアクションは無駄になる。</p>",
+      "rules": [
+        {
+          "text": "<p>オーラ内のクリーチャーは、@Check[flat|dc:10]判定に成功しない限り、精神集中のトレイトを持つアクションを行うことができない。失敗した場合、そのアクションは中断される。</p>"
+        }
+      ]
+    },
+    "Effect: Beseech the Spirits": {
+      "name": "効果：ビシーチ・ザ・スピリッツ/Effect: Beseech the Spirits",
+      "description": "<p>あなたは、60フィートのライフセンスと全方位視覚を得る。</p>"
+    },
+    "Effect: Hasty Traps": {
+      "name": "効果：ヘースティ・トラップス/Effect: Hasty Traps",
+      "description": "<p>あなたは、継続出血ダメージを受けている限り、自身の移動速度に-5フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Toxic Sporecloud": {
+      "name": "効果：トキシック・スポアクラウド/Effect: Toxic Sporecloud",
+      "description": "<p>トキシック・スポアクラウドによって付与される。</p>\n<p>ファンガル・アボミネーションは、自身の周囲10フィートの放射を満たす危険な胞子の雲を発する。ファンガル・アボミネーションがこの胞子の雲を起動する連続したラウンドごとに、オーラの範囲は10フィート広がり、6ラウンドの活動後に最大60フィートとなる。オーラ内にいるか、オーラ内で自身のターンを終了したクリーチャーは、@Damage[8d6[poison]]ダメージを受け、@Check[fortitude|dc:37]セーヴを試みなければならない。</p>"
+    },
+    "Effect: Stalk Prey": {
+      "name": "効果：ストーク・プレイ/Effect: Stalk Prey",
+      "description": "<p>あなたは、獲物を[[/act seek]]ための《知覚》判定と、獲物の[[/act track]]のための《生存術》判定に+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Archon's Protection": {
+      "name": "効果：アルコンズ・プロテクション/Effect: Archon's Protection",
+      "description": "<p>あなたは、トリガーとなったダメージに対して、すべてのダメージへの耐性を得る。</p>"
+    },
+    "Effect: Divine Weapon": {
+      "name": "効果：ディバイン・ウェポン/Effect: Divine Weapon",
+      "description": "<p>シスター・マエリのソートゥース・セイバーは、追加の1d4スピリットダメージを与える。</p>"
+    },
+    "Effect: Pall of Silence": {
+      "name": "効果：ポール・オブ・サイレンス/Effect: Pall of Silence",
+      "description": "<p>あなたは、音波攻撃を使用すること、聴覚のアクションを使用すること、無詠唱のトレイトを持たない〈呪文の発動〉を行うことができない。</p>"
+    },
+    "Effect: Stick a Fork in It": {
+      "name": "効果：スティック・ア・フォーク・イン・イット/Effect: Stick a Fork in It",
+      "description": "<p>成功または失敗の場合、あなたは自身の移動速度に-10フィートの状況ペナルティを受ける。クリティカル失敗の場合、あなたは移動不能状態となる。</p>"
+    },
+    "Effect: Soul Anchor": {
+      "name": "効果：ソウル・アンカー/Effect: Soul Anchor",
+      "description": "<p>あなたは、発生源のレベルに等しいファスト・ヒーリングを得る。</p>"
+    },
+    "Effect: Thatchling's Curse (Failure)": {
+      "name": "効果：サッチリングズ・カース（失敗）/Effect: Thatchling's Curse (Failure)",
+      "description": "<p>あなたは、自身の移動速度に-5フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Spoilsport": {
+      "name": "効果：スポイルスポート/Effect: Spoilsport",
+      "description": "<p>あなたは、トリガーとなった攻撃に対するACに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Harden Chitin": {
+      "name": "効果：ハーデン・カイチン/Effect: Harden Chitin",
+      "description": "<p>そのホードは、すべてのダメージ（精神とスピリットを除く）への耐性10を得る。</p>"
+    },
+    "Effect: Cite Precedent": {
+      "name": "効果：サイト・プレシデント/Effect: Cite Precedent",
+      "description": "<p>あなたは、法的な議論における次の《交渉》判定に-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Call to Action": {
+      "name": "効果：コール・トゥ・アクション/Effect: Call to Action",
+      "description": "<p>そのクリーチャーは、攻撃ロールとダメージロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Queen Sorshen's Aid (Indulgent Arcana)": {
+      "name": "効果：クイーン・ソーシェンズ・エイド（インダルジェント・アーケイン）/Effect: Queen Sorshen's Aid (Indulgent Arcana)",
+      "description": "<p>あなたが次に発動する、精神のトレイトを持つ呪文は、そのセーヴDCが2増加し、無力化のトレイトがある場合はそれが取り除かれる。</p>"
+    },
+    "Effect: Devil's Cursed Breath": {
+      "name": "効果：デヴィルズ・カースト・ブレス/Effect: Devil's Cursed Breath",
+      "description": "<p>呪われたクリーチャーは、すべての攻撃に-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Transfer Protection": {
+      "name": "効果：トランスファー・プロテクション/Effect: Transfer Protection",
+      "description": "<p>クリーチャーは、同意しているカッシシアンを兜として着用することができる。そうしている間、そのカッシシアンは行動できないが、カッシシアンはアンホーリーのクリーチャーに対するACとセーヴへの+1のステータスボーナスを着用者に与える。カッシシアンはいつでも、1アクションとして着用者から離れることができる。</p>"
+    },
+    "Effect: Battle Reek": {
+      "name": "効果：バトル・リーク/Effect: Battle Reek",
+      "description": "<p>あなたは、恐怖に対するセーヴと、不調状態から回復するためのセーヴに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Necrotic Field": {
+      "name": "効果：ネクロティック・フィールド/Effect: Necrotic Field",
+      "description": "<p>オーラ内のアンデッドは、自身の自然の攻撃で追加の@Damage[1d6[void]]ダメージを与える。</p>"
+    },
+    "Effect: Phalanx Fighter": {
+      "name": "効果：ファランクス・ファイター/Effect: Phalanx Fighter",
+      "description": "<p>そのクリーチャーは、ACに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Impersonated Ability": {
+      "name": "効果：インパーソネーテッド・アビリティ/Effect: Impersonated Ability",
+      "description": "<p>ノッペラボウ・インパーソネーターは、自身のなりすましたアビリティから選択する。</p>"
+    },
+    "Effect: Metallify": {
+      "name": "効果：メタリファイ/Effect: Metallify",
+      "description": "<p>そのウーズは、物理ダメージ（アダマンティンを除く）への耐性5を得て、自身の移動速度に-5フィートのペナルティを受け、その偽足の〈ストライク〉はバーサタイル斬撃またはバーサタイル刺突の武器のトレイトを得る。</p>"
+    },
+    "Effect: Spiritual Warden": {
+      "name": "効果：スピリチュアル・ウォーデン/Effect: Spiritual Warden",
+      "description": "<p>オーラ内の味方は、死の効果と、自身の魂を対象とするか操作する効果に対するセーヴィング・スローに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Circle of Horns": {
+      "name": "効果：サークル・オブ・ホーンズ/Effect: Circle of Horns",
+      "description": "<p>その群れは、ACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Furious Possession": {
+      "name": "効果：フューリアス・ポゼッション/Effect: Furious Possession",
+      "description": "<p>そのクリーチャーは、憑依が終了すると失われる12の一時的ヒットポイントを得る。憑依の間、そのクリーチャーはパルス・オブ・レイジのオーラを持つ。憑依されたクリーチャーが近接の〈ストライク〉を行うたびに、その霊は、そのクリーチャー自身のデータの代わりに、自身のエフェメラル・クローの攻撃修正値、ダメージ量、またはその両方を使用できる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.GC5441z8i7N8swk1]{効果：パルス・オブ・レイジ}</p>"
+    },
+    "Effect: Challenge Foe": {
+      "name": "効果：チャレンジ・フォー/Effect: Challenge Foe",
+      "description": "<p>あなたは、指定した敵に対するダメージに、自身の武器ダメージダイスの数に等しい状況ボーナスを得るが、その他のクリーチャーに対するダメージに同等の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Verdant Aria": {
+      "name": "効果：ヴァーダント・アリア/Effect: Verdant Aria",
+      "description": "<p>あなたはACとセーヴィング・スローに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Exalted Retributive Strike": {
+      "name": "効果：イグゾルテッド・リトリビューティブ・ストライク/Effect: Exalted Retributive Strike",
+      "description": "<p>あなたは、トリガーとなったダメージに対して、すべてのダメージへの耐性14を得る。</p>"
+    },
+    "Effect: Form a Phalanx": {
+      "name": "効果：フォーム・ア・ファランクス/Effect: Form a Phalanx",
+      "description": "<p>そのクリーチャーは、ACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Witchflame (Failure)": {
+      "name": "効果：ウィッチフレイム（失敗）/Effect: Witchflame (Failure)",
+      "description": "<p>あなたは、火炎に対する弱点5（クリティカル失敗の場合は弱点10）を得る。</p>"
+    },
+    "Effect: Consumed by Bloodlust": {
+      "name": "効果：コンシュームド・バイ・ブラッドラスト/Effect: Consumed by Bloodlust",
+      "description": "<p>あなたは、自身のダガーによる攻撃とダメージに+2のステータスボーナスを得るが、混濁2状態となる。</p>"
+    },
+    "Effect: Untamed Shift (Oaksteward)": {
+      "name": "効果：アンテイムド・シフト（オークスチュワード）/Effect: Untamed Shift (Oaksteward)",
+      "description": "<p>そのオークスチュワードは、爪の〈ストライク〉を得る。</p>"
+    },
+    "Effect: Field of Slaughter (Keen)": {
+      "name": "効果：フィールド・オブ・スローター（キーン）/Effect: Field of Slaughter (Keen)",
+      "description": "<p>あなたの武器と素手の〈ストライク〉は、<em>キーン</em>のルーンを得る。</p>"
+    },
+    "Effect: Drink Life": {
+      "name": "効果：ドリンク・ライフ/Effect: Drink Life",
+      "description": "<p>あなたは25の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: False Flag": {
+      "name": "効果：フォールス・フラッグ/Effect: False Flag",
+      "description": "<p>範囲内のヘルブレイカーは、恐れている状態または混乱状態を与える効果に対するセーヴィング・スローとDCに-1の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Engaging Duel (Unengaged Target)": {
+      "name": "効果：エンゲージング・デュエル（交戦していない対象）/Effect: Engaging Duel (Unengaged Target)",
+      "description": "<p>エンゲージング・デュエルによるボーナスは+2に増加する。</p>"
+    },
+    "Effect: Loathsome Bite": {
+      "name": "効果：ローズサム・バイト/Effect: Loathsome Bite",
+      "description": "<p>あなたは、魅力に基づく判定にステータスペナルティを受ける。</p>"
+    },
+    "Effect: Construct Trap": {
+      "name": "効果：コンストラクト・トラップ/Effect: Construct Trap",
+      "description": "<p>あなたは、すべての移動速度に-5のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Aura of the All-Seeing Eye": {
+      "name": "効果：オーラ・オブ・ジ・オールシーイング・アイ/Effect: Aura of the All-Seeing Eye",
+      "description": "<p>あなたは、呪文に対するセーヴィング・スローに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Fetid Screech (Critical Failure)": {
+      "name": "効果：フェティッド・スクリーチ（クリティカル失敗）/Effect: Fetid Screech (Critical Failure)",
+      "description": "<p>そのクリーチャーは、自身の移動速度に-5フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Engaging Duel": {
+      "name": "効果：エンゲージング・デュエル/Effect: Engaging Duel",
+      "description": "<p>あなたは、マークしたクリーチャーに対する〈ストライク〉の攻撃ロールとDCに+1の状況ボーナスを得る。あなたは、マークしたクリーチャー以外のあらゆるクリーチャーに対するすべての判定とDCに-1の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Draconic Breath Weapon Aura": {
+      "name": "効果：ドラコニック・ブレス・ウェポン・オーラ/Effect: Draconic Breath Weapon Aura",
+      "description": "<p>ドラゴンがブレス攻撃を使用した後、1ラウンドの間、オーラがその体を取り囲む。</p>"
+    },
+    "Effect: Inspiring Aura": {
+      "name": "効果：インスパイアリング・オーラ/Effect: Inspiring Aura",
+      "description": "<p>あなたは、イニシアチブ・ロールと恐怖の効果に対するセーヴに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Raise Guard": {
+      "name": "効果：レイズ・ガード/Effect: Raise Guard",
+      "description": "<p>そのクリーチャーは、ACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Blood Fury": {
+      "name": "効果：ブラッド・フューリー/Effect: Blood Fury",
+      "description": "<p>そのクリーチャーは、攻撃ロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Hope Vulnerability": {
+      "name": "効果：ホープ・ヴァルネラビリティ/Effect: Hope Vulnerability",
+      "description": "<p>各ラウンドに最初に、クリーチャーがエレジサイドに対する攻撃またはスキル判定にクリティカル失敗したとき、エレジサイドは希望のほとばしりを経験し、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>"
+    },
+    "Effect: Dust Eternal": {
+      "name": "効果：ダスト・エターナル/Effect: Dust Eternal",
+      "description": "<p>オーラ内のすべてのものは、視認困難状態となる。</p>"
+    },
+    "Effect: Drain Life": {
+      "name": "効果：ドレイン・ライフ/Effect: Drain Life",
+      "description": "<p>あなたは一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Binding Oath": {
+      "name": "効果：バインディング・オース/Effect: Binding Oath",
+      "description": "<p>あなたは、発生源のアビリティと呪文に対する基本セーヴィング・スローに、自動的にクリティカル成功する。</p>"
+    },
+    "Effect: Lost Plates": {
+      "name": "効果：ロスト・プレーツ/Effect: Lost Plates",
+      "description": "<p>そのクリーチャーは、失われた装甲板の数に等しいステータスペナルティをACに受ける。</p>"
+    },
+    "Effect: Graceless Domain (Success)": {
+      "name": "効果：優雅さなき領域（成功）/Effect: Graceless Domain (Success)",
+      "description": "<p>最初に《運動》、《軽業》、または《芸能》のスキル判定をロールするとき、あなたは2回ロールし、悪い方の結果を採用しなければならない。</p>"
+    },
+    "Effect: Hobble Pursuit": {
+      "name": "効果：ホブル・パースート/Effect: Hobble Pursuit",
+      "description": "<p>あなたは、自身の移動速度に状況ペナルティを受ける。失敗またはクリティカル失敗の場合、あなたはスロウ1状態となる。</p>"
+    },
+    "Effect: Dueling Dance": {
+      "name": "効果：デュエリング・ダンス/Effect: Dueling Dance",
+      "description": "<p>あなたはACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Glutton's Feast (Aezar)": {
+      "name": "効果：グラトンズ・フィースト（アエザール）/Effect: Glutton's Feast (Aezar)",
+      "description": "<p>あなたは一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Absorb Shock": {
+      "name": "効果：アブソーブ・ショック/Effect: Absorb Shock",
+      "description": "<p>ストームドリンカーは10の一時的ヒットポイントを得て、クイック状態となり、自身の蔓の〈ストライク〉のリーチを5フィート増加させる。</p>"
+    },
+    "Effect: Death Gasp": {
+      "name": "効果：デス・ギャスプ/Effect: Death Gasp",
+      "description": "<p>そのクリーチャーは、アンデッドのトレイトを得て、出血、死の効果、病気、麻痺、毒、睡眠に対する完全耐性を得る。</p>"
+    },
+    "Effect: Hair Snare": {
+      "name": "効果：ヘア・スネア/Effect: Hair Snare",
+      "description": "<p><strong>失敗</strong>あなたは、自身のすべての移動速度に-10フィートの状況ペナルティを受ける。</p>\n<p><strong>クリティカル失敗</strong>あなたは移動不能状態となる。</p>"
+    },
+    "Effect: Con Fuoco": {
+      "name": "効果：コン・フオーコ/Effect: Con Fuoco",
+      "description": "<p>音の拳の〈ストライク〉は、追加の1d10火炎ダメージを与える。</p>"
+    },
+    "Effect: Posse's Edge": {
+      "name": "効果：ポッシーズ・エッジ/Effect: Posse's Edge",
+      "description": "<p>あなたは、イニシアチブ・ロールに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Conduct the Experiment": {
+      "name": "効果：コンダクト・ジ・エクスペリメント/Effect: Conduct the Experiment",
+      "description": "<p>あなたの近接の〈ストライク〉は、マークしたクリーチャーに対して追加の2d8精密ダメージを与える。</p>"
+    },
+    "Effect: Medical Malpractice": {
+      "name": "効果：メディカル・マルプラクティス/Effect: Medical Malpractice",
+      "description": "<p>その外科医の近接の〈ストライク〉は、マークしたクリーチャーに対して追加の精密ダメージを与える。</p>"
+    },
+    "Effect: Stone Flesh (Weakened)": {
+      "name": "効果：ストーン・フレッシュ（弱体化）/Effect: Stone Flesh (Weakened)",
+      "description": "<p>あなたは、物理ダメージへの耐性を失う。</p>"
+    },
+    "Effect: Fetid Fumes": {
+      "name": "効果：フェティッド・フュームズ/Effect: Fetid Fumes",
+      "description": "<p>オーラ内のすべてのものは、煙によって視認困難状態となる。</p>"
+    },
+    "Effect: Gloom Aura": {
+      "name": "効果：グルーム・オーラ/Effect: Gloom Aura",
+      "description": "<p>そのクリーチャーは、感情の効果に抵抗するために行うセーヴィング・スローに-1の状況ペナルティを受ける。</p>"
+    },
+    "Effect: No Fight Fair": {
+      "name": "効果：ノー・ファイト・フェア/Effect: No Fight Fair",
+      "description": "<p>あなたは、自身の移動速度にステータスペナルティを受ける。</p>"
+    },
+    "Effect: Hunted Fear": {
+      "name": "効果：ハンテッド・フィアー/Effect: Hunted Fear",
+      "description": "<p>そのクリーチャーは、道に迷うことを避けるための《生存術》判定に-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Static Field": {
+      "name": "効果：スタティック・フィールド/Effect: Static Field",
+      "description": "<p>植物クリーチャーは5の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Debilitating Sneak Attack": {
+      "name": "効果：デビリテーティング・スニーク・アタック/Effect: Debilitating Sneak Attack",
+      "description": "<p>あなたは、衰弱1状態となるか、自身の移動速度に-10フィートのステータスペナルティを受けるかのいずれかである。</p>"
+    },
+    "Effect: Pallid Curse (Success)": {
+      "name": "効果：パリッド・カース（成功）/Effect: Pallid Curse (Success)",
+      "description": "<p>あなたは不調1状態となり、虚無に対する弱点5を得る。</p>"
+    },
+    "Effect: Inspire Defense (Love Siktempora)": {
+      "name": "効果：インスパイア・ディフェンス（ラヴ・シクテンポラ）/Effect: Inspire Defense (Love Siktempora)",
+      "description": "<p>そのクリーチャーは、ACとセーヴィング・スローへの+2のステータスボーナスと、物理ダメージへの耐性4を得る。</p>",
+      "rules": [
+        {
+          "label": "インスパイア・ディフェンス"
+        }
+      ]
+    },
+    "Effect: Align the Stars": {
+      "name": "効果：アライン・ザ・スターズ/Effect: Align the Stars",
+      "description": "<p>あなたが味方である場合、あなたはACに+2の状況ボーナスを得る。あなたが敵である場合、他のクリーチャーは、あなたに対するダメージロールに+4の状況ボーナスを得る。</p>"
+    },
+    "Effect: On Guard": {
+      "name": "効果：オン・ガード/Effect: On Guard",
+      "description": "<p>あなたはイニシアチブ・ロールに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Thus Always to Tyrants": {
+      "name": "効果：サス・オールウェイズ・トゥ・タイランツ/Effect: Thus Always to Tyrants",
+      "description": "<p><strong>味方</strong>：あなたは、攻撃ロールに+1のステータスボーナスを得る。</p>\n<p><strong>敵</strong>：あなたは、攻撃ロールに-1のペナルティを受ける。</p>",
+      "rules": [
+        {
+          "prompt": "対象を選択"
+        }
+      ]
+    },
+    "Effect: Queen Sorshen's Aid (Aid Ally)": {
+      "name": "効果：クイーン・ソーシェンズ・エイド（エイド・アライ）/Effect: Queen Sorshen's Aid (Aid Ally)",
+      "description": "<p>あなたは、攻撃ロールに+4の状況ボーナスを得る。</p>"
+    },
+    "Effect: Discerning Aura": {
+      "name": "効果：ディサーニング・オーラ/Effect: Discerning Aura",
+      "description": "<p>オーラ内のすべてのアンデッドは青く輝き、半径5フィートに薄暗い光を放つ。</p>"
+    },
+    "Effect: Wreath of Holy Light": {
+      "name": "効果：リース・オブ・ホーリー・ライト/Effect: Wreath of Holy Light",
+      "description": "<p>あなたはホーリーのトレイトを得て、あなたの〈ストライク〉は追加の1d10火炎ダメージを与える。あなたが敵への〈ストライク〉にクリティカル成功した場合、その敵は1d6継続火炎ダメージも受ける。</p>"
+    },
+    "Effect: Blood Soak (Redcap Brigade)": {
+      "name": "効果：ブラッド・ソーク（レッドキャップ・ブリゲード）/Effect: Blood Soak (Redcap Brigade)",
+      "description": "<p>レッドキャップ・ブリゲードは、1分間、ダメージロールにステータスボーナスを得る。このボーナスは、ブラッディ・リーピングに1アクションを費やした場合は+2、2アクションを費やした場合は+6、3アクションを費やした場合は+8である。レッドキャップ・ブリゲードは、ボウル・オーバーとストンプのダメージロールに+4のステータスボーナスを得る。</p>"
+    },
+    "Effect: Inspired Recitation": {
+      "name": "効果：インスパイアード・レシテーション/Effect: Inspired Recitation",
+      "description": "<p>60フィート以内のすべての味方は、1分間、セーヴィング・スローへの+1のステータスボーナスと、10の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Icy Protection": {
+      "name": "効果：アイシー・プロテクション/Effect: Icy Protection",
+      "description": "<p>あなたは冷気への耐性を得る。</p>"
+    },
+    "Effect: Unsettling Attention": {
+      "name": "効果：アンセトリング・アテンション/Effect: Unsettling Attention",
+      "description": "<p><strong>失敗</strong>そのクリーチャーは不安になり、キャンドルミアを含むヘクス内にとどまる限り、恐怖の効果に対するすべてのセーヴに-2のペナルティを受ける。</p>"
+    },
+    "Effect: Lightning Powered": {
+      "name": "効果：ライトニング・パワード/Effect: Lightning Powered",
+      "description": "<p>30フィート以内にいるショック・ゾンビ1体につき、そのショック・ゾンビはファスト・ヒーリング2を得る（最大でファスト・ヒーリング10まで）。</p>"
+    },
+    "Effect: Hollow Grace": {
+      "name": "効果：ホロウ・グレース/Effect: Hollow Grace",
+      "description": "<p>放射内の生きているクリーチャーは、感情と虚無の効果に対するセーヴィング・スローに-1のステータスペナルティを受ける。放射内のアンデッド・クリーチャーは、攻撃ロールとダメージロールへの+1のステータスボーナスと、生命ダメージへの耐性5を得る。</p>"
+    },
+    "Effect: Musk": {
+      "name": "効果：マスク/Effect: Musk",
+      "description": "<p>そのクリーチャーは、《隠密》判定に-2のペナルティを受ける。</p>"
+    },
+    "Effect: Will Not Falter": {
+      "name": "効果：ウィル・ノット・フォールター/Effect: Will Not Falter",
+      "description": "<p>あなたは、攻撃ロールと恐怖に対するセーヴィング・スローに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Liberating Step": {
+      "name": "効果：リベレーティング・ステップ/Effect: Liberating Step",
+      "description": "<p>あなたは、トリガーとなったダメージに対して、すべてのダメージへの耐性10を得る。</p>"
+    },
+    "Effect: Smash Kneecaps": {
+      "name": "効果：スマッシュ・ニーキャップス/Effect: Smash Kneecaps",
+      "description": "<p>そのクリーチャーの移動速度は10フィート減少する。</p>"
+    },
+    "Effect: Root in Place": {
+      "name": "効果：ルート・イン・プレイス/Effect: Root in Place",
+      "description": "<p>あなたの移動速度は0に減少し、あなたはACへの+1の状況ボーナスと、2の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Ironblood Stance": {
+      "name": "効果：アイアンブラッド・スタンス/Effect: Ironblood Stance",
+      "description": "<p>ナカシャは、貫くことのできない鉄の構えに入る。この構えを取っている限り、ナカシャは自身の拳でアイアン・スイープの〈ストライク〉を行うことができ、すべてのダメージへの耐性2を得る。</p>"
+    },
+    "Effect: Vainglorious Whispers": {
+      "name": "効果：ヴェイングローリアス・ウィスパーズ/Effect: Vainglorious Whispers",
+      "description": "<p>あなたは、恐怖の効果に対するセーヴィング・スローに+2のステータスボーナスを得て、攻撃ロールとスキル判定に-2のペナルティを受ける。</p>"
+    },
+    "Effect: Witchflame (Success)": {
+      "name": "効果：ウィッチフレイム（成功）/Effect: Witchflame (Success)",
+      "description": "<p>あなたは火炎に対する弱点5を得る。</p>"
+    },
+    "Effect: Competitive Taunt": {
+      "name": "効果：コンペティティブ・トーント/Effect: Competitive Taunt",
+      "description": "<p>あなたは、自身の挑発によって無防備状態となったクリーチャーに対するダメージに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Remove Face": {
+      "name": "効果：リムーブ・フェイス/Effect: Remove Face",
+      "description": "<p>そのクリーチャーは、魅力判定と魅力に基づくスキル判定に、永続的な-4のステータスペナルティを受ける。このペナルティは、犠牲者が自身の顔を取り戻し、それに@UUID[Compendium.pf2e.spells-srd.Item.SnaLVgxZ9ryUFmUr]{レストレーション}の呪文が発動された場合にのみ取り除くことができる。</p>"
+    },
+    "Effect: Energy Ward": {
+      "name": "効果：エナジー・ウォード/Effect: Energy Ward",
+      "description": "<p>カスケーダーは、トリガーとなったダメージへの耐性15を得て、このアビリティから得た他の耐性をすべて置き換える。また、カスケーダーの近接の〈ストライク〉は、この種別の追加の4d10ダメージを与える。</p>"
+    },
+    "Effect: Sanguine Rain": {
+      "name": "効果：サングイン・レイン/Effect: Sanguine Rain",
+      "description": "<p>血を摂取することで恩恵を受けるクリーチャー（ブラッドシーカーやヴァンパイアなど）は、範囲内にいる間、ファスト・ヒーリング10を得る。</p>"
+    },
+    "Effect: Murderous Rhapsody": {
+      "name": "効果：マーダラス・ラプソディ/Effect: Murderous Rhapsody",
+      "description": "<p>あなたは10の一時的ヒットポイントを得て、この一時的ヒットポイントを持っている限りクイック状態となる。</p>"
+    },
+    "Effect: Weeping Aura": {
+      "name": "効果：ウィーピング・オーラ/Effect: Weeping Aura",
+      "description": "<p>あなたは、〈位置を定める〉ための《生存術》判定にステータスペナルティを受ける。</p>"
+    },
+    "Effect: Paired Spikes": {
+      "name": "効果：ペアード・スパイクス/Effect: Paired Spikes",
+      "description": "<p>そのクリーチャーは、電撃ダメージに対する弱点15を得る。</p>"
+    },
+    "Effect: Don Mask": {
+      "name": "効果：ドン・マスク/Effect: Don Mask",
+      "description": "<p>そのママーは、プライマルの恩恵を得る：</p><ul><li><strong>ファイアリー・アッカロック</strong>ママーの近接の〈ストライク〉は、追加の2d6火炎ダメージを与える。</li><li><strong>ハジ・ゼファーボーン</strong>ママーは、20フィートの飛行移動速度を得る。</li><li><strong>キング・オブ・ストームズ</strong>ママーは、自身の尾でのみ使用できるリアクティブ・ストライクのリアクションを得る。</li><li><strong>ネセック、ザ・ウェーブ・ダンサー</strong>ママーの爪の〈ストライク〉は、追加の2d4継続出血ダメージを与える。</li><li><strong>ザロック、フー・ワズ・コールド・トゥ・ブラック・ハーバー</strong>ママーは、自身の陸上移動速度と水泳移動速度に+10フィートのステータスボーナスを得る。</li></ul>"
+    },
+    "Effect: Living Shields": {
+      "name": "効果：リビング・シールズ/Effect: Living Shields",
+      "description": "<p>あなたはACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Deceptive Heads": {
+      "name": "効果：ディセプティブ・ヘッズ/Effect: Deceptive Heads",
+      "description": "<p>ティラフディルが現在持っている偽りの頭の数。</p>"
+    },
+    "Effect: Rope Snare": {
+      "name": "効果：ロープ・スネア/Effect: Rope Snare",
+      "description": "<p>そのクリーチャーは、移動速度に10フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Sic 'Em!": {
+      "name": "効果：シック・エム！/Effect: Sic 'Em!",
+      "description": "<p>あなたは、攻撃ロールに+1のステータスボーナス、ダメージロールに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Wolf Shape": {
+      "name": "効果：ウルフ・シェイプ/Effect: Wolf Shape",
+      "description": "<p>そのバーゲストは移動速度40を得て、その顎は@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.BCLvAx4Pz4MLa2pu]{ノックダウン}を得る。</p>"
+    },
+    "Effect: Heartening Aura": {
+      "name": "効果：ハートニング・オーラ/Effect: Heartening Aura",
+      "description": "<p>あなたは、攻撃ロールとダメージロールにステータスボーナスを得る。絆を結んだコンパニオンは、ファスト・ヒーリングも得る。</p>"
+    },
+    "Effect: Utter Despair": {
+      "name": "効果：アッター・ディスペア/Effect: Utter Despair",
+      "description": "<p>生きているクリーチャーは、アター・ディスペアのオーラ内にいる間、恐れている2状態となる。それらのクリーチャーは、その範囲内にいる間はこの恐怖から自然に回復することができないが、範囲を離れると即座に恐れている状態でなくなる。</p>"
+    },
+    "Effect: Eldritch Interference (Critical Success)": {
+      "name": "効果：エルドリッチ・インターフィアランス（クリティカル成功）/Effect: Eldritch Interference (Critical Success)",
+      "description": "<p><strong>クリティカル成功</strong>ダメージを与えるかヒットポイントを回復する〈呪文の発動〉を行うとき、あなたは、その呪文のダメージまたは治癒に、呪文のランクに等しいステータスボーナスを得る。</p>"
+    },
+    "Effect: Magnificent…!": {
+      "name": "効果：マグニフィセント……！/Effect: Magnificent…!",
+      "description": "<p>あなたは、マークしたクリーチャーに対する攻撃ロールとダメージロールに+1のステータスボーナスを得る。</p>\n<p>発生源は、そのクリーチャーに命中した武器の〈ストライク〉と素手の〈ストライク〉で、追加の3d6精密ダメージを与える。</p>"
+    },
+    "Effect: Riddle Lover": {
+      "name": "効果：リドル・ラヴァー/Effect: Riddle Lover",
+      "description": "<p>あなたは、ポルドニツァの呪文とサンストローク・ヘイズのオーラに対するセーヴに、ステータスボーナスまたはステータスペナルティを受ける。</p>"
+    },
+    "Effect: Fog of Chance": {
+      "name": "効果：フォグ・オブ・チャンス/Effect: Fog of Chance",
+      "description": "<ul><li><p><strong>幸運</strong>最初に攻撃ロールまたはスキル判定を試みるとき、あなたは2回ロールし、良い方の結果を使用する。</p></li><li><p><strong>不運</strong>最初に攻撃ロールまたはスキル判定を試みるとき、あなたは2回ロールし、悪い方の結果を使用しなければならない。</p></li></ul>"
+    },
+    "Effect: Dragonhide": {
+      "name": "効果：ドラゴンハイド/Effect: Dragonhide",
+      "description": "<p>あなたはACに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Soul Crush (Healing)": {
+      "name": "効果：ソウル・クラッシュ（治癒）/Effect: Soul Crush (Healing)",
+      "description": "<p>そのサナデーモンは、1分間ファスト・ヒーリング15を得る。</p>"
+    },
+    "Effect: Fed by Metal": {
+      "name": "効果：フェッド・バイ・メタル/Effect: Fed by Metal",
+      "description": "<p>あなたは、ACにアイテムボーナスを得る。</p>"
+    },
+    "Effect: Blood Wake": {
+      "name": "効果：ブラッド・ウェイク/Effect: Blood Wake",
+      "description": "<p>あなたは、恐れている2状態（クリティカル失敗の場合は恐れている4状態）かつスタン1状態となり、〈水泳〉のための《運動》判定に-4のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Hamstring": {
+      "name": "効果：ハムストリング/Effect: Hamstring",
+      "description": "<p>対象は、自身の移動速度に-10フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Knowledge from the Stars": {
+      "name": "効果：ナレッジ・フロム・ザ・スターズ/Effect: Knowledge from the Stars",
+      "description": "<p>d20を1つロールする。あなたは、判定またはセーヴィング・スローを行う代わりに、そのロールの結果を使用できる。</p>"
+    },
+    "Effect: Reflective Arrows (Penalty)": {
+      "name": "効果：リフレクティブ・アローズ（ペナルティ）/Effect: Reflective Arrows (Penalty)",
+      "description": "<p>あなたは、リフレクティブ・アローズのセーヴに-1の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Aura of Command": {
+      "name": "効果：オーラ・オブ・コマンド/Effect: Aura of Command",
+      "description": "<p>あなたは、自身の攻撃ロールに+1のステータスボーナス、自身の意志セーヴに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Littler": {
+      "name": "効果：リトラー/Effect: Littler",
+      "description": "<p>あなたは超小型サイズになる。あなたのリーチは0フィートに変わる。クリティカル失敗の場合、あなたは衰弱2状態にもなる。</p>"
+    },
+    "Effect: Consume Fear": {
+      "name": "効果：コンシューム・フィアー/Effect: Consume Fear",
+      "description": "<p>あなたは一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Infected Silver": {
+      "name": "効果：インフェクテッド・シルバー/Effect: Infected Silver",
+      "description": "<p>あなたはぎこちない1状態となり、ニンドルが作り出した精神の効果に対するすべてのセーヴィング・スローに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Runic Resistance": {
+      "name": "効果：ルーニック・レジスタンス/Effect: Runic Resistance",
+      "description": "<p>そのクリーチャーは、1つのダメージ種別への耐性5を得る。</p>"
+    },
+    "Effect: Vicious Bluster": {
+      "name": "効果：ヴィシャス・ブラスター/Effect: Vicious Bluster",
+      "description": "<p>ガルガルセズルが敵を@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizes}ことに成功したとき、ガルガルセズルは、1分間持続する1d6の一時的ヒットポイント（クリティカル成功の場合は2d6）を得る。</p>"
+    },
+    "Effect: Lasting Debilitating Strike": {
+      "name": "効果：ラスティング・デビリテーティング・ストライク/Effect: Lasting Debilitating Strike",
+      "description": "<p>あなたは、自身の移動速度に-10フィートのステータスペナルティを受けるか、衰弱1状態となるかのいずれかである。</p>"
+    },
+    "Effect: Lightning Catcher": {
+      "name": "効果：ライトニング・キャッチャー/Effect: Lightning Catcher",
+      "description": "<p>あなたの偽足の〈ストライク〉は、追加の1d6電撃ダメージを与える。</p>"
+    },
+    "Effect: Sage's Analysis": {
+      "name": "効果：セージズ・アナリシス/Effect: Sage's Analysis",
+      "description": "<p>あなたは、マークしたクリーチャーに対する攻撃ロールとACに+2の状況ボーナスを得て、武器攻撃でそのクリーチャーに追加の2d6ダメージを与える。</p>"
+    },
+    "Effect: Smeltable": {
+      "name": "効果：スメルタブル/Effect: Smeltable",
+      "description": "<p>あなたは、自身の移動速度に-10フィートのステータスペナルティを受け、あなたの〈ストライク〉は追加の1d6火炎ダメージを与える。また、あなたは、斬撃ダメージに対する弱点と電撃ダメージへの耐性を失う。</p>"
+    },
+    "Effect: Ganzi Resistance": {
+      "name": "効果：ガンジ・レジスタンス/Effect: Ganzi Resistance",
+      "description": "<p>そのクリーチャーは、特定のクリーチャーに応じた値の、酸、電撃、音波のいずれか（毎日無作為に選択）への耐性を得る。</p>"
+    },
+    "Effect: Calming Bioluminescence": {
+      "name": "効果：カーミング・バイオルミネセンス/Effect: Calming Bioluminescence",
+      "description": "<p>そのクリーチャーは、感情の効果に対するセーヴィング・スローに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Feast on Fear": {
+      "name": "効果：フィースト・オン・フィアー/Effect: Feast on Fear",
+      "description": "<p>あなたが発生源である場合、あなたは自身の移動速度にステータスボーナスを得る。それ以外の場合、あなたは自身の移動速度にステータスペナルティを受ける。</p>"
+    },
+    "Effect: Choose Weakness": {
+      "name": "効果：チューズ・ウィークネス/Effect: Choose Weakness",
+      "description": "<p>そのガエルは、自身のグレートソードと光線が与える元素ダメージを、酸、冷気、電撃、火炎、音波のいずれかに変更する。</p>\n<p>また、そのガエルは、自身のエネルギーへの耐性を、これらのエネルギー種別のいずれかに変更できる（これは、攻撃のものとは異なる種別でもよい）。</p>"
+    },
+    "Effect: Defensive Assault": {
+      "name": "効果：ディフェンシブ・アサルト/Effect: Defensive Assault",
+      "description": "<p>そのクリーチャーは、防御に使用している武器に応じて、ACに状況ボーナスを得る。</p>"
+    },
+    "Effect: Beguiling Presence": {
+      "name": "効果：ビガイリング・プレゼンス/Effect: Beguiling Presence",
+      "description": "<p>範囲内にいて、そのコーティザンを観察できるクリーチャーは、コーティザンが自身に〈要請する〉を行おうとする試みに対する意志DCに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Natural Disguise": {
+      "name": "効果：ナチュラル・ディスガイズ/Effect: Natural Disguise",
+      "description": "<p>あなたは、自然環境にいる間、自身の次の日課の準備まで、または変装が台無しになるまでの、いずれか早い方まで、《隠密》判定に+2のアイテムボーナスを得る。</p>"
+    },
+    "Effect: Reef Armor": {
+      "name": "効果：リーフ・アーマー/Effect: Reef Armor",
+      "description": "<p>あなたは、50の一時的ヒットポイントと、刺突および斬撃ダメージへの耐性10を得る。</p>"
+    },
+    "Effect: Aura of Growth": {
+      "name": "効果：オーラ・オブ・グロース/Effect: Aura of Growth",
+      "description": "<p>他の植物クリーチャーは、範囲内にいる間、ファスト・ヒーリング20を得る。</p>"
+    },
+    "Effect: Phytohydra Heads": {
+      "name": "効果：ファイトハイドラ・ヘッズ/Effect: Phytohydra Heads",
+      "description": "<p>ヒドラが現在持っている頭の数。</p>"
+    },
+    "Effect: Call to Halt (Success)": {
+      "name": "効果：コール・トゥ・ホールト（成功）/Effect: Call to Halt (Success)",
+      "description": "<p>対象は、1分間、自身のすべての移動速度に-10フィートのペナルティを受ける。</p>"
+    },
+    "Effect: Cloud of Allergens": {
+      "name": "効果：クラウド・オブ・アレルゲンズ/Effect: Cloud of Allergens",
+      "description": "<p>あなたは、雲の中にいる間、精神集中のトレイトを持つスキル判定と、すべての《知覚》判定に-1の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Bark Orders (Hold Sergeant)": {
+      "name": "効果：バーク・オーダーズ（ホールド・サージェント）/Effect: Bark Orders (Hold Sergeant)",
+      "description": "<p>あなたは、攻撃ロールとダメージロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Towering Stance (Disbelieved)": {
+      "name": "効果：タワリング・スタンス（看破）/Effect: Towering Stance (Disbelieved)",
+      "description": "<p>そのクリーチャーは中型になる。</p>"
+    },
+    "Effect: Perfect Formation": {
+      "name": "効果：パーフェクト・フォーメーション/Effect: Perfect Formation",
+      "description": "<p>そのトループは、ACに+2のアイテムボーナス、反応セーヴに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Owe Money": {
+      "name": "効果：オウ・マネー/Effect: Owe Money",
+      "description": "<p>あなたは借金をしている。</p>"
+    },
+    "Effect: Monologue": {
+      "name": "効果：モノローグ/Effect: Monologue",
+      "description": "<p>あなたは、意志セーヴに+1のステータスボーナス、自身の呪文のダメージロールに+2のステータスボーナスを得る。あなたがこのアクションを再び行うたびに、これらのボーナスはそれぞれ1と2増加する。</p>"
+    },
+    "Effect: Hurl Net": {
+      "name": "効果：ハール・ネット/Effect: Hurl Net",
+      "description": "<p>命中した場合、あなたは無防備状態となり、自身の移動速度に-10フィートの状況ペナルティを受ける。クリティカルヒットの場合、あなたは代わりに拘束されている状態となる。</p>"
+    },
+    "Effect: Unbelievable Connection": {
+      "name": "効果：アンビリーバブル・コネクション/Effect: Unbelievable Connection",
+      "description": "<p>マークしたクリーチャーは、混濁状態でなくなるまで、あなたの攻撃に対して無防備状態となる。</p>"
+    },
+    "Effect: Bogwid Fever": {
+      "name": "効果：ボグウィド・フィーバー/Effect: Bogwid Fever",
+      "description": "<p>あなたは衰弱状態となり、継続出血ダメージから回復するためのDCは、病気の段階に応じて増加する。</p>"
+    },
+    "Effect: Consume Organ": {
+      "name": "効果：コンシューム・オーガン/Effect: Consume Organ",
+      "description": "<p>そのクリーチャーは、15の一時的ヒットポイントと、攻撃ロールとダメージロールへの+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Imbue Righteousness": {
+      "name": "効果：インビュー・ライチャスネス/Effect: Imbue Righteousness",
+      "description": "<p>その武器によるあなたの〈ストライク〉は、ホーリーのトレイトを得て、アンホーリーのクリーチャーに追加の1d6スピリットダメージを与える。</p>"
+    },
+    "Effect: Praise Adachros": {
+      "name": "効果：プレイズ・アダクロス/Effect: Praise Adachros",
+      "description": "<p>そのクリーチャーは、攻撃ロール、《知覚》判定、セーヴィング・スロー、スキル判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Sylvan Wine": {
+      "name": "効果：シルヴァン・ワイン/Effect: Sylvan Wine",
+      "description": "<p>そのクリーチャーは、意志セーヴに+1のアイテムボーナス、恐怖の効果に対する意志セーヴに+3のアイテムボーナスを得る。</p>"
+    },
+    "Effect: Toxic Effluvium": {
+      "name": "効果：有毒な流出物/Effect: Toxic Effluvium",
+      "description": "<p>カンカーの近接の〈ストライク〉は、追加の2d6毒ダメージを与える。</p>"
+    },
+    "Effect: Hypnotic Stare": {
+      "name": "効果：ヒプノティック・ステア/Effect: Hypnotic Stare",
+      "description": "<p>その対象は、意志セーヴィング・スローに-2のペナルティを受ける。</p>"
+    },
+    "Effect: Hellfire Hydra Heads": {
+      "name": "効果：ヘルファイア・ハイドラ・ヘッズ/Effect: Hellfire Hydra Heads",
+      "description": "<p>ヘルファイア・ハイドラが現在持っている頭の数。</p>"
+    },
+    "Effect: Curl Up": {
+      "name": "効果：カール・アップ/Effect: Curl Up",
+      "description": "<p>そのクリーチャーは、ACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Partial Armor": {
+      "name": "効果：パーシャル・アーマー/Effect: Partial Armor",
+      "description": "<p>一時的な効果</p>\n<p>遠隔武器またはリーチ武器で行う〈ストライク〉は、マーガクに対する攻撃ロールに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Ectoplasmic Form (Physical)": {
+      "name": "効果：エクトプラズミック・フォーム（物質）/Effect: Ectoplasmic Form (Physical)",
+      "description": "<p>そのクリーチャーは、非実体のトレイト、精密ダメージに対する完全耐性、すべての耐性を失う。そのクリーチャーは、特定のクリーチャーに応じた一時的ヒットポイントと増加したアーマークラスを得て、その顎の〈ストライク〉は負のダメージの代わりに刺突ダメージを、爪の〈ストライク〉は斬撃ダメージを与える。</p>"
+    },
+    "Effect: Symbol of Loyalty": {
+      "name": "効果：シンボル・オブ・ロイヤルティ/Effect: Symbol of Loyalty",
+      "description": "<p>オーラ内にいる、14レベル以下で、グランド・インクイジターの大義に忠実な味方は、意志セーヴに+3のステータスボーナスを得る。</p>"
+    },
+    "Effect: Filth Wave": {
+      "name": "効果：フィルス・ウェーブ/Effect: Filth Wave",
+      "description": "<p>あなたは、自身の移動速度にペナルティを受ける。</p>"
+    },
+    "Effect: Aura of Misfortune": {
+      "name": "効果：オーラ・オブ・ミスフォーチュン/Effect: Aura of Misfortune",
+      "description": "<p>生きているクリーチャーは、すべてのd20ロールを2回ロールし、低い方の結果を使用しなければならない。</p>"
+    },
+    "Effect: Devour Soul": {
+      "name": "効果：ディバウア・ソウル/Effect: Devour Soul",
+      "description": "<p>そのクリーチャーは、10の一時的ヒットポイントと、攻撃ロールとダメージロールへの+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Bully the Bully (Critical Failure)": {
+      "name": "効果：ブリー・ザ・ブリー（クリティカル失敗）/Effect: Bully the Bully (Critical Failure)",
+      "description": "<p>あなたは、マークしたクリーチャーに対するすべてのダメージロールに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Curse the Intruders": {
+      "name": "効果：カース・ジ・イントルーダーズ/Effect: Curse the Intruders",
+      "description": "<p>あなたは、頑健セーヴに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Tail Lash": {
+      "name": "効果：テール・ラッシュ/Effect: Tail Lash",
+      "description": "<p>あなたは、トリガーとなったロールに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Matting Paint": {
+      "name": "効果：マティング・ペイント/Effect: Matting Paint",
+      "description": "<p>あなたはぎこちない1状態となり、自身の移動速度に-5フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Distracting Whisper": {
+      "name": "効果：ディストラクティング・ウィスパー/Effect: Distracting Whisper",
+      "description": "<p>あなたは、自身の攻撃に-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Wrath of Fate": {
+      "name": "効果：ラス・オブ・フェイト/Effect: Wrath of Fate",
+      "description": "<p>影響を受けたクリーチャーは、攻撃、セーヴィング・スロー、またはスキル判定を試みるときに、2回ロールして低い方の結果を採用することを選択できる。その後、この効果は終了する。</p>"
+    },
+    "Effect: Guard Charge": {
+      "name": "効果：ガード・チャージ/Effect: Guard Charge",
+      "description": "<p>あなたは、ヴァイキング・ガードに隣接しているとき、自身のAC、反応セーヴ、恐怖に対するセーヴに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Drunken Stumble": {
+      "name": "効果：ドランクン・スタンブル/Effect: Drunken Stumble",
+      "description": "<p>あなたは、1ラウンドの間、ACに-1の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Riding Zogototaru": {
+      "name": "効果：ライディング・ゾゴトタル/Effect: Riding Zogototaru",
+      "description": "<p>あなたは、ゾゴトタルのスラッシングに対する自身の反応セーヴに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Crush of Hundreds": {
+      "name": "効果：クラッシュ・オブ・ハンドレッズ/Effect: Crush of Hundreds",
+      "description": "<p>そのクリーチャーは、すべての移動速度に-10フィートのペナルティを受ける。</p>"
+    },
+    "Effect: Rapid Evolution - Energy Gland": {
+      "name": "効果：ラピッド・エボリューション - エナジー・グランド/Effect: Rapid Evolution - Energy Gland",
+      "description": "<p>そのクリーチャーは、トリガーとなった種別に対応するエネルギーダメージへの耐性を得る。</p>"
+    },
+    "Effect: Read the Stars (Critical Success)": {
+      "name": "効果：リード・ザ・スターズ（クリティカル成功）/Effect: Read the Stars (Critical Success)",
+      "description": "<p>そのクリーチャーは、セーヴィング・スローに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Warning Hoot": {
+      "name": "効果：ウォーニング・フート/Effect: Warning Hoot",
+      "description": "<p>対象は、自身のイニシアチブ・ロールに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Diplomatic Immunity": {
+      "name": "効果：ディプロマティック・イミュニティ/Effect: Diplomatic Immunity",
+      "description": "<p>攻撃者は、自身の攻撃が中断されたかどうかにかかわらず、ディプロマティック・イミュニティが続く間、使節の味方からのすべてのダメージに対する弱点2を得る。</p>"
+    },
+    "Effect: Through Bog, Through Bush, Through Brake, Through Briar": {
+      "name": "効果：スルー・ボグ、スルー・ブッシュ、スルー・ブレーク、スルー・ブライアー/Effect: Through Bog, Through Bush, Through Brake, Through Briar",
+      "description": "<p>あなたは60フィートのオーラを放つ。</p>"
+    },
+    "Effect: Soul-Wrenching Warbling": {
+      "name": "効果：ソウルレンチング・ウォーブリング/Effect: Soul-Wrenching Warbling",
+      "description": "<p>あなたは、スピリットダメージに対する弱点5を得る。</p>"
+    },
+    "Effect: Aura of Vitality": {
+      "name": "効果：オーラ・オブ・バイタリティ/Effect: Aura of Vitality",
+      "description": "<p>モヴァニック・デーヴァのオーラ内の味方は、すべてのセーヴィング・スローへの+1のステータスボーナスと、生命および虚無ダメージへの耐性10を得て、次元界の生命力と虚無のトレイトの効果によって害を受けない。オーラ内にいる12レベル以下の動物は、支配されているか、その他の方法で攻撃を強いられない限り、モヴァニック・デーヴァやその味方を攻撃しない。</p>"
+    },
+    "Effect: Regression": {
+      "name": "効果：リグレッション/Effect: Regression",
+      "description": "<p>そのクリーチャーはサイズが1段階縮小し、対象の、エキスパート以上のすべての習熟度は訓練済みに減少する。</p>"
+    },
+    "Effect: Whirlwind Form": {
+      "name": "効果：ワールウィンド・フォーム/Effect: Whirlwind Form",
+      "description": "<p>そのクリーチャーは、物理ダメージへの耐性10を得る。</p>"
+    },
+    "Effect: Aura of Sophistry (Weakness)": {
+      "name": "効果：オーラ・オブ・ソフィストリー（弱点）/Effect: Aura of Sophistry (Weakness)",
+      "description": "<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となり、精神ダメージに対する弱点4を得る。</p>"
+    },
+    "Effect: Nanite Surge (Glow)": {
+      "name": "効果：ナナイト・サージ（輝き）/Effect: Nanite Surge (Glow)",
+      "description": "<p>そのクリーチャーは、10フィートの放射内に薄暗い光を放つ。</p>"
+    },
+    "Effect: All Are One": {
+      "name": "効果：オール・アー・ワン/Effect: All Are One",
+      "description": "<p>バイオルミネセント・メイルストロムの範囲と、その触手の〈ストライク〉のリーチは、最大で追加の30フィートまで、10フィート増加する。</p>"
+    },
+    "Effect: Tactical Command": {
+      "name": "効果：タクティカル・コマンド/Effect: Tactical Command",
+      "description": "<p>ベテランの貴族が、そのクリーチャーまたはそのクリーチャーが属する組織を以前に相手にしたことがある場合、ベテランの貴族が苦労して得た戦術的な助言を与えるため、そのクリーチャーは自身の〈ストライク〉に+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Dirty Bomb (Critical Failure)": {
+      "name": "効果：ダーティ・ボム（クリティカル失敗）/Effect: Dirty Bomb (Critical Failure)",
+      "description": "<p>そのクリーチャーは、ケミストのクルード・ボムに対する頑健セーヴに-3の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Evoke Fault": {
+      "name": "効果：イボーク・フォールト/Effect: Evoke Fault",
+      "description": "<p>ブラクナップは、その対象に対する次の〈ストライク〉の攻撃ロールに+1のステータスボーナスを得て、その〈ストライク〉は追加の1d6精密ダメージを与える。</p>"
+    },
+    "Effect: Aura of Protection (Solar)": {
+      "name": "効果：オーラ・オブ・プロテクション（ソーラー）/Effect: Aura of Protection (Solar)",
+      "description": "<p>ソーラーのオーラ内の味方は、悪属性のクリーチャーに対するACに+2のステータスボーナス、悪属性のクリーチャーの効果に対するセーヴに+2のステータスボーナスを得る。このボーナスは、悪属性のクリーチャーによる支配と、召喚された悪属性のクリーチャーによる攻撃に対しては+4に増加する。</p>"
+    },
+    "Effect: Devour Soul (Victim Level 15 or Higher)": {
+      "name": "効果：デバウアー・ソウル（犠牲者が15レベル以上）/Effect: Devour Soul (Victim Level 15 or Higher)",
+      "description": "<p>そのクリーチャーは、10の一時的ヒットポイントと、攻撃ロールとダメージロールへの+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Chemical Fertilizer": {
+      "name": "効果：ケミカル・ファーティライザー/Effect: Chemical Fertilizer",
+      "description": "<p>自身の次のターンの終了時まで、自身の移動速度に+15フィートのステータスボーナスを得る。</p>"
+    },
+    "Effect: Lost Red Cap": {
+      "name": "効果：ロスト・レッド・キャップ/Effect: Lost Red Cap",
+      "description": "<p>そのクリーチャーは、自身のダメージロールに-4のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Electricity Absorption": {
+      "name": "効果：エレクトリシティ・アブソープション/Effect: Electricity Absorption",
+      "description": "<p>電撃ダメージを受けた後、ショック・ゾンビは通常のスロウ1状態でなくなり、リアクションを使用する能力を得て、自身の移動速度に+10フィートのステータスボーナスを得る。</p>"
+    },
+    "Effect: Commanding Aura": {
+      "name": "効果：コマンディング・オーラ/Effect: Commanding Aura",
+      "description": "<p>あなたは8の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Revert Form": {
+      "name": "効果：リバート・フォーム/Effect: Revert Form",
+      "description": "<p>そのクリーチャーは、攻撃ロール、ダメージロール、セーヴィング・スロー、スキル判定に+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Keeper's Ward": {
+      "name": "効果：キーパーズ・ウォード/Effect: Keeper's Ward",
+      "description": "<p>あなたは、魔法の効果に対するセーヴに+1のステータスボーナスを得る。その効果が水棲のクリーチャーによるものである場合、ボーナスは+2に増加する。</p>"
+    },
+    "Effect: Blood Frenzy": {
+      "name": "効果：ブラッド・フレンジー/Effect: Blood Frenzy",
+      "description": "<p>そのクリーチャーは、特定のクリーチャーに応じた一時的ヒットポイントとその他の効果を得る。</p>"
+    },
+    "Effect: Fiery Rhetoric": {
+      "name": "効果：ファイアリー・レトリック/Effect: Fiery Rhetoric",
+      "description": "<p>あなたは、《知覚》と意志セーヴに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Fan Bolt": {
+      "name": "効果：ファン・ボルト/Effect: Fan Bolt",
+      "description": "<p>そのクリーチャーは、自身の水泳移動速度に-10フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Miasma": {
+      "name": "効果：ミアズマ/Effect: Miasma",
+      "description": "<p>ミアズマの中のあらゆるクリーチャーは視認困難状態となり、他のクリーチャーを視認困難状態として扱う。</p>"
+    },
+    "Effect: Curse of Frost": {
+      "name": "効果：カース・オブ・フロスト/Effect: Curse of Frost",
+      "description": "<p>あなたは、冷気に対する弱点15を得る。</p>"
+    },
+    "Effect: Soul Siphon": {
+      "name": "効果：ソウル・サイフォン/Effect: Soul Siphon",
+      "description": "<p>そのクリーチャーは、5の一時的ヒットポイントと、攻撃ロールとダメージロールへの+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Forgiven Defaced Naiad Queen's Thanks": {
+      "name": "効果：許されたディフェイスト・ナイアド・クイーンズ・サンクス/Effect: Forgiven Defaced Naiad Queen's Thanks",
+      "description": "<p>あなたは、《専門知識》判定と恐怖の効果に対するセーヴに+3のステータスボーナスを得る。</p>"
+    },
+    "Effect: Inspiring Display": {
+      "name": "効果：インスパイアリング・ディスプレイ/Effect: Inspiring Display",
+      "description": "<p>その対象は、ケイバーン・メイジの次のターンの開始時まで持続する4の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Curse Trespassers": {
+      "name": "効果：カース・トレスパッサーズ/Effect: Curse Trespassers",
+      "description": "<p>あなたは、意志セーヴに-2のペナルティを受ける。</p>"
+    },
+    "Effect: Eldritch Interference (Failure)": {
+      "name": "効果：エルドリッチ・インターフィアランス（失敗）/Effect: Eldritch Interference (Failure)",
+      "description": "<p><strong>失敗</strong>ダメージを与えるかヒットポイントを回復する〈呪文の発動〉を行うとき、あなたは、その呪文のダメージまたは治癒に、呪文のランクに等しいステータスペナルティを受ける。</p>"
+    },
+    "Effect: Soul Roar (Ally)": {
+      "name": "効果：ソウル・ロアー（味方）/Effect: Soul Roar (Ally)",
+      "description": "<p>あなたは、発生元のレベルに等しい一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Kharna's Blessing": {
+      "name": "効果：カーナズ・ブレッシング/Effect: Kharna's Blessing"
+    },
+    "Effect: Bone Dance": {
+      "name": "効果：ボーン・ダンス/Effect: Bone Dance",
+      "description": "<p>あなたは、ボイド・ヒーリングと、トリガーとなった攻撃または呪文に対する、すべてのダメージ（フォース、ゴースト・タッチ、スピリット、生命力を除く）への耐性5を得る。</p>"
+    },
+    "Effect: Stab it! Stab it! Stab it!": {
+      "name": "効果：スタブ・イット！　スタブ・イット！　スタブ・イット！/Effect: Stab it! Stab it! Stab it!",
+      "description": "<p>マークした対象に対するあなたの攻撃は、追加のダメージダイス1個分のダメージを与える。</p>"
+    },
+    "Effect: Lunar Blaze": {
+      "name": "効果：ルナー・ブレイズ/Effect: Lunar Blaze",
+      "description": "<p>ディスカは火炎ダメージに対する完全耐性を得て、その近接の〈ストライク〉は追加の1d6継続火炎ダメージを与える。</p>"
+    },
+    "Effect: Overdrive Engine": {
+      "name": "効果：オーバードライブ・エンジン/Effect: Overdrive Engine",
+      "description": "<p>レジナルドは、200の一時的ヒットポイント、移動速度への+15フィートのステータスボーナス、近接攻撃ロールへの+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Raise Defenses": {
+      "name": "効果：レイズ・ディフェンシズ/Effect: Raise Defenses",
+      "description": "<p>あなたは、ACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Interest is Due!": {
+      "name": "効果：インタレスト・イズ・デュー！/Effect: Interest is Due!",
+      "description": "<p>あなたの〈ストライク〉は、追加の1d6精神ダメージを与える。</p>"
+    },
+    "Effect: Infectious Aura": {
+      "name": "効果：インフェクシャス・オーラ/Effect: Infectious Aura",
+      "description": "<p>あなたは、病気に対するセーヴに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Harness Wickedness": {
+      "name": "効果：ハーネス・ウィキッドネス/Effect: Harness Wickedness",
+      "description": "<p>あなたの〈ストライク〉は、追加のダメージダイス1個分のダメージを与え、アンホーリーのトレイトを得る。また、あなたは、10の一時的ヒットポイント、移動速度への+5フィートのステータスボーナス、ホーリーに対する弱点5を得る。</p>"
+    },
+    "Effect: Assimilate Lava": {
+      "name": "効果：アシミレート・ラヴァ/Effect: Assimilate Lava",
+      "description": "<p>溶岩またはマグマに身を沈めたオブシディアン・ゴーレムは、それらからダメージを受けず、沈んでいる限り、スロウ2状態となり、ファスト・ヒーリング15を得る。</p>"
+    },
+    "Effect: Under Command": {
+      "name": "効果：アンダー・コマンド/Effect: Under Command",
+      "description": "<p>あなたは、衛兵隊長に指揮されている。</p>"
+    },
+    "Effect: Caustic Mucus": {
+      "name": "効果：コースティック・ミューカス/Effect: Caustic Mucus",
+      "description": "<p>そのクリーチャーは、自身の移動速度に-5フィートのステータスペナルティを受ける。この移動速度の減少は、継続酸ダメージとともに終了する。</p>"
+    },
+    "Effect: Stink Sap": {
+      "name": "効果：スティンク・サップ/Effect: Stink Sap",
+      "description": "<p>樹液にまみれたクリーチャーとその装備は、ひどい臭いがする。オーラ内のクリーチャーは、@Check[fortitude|dc:16]セーヴを試みなければならない。失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となり、クリティカル失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態にもなる。オーラ内にいる間、そのクリーチャーは、不調状態から回復するためのセーヴに-2の状況ペナルティを受ける。セーヴに成功したクリーチャーは、1分間、スティンク・サップに対する完全耐性を持つ。クリーチャーは、探索モードではこの効果に対するセーヴを行わず、一時的な完全耐性も得ないが、スティンク・サップが付着したクリーチャーは、遭遇モードでイニシアチブをロールするときに、自分自身のオーラに対してロールしなければならない。この樹液は10時間後に消える。石鹸と水で樹液をこすり落とすことに10分間を費やすと、持続時間が1時間減少する。</p>"
+    },
+    "Effect: Instinctual Tinker (Critical Success)": {
+      "name": "効果：インスティンクチュアル・ティンカー（クリティカル成功）/Effect: Instinctual Tinker (Critical Success)",
+      "description": "<p>そのクリーチャーは、攻撃ロールに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Inspiring Presence (Empyreal Dragon)": {
+      "name": "効果：インスパイアリング・プレゼンス（エンパイリアル・ドラゴン）/Effect: Inspiring Presence (Empyreal Dragon)",
+      "description": "<p>オーラ内のクリーチャーは、セーヴィング・スローとスキル判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: No Quarter!": {
+      "name": "効果：ノー・クォーター！/Effect: No Quarter!",
+      "description": "<p>あなたは攻撃ロールとダメージロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Pain Frenzy": {
+      "name": "効果：ペイン・フレンジー/Effect: Pain Frenzy",
+      "description": "<p>そのクリーチャーは、攻撃ロールとダメージロールに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Curse of the Baneful Venom": {
+      "name": "効果：カース・オブ・ザ・ベインフル・ヴェノム/Effect: Curse of the Baneful Venom",
+      "description": "<p>そのクリーチャーは、毒に対する次のセーヴィング・スローを、-2のステータスペナルティを受けて即座に試みる。</p>"
+    },
+    "Effect: Keep Up With Me!": {
+      "name": "効果：キープ・アップ・ウィズ・ミー！/Effect: Keep Up With Me!",
+      "description": "<p>あなたは、次に行う〈ストライク〉の攻撃ロールに+3のステータスボーナスを得る。あなたがトループである場合は、次の攻撃的なアビリティのDCに得る。</p>"
+    },
+    "Effect: Belief Fortification (Mark)": {
+      "name": "効果：ビリーフ・フォーティフィケーション（マーク）/Effect: Belief Fortification (Mark)",
+      "description": "<p>ガーホルディオンの派閥の一員をマークする。</p>"
+    },
+    "Effect: Rally": {
+      "name": "効果：ラリー/Effect: Rally",
+      "description": "<p>あなたは、自身のACとセーヴィング・スローに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Shadow Rapier": {
+      "name": "効果：シャドウ・レイピア/Effect: Shadow Rapier",
+      "description": "<p>そのレイクは、自身の剣を虚無のエネルギーで包み、ダメージ種別を虚無に変更する。</p>"
+    },
+    "Effect: Harmonizing Aura (Enemies)": {
+      "name": "効果：ハーモナイジング・オーラ（敵）/Effect: Harmonizing Aura (Enemies)",
+      "description": "<p>そのクリーチャーは、音波のダメージロールに-2のステータスボーナスを得て、ACと、音波および聴覚の効果に対するすべてのセーヴに-1のステータスボーナスを得る。</p>",
+      "rules": [
+        {
+          "label": "ハーモナイジング・オーラ"
+        },
+        {
+          "label": "ハーモナイジング・オーラ"
+        }
+      ]
+    },
+    "Effect: Sight Prey": {
+      "name": "効果：獲物を狙い撃つ/Effect: Sight Prey",
+      "description": "<p>マークしたクリーチャーに対するウォーモンガーの遠隔の〈ストライク〉は、攻撃ロールに+1の状況ボーナスを得て、追加の3d6精密ダメージを与える。ウォーモンガーが遠隔の〈ストライク〉をそのクリーチャーに命中させるたびに、そのクリーチャーは、1分間、自身の移動速度に-10フィートのペナルティを受け、飛行している場合は20フィート落下する。</p>"
+    },
+    "Effect: Scream of Despair": {
+      "name": "効果：スクリーム・オブ・ディスペア/Effect: Scream of Despair",
+      "description": "<p>あなたは、精神に対する弱点15を得る。</p>"
+    },
+    "Effect: My Turn!": {
+      "name": "効果：マイ・ターン！/Effect: My Turn!",
+      "description": "<p>カーは、攻撃ロール、セーヴィング・スロー、スキル判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Dero Medicine (Deg)": {
+      "name": "効果：デロ・メディスン（デグ）/Effect: Dero Medicine (Deg)",
+      "description": "<p>あなたは、斬撃に対する弱点5を得る。</p>"
+    },
+    "Effect: Bloodline Magic": {
+      "name": "効果：ブラッドライン・マジック/Effect: Bloodline Magic",
+      "description": "<p>そのクリーチャーは、《欺瞞》判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Vicious Bluster (Critical Success)": {
+      "name": "効果：ヴィシャス・ブラスター（クリティカル成功）/Effect: Vicious Bluster (Critical Success)",
+      "description": "<p>ガルガルセズルが敵を@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizes}ことに成功したとき、ガルガルセズルは、1分間持続する1d6の一時的ヒットポイント（クリティカル成功の場合は2d6）を得る。</p>"
+    },
+    "Effect: Crushing Spirits": {
+      "name": "効果：クラッシング・スピリッツ/Effect: Crushing Spirits",
+      "description": "<p>そのクリーチャーは、自身のすべての移動速度に-10フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Take Them Down!": {
+      "name": "効果：テイク・ゼム・ダウン！/Effect: Take Them Down!",
+      "description": "<p>そのクリーチャーは、攻撃ロールとダメージロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Poison Frenzy": {
+      "name": "効果：ポイズン・フレンジー/Effect: Poison Frenzy",
+      "description": "<p>ポイズン・イーターは、1分間続く狂乱状態に陥る。狂乱している間、ポイズン・イーターは、近接の〈ストライク〉の攻撃ロールに+1のステータスボーナス、近接の〈ストライク〉のダメージロールに+4のステータスボーナスを得て、狂乱の終了時まで20の一時的ヒットポイントを得て、ACに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Bad Deal": {
+      "name": "効果：バッド・ディール/Effect: Bad Deal",
+      "description": "<p>あなたは、自身の次の攻撃ロール、セーヴィング・スロー、またはスキル判定を2回ロールし、悪い方の結果を使用しなければならない。</p>"
+    },
+    "Effect: Pyre's Mercy": {
+      "name": "効果：パイアズ・マーシー/Effect: Pyre's Mercy",
+      "description": "<p>あなたは、恐れている状態である間、火炎に対する弱点5を得る。</p>"
+    },
+    "Effect: Divert Essence": {
+      "name": "効果：ダイバート・エッセンス/Effect: Divert Essence",
+      "description": "<p>あなたは、呪文によるダメージへの、トリガーとなった呪文のランクに等しい耐性を得る。</p>"
+    },
+    "Effect: Tempest Rage": {
+      "name": "効果：テンペスト・レイジ/Effect: Tempest Rage",
+      "description": "<p>アッキは5の一時的ヒットポイントを得て、自身の武器の〈ストライク〉で追加の1d4電撃ダメージを与える。</p>"
+    },
+    "Effect: Xulgath Stench": {
+      "name": "効果：ズルガス・ステンチ/Effect: Xulgath Stench",
+      "description": "<p>そのクリーチャーは、自身の移動速度に-5フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Solidarity": {
+      "name": "効果：ソリダリティ/Effect: Solidarity",
+      "description": "<p>あなたは、疲労と精神の効果に対するセーヴィング・スローに+1の状況ボーナスを得る。</p>"
+    },
+    "Stance: Bite of the Asp Stance": {
+      "name": "構え：バイト・オブ・ジ・アスプ・スタンス/Stance: Bite of the Asp Stance",
+      "description": "<p>あなたのアスプ・コイルはリーチの武器特性を失うが、連打を使用するとき、あなたは拳の〈ストライク〉の代わりにアスプ・コイルの〈ストライク〉を行うことができる。この構えを取っている間、クロー・オブ・ペインは、これらのアスプ・コイルの〈ストライク〉にも適用される。</p>"
+    },
+    "Effect: Alchemical Crossbow": {
+      "name": "効果：アルケミカル・クロスボウ/Effect: Alchemical Crossbow",
+      "description": "<p>アルケミカル・クロスボウは、使用したボムが与える種別の追加の1d6ダメージを与える。</p>"
+    },
+    "Effect: Inspiring Presence (Augustana's Pride)": {
+      "name": "効果：インスパイアリング・プレゼンス（オーガスターナズ・プライド）/Effect: Inspiring Presence (Augustana's Pride)",
+      "description": "<p>あなたは、1ラウンドの間、攻撃ロール、ダメージロール、恐怖に対するセーヴに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Impenetrable Scales": {
+      "name": "効果：インペネトラブル・スケイルズ/Effect: Impenetrable Scales",
+      "description": "<p>あなたは、物理ダメージへの耐性20を得る。</p>"
+    },
+    "Effect: Inspire Courage (Love Siktempora)": {
+      "name": "効果：インスパイア・カレッジ（ラヴ・シクテンポラ）/Effect: Inspire Courage (Love Siktempora)",
+      "description": "<p>そのクリーチャーは、攻撃ロール、ダメージロール、恐怖の効果に対するセーヴに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Curse of Stone": {
+      "name": "効果：カース・オブ・ストーン/Effect: Curse of Stone",
+      "description": "<p>そのクリーチャーは、自身のACに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Guide's Warning": {
+      "name": "効果：ガイドズ・ウォーニング/Effect: Guide's Warning",
+      "description": "<p>あなたは、自身のイニシアチブ・ロールに+1の状況ボーナスを得る。ガイドが〈偵察〉を行っていた場合、このボーナスは+2に増加する。</p>"
+    },
+    "Effect: Measure Soul": {
+      "name": "効果：メジャー・ソウル/Effect: Measure Soul",
+      "description": "<p>あなたは、マークしたクリーチャーに対する攻撃ロール、ダメージロール、《知覚》判定に+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Shared Confidence": {
+      "name": "効果：シェアード・コンフィデンス/Effect: Shared Confidence",
+      "description": "<p>あなたは意志セーヴに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Electric Surge": {
+      "name": "効果：エレクトリック・サージ/Effect: Electric Surge",
+      "description": "<p>そのシャンブラーは12の一時的ヒットポイントを得て、クイック状態となる。</p>"
+    },
+    "Effect: Siphon Will": {
+      "name": "効果：サイフォン・ウィル/Effect: Siphon Will",
+      "description": "<p>そのスティードは20の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Iron Command (Extra Damage)": {
+      "name": "効果：アイアン・コマンド（追加ダメージ）/Effect: Iron Command (Extra Damage)",
+      "description": "<p>トリガーとなったクリーチャーに対するセルデグの〈ストライク〉は、セルデグの次のターンの終了時まで、追加の3ダメージを与える。セルデグは、このリアクションを使用するたびに、追加ダメージをスピリットと虚無のどちらにするかを選択する。</p>"
+    },
+    "Effect: Guiding Words": {
+      "name": "効果：ガイディング・ワーズ/Effect: Guiding Words",
+      "description": "<p>あなたは、マークしたクリーチャーに対する攻撃ロールとダメージロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Sylvan Wine (Horned Hunter)": {
+      "name": "効果：シルヴァン・ワイン（ホーンド・ハンター）/Effect: Sylvan Wine (Horned Hunter)",
+      "description": "<p>そのクリーチャーは、意志セーヴに+3のアイテムボーナスを得る。</p>"
+    },
+    "Effect: Crocodile Form": {
+      "name": "効果：クロコダイル・フォーム/Effect: Crocodile Form",
+      "description": "<p>そのバニップは20フィートの陸上移動速度を得るが、その顎の〈ストライク〉は継続出血ダメージを失う。</p>"
+    },
+    "Effect: Consume Sacrifice": {
+      "name": "効果：コンシューム・サクリファイス/Effect: Consume Sacrifice",
+      "description": "<p>あなたは、自身の呪文のDCに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Totems of the Past": {
+      "name": "効果：トーテムズ・オブ・ザ・パスト/Effect: Totems of the Past",
+      "description": "<p>範囲内のリザードフォークの味方は鼓舞され、攻撃ロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Inspiring Presence": {
+      "name": "効果：インスパイアリング・プレゼンス/Effect: Inspiring Presence",
+      "description": "<p>そのクリーチャーは、恐怖の効果に対するセーヴに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Waterlogged": {
+      "name": "効果：ウォーターログド/Effect: Waterlogged",
+      "description": "<p>あなたのサイズは巨大に成長し、あなたは自身の移動速度に-15のペナルティを受ける。</p>"
+    },
+    "Effect: Shielding Wing": {
+      "name": "効果：シールディング・ウィング/Effect: Shielding Wing",
+      "description": "<p>あなたはそのトリガーとなった攻撃に対して、ACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Winning Smile": {
+      "name": "効果：ウィニング・スマイル/Effect: Winning Smile",
+      "description": "<p>発生源に対するあなたの攻撃は、非致死となる。</p>"
+    },
+    "Effect: Never Enough": {
+      "name": "効果：ネバー・イナフ/Effect: Never Enough",
+      "description": "<p>あなたの呪文DCは1増加し、あなたの呪文攻撃は+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Hydra Heads": {
+      "name": "効果：ハイドラ・ヘッズ/Effect: Hydra Heads",
+      "description": "<p>ヒドラが現在持っている頭の数。</p>"
+    },
+    "Effect: Cloak of Subversion": {
+      "name": "効果：クローク・オブ・サブバージョン/Effect: Cloak of Subversion",
+      "description": "<p>スポアスカウトに触れるか、素手攻撃またはリーチのトレイトを持たない近接武器でスポアスカウトにダメージを与えたクリーチャーは、@Damage[3d6[mental]]ダメージを受ける。</p>"
+    },
+    "Effect: Call to Blood": {
+      "name": "効果：血への呼びかけ/Effect: Call to Blood",
+      "description": "<p>そのクリーチャーは、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のクリーチャーに対する攻撃ロールに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Vulnerable to Curved Space": {
+      "name": "効果：ヴァルネラブル・トゥ・カーブド・スペース/Effect: Vulnerable to Curved Space",
+      "description": "<p>ハウンド・オブ・ティンダロスが90度（またはより鋭い）構造上の角に隣接していないとき、その物理ダメージへの耐性は抑制され、ハウンド・オブ・ティンダロスは不調1状態となる。</p>"
+    },
+    "Effect: To Shreds (AC Penalty)": {
+      "name": "効果：トゥ・シュレッズ（ACペナルティ）/Effect: To Shreds (AC Penalty)",
+      "description": "<p>あなたはACに–2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Deceitful Feast (Failure)": {
+      "name": "効果：ディシートフル・フィースト（失敗）/Effect: Deceitful Feast (Failure)",
+      "description": "<p>そのクリーチャーは、ブルガダッチの呪文またはアビリティに対する意志セーヴに-1の状況ペナルティを受ける。このペナルティは、セーヴに失敗するたびに、最大-5まで増加する。</p>"
+    },
+    "Effect: Word of Vigor": {
+      "name": "効果：ワード・オブ・ヴィガー/Effect: Word of Vigor",
+      "description": "<p>あなたは、リジェネレーション25を得る。</p>"
+    },
+    "Effect: Heart Break": {
+      "name": "効果：ハート・ブレイク/Effect: Heart Break",
+      "description": "<p>ナルセラの次のターンの終了時まで、ナルセラから60フィート以内の各敵は、意志セーヴに-1のアイテムペナルティを受ける。</p>"
+    },
+    "Effect: Compel Courage": {
+      "name": "効果：コンペル・カレイジ/Effect: Compel Courage",
+      "description": "<p>あなたは、攻撃ロール、ダメージロール、恐怖の効果に対するセーヴに+1のステータスボーナスを得る。あなたがヴェルストラックでない場合、あなたは1の継続出血ダメージを受け、強いられている限り、このダメージを終了させるためのフラットチェックを試みることができない。</p>"
+    },
+    "Effect: Curse of Fire": {
+      "name": "効果：カース・オブ・ファイア/Effect: Curse of Fire",
+      "description": "<p>あなたは、火炎に対する弱点15を得る。</p>"
+    },
+    "Effect: Guard's Parry (Guard)": {
+      "name": "効果：ガーズ・パリィ（衛兵）/Effect: Guard's Parry (Guard)",
+      "description": "<p>そのパレス・ガードは、自身の次のターンの終了時まで、攻撃ロールとダメージロールに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Dagger Defense": {
+      "name": "効果：ダガー・ディフェンス/Effect: Dagger Defense",
+      "description": "<p>そのアーチャー連隊は、自身の次のターンの開始時まで、ACに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Gird in Prayer": {
+      "name": "効果：ガード・イン・プレイア/Effect: Gird in Prayer",
+      "description": "<p>そのクリーチャーは、死、精神、憑依の効果に対するセーヴィング・スローに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Bolster Torag's Chosen": {
+      "name": "効果：ボルスター・トラグズ・チョーズン/Effect: Bolster Torag's Chosen",
+      "description": "<p>あなたはACと意志セーヴに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Dero Medicine": {
+      "name": "効果：デロ・メディスン/Effect: Dero Medicine",
+      "description": "<p>あなたは、斬撃に対する弱点2を得る。</p>"
+    },
+    "Effect: Rockfall Failure": {
+      "name": "効果：ロックフォールの失敗/Effect: Rockfall Failure",
+      "description": "<p>影響を受けたクリーチャーは、1ラウンドの間、自身の移動速度に-10フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Mortal Reflection": {
+      "name": "効果：モータル・リフレクション/Effect: Mortal Reflection",
+      "description": "<p>インパーフェクト・オートマトンは、対象の感情を引き出して人間らしい感情のようなものを思い起こし、1分間、自身の移動速度に+5フィートのステータスボーナスを得る。</p>"
+    },
+    "Effect: Archon's Aegis": {
+      "name": "効果：アルコンズ・イージス/Effect: Archon's Aegis",
+      "description": "<p>あなたは、トリガーとなったダメージに対して、すべてのダメージへの耐性20を得る。</p>"
+    },
+    "Effect: Drain Vigor": {
+      "name": "効果：ドレイン・ヴィガー/Effect: Drain Vigor",
+      "description": "<p>あなたは20の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Scraping Clamor": {
+      "name": "効果：スクレーピング・クラマー/Effect: Scraping Clamor",
+      "description": "<p>あなたは、聴覚の呪文またはアビリティに抵抗するためのセーヴに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Active Mutagen": {
+      "name": "効果：アクティブ・ミュータジェン/Effect: Active Mutagen",
+      "description": "<p>ダリウスには、効いているミュータジェンがある。</p>"
+    },
+    "Effect: Lasting Debilitating Strike (Critical Hit)": {
+      "name": "効果：ラスティング・デビリテーティング・ストライク（クリティカルヒット）/Effect: Lasting Debilitating Strike (Critical Hit)",
+      "description": "<p>あなたは、自身の移動速度に-10フィートのステータスペナルティを受けるか、衰弱1状態となるかのいずれかである。</p>"
+    },
+    "Effect: Psychic Daze": {
+      "name": "効果：サイキック・デイズ/Effect: Psychic Daze"
+    },
+    "Effect: Stay in the Fight!": {
+      "name": "効果：ステイ・イン・ザ・ファイト！/Effect: Stay in the Fight!",
+      "description": "<p>あなたは10の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Bosun's Command": {
+      "name": "効果：ボースンズ・コマンド/Effect: Bosun's Command",
+      "description": "<p>あなたは、自身の攻撃ロールへの+2のステータスボーナス、または自身の移動速度への+10のステータスボーナスを得る。</p>"
+    },
+    "Effect: Catchy Slogan": {
+      "name": "効果：キャッチー・スローガン/Effect: Catchy Slogan",
+      "description": "<p>あなたは、攻撃ロールとダメージロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Ancestral Journey": {
+      "name": "効果：アンセストラル・ジャーニー/Effect: Ancestral Journey",
+      "description": "<p>そのクリーチャーは、意志セーヴィング・スローとすべてのスキル判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Fiddle": {
+      "name": "効果：フィドル/Effect: Fiddle",
+      "description": "<p>耳に残るフィドルの旋律が、そのクリーチャーに踊り回ることを強いる。</p>\n<p><strong>失敗</strong>無防備状態となり、移動速度に-10フィートのステータスペナルティを受ける</p>\n<p><strong>クリティカル失敗</strong>失敗と同様で、スロウ1状態にもなる</p>"
+    },
+    "Effect: Sight Prey (Speed Penalty)": {
+      "name": "効果：獲物を狙い撃つ（移動速度ペナルティ）/Effect: Sight Prey (Speed Penalty)",
+      "description": "<p>あなたは、自身の移動速度にペナルティを受ける。</p>"
+    },
+    "Effect: Manipulate Luck - Drusilla (Good)": {
+      "name": "効果：マニピュレート・ラック - ドルシラ（幸運）/Effect: Manipulate Luck - Drusilla (Good)",
+      "description": "<p>影響を受けたクリーチャーは、次の1日以内に行う1回のd20ロールを2回ロールし、高い方の結果を使用できる。</p>"
+    },
+    "Effect: Drink Emotions": {
+      "name": "効果：ドリンク・エモーションズ/Effect: Drink Emotions",
+      "description": "<p>興奮している間、アンフィーリング・エンパスは、ACに-1のペナルティを受け、攻撃ロールに+1のステータスボーナスを得て、自身の近接の〈ストライク〉で追加の1d4精神ダメージを与える。</p>"
+    },
+    "Effect: Cleansing Earth": {
+      "name": "効果：クレンジング・アース/Effect: Cleansing Earth",
+      "description": "<p>あなたは20の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Dematerialize (Ephemeral)": {
+      "name": "効果：デマテリアライズ（一時）/Effect: Dematerialize (Ephemeral)",
+      "description": "<p>あなたのACへの状況ボーナスは2減少する。</p>"
+    },
+    "Effect: Luminous Form": {
+      "name": "効果：ルミナス・フォーム/Effect: Luminous Form",
+      "description": "<p>あなたは30フィートの放射内に明るい光を放ち、あなたの近接の〈ストライク〉は、追加の1d6火炎ダメージと1d6スピリットダメージを与える。</p>"
+    },
+    "Effect: Bully the Bully (Critical Success)": {
+      "name": "効果：ブリー・ザ・ブリー（クリティカル成功）/Effect: Bully the Bully (Critical Success)",
+      "description": "<p>アウグステンは、あなたのからかいに深く傷つく！　アウグステンは、自身の怒りによって@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となり、次の24時間、あなたの攻撃に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。この間、アウグステンは、あらゆる対象に[[/act demoralize]]を使用するすべての試みに-4の状況ペナルティを受け、ブリーイング・コマンドを使用できない。</p>"
+    },
+    "Effect: Blood Soak": {
+      "name": "効果：ブラッド・ソーク/Effect: Blood Soak",
+      "description": "<p>そのクリーチャーは、ダメージロールに+4のステータスボーナスを得る。</p>"
+    },
+    "Effect: Ghonhatine Feed": {
+      "name": "効果：ゴンハタイン・フィード/Effect: Ghonhatine Feed",
+      "description": "<p>そのクリーチャーは、ファスト・ヒーリング5と、ダメージロールへの+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Aggravating Aura": {
+      "name": "効果：アグラベーティング・オーラ/Effect: Aggravating Aura",
+      "description": "<p>そのクリーチャーは、すべてのダメージに対する弱点を得る。</p>"
+    },
+    "Effect: In Our Wake, Hell Will Break!": {
+      "name": "効果：イン・アワー・ウェイク、ヘル・ウィル・ブレイク！/Effect: In Our Wake, Hell Will Break!",
+      "description": "<p>オーラ内の味方のクリーチャーはそれぞれ、精神の効果に対するセーヴィング・スローに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Glutton's Feast": {
+      "name": "効果：グラトンズ・フィースト/Effect: Glutton's Feast",
+      "description": "<p>そのオーガ・グラトンは、1d4の一時的ヒットポイント、またはグラトンズ・ラッシュの後であれば2d4の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Push My Luck (Misfortune)": {
+      "name": "効果：プッシュ・マイ・ラック（不運）/Effect: Push My Luck (Misfortune)",
+      "description": "<p>あなたは、自身の次の3回の判定を2回ずつロールし、低い方の結果を使用しなければならない。</p>"
+    },
+    "Effect: Stench": {
+      "name": "効果：ステンチ/Effect: Stench",
+      "description": "<p>そのクリーチャーは、病気に対するセーヴと、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態から回復するためのセーヴに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Guiding Words (Guide)": {
+      "name": "効果：ガイディング・ワーズ（ガイド）/Effect: Guiding Words (Guide)",
+      "description": "<p>あなたは、マークしたクリーチャーに対する攻撃ロールに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Jury-Rig": {
+      "name": "効果：ジュリーリグ/Effect: Jury-Rig",
+      "description": "<p>対象は10の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Ravenous Young": {
+      "name": "効果：ラベナス・ヤング/Effect: Ravenous Young",
+      "description": "<p>幼生が取り付くと、対象は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗}状態となる。幼生が取り付いている間、対象は継続出血から回復することができない。</p>"
+    },
+    "Effect: Howl of Vengeful Fury": {
+      "name": "効果：ハウル・オブ・ヴェンジフル・フューリー/Effect: Howl of Vengeful Fury",
+      "description": "<p>あなたは、5の一時的ヒットポイントと、自身の〈ストライク〉とセーヴィング・スローへの+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Avenge the Fallen": {
+      "name": "効果：アベンジ・ザ・フォールン/Effect: Avenge the Fallen",
+      "description": "<p>あなたは、その攻撃ロールを2回ロールし、高い方の結果を使用する。</p>"
+    },
+    "Effect: Kingpin's Presence": {
+      "name": "効果：キングピンズ・プレゼンス/Effect: Kingpin's Presence",
+      "description": "<p>あなたは精神効果に対するセーヴィング・スローに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Field of Undeath": {
+      "name": "効果：フィールド・オブ・アンデス/Effect: Field of Undeath",
+      "description": "<p>オーラ内にいる、ボイド・ヒーリングを持つ味方は、ファスト・ヒーリングを得る。</p>"
+    },
+    "Effect: Wallow": {
+      "name": "効果：ウォロウ/Effect: Wallow",
+      "description": "<p>そのウォー・ピッグは一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Haywire": {
+      "name": "効果：ヘイワイア/Effect: Haywire",
+      "description": "<p>そのクリーチャーは、〈ストライク〉に-1の状況ペナルティを受けるが、追加の@Damage[1d6[bludgeoning]]ダメージと@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.BCLvAx4Pz4MLa2pu]{ノックダウン}を与える。</p>"
+    },
+    "Effect: Replenishment of War (Endlo)": {
+      "name": "効果：リプレニッシュメント・オブ・ウォー（エンドロ）/Effect: Replenishment of War (Endlo)",
+      "description": "<p>エンドロがグレートソードの〈ストライク〉でクリーチャーにダメージを与えたとき、エンドロは、自身の次のターンの開始時まで、6の一時的ヒットポイントを得る。その〈ストライク〉がクリティカルヒットだった場合、エンドロは代わりに12の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: You'll Pay for That": {
+      "name": "効果：ユール・ペイ・フォー・ザット/Effect: You'll Pay for That",
+      "description": "<p>あなたは、マークした敵に対する次のダメージロールに+5のステータスボーナスを得る。</p>"
+    },
+    "Effect: Motivating Assault": {
+      "name": "効果：モチベーティング・アサルト/Effect: Motivating Assault",
+      "description": "<p>あなたは攻撃ロール、ダメージロール、および恐怖効果に対するセーヴに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Vamollaroth Stench": {
+      "name": "効果：ヴァモラロス・ステンチ/Effect: Vamollaroth Stench",
+      "description": "<p>そのクリーチャーは、毒に対するセーヴと、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態から回復するためのセーヴに-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Overtake Soul": {
+      "name": "効果：オーバーテイク・ソウル/Effect: Overtake Soul"
+    },
+    "Effect: Champion's Aura (Champion of Rovagug)": {
+      "name": "効果：チャンピオンズ・オーラ（ローヴァググのチャンピオン）/Effect: Champion's Aura (Champion of Rovagug)",
+      "description": "<p>あなたは、恐怖に対するセーヴに-1の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Putrid Stench": {
+      "name": "効果：ピュートリッド・ステンチ/Effect: Putrid Stench",
+      "description": "<p>そのクリーチャーは、自身の移動速度に-5フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Aura of Good Cheer": {
+      "name": "効果：オーラ・オブ・グッド・チア/Effect: Aura of Good Cheer",
+      "description": "<p>オーラ内の味方は、感情の効果に対する意志セーヴに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Slime Trap": {
+      "name": "効果：スライム・トラップ/Effect: Slime Trap",
+      "description": "<p>そのクリーチャーは移動速度に–10フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: Air of Sickness": {
+      "name": "効果：エア・オブ・シックネス/Effect: Air of Sickness",
+      "description": "<p>そのクリーチャーは、病気に抵抗するために行うセーヴに-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Living Shield": {
+      "name": "効果：リビング・シールド/Effect: Living Shield",
+      "description": "<p>そのレケップは、隣接する味方1体に、隣接しなくなるか、アルコンの次のターンの開始時までの、いずれか早い方まで、ACへの+2の状況ボーナスを与える。</p>"
+    },
+    "Effect: Greased Palms": {
+      "name": "効果：グリースト・パームズ/Effect: Greased Palms",
+      "description": "<p>あなたは、保安官の居住地での〈情報収集〉に+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Rotting Stench": {
+      "name": "効果：ロッティング・ステンチ/Effect: Rotting Stench",
+      "description": "<p>オーラ内にいる間、クリーチャーは、恐怖に対するセーヴと、不調状態から回復するためのセーヴにも-2の状況ペナルティを受ける。</p>",
+      "rules": [
+        {
+          "text": "<p>オーラ内にいる間、クリーチャーは、不調状態からの回復に-2の状況ペナルティを受ける。</p>"
+        }
+      ]
+    },
+    "Effect: Rockfall Critical Failure": {
+      "name": "効果：ロックフォールのクリティカル失敗/Effect: Rockfall Critical Failure",
+      "description": "<p>影響を受けたクリーチャーは、2ラウンドの間、自身の移動速度に-20フィートの状況ペナルティを受ける。</p>"
+    },
+    "Effect: I Am the Law!": {
+      "name": "効果：アイ・アム・ザ・ロー！/Effect: I Am the Law!",
+      "description": "<p>あなたは、自身のリアクションを使用して、+2のステータスボーナスを得て〈組み付き〉、〈ストライク〉、または〈足払い〉を行うことができる。</p>"
+    },
+    "Effect: Field of Past Regrets": {
+      "name": "効果：フィールド・オブ・パスト・リグレッツ/Effect: Field of Past Regrets",
+      "description": "<p>PCは、精神の効果に対するセーヴィング・スローに+1のステータスボーナスを得る。ニンドルではない生きているクリーチャーは、精神ダメージに対する弱点3を得る。</p>"
+    },
+    "Effect: Life Burn Aura": {
+      "name": "効果：ライフ・バーン・オーラ/Effect: Life Burn Aura",
+      "description": "<p>あなたは、30フィートの放射に包まれる。ライフ・バーン・オーラが有効な間、あなたの拳の〈ストライク〉は、追加の武器ダメージダイス2個分のダメージを与える。</p>"
+    },
+    "Effect: Activate Defenses": {
+      "name": "効果：アクティベート・ディフェンシズ/Effect: Activate Defenses",
+      "description": "<p>あなたはACに+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Compelled Performance": {
+      "name": "効果：コンペルド・パフォーマンス/Effect: Compelled Performance",
+      "description": "<p>対象は、1週間、《芸能》判定に+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Inspire Envoy": {
+      "name": "効果：インスパイア・エンボイ/Effect: Inspire Envoy",
+      "description": "<p>あなたは、攻撃ロール、AC、または次のすべてのいずれかにステータスボーナスを得る：《知覚》、意志セーヴ、魅力に基づくスキル判定。</p>"
+    },
+    "Effect: PFS Level Bump (NPC)": {
+      "name": "効果：PFSレベル・バンプ（NPC）/Effect: PFS Level Bump (NPC)",
+      "description": "<p>シナリオとクエストは、平均レベルが、所定のレベル範囲の2つのレベルのうち低い方であるPCにとって手応えのあるものになるように設計されている（つまり、レベル範囲1〜2は1レベルのPCに、レベル範囲3〜4は3レベルのPCに合わせて作られている）。通常、チャレンジ・ポイントの合計により、集団の全体的な力がレベル範囲の高い方のレベル（例えば、レベル範囲1〜2の2レベル）に相当すると判断された場合、シナリオのスケーリングがそれに合わせて調整される。</p>\n<p>ただし、シナリオのスケーリングがプレイヤーの人数に基づいている場合や、シナリオに低い段階の16〜18のスケーリングがない場合など、レベル・バンプを追加する必要があることもある。</p>\n<ul>\n<li>攻撃修正値、攻撃ダメージ、呪文ダメージ、セーヴィング・スロー修正値、スキル修正値、《知覚》修正値、ACを1増加させる。</li>\n<li>ヒットポイントの合計を、10または10%の、いずれか高い方だけ増加させる。</li>\n</ul>"
+    },
+    "Effect: Fueled by Spite": {
+      "name": "効果：フューエルド・バイ・スパイト/Effect: Fueled by Spite",
+      "description": "<p>その大隊は6の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Body Shield": {
+      "name": "効果：ボディ・シールド/Effect: Body Shield",
+      "description": "<p>あなたは、ACに+1の状況ボーナスを得る。このボーナスは、遮蔽による状況ボーナスと累積する。</p>"
+    },
+    "Effect: Mark of Fate (Urgathoa)": {
+      "name": "効果：マーク・オブ・フェイト（ウルガソーア）/Effect: Mark of Fate (Urgathoa)",
+      "description": "<p>あなたは、アンホーリーに対する弱点10を得て、ウルガソーアの信者に対する魅力に基づくスキル判定に-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Snake Form": {
+      "name": "効果：スネーク・フォーム/Effect: Snake Form",
+      "description": "<p>そのバニップの尾の〈ストライク〉はリーチ10と@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{掴み}を得るが、その顎の〈ストライク〉は継続出血ダメージを失う。</p>",
+      "rules": [
+        {
+          "text": "<p>@Localize[PF2E.AttackEffects.IncreasedReach5]</p><hr /><p><strong><span class=\"action-glyph\">1</span> @Localize[PF2E.AttackEffectGrab]</strong> ({item|name})</p>@Localize[PF2E.NPC.Abilities.Glossary.Grab]"
+        }
+      ]
+    },
+    "Effect: Silent Aura": {
+      "name": "効果：サイレント・オーラ/Effect: Silent Aura",
+      "description": "<p>サイレント・ストーカーは音を立てず、クリーチャーが聴覚または類似の感覚だけを使用してサイレント・ストーカーに気づくことを防ぐ。この静寂は、その中の音と、そこを通り抜ける音をすべて止める。サイレント・ストーカーと、オーラ内のすべてのクリーチャーは、音波攻撃または聴覚のトレイトを持つアクションを使用できない。これにより、クリーチャーは、音声要素を持つ呪文を発動することも、命令の要素を持つアイテムを起動することもできない。</p>"
+    },
+    "Effect: Invigorating Spores (Resistance)": {
+      "name": "効果：インビゴレーティング・スポアズ（耐性）/Effect: Invigorating Spores (Resistance)",
+      "description": "<p>あなたは、殴打、刺突、斬撃ダメージへの、自身のレベルの半分に等しい耐性を得る。</p>"
+    },
+    "Effect: Consume Soul": {
+      "name": "効果：コンシューム・ソウル/Effect: Consume Soul",
+      "description": "<p>そのオブシシデーモンは、次の効果のうち1つを選択する。</p>\n<p><em>エンパワー・スペル</em>そのオブシシデーモンは、自身の次のターンの終了時まで、自身の呪文DCと呪文攻撃ロールに+2のステータスボーナスを得る。</p>\n<p><em>エンパワー・ウェポン</em>そのオブシシデーモンの武器は、自身の次のターンの終了時まで、グレーター・フレイミング、グレーター・フロスト、グレーター・ショック、またはウーンディングのルーンの効果を得る。</p>"
+    },
+    "Effect: Fortune's Favor": {
+      "name": "効果：フォーチュンズ・フェイバー/Effect: Fortune's Favor",
+      "description": "<p>そのクリーチャーが特定の種類のセーヴィング・スローを試みるたびに、そのクリーチャーは2回ロールし、高い方の結果を採用する。セーヴィング・スローの種類は、ハロウの占いで最も目立って現れたスートによって決まる：頑健（ハンマーまたはシールド）、反応（キーまたはブック）、意志（スターまたはクラウン）</p>"
+    },
+    "Effect: Battle Cry": {
+      "name": "効果：バトル・クライ/Effect: Battle Cry",
+      "description": "<p>そのクリーチャーは、攻撃ロールとダメージロールに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Alchemical Strike": {
+      "name": "効果：アルケミカル・ストライク/Effect: Alchemical Strike",
+      "description": "<p>酸、冷気、電撃、火炎のいずれかのダメージを選択する。そのドラッジは、自身の拳の攻撃にこのダメージを付与する。</p>\n<p>各命中は、装填されたボムと同じ種別の1d6ダメージを与える。各ボムには、10回の成功した〈ストライク〉に十分な液体が入っている。</p>"
+    },
+    "Effect: Tracking Crystal": {
+      "name": "効果：トラッキング・クリスタル/Effect: Tracking Crystal",
+      "description": "<p>あなたは、10フィートに薄暗い光を放つ。</p>"
+    },
+    "Effect: Fiendish Order": {
+      "name": "効果：フィーンディッシュ・オーダー/Effect: Fiendish Order",
+      "description": "<p>オーラ内の味方のオートはそれぞれ、攻撃ロールとダメージロールに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Unluck Aura": {
+      "name": "効果：アンラック・オーラ/Effect: Unluck Aura",
+      "description": "<p>そのクリーチャーは、すべての判定を2回ロールし、悪い方の結果を採用しなければならない。</p>"
+    },
+    "Effect: Chant of Dominance": {
+      "name": "効果：チャント・オブ・ドミナンス/Effect: Chant of Dominance",
+      "description": "<p>このターンにダメージを受けたクリーチャーは、1d6継続スピリットダメージも受ける。</p>"
+    },
+    "Effect: Soused Ruse": {
+      "name": "効果：サウズド・ルーズ/Effect: Soused Ruse",
+      "description": "<p>ウルドゥンは、状態を患うことなく酔ったように見え（アルコールの毒の段階1に陥ったのと同じ）、ウルドゥンが酔っていると思い込んでいるクリーチャーに対する[[/act feint]]のための《欺瞞》判定に+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Incendiary Dollop": {
+      "name": "効果：インセンディアリー・ダロップ/Effect: Incendiary Dollop",
+      "description": "<p>次の1分間、またはクリーチャーが1回の〈扱う〉アクションで油脂の塊をこすり落とすまで、継続火炎ダメージから回復するためのそのクリーチャーの判定のDCは2増加する。</p>"
+    },
+    "Effect: Wear Skin": {
+      "name": "効果：ウェア・スキン/Effect: Wear Skin",
+      "description": "<p>あなたは、他者があなたの変装を見破ることを防ぐための自身の《欺瞞》DCに+4のステータスボーナスを得る。あなたは、ACへの+2のアイテムボーナスと、75の一時的ヒットポイントを得る。</p>"
+    },
+    "Effect: Cloak in Embers": {
+      "name": "効果：クローク・イン・エンバーズ/Effect: Cloak in Embers",
+      "description": "<p>あなたは、受けようとしている攻撃に対して、火炎への耐性10を得る。</p>"
+    },
+    "Effect: Chug": {
+      "name": "効果：チャグ/Effect: Chug",
+      "description": "<p>そのクリーチャーは、《運動》判定、ダメージロール、恐怖に対するセーヴィング・スローに+2のアイテムボーナスを得る。</p>"
+    },
+    "Effect: Phantasmagoric Fog": {
+      "name": "効果：ファンタズマゴリック・フォグ/Effect: Phantasmagoric Fog",
+      "description": "<p>広間は紫色の霧で満たされる。この霧は、その中のすべてのクリーチャーの《知覚》判定に-2の状況ペナルティを課し、入ってきた者をファンタズマゴリック・フォグにさらす。</p>"
+    },
+    "Effect: Downcast": {
+      "name": "効果：ダウンキャスト/Effect: Downcast",
+      "description": "<p>そのクリーチャーは、攻撃ロールに-1のステータスペナルティを受ける</p>"
+    },
+    "Effect: Kettle Up (Boiling)": {
+      "name": "効果：ケトル・アップ（沸騰）/Effect: Kettle Up (Boiling)",
+      "description": "<p>あなたは、フリンケット以外の音源を聞くための《知覚》判定に-2のペナルティを受ける。</p>"
+    },
+    "Effect: Vengeful Fibers": {
+      "name": "効果：ヴェンジフル・ファイバーズ/Effect: Vengeful Fibers",
+      "description": "<p>対象は、移動速度に-10フィートの状況ペナルティを受ける</p>"
+    },
+    "Effect: Break Legs!": {
+      "name": "効果：ブレイク・レッグズ！/Effect: Break Legs!",
+      "description": "<p>あなたはぎこちない1状態となり、自身の移動速度に-5フィートのペナルティを受け、発生源の〈ストライク〉に対する弱点5を持つ。</p>",
+      "rules": [
+        {
+          "label": "{item|name}"
+        }
+      ]
+    },
+    "Effect: Witty Repartee": {
+      "name": "効果：ウィッティ・レパーティー/Effect: Witty Repartee",
+      "description": "<p>あなたは、次に行う攻撃ロールまたはスキル判定に、+1のステータスボーナスまたは-1のステータスペナルティのいずれかを得る。</p>"
+    },
+    "Effect: Share Defenses": {
+      "name": "効果：防御共有/Effect: Share Defenses",
+      "description": "<p>そのクリーチャーは、冷気への耐性10を得る。</p>"
+    },
+    "Effect: Sentinel's Aura": {
+      "name": "効果：センチネルズ・オーラ/Effect: Sentinel's Aura",
+      "description": "<p>あなたはACに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Cat Sith's Mark": {
+      "name": "効果：キャット・シーズ・マーク/Effect: Cat Sith's Mark",
+      "description": "<p>呪われたクリーチャーがスキル判定またはセーヴィング・スローにクリティカル成功をロールするたびに、そのクリーチャーは代わりに成功を得る。毎日、呪われたクリーチャーは、呪いを解くために@Check[flat|dc:10|traits:curse,misfortune|name:Break Cat Sith's Mark]判定を試みることができる。</p>"
+    },
+    "Effect: Bob": {
+      "name": "効果：ボブ/Effect: Bob",
+      "description": "<p>そのロングレッグズは、自身のアーマークラスに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Agony Lash": {
+      "name": "効果：アゴニー・ラッシュ/Effect: Agony Lash",
+      "description": "<p>あなたは、突き刺さった先端1つにつき、自身の移動速度に-5フィートのステータスペナルティを受ける。</p>"
+    },
+    "Effect: Mark of the Devil": {
+      "name": "効果：マーク・オブ・ザ・デヴィル/Effect: Mark of the Devil",
+      "description": "<p>あなたは、アンホーリーのダメージに対する弱点10を得て、アスモデウスの信者に対する魅力に基づくスキル判定に-2の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Sixfold Flurry": {
+      "name": "効果：シックスフォールド・フラリー/Effect: Sixfold Flurry",
+      "description": "<p>そのクリーチャーは、行わないことを選択した〈ストライク〉に応じて、ACに状況ボーナスを得る。</p>"
+    },
+    "Effect: Ill Omen": {
+      "name": "効果：イル・オーメン/Effect: Ill Omen",
+      "description": "<p>そのクリーチャーは、イル・オーメンのオーラ内にいる間、攻撃ロール、スキル判定、セーヴィング・スローに-1のペナルティを受け、1日の間、幸運の効果に対する完全耐性を得る。</p>"
+    },
+    "Effect: Pilgrim's Ward": {
+      "name": "効果：ピルグリムズ・ウォード/Effect: Pilgrim's Ward",
+      "description": "<p>あなたは、すべての《宗教》判定と意志セーヴに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Consume Flesh": {
+      "name": "効果：コンシューム・フレッシュ/Effect: Consume Flesh",
+      "description": "<p>あなたは、すべてのスキル判定に+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Manipulate Luck (Bad)": {
+      "name": "効果：マニピュレート・ラック（不運）/Effect: Manipulate Luck (Bad)",
+      "description": "<p>そのクリーチャーは、自身の次のd20ロールを2回ロールし、低い方の結果を使用しなければならない。</p>"
+    },
+    "Effect: Spell Break": {
+      "name": "効果：スペル・ブレイク/Effect: Spell Break",
+      "description": "<p>あなたは、ダメージロールに+4のステータスボーナスを得る。</p>"
+    },
+    "Effect: Hypnotic Gaze": {
+      "name": "効果：ヒプノティック・ゲイズ/Effect: Hypnotic Gaze",
+      "description": "<p>オーラ内のクリーチャーは、エツィオに対する、@UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{〈真意看破〉}のための《知覚》判定と《知覚》DCに-1のステータスペナルティを受ける。</p>"
+    }
+  }
+}
