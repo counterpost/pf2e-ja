@@ -210,7 +210,7 @@
         }
       },
       "stealth": "<p>(トラップドアが無力化されているか壊れている場合は0)</p>",
-      "name": "隠れている・ピット/Hidden Pit",
+      "name": "ヒドゥン・ピット/Hidden Pit",
       "description": "<p>木製のトラップドアが、10フィート四方で深さ20フィートの穴を覆っている。</p>",
       "disable": "@Check[thievery|dc:12|name:Remove the Trapdoor]を行い、トラップドアを取り除く"
     },
@@ -613,7 +613,7 @@
         }
       },
       "stealth": "<p>(expert)</p>",
-      "name": "槌・オブ・フォービダンス/Hammer Of Forbiddance",
+      "name": "ハンマー・オブ・フォービダンス/Hammer Of Forbiddance",
       "description": "<p>大建造物の入口に設えられた巨大なハンマーが、区域に侵入しようとするクリーチャーにダメージを与えて押し戻し、それ以上の侵入を阻止するために振り下ろされる。</p>",
       "disable": "<p>@Check[thievery|dc:28|name:Prevent Hammer from Swinging|traits:action:disable-a-device](エキスパート)をハンマー本体に1回、その接合部に1回行って、ハンマーが振り下ろされるのを防ぐ</p>"
     },

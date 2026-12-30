@@ -1,0 +1,877 @@
+{
+  "label": "Dark Archive のクリーチャー",
+  "mapping": {
+    "tokenName": "prototypeToken.name",
+    "publicNotes": "system.details.publicNotes",
+    "privateNotes": "system.details.privateNotes",
+    "blurb": "system.details.blurb",
+    "description": "system.details.description",
+    "ac": "system.attributes.ac.details",
+    "hp": "system.attributes.hp.details",
+    "acDetails": "system.attributes.ac.details",
+    "hpDetails": "system.attributes.hp.details",
+    "allSaves": "system.attributes.allSaves.value",
+    "stealth": "system.attributes.stealth.details",
+    "disable": "system.details.disable",
+    "reset": "system.details.reset",
+    "routine": "system.details.routine",
+    "di": "system.traits.di.custom",
+    "dr": "system.traits.dr.custom",
+    "dv": "system.traits.dv.custom",
+    "ci": "system.traits.ci.custom",
+    "skillSpecialAcrobatics": "system.skills.acrobatics.special",
+    "skillSpecialAthletics": "system.skills.athletics.special",
+    "skillSpecialCrafting": "system.skills.crafting.special",
+    "skillSpecialDeception": "system.skills.deception.special",
+    "skillSpecialDiplomacy": "system.skills.diplomacy.special",
+    "skillSpecialStealth": "system.skills.stealth.special",
+    "skillSpecialSurvival": "system.skills.survival.special",
+    "gender": "system.details.gender.value",
+    "ethnicity": "system.details.ethnicity.value",
+    "familiarType": "system.details.creature.value",
+    "appearance": "system.details.biography.appearance",
+    "backstory": "system.details.biography.backstory",
+    "items": {
+      "path": "items",
+      "converter": "fromPack"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "Call of the Void": {
+      "name": "コール・オブ・ザ・ボイド/Call of the Void",
+      "description": "<p>未知へと飛び込みたいという超自然的な衝動が、岩棚に近づく者すべてに働きかける。</p>",
+      "stealth": "<p>（エキスパート）わずかに引っ張られる感覚に気づくため</p>",
+      "disable": "<p>魔法的な衝動を、現在の島と、その島に直接取り付けられた赤いロープのいずれかから追い払うための@Check[occultism|dc:34|name:Expel Magical Compulsion]または@Check[arcana|dc:36|name:Expel Magical Compulsion]。成功すると、ロープの色は暗くなる。また、エコーがその島でリコンスティテュート・フロム・ソートを行うと、エコーは、自身が立っている島と、その島に直接取り付けられた赤いロープのハザードを自動的に停止させる。</p>",
+      "reset": "<p>コール・オブ・ザ・ボイドは、エコーが存在する限り持続するが、エコーがイニシアチブをロールするまでは起動しない。このハザードは毎日、再設置される。</p>",
+      "routine": "<p>（1アクション）この呼び声は、岩棚に隣接しているか、赤いロープの1本の上にいるすべてのクリーチャーを対象とし、その心を引っ張る。このラウンドにすでに落下したクリーチャーは、完全耐性を持つ。</p>",
+      "items": {
+        "eA8cwxuJWpDq8jgk": {
+          "name": "リープ・イントゥ・ジ・アンノウン/Leap into the Unknown",
+          "description": "<p><strong>トリガー</strong>クリーチャーが、島の岩棚に隣接するマスに入るか、赤いロープの1本に足を踏み入れる</p>\n<hr />\n<p><strong>効果</strong>コール・オブ・ザ・ボイドは侵入者の心を引っ張り、岩棚から飛び降りるよう強いる。そのクリーチャーは、@Check[will|dc:34]セーヴ、または@UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{〈バランスを取る〉}ための@Check[acrobatics|dc:32|traits:action:balance]判定に成功しなければならず、成功しなければ岩棚から落ちる。クリーチャーが岩棚から落ちた場合、そのクリーチャーは100フィート落下し、精神世界の閉じた空間をぐるりと回って、自身が落ちたマスに着地し、通常どおり落下ダメージ（通常は@Damage[50[bludgeoning]|options:fall-damage]ダメージ）を受ける。その後、コール・オブ・ザ・ボイドはイニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Cocoon of Lucid Potential": {
+      "name": "コクーン・オブ・ルーシッド・ポテンシャル/Cocoon of Lucid Potential",
+      "items": {
+        "EC0YgI9NRxD1ISHc": {
+          "name": "オカルト任意発動呪文/Occult Spontaneous Spells"
+        },
+        "6OupvA1OMSOws1ht": {
+          "name": "テレキネティック・ボンバードメント/Telekinetic Bombardment",
+          "description": "<p>あなたは、木、馬車、石造物の一部など、風景の一部をつかみ、敵の方向へ放り投げる。あなたの投射物は、10フィートの爆発（ほとんどの投射物の場合）または30フィートの直線（木や船のマストのような、長く背の高いものの場合）のいずれかに激しく落下し、14d6の殴打ダメージを与え、砕けて瓦礫になるとともに、その範囲を移動困難地形に変える。範囲内のすべてのクリーチャーは、反応セーヴを試みなければならない。範囲が直線の場合、範囲全体が射程内に収まっている限り、その直線はあなたのマスから始まる必要はなく、射程内のどこからでも始めることができる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは完全なダメージを受けるし、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受ける、転倒するし、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態になる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "テレキネティック・ボンバードメント"
+        },
+        "Vyq5iljevUY4VtLf": {
+          "name": "コレクティブ・トランスポジション/Collective Transposition",
+          "description": "<p>あなたは対象を範囲内の新たな位置へテレポートさせる。そのクリーチャーはそれぞれ、新たなスペースに収まることができなければならず、移動先は誰もいない場所で、全体が範囲内かつあなたの視線が通る位置になければならない。同意しないクリーチャーは意志セーヴを行うことができる。</p><hr /><p><strong>クリティカル成功</strong>対象は望むならテレポートすることができるが、射程内の移動先は対象が選ぶ。</p>\n<p><strong>成功</strong>対象は影響を受けない。</p>\n<p><strong>失敗</strong>あなたは対象をテレポートさせ、その移動先を選ぶ。</p><hr /><p><strong>高位化 (+1)</strong>対象の数が1増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "コレクティブ・トランスポジション"
+        },
+        "JDyK8pMI9CudXO02": {
+          "name": "ネバー・マインド/Never Mind",
+          "description": "<p>あなたは対象の精神機能を大幅に低下させる。対象は意志セーヴを行わなければならない。この呪いの効果は、呪いを対象とする効果によってのみ取り除くことができる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる。</p>\n<p><strong>失敗</strong>対象は持続時間が無制限の@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁4}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象の知性は永続的に動物未満へと低下し、対象は自身の魅力、知力、判断力の修正値を–5として扱う。対象は、すべてのスペルキャスティングを含め、精神機能を必要とするクラス能力をすべて失う。対象がPCの場合、対象はGMの管理下にあるNPCとなる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ネバー・マインド"
+        },
+        "kUxU373BJWvQRXQr": {
+          "name": "スピリット・ブラスト/Spirit Blast",
+          "description": "<p>あなたは霊的なエネルギーを集中させ、クリーチャーの霊を攻撃し、16d6のスピリットダメージを与える（基本頑健セーヴ）。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "スピリット・ブラスト"
+        },
+        "rz04Cs6rrIknFLyB": {
+          "name": "イセリック・シャーズ/Etheric Shards",
+          "description": "<p>あなたは手を伸ばし、きらめくフォースの破片を範囲全体にまき散らす。それは意志とエクトプラズムでできた、異界のまきびしである。範囲は、飛行中のクリーチャーや非実体クリーチャーにとっても移動困難地形となる。範囲を通過して移動するクリーチャーは、通過したマス1つにつき1d4の刺突ダメージを受ける。基本反応セーヴは、範囲を通過する移動アクションが1回終わるごとに試みる。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>呪文の範囲は5フィート増加し、刺突ダメージが1増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "イセリック・シャーズ"
+        },
+        "G1rzgnuBhYDx2ZxW": {
+          "name": "シナプティック・パルス/Synaptic Pulse",
+          "description": "<p>あなたは範囲内のすべての敵の精神を貫く、脈動する精神の爆風を放つ。範囲内の各敵は意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは1ラウンドの間、スタン状態となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "シナプティック・パルス"
+        },
+        "pI37MWOE5Zqc4JaX": {
+          "name": "インビジビリティ・カーテン/Invisibility Curtain",
+          "description": "<p>あなたは透明で見えない壁を作り出し、壁の片側にいるクリーチャーを反対側の者から見えなくする。この呪文を発動するとき、壁のどちらの側がその側のクリーチャーを不可視状態にするかを選択する。あなたは、最大で長さ60フィート、高さ10フィートの直線状の厚さ1インチの壁か、同じ高さで厚さ1インチ、半径10フィートの輪状の壁のいずれかを作り出す。壁は実体がなく、どちらの形でも垂直に立つ。望むなら、長さや高さをより短く、または半径をより小さくして壁を作ることもできる。壁を横切ったクリーチャーは状況に応じて見えるようになるか不可視状態となり、体の一部でも壁の見える側にあれば見える。壁によって不可視状態となっているクリーチャーが敵対行動を行った場合、その敵対行動が完了した後にこの呪文は終了する。</p>\n<hr />\n<p><strong>高位化 (7th)</strong>不可視状態のクリーチャーが敵対行動を行っても、この呪文は終了しない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インビジビリティ・カーテン"
+        },
+        "lPgbApgtimCc2xFq": {
+          "name": "シー・オブ・ソート/Sea of Thought",
+          "description": "<p>あなたは、半ば固まった思考の波打つ奔流で、足首ほどの高さまで範囲を覆う。範囲は浅い沼と同様の移動困難地形となる。範囲内で自身のターンを開始したクリーチャーは、各ラウンド、揺れ動く思考の波に対する頑健セーヴを試みなければならない。失敗した場合、範囲を離れるまで移動速度に-10フィートの状況ペナルティを受け、クリティカル失敗した場合、さらに打ち倒されて@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>呪文の範囲の半径が5フィートだけ増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "シー・オブ・ソート"
+        },
+        "BAOIyYPhXERwnLWR": {
+          "name": "闇/Darkness",
+          "description": "<p>あなたは闇の帳を作り出し、範囲内に光が入り込むことや、範囲内から光が放たれることを防ぐ。光は範囲に入らず、松明やランタンなどの魔法でない光源は、その光の半径が闇の外まで及ぶ場合であっても、範囲内にある間は光を一切放たない。これは、あなたのダークネス呪文のランク以下の魔法の光も抑止する。光は通り抜けることができないため、範囲内のクリーチャーは外を見ることができない。外からは、完全な闇の球体に見える。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>暗視を持つクリーチャーでさえ（グレーター暗視を持つものを除く）、この闇を透かして見ることはほとんどできない。それらのクリーチャーは、この闇を透かして見える対象を@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態として扱う。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "闇"
+        },
+        "zplrAy2SELkKVISL": {
+          "name": "ディスペル・マジック/Dispel Magic",
+          "description": "<p>あなたは呪文や効果を生み出す魔法を解きほぐす。対象に対して打ち消し判定を行う。あなたが魔法のアイテムの打ち消しに成功した場合、そのアイテムは10分間、同じ種類の通常のアイテムとなる。これによって、そのアイテムの非魔法的な性質が変わることはない。対象がアーティファクトやそれに類するアイテムである場合、あなたは自動的に失敗する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ディスペル・マジック"
+        },
+        "JUmlzeKZ35rKXzKB": {
+          "name": "デイズ/Daze",
+          "description": "<p>あなたは対象の心を曇らせ、精神的な衝撃で対象をぼうっとさせる。この衝撃は、あなたの呪文発動能力値修正値に等しい精神ダメージを与える。対象は基本意志セーヴを試みなければならない。対象がセーヴにクリティカル失敗した場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1状態}にもなる。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "デイズ"
+        },
+        "vrOno538kjFTZ8ZC": {
+          "name": "フェイズ・ボルト/Phase Bolt",
+          "description": "<p>あなたは指をさし、対象に到達するまで位相がずれたり戻ったりする魔法のエネルギーの矢を放つ。対象のACに対して遠隔呪文攻撃ロールを行う。対象が（盾や遮蔽などによる）ACへの状況ボーナスを持っている場合、この攻撃に対してはそのボーナスを2減少させる。成功した場合、あなたは3d4の刺突ダメージを与える。クリティカル成功した場合、対象は2倍のダメージを受ける。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>その矢のダメージは1d4増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "フェイズ・ボルト"
+        },
+        "BDc8pOCGSjqBlkFB": {
+          "name": "盾/Shield",
+          "description": "<p>あなたはフォースでできた魔法の盾を構える。これは〈盾を構える〉アクションを使用したものとして扱われ、あなたの次のターンの開始時まで、あなたのACに+1の状況ボーナスを与えるが、使用するために手は必要ない。</p>\n<p>呪文の効果が続いている間、あなたは魔法の盾で@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{〈シールド・ブロック〉}リアクションを使用できる。この盾の硬度は5である。あなたはこの呪文のリアクションを使用して、あらゆる呪文や魔法効果からのダメージを軽減でき、そのダメージが物理ダメージでなくてもよい。あなたが〈シールド・ブロック〉を使用すると、呪文は終了し、あなたは10分間、この呪文を再び発動できない。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{呪文効果：シールド}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.QF6RDlCoTvkVHRo4]{効果：シールドの完全耐性}</p>\n<hr />\n<p><strong>高位化 (+2)</strong>盾の硬度が5増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "盾"
+        },
+        "BB6skBi6PxGKP6G0": {
+          "name": "スーズ/Soothe",
+          "description": "<p>あなたは対象の精神を慈しみ、対象の精神的な防御を強め、対象の傷を癒やす。あなたがこの呪文を発動すると、対象は1d10+4のヒットポイントを回復し、持続時間の間、精神効果に対するセーヴに+2のステータスボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.nkk4O5fyzrC0057i]{呪文効果：スーズ}</p>\n<hr />\n<p><strong>高位化 (+1)</strong>治癒量が1d10+4増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "スーズ"
+        },
+        "jcfVSRrTqala0aq6": {
+          "name": "テレキネティック・ハンド/Telekinetic Hand",
+          "description": "<p>あなたは不可視か幽霊のような姿をした、浮遊する魔法の手を作り出す。この手は対象の物体をつかみ、任意の方向へ最大20フィート、ゆっくりと浮遊させて移動する。あなたがこの呪文を〈維持〉すると、あなたはその物体をさらに20フィート移動させることができる。呪文が終了したときに物体が空中にある場合、その物体は落下する。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたはバルクが1以下の誰も保持していない物体を対象にできる。</p>\n<p><strong>高位化 (5th)</strong>射程が60フィートに増加し、あなたは誰も保持していない、バルクが1以下の物体を対象にできる。</p>\n<p><strong>高位化 (7th)</strong>射程が60フィートに増加し、あなたは誰も保持していない、バルクが2以下の物体を対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "テレキネティック・ハンド"
+        },
+        "oMsJ3QIpTjnDLWK9": {
+          "name": "テレキネティック・プロジェクタイル/Telekinetic Projectile",
+          "description": "<p>あなたは射程内にあり、バルクが1以下の、誰も保持していない物体を一つ、対象に向かって投げつける。対象に対して呪文攻撃ロールを行う。命中した場合、投げつけた物体に応じた適切なダメージとして、2d6の殴打、刺突、または斬撃ダメージを与える。投げつけたアイテムの特定のトレイトや魔法の性質は、その攻撃やダメージに影響しない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>ダメージを2倍にする。</p>\n<p><strong>成功</strong>ダメージをそのまま与える。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "テレキネティック・プロジェクタイル"
+        },
+        "jHHE5GG2biaCiVYC": {
+          "name": "サイキック・スクリーム/Psychic Scream"
+        },
+        "H5No3yLHugKzgNQr": {
+          "name": "アンカード・イン・シルク/Anchored in Silk",
+          "description": "<p>この繭は、その場でわずかにもがく以上の移動を行うことができない。ウィーバーの糸が、この繭を物質的にもアストラル的にもその場につなぎ止めているため、この繭は移動速度を持たず、瞬間移動などの手段によっても、移動することも動かされることもない。この繭は、すべての呪文を精神の力で発動し、音声構成要素と動作構成要素を純粋で奔放な意志の表出に置き換え、自身の〈呪文の発動〉アクションから手作業トレイトを取り除く。</p>"
+        },
+        "HHFw3W3cOgIJv8xE": {
+          "name": "ギブ・オブ・ワンセルフ/Give of Oneself",
+          "description": "<p><strong>トリガー</strong>ウィーバーが0ヒットポイントに減少する</p>\n<hr />\n<p><strong>効果</strong>この繭の生命力は、ウィーバーの生命力とつながっている。この繭は@Damage[30[untyped]]ヒットポイントを失い、ウィーバーのヒットポイントを@Damage[15[healing]]回復する。この繭は、本来なら行動できない場合でも、このアビリティを使用できる。</p>"
+        },
+        "Hc9RMNJy8VQgbgt8": {
+          "name": "イン・ゼア・サムウェア/In There Somewhere",
+          "description": "<p>キリアの個性は、同化に抵抗しようとしながら、今も繭の中に残っている。PCが繭に対する@Check[diplomacy|dc:32]判定に成功した場合、キリアの意識がウィーバーと戦うため、繭は@Damage[5d6[mental]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1状態}となる。この繭は、1ターンに2回以上、この方法で影響を受けることはない。</p>"
+        },
+        "pqQB2JJ1Z8S2K9ay": {
+          "name": "オブ・セーム・エッセンス/Of Same Essence",
+          "description": "<p>この繭とウィーバーは、同じ本質を共有している。この繭の呪文がウィーバーに危害を与える場合、その呪文はウィーバーに決して影響を与えず、ウィーバーは、望むなら、この繭の有効な呪文効果（@UUID[Compendium.pf2e.spells-srd.Item.tSosbMsftXcRaQgT]{シー・オブ・ソート}など）をどれでも無視できる。</p>"
+        }
+      }
+    },
+    "Amalgamite": {
+      "name": "アマルガマイト/Amalgamite",
+      "publicNotes": "<p>瞬間移動の魔法は、経験豊富な呪文の使い手にとっても、困難な試みとなり得る。それには、正確な計算とタイミング、意図する目的地についての知識、そしてほとばしる召喚術魔法に対する綿密な制御が必要である。そのような呪文のごく些細な要素の1つにでも誤りがあれば、関わった者に悲惨な結果をもたらしかねない。特に強力な呪文の使い手が、傲慢さのため、あるいは単純な判断の誤りのためにこの種の失敗をすると、その呪文の使い手はアマルガマイトに変化することがある。</p>\n<p>肉と、位置のずれた四肢の塊であるアマルガマイトは、かつての呪文の使い手の歪んだ肉体であり、時には自分自身の別の姿と結合して、余分な四肢やその他の異常を取り込んでいる。アマルガマイトは今も生きているが、精神的にも肉体的にも異常なものとなっており、かつての存在についてはごくおぼろげな記憶しか持たないため、危険で当惑させられる敵となる。その奇妙で歪んだ身体構造は絶えず変化し、再び成長するため、このクリーチャーは、肉を貫いて存在の核にまで達する攻撃を除き、物理的な打撃をものともしない。</p>\n<p>アマルガマイトが生み出されたときの魔法の残滓が、アマルガマイトから放射され、近づきすぎた生きているものに染み込み、それを不安定にする。その後、感染したクリーチャーは、味方と敵の区別なく、より大きな集団の間にアマルガマイトのオーラをさらに広める。アマルガマイトはこの力を使って敵を操り、混乱させる。アマルガマイトは、敵をトラップの中に瞬間移動させたり、他の敵と対決させたり、自身の奇妙な付属肢の攻撃が届く距離まで引き寄せたりすることができる。</p>",
+      "hp": "リジェネレーション10（刺突によって停止する）",
+      "hpDetails": "リジェネレーション10（刺突によって停止する）",
+      "items": {
+        "NCoWkgKyY8nUdbrO": {
+          "name": "オカルト生得呪文/Occult Innate Spells"
+        },
+        "W2u0YOs2X63gtblX": {
+          "name": "ワープ・マインド/Warp Mind",
+          "description": "<p>あなたは、クリーチャーの精神機能と感覚から入る情報をかき乱す。対象は意志セーヴィング・スローを行わなければならない。そのセーヴの結果にかかわらず、その後、対象は10分間の一時的な完全耐性を得る。ワープ・マインドの効果は瞬時に生じるため、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}や、その他の呪文を打ち消す効果では打ち消すことができない。ただし、@UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu]{ウィッシュ}の儀式や、魔法によらない効果を取り除くことができる能力は、この効果を打ち消すことができる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は、対象の次のターンの最初のアクションを@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態で費やす。</p>\n<p><strong>失敗</strong>対象は1分間、混乱状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は永続的に混乱状態となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ワープ・マインド"
+        },
+        "I8ARxfDqb1nGXEGH": {
+          "name": "フリッカー/Flicker",
+          "description": "<p>あなたは現在いる次元界と別の次元界の間を素早く行き来する。あなたはフォースダメージを除くすべてのダメージへの耐性5を得る。あなたの各ターンの終了時に、あなたはGMの判断によって決まる無作為な方向へ、自動的に10フィート、テレポートする。あなたはこの呪文を〈維持〉することで、この方法でテレポートできる。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.ZlsuhS9J0S3PuvCO]{呪文効果：フリッカー}</p>\n<hr />\n<p><strong>高位化 (+2)</strong>耐性が3増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "フリッカー"
+        },
+        "REbcJzGp6sT7jOuZ": {
+          "name": "四肢/Limb"
+        },
+        "6Jhrih75LDb7Tovl": {
+          "name": "ワーピング・レイ/Warping Ray"
+        },
+        "rU17t3NM7TJ3u03o": {
+          "name": "リジェネレーション10（刺突によって停止する）/Regeneration 10 (Deactivated by Piercing)"
+        },
+        "rGx3BT8mbRKRUpA2": {
+          "name": "デスタビライジング・フィールド/Destabilizing Field",
+          "description": "<p>40フィート。範囲内で自身のターンを開始するクリーチャーは、自身の体が引き伸ばされ始めるのを感じ、@Check[fortitude|dc:33]セーヴに成功しなければならず、成功しなければ不安定化する。不安定化したクリーチャーは、10フィートのデスタビライジング・フィールドのオーラを放ち、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}となる。クリーチャーが不調状態でなくなると、不安定化は終了する。このオーラに対するセーヴィング・スローに成功したクリーチャーは、1分間、すべてのデスタビライジング・フィールドに対する一時的な完全耐性を得る。</p>"
+        },
+        "bpvnWZi8sukcfy9H": {
+          "name": "ディスプレース/Displace",
+          "description": "<p><strong>トリガー</strong>アマルガマイトに〈ストライク〉が命中する</p><hr /><p><strong>効果</strong>アマルガマイトは、リロケートを行うか、別のクリーチャーと自身とのトランスポーズを行う。アマルガマイトが場所を変えることに成功した場合、アマルガマイトとトランスポーズされたクリーチャーは、トリガーとなった〈ストライク〉から半分のダメージを受ける。</p>"
+        },
+        "4oz5vNIBQ0PmHw6p": {
+          "name": "リロケート/Relocate",
+          "description": "<p>アマルガマイトは、50フィート以内の、自身が見ることができる占有されていないスペースに瞬間移動する。</p>"
+        },
+        "XBz2toYQ5LlpBAkp": {
+          "name": "トランスポーズ/Transpose",
+          "description": "<p>アマルガマイトは、50フィート以内の、自身が見ることができる不安定化したクリーチャーを最大2体まで瞬間移動させる。アマルガマイトは、1体のクリーチャーを占有されていないスペースへ移動させるか、同じサイズの2体のクリーチャーの位置を入れ替えることができる。アマルガマイトが2体のクリーチャーを入れ替える場合、アマルガマイトは自分自身を対象の1つとして選択できる。同意しないクリーチャーは、@Check[will|dc:33]セーヴを試みることができる。いずれかの対象がこのセーヴィング・スローに成功した場合、両方とも影響を受けない。</p>"
+        },
+        "xFzHJGL72aPpRLgB": {
+          "name": "専門知識（任意の下位分類1つ）/Lore (Any One Subcategory)"
+        }
+      }
+    },
+    "Entrapping Chair": {
+      "name": "エントラッピング・チェア/Entrapping Chair",
+      "description": "<p>隠された軌道の上の椅子が前方へ飛び出し、クリーチャーを椅子の座面に突き倒し、締め付ける肘掛けでその場に閉じ込める。</p>",
+      "stealth": "<p>（椅子に気づくには0）</p>",
+      "disable": "<p>軌道を阻害するための@Check[thievery|dc:23|name:Disrupt the Tracks|traits:action:disable-a-device]（エキスパート）</p>",
+      "reset": "<p>椅子が占有されていない場合、このトラップは2ラウンドかけて自動的に再設置される。</p>",
+      "items": {
+        "V4xSx1Z7pl5RTlY8": {
+          "name": "テイク・ア・シート！/Take a Seat!",
+          "description": "<p><strong>トリガー</strong>クリーチャーが軌道を踏む</p><hr /><p><strong>効果</strong>椅子は軌道に沿って前方へ突進し、トリガーとなったクリーチャーに激突して、@Damage[(3d8 + 15)[bludgeoning]]ダメージを与える。@Check[reflex|dc:22|traits:damaging-effect]セーヴに成功したクリーチャーは、ダメージを受けず、椅子の進路から外れて、軌道を含まない無作為な隣接するマスへ移動する。このセーヴィング・スローに失敗したクリーチャーは、椅子の座面に突き倒され、肘掛けに捕らえられて、@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている状態}となる（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている状態}。[[/act escape dc=26]]）。</p>"
+        }
+      }
+    },
+    "False Step Floor": {
+      "name": "フォルス・ステップ・フロア/False Step Floor",
+      "description": "<p>クリーチャーは、部屋に入るたびに床をすり抜け、次元間の虚空を転げ落ち、天井を通って部屋の中へ落下して戻り、床に着地する。</p>",
+      "disable": "<p>魔法のエネルギーを阻害するための@Check[thievery|dc:28|name:Disrupt the Magical Energy|traits:action:disable-a-device]（訓練済み）、または魔法のエネルギーを整え直すための@Check[arcana|dc:27|name:Realign the Magic]もしくは@Check[occultism|dc:27|name:Realign the Magic]（訓練済み）</p>",
+      "reset": "<p>このトラップは、1ラウンド後に再設置される。</p>",
+      "items": {
+        "WYeWa4hUK5Lu9dLb": {
+          "name": "フォルス・ステップ/False Step",
+          "description": "<p><strong>トリガー</strong>クリーチャーが部屋に入り、床を踏む</p>\n<p><strong>効果</strong>そのクリーチャーは床をすり抜ける。そのクリーチャーは次元間の虚空を転げ落ちた後、天井を通って部屋の中へ落下して戻り、床に着地する。トリガーとなったクリーチャーは、落下によって@Damage[40[bludgeoning]|options:fall-damage]ダメージを受ける。そのクリーチャーは、落下を避けるために[[/act grab-an-edge dc=24]]を試みることができる。</p>"
+        }
+      }
+    },
+    "Darkside Mirror": {
+      "name": "ダークサイド・ミラー/Darkside Mirror",
+      "description": "<p>魔法の鏡が、キャラクターを、別の次元から来た悪意ある鏡の複製と入れ替える。</p>",
+      "hp": "鏡の複製がいずれかでも生きている間、この鏡はダメージを受けない",
+      "hpDetails": "鏡の複製がいずれかでも生きている間、この鏡はダメージを受けない",
+      "stealth": "<p>（マスター）これが普通の鏡ではないことに気づくため</p>",
+      "disable": "<p>入れ替わりから10分以内に、別の次元からクリーチャーを取り戻すための@Check[thievery|dc:34]（レジェンダリー）（そのクリーチャーの鏡の複製が死んでいる場合にのみ可能）、すべての鏡の複製が死んだ後に鏡を永続的に停止させるための@Check[thievery|dc:39]（マスター）、または1分間、鏡を打ち消し、その間のさらなる入れ替えを防ぐための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}（7ランク；打ち消しDC 32）。</p>",
+      "reset": "<p>この鏡は、常にクリーチャーを別の次元へ吸収する準備ができている。クリーチャーが鏡に吸い込まれてから10分後、味方がそのクリーチャーを救出しなければ、そのクリーチャーは別の次元に到達する。鏡の次元では、そのクリーチャーは鏡の複製とみなされる。これらの次元は、次元界ではなく別の現実であるため、@UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{インタープレーナー・テレポート}のような呪文でさえ、そこに到達することはできない。</p>",
+      "routine": "<p>（1アクション）この鏡は、映っている別のクリーチャーを吸収し、鏡の複製と入れ替える。鏡の複製は、自分自身のイニシアチブで攻撃し、元のクリーチャーと同じ能力データを使用するが、複製ではない他のすべてのクリーチャーを憎む。鏡の複製は、鏡に触れた状態で3アクションを費やすことで、自分の元の次元に戻り、複製されたクリーチャーを解放することができる。</p>",
+      "items": {
+        "JEXj6WkaqB0iscnL": {
+          "name": "リフレクション・オブ・マリス/Reflection of Malice",
+          "description": "<p><strong>トリガー</strong>クリーチャーが鏡に映る</p><hr /><p><strong>効果</strong>鏡はそのクリーチャーを吸収し、悪意ある鏡の複製と入れ替え（鏡への吸収を避けるには@Check[reflex|dc:34]）、イニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Reflected Desires": {
+      "name": "リフレクテッド・ディザイアズ/Reflected Desires",
+      "description": "<p>この鏡は、見る者の最も深い欲望を映し出す。</p>",
+      "stealth": "<p>（鏡に気づくには0）</p>",
+      "disable": "<p>鏡を見ずに鏡を覆うための@Check[thievery|dc:18|name:Shroud the Mirror|traits:action:disable-a-device]（訓練済み）、または精神的な障壁を築くための@Check[occultism|dc:17|name:Erect Mental Barriers]（訓練済み）</p>",
+      "reset": "<p>このトラップは、1ラウンド後に再設置される。</p>",
+      "items": {
+        "1MnFDLD3UqAsLnmn": {
+          "name": "テンプト/Tempt",
+          "description": "<p><strong>トリガー</strong>クリーチャーが鏡をのぞき込む</p><hr /><p><strong>効果</strong>トリガーとなったクリーチャーは、自身が自身の最も深い欲望を楽しんでいる姿を鏡像の中に見て、@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた状態}となる（@Check[will|dc:20|options:inflicts:fascinated]で無効）。鏡が壊されるか覆われると、この気を取られた状態は自動的に終了する。</p>"
+        }
+      }
+    },
+    "The Morrowkin": {
+      "name": "ザ・モローキン/The Morrowkin",
+      "items": {
+        "41MourwRyz9uDnd8": {
+          "name": "爪/Claw"
+        },
+        "C5zKC61h7GcivnD5": {
+          "name": "ディスガステッド・バイ・フード/Disgusted by Food",
+          "description": "<p>モローキンは、食べ物ではなく、夢と可能性を食べる。モローキンに向かって食べ物を振りかざすためにアクションを費やしたクリーチャーは、自動的にモローキンを@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}にし（または、最大で不調6状態まで、モローキンの不調状態の値を1増加させ）、不調状態の通常の効果として、モローキンのAC、攻撃ロール、セーヴ、スキル、およびアビリティDCをそれに応じて減少させる。モローキンは、自身の不調状態を減少させるために吐き気を催すことができない。</p>"
+        },
+        "GufPL7fXAz1R4tFA": {
+          "name": "エンドレス/Endless",
+          "description": "<p>0ヒットポイントに減少するか、数ラウンドを超えて無力化された場合、モローキンは消え去る。1分後、モローキンは、前回の戦闘が決して起こらなかったかのように完全に元気を取り戻し、完全なHPを持ち、自身へのすべての効果が取り除かれ、スワロー・フューチャーのアビリティを再び使用できる状態で、再び現れる。</p>"
+        },
+        "Vcb2fzxMkjOhWNPz": {
+          "name": "ドレイン・ポテンシャル/Drain Potential",
+          "description": "<p>モローキンは、対象からやる気を吸い取ろうとする。対象は@Check[fortitude|dc:31]セーヴを試みなければならない。対象が失敗した場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1状態}（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅2状態}）となり、1分間、すべての判定で2回ロールして悪い方の結果を使用しなければならない。希望の護符を着用しているクリーチャーは影響を受けない。</p>"
+        },
+        "sxD01nPswudJsjzS": {
+          "name": "スワロー・フューチャー/Swallow Future",
+          "description": "<p><strong>使用制限</strong>1分に1回</p><hr /><p><strong>効果</strong>モローキンは息を吸い込み、自身の周囲のすべてのクリーチャーの未来の行いを引き出す。モローキンの@Template[type:emanation|distance:30]内のすべてのクリーチャーは、自身の@Check[will|dc:39]セーヴに応じて@Damage[(6d8+18)[mental]|options:area-damage]ダメージを受ける。希望の護符を着用しているクリーチャーは、自身の意志セーヴの結果を見た後、この効果を無視するために、自身の希望の護符を壊すことを選択できる。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーはダメージを受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは完全なダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅4状態}となる（おそらく、これによってそのクリーチャーは即座に死亡する）。</p>"
+        },
+        "pAa1q5ts9oP6qdky": {
+          "name": "トゥモローズ・フューリー/Tomorrow's Fury",
+          "description": "<p>モローキンは、リーチ内の任意の数の対象に対して爪の攻撃を行う。これらの爪の攻撃は、モローキンのマルチアタック・ペナルティに数えられるが、すべての攻撃が行われるまで、そのペナルティは適用されない。</p>"
+        }
+      }
+    },
+    "Sigil of Deepest Fears": {
+      "name": "シジル・オブ・ディーペスト・フィアーズ/Sigil of Deepest Fears",
+      "description": "<p>アーケインのシジルが、クリーチャーに自身の最大の恐怖と向き合うことを強いる。</p>",
+      "stealth": "<p>（マスター）</p>",
+      "disable": "<p>シジルの力を無害に排出するための@Check[thievery|dc:43|name:Drain the Sigil's Power|traits:action:disable-a-device]（マスター）、またはシジルを打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}（9ランク；打ち消しDC 42）</p>",
+      "reset": "<p>このトラップは、1日後に再設置される。</p>",
+      "items": {
+        "mF3Y5psHWHrkB81u": {
+          "name": "フェイス・ユア・フィアー/Face Your Fear",
+          "description": "<p><strong>トリガー</strong>クリーチャーがシジルから10フィート以内に移動する</p><hr /><p><strong>効果</strong>シジルから120フィート以内のすべてのクリーチャーは、@UUID[Compendium.pf2e.spells-srd.Item.MJx7DmjsWYzDZ3a4]{ファンタズマゴリア}呪文の影響を受ける（@Check[will|dc:40|options:area-effect,damaging-effect]セーヴ）。</p>"
+        }
+      }
+    },
+    "Mirror Door": {
+      "name": "ミラー・ドア/Mirror Door",
+      "description": "<p>壁の鏡像が、存在しないはずの場所に幻の扉を映し出す。この扉は、鏡に映った像を通して見ている間のみ操作できる。</p>",
+      "disable": "<p>鏡像を見ながら扉を開けるための@Check[thievery|dc:18|name:Open the Door|traits:action:disable-a-device]</p>",
+      "reset": "<p>扉が閉まるとトラップはリセットされる。</p>",
+      "items": {
+        "dXHZxCKOYXB0IsAL": {
+          "name": "アピアー/Appear",
+          "description": "<p><strong>トリガー</strong>クリーチャーが鏡像を通して壁を見る</p>\n<hr />\n<p><strong>効果</strong>壁の鏡像の中に扉が現れる。トリガーとなったクリーチャーは、鏡を通して扉を見ている限り、かつトラップを停止させるための@Check[thievery|dc:18|name:Disable the Trap|traits:action:disable-a-device]判定に成功することによってのみ、この扉を開けて操作することができる。</p>"
+        }
+      }
+    },
+    "Confounding Portal": {
+      "name": "コンファウンディング・ポータル/Confounding Portal",
+      "description": "<p>扉の枠の周囲や廊下の壁に刻まれた小さなルーンが、クリーチャーをひそかに惑わせ、自身が出ようとした部屋、または通り抜けようとした廊下をぐるぐると回らせる。</p>",
+      "disable": "<p>ルーンを削り取るための@Check[thievery|dc:17|name:Scratch Out Runes|traits:action:disable-a-device]、またはルーンを破壊するための@Check[arcana|dc:16|name:Destroy the Runes]</p>",
+      "reset": "<p>このトラップは、1ラウンド後に再設置される。</p>",
+      "items": {
+        "K7zv6GnWMFnvcN2z": {
+          "name": "コンファウンディング・ミスディレクション/Confounding Misdirection",
+          "description": "<p><strong>トリガー</strong>クリーチャーが、ルーンの刻まれた戸口または廊下を通り抜ける</p>\n<hr />\n<p><strong>効果</strong>そのクリーチャーは幻影によって@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱状態}となり、別の戸口を通って自身が出ようとした部屋へ、または廊下の始まりへと戻される。トリガーとなったクリーチャーにとって、これは戸口または廊下を歩いて通り抜けることと何ら変わらないように感じられ、見ている者も同様に惑わされる。@Check[will|dc:19]セーヴに成功したクリーチャーは、この幻影に抵抗し、誤った方向へ導かれることなく部屋を出るか、廊下を進む。</p>"
+        }
+      }
+    },
+    "Shrinking Hall": {
+      "name": "シュリンキング・ホール/Shrinking Hall",
+      "description": "<p>この廊下は、クリーチャーが進むにつれて縮むように設計されており、廊下の端にある扉へ到達することを不可能にする。</p>",
+      "disable": "<p>床に組み込まれた秤を動かなくするための@Check[thievery|dc:21|name:Jam the Scales|traits:action:disable-a-device]（訓練済み）</p>",
+      "reset": "<p>この廊下の床に重量がかからないまま10分が経過すると、このトラップは再設置され、廊下は元の大きさに戻る。</p>",
+      "items": {
+        "jGLOByWSFpkvum9N": {
+          "name": "シュリンク/Shrink",
+          "description": "<p><strong>トリガー</strong>廊下の床に100ポンド以上の重量がかかる</p>\n<hr />\n<p><strong>効果</strong>廊下の最後の40フィートの壁が内側に傾き、廊下は縮んで収縮し、廊下の一番奥では高さと幅が6インチになり、〈無理矢理入り込む〉を行う超小型クリーチャー以外は、廊下の出口の扉に到達することが完全にできなくなる。</p>"
+        }
+      }
+    },
+    "Spirit Window": {
+      "name": "スピリット・ウィンドウ/Spirit Window",
+      "description": "<p>憑りつかれた窓の中に閉じ込められた霊たちが、窓に触れた者に危害を加える。</p>",
+      "hp": "硬度35（窓）",
+      "hpDetails": "硬度35（窓）",
+      "disable": "<p>鏡から霊たちを解放するための@Check[occultism|dc:48|name:Free the Spirits]（レジェンダリー）、または霊たちを放逐するための@Check[religion|dc:48|name:Banish the Spirits]（レジェンダリー）</p>",
+      "reset": "<p>このトラップは、1ラウンド後に再設置される。</p>",
+      "items": {
+        "2WfGqYcBTEQfIJje": {
+          "name": "サイフォン・ソウル/Siphon Soul",
+          "description": "<p><strong>トリガー</strong>クリーチャーが窓に触れる</p><hr /><p><strong>効果</strong>窓が魂を盗もうとし、トリガーとなったクリーチャーは@Damage[(8d10+44)[void]]ダメージ（@Check[will|dc:42|basic]セーヴ）を受ける。このダメージによって対象が死亡する場合、対象の魂は、@UUID[Compendium.pf2e.spells-srd.Item.GYmXvS9NJ7QwfWGg]{シーズ・ソウル}の効果によって窓の中に閉じ込められる。</p>"
+        }
+      }
+    },
+    "Reflection": {
+      "name": "リフレクション/Reflection",
+      "items": {
+        "TpYNcJKE1v9ktu1H": {
+          "name": "リフレクテッド・ウェポン/Reflected Weapon"
+        },
+        "qTHgALlk6FGnqd7W": {
+          "name": "リフレクション・ルーティーン/Reflection Routine",
+          "description": "<p>各リフレクションは2アクションを持ち、それを（任意の組み合わせで）〈ステップ〉、〈ストライド〉、または〈ストライク〉に使用する。リフレクションは、作り出されたのと同じターンに行動できる。</p>"
+        }
+      }
+    },
+    "False Floor": {
+      "name": "フォルス・フロア/False Floor",
+      "description": "<p>この部屋の床は幻影であり、下にある本物の床までの40フィートの落差を隠している。さらに、床の下の範囲は魔法によって無音にされており、中では音は一切聞こえず、このスペースから音が漏れることもない。</p>",
+      "stealth": "<p>（訓練済み。幻影の床が解呪されている場合は0）</p>",
+      "disable": "<p>隠密DC 21に対する@Check[perception|dc:21]判定（トラップを発見するための判定を含む）に成功すると、幻影の床を見破る。または、幻影の床を解呪するための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}（2ランク；打ち消しDC 18）。魔法の無音を解呪するための<em>ディスペル・マジック</em>（2ランク；打ち消しDC 20）</p>",
+      "reset": "<p>このトラップは、1ラウンド後に再設置される。</p>",
+      "items": {
+        "0bSHLXIeRbwxpKtv": {
+          "name": "ドロップ/Drop",
+          "description": "<p><strong>トリガー</strong>クリーチャーが幻影の床の上へ歩いて入る</p><hr /><p><strong>効果</strong>トリガーとなったクリーチャーは幻影の床をすり抜けて落下し、落下ダメージ（通常は@Damage[20[bludgeoning]|options:fall-damage]ダメージ）を受ける。そのクリーチャーは、落下を避けるために@UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{〈縁にしがみつく〉}リアクションを使用できる。壁で[[/act climb dc=20]]を行うため、または[[/act grab-an-edge dc=20]]を行うためのDCは20である。</p>"
+        }
+      }
+    },
+    "Clone Mirrors": {
+      "name": "クローン・ミラーズ/Clone Mirrors",
+      "description": "<p>向かい合った2枚の鏡が、廊下にいるクリーチャーの幻影の複製を際限なく生み出す。</p>",
+      "hp": "鏡1枚ごとに",
+      "hpDetails": "鏡1枚ごとに",
+      "disable": "<p>各鏡の位置を変えるための@Check[thievery|dc:28|name:Reposition Mirror|traits:action:disable-a-device]（エキスパート）、または各鏡を打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}（3ランク；打ち消しDC 25）</p>",
+      "reset": "<p>このトラップは、1日後に再設置される。</p>",
+      "routine": "<p>（2アクション）このトラップは、停止した鏡1枚ごとに1アクションを失う。各鏡は1アクションを使用して、鏡に映っているクリーチャーの@UUID[Compendium.pf2e.pathfinder-dark-archive.Actor.ICdVjs6JEs0YAefl]{リフレクション}をスポーンさせる。このハザードは、同時に最大4体のリフレクションをスポーンさせておくことができる。</p>",
+      "items": {
+        "M6pVTXxAJ26CuNx5": {
+          "name": "スポーン・リフレクション/Spawn Reflection",
+          "description": "<p><strong>トリガー</strong>クリーチャーが鏡に映る</p>\n<hr />\n<p><strong>効果</strong>鏡は、トリガーとなったクリーチャーの@UUID[Compendium.pf2e.pathfinder-dark-archive.Actor.ICdVjs6JEs0YAefl]{リフレクション}を作り出し、そのリフレクションは鏡から廊下へ〈ステップ〉を行う。その後、このトラップはイニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Distortion Mirror": {
+      "name": "ディストーション・ミラー/Distortion Mirror",
+      "description": "<p>びっくりハウスの鏡が、見る者の鏡像を歪め、映った像に見えるものと一致するように、その者の体を苦痛とともに作り変える。</p>",
+      "stealth": "<p>鏡に気づくには0</p>",
+      "disable": "<p>鏡の板面を損なうための@Check[thievery|dc:38|name:Deface the Mirror|traits:action:disable-a-device]（マスター）、または鏡を解呪するか変化を打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}（7ランク；打ち消しDC 36）</p>",
+      "reset": "<p>このトラップは、1日後に再設置される。</p>",
+      "items": {
+        "rKdbdgqCvS4u8s4L": {
+          "name": "ペインフル・トランスフォーメーション/Painful Transformation",
+          "description": "<p><strong>トリガー</strong>クリーチャーが鏡に映る</p><hr /><p><strong>効果</strong>トリガーとなったクリーチャーの体は、自身の鏡像と一致するように、苦痛とともに押しつぶされ、引き伸ばされ、歪められる。そのクリーチャーは@Damage[(6d10 + 30)[force]]ダメージを受け、@Check[fortitude|dc:39|traits:damaging-effect]セーヴを試みなければならない。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は半分のダメージを受け、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1状態}および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1状態}となる。</p>\n<p><strong>失敗</strong>対象は完全なダメージを受け、4ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2状態}および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2状態}となる。</p>\n<p><strong>クリティカル失敗</strong>対象は2倍のダメージを受け、1分間、ぎこちない2状態および衰弱2状態となる。そのクリーチャーがぎこちない状態または衰弱状態である限り、そのクリーチャーは、自身の移動速度に-10フィートのステータスペナルティも受ける。</p>\n<p>このトラップの効果が終了すると、トリガーとなったクリーチャーの変化は終了し、そのクリーチャーの体は本来の姿に戻る。</p>"
+        }
+      }
+    },
+    "Shuffling Hall": {
+      "name": "シャッフリング・ホール/Shuffling Hall",
+      "description": "<p>この鏡張りの廊下に沿った4枚の感圧板は、踏まれると垂直に回転し、感圧板の上のクリーチャーを隣接する特徴のない部屋へ落とし込むと同時に、廊下の感圧板と壁を入れ替える。それぞれの感圧板は、クリーチャーを別々の部屋へ落とす。</p>",
+      "disable": "<p>感圧板1枚を停止させるための@Check[thievery|dc:12|name:Deactivate a Plate|traits:action:disable-a-device]</p>",
+      "reset": "<p>このトラップは、1ラウンド後に再設置される。</p>",
+      "items": {
+        "mLNLTTi0YhxCWKWq": {
+          "name": "フリップ/Flip",
+          "description": "<p><strong>トリガー</strong>クリーチャーが感圧板を踏む</p>\n<hr />\n<p><strong>効果</strong>床とそれに隣接する壁が中央の軸を中心に回転してひっくり返り、トリガーとなったクリーチャーを隣接する特徴のない部屋へ落とし込むと同時に、感圧板と壁を、同じ軸に付いた別の一組と入れ替える。トリガーとなったクリーチャーは隣の部屋へ押し込まれ、@Damage[1d8[bludgeoning]]ダメージを受け、着地して@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}となる。@Check[reflex|dc:19|traits:damaging-effect]セーヴに成功したクリーチャーは、ダメージを受けず、トラップの進路から転がり出て、感圧板を踏む前にいたスペースに戻る。</p>"
+        }
+      }
+    },
+    "Bounding Hounds": {
+      "name": "バウンディング・ハウンズ/Bounding Hounds",
+      "description": "<p>3体の幻の猟犬が侵入者を追いかけ、自身が通り抜けた者にダメージを与える。</p>",
+      "hp": "猟犬1体ごとに60 HP",
+      "hpDetails": "猟犬1体ごとに60 HP",
+      "disable": "<p>各猟犬を落ち着かせるための@Check[nature|dc:36|name:Calm Hound]（エキスパート）、または各猟犬を放逐するための@Check[occultism|dc:38|name:Banish Hound]（マスター）</p>",
+      "reset": "<p>1時間</p>",
+      "routine": "<p>（9アクション）このトラップは、停止した猟犬1体ごとに、各ラウンドに3アクションを失う。各猟犬は3アクションを使用して、部屋にいるクリーチャーを追って40フィートの〈ストライド〉を行い、可能であれば、この移動の間に物質的なクリーチャーを通り抜ける。猟犬が移動中に通り抜けた各クリーチャーは、@Damage[(2d8 + 7)[void]]ダメージを受ける（@Check[reflex|dc:37|traits:damaging-effect]で無効）。クリーチャーは、猟犬が自身のスペースを何回通り抜けたとしても、各猟犬から各ラウンドに1回だけダメージを受ける。</p>",
+      "items": {
+        "lY8P3VlUAyOoBnVJ": {
+          "name": "ベイ/Bay",
+          "description": "<p><strong>トリガー</strong>クリーチャーが範囲に入る</p><hr /><p><strong>効果</strong>猟犬たちは姿を現して大声で吠え、猟犬たちから30フィート以内のすべてのクリーチャーに@Damage[(3d10 + 16)[sonic]]ダメージ（@Check[fortitude|dc:33|basic]）を与える。判定に失敗したクリーチャーは、さらに@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2状態}となる。その後、このトラップはイニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Spectral Fang Paleohemoth": {
+      "name": "スペクトラル・ファング・パレオヒモス/Spectral Fang Paleohemoth",
+      "tokenName": "パレオヒモス",
+      "publicNotes": "<p>パレオヒモスは通常、恐竜やその他の古代の大型動物の化石化した骨から作られるが、一部の製作者は定義を拡大し、代わりに、魔法で石化させたドラゴンの骨、さらにはジャイアントの骨さえ使用する。特定の型に縛られることのないパレオヒモスは、解剖学的に正確な模型ではなく、できる限り恐ろしいものになるように作られる。そのため、ほとんどのパレオヒモスは悪夢のような竜類の混成物であり、その巨大な腕の先には、ティラノサウルスのような頂点捕食者の完全な頭蓋骨が付いており、その噛みつきは肉を石化させるように強化されている。</p>\n<p>無傷の化石化した骨は、かき集めることが難しい素材であり、完全な骨格となればなおさらである。それらを入手する別の方法は、熟練の狩人や冒険者を雇って生きている恐竜を探し出させ、骨を持ち帰らせ、魔法を使ってその骨を石に変えることである。もちろん、一部の純粋主義者は本物の化石化した骨を好み、それらを入手するための代価を喜んで支払う。いずれにせよ、適切な道具といくつかの<em>スペーシャス・パウチ</em>を持つ、進取の気性に富む者には、好機が待っている。</p>\n<p>パレオヒモスに命を吹き込む魔法は、パレオヒモスに一種の組み替え式の柔軟性を与え、四肢を素早く組み替えることで、機動力と引き換えにリーチを延ばすことを可能にする。これには多くの場合、腕を延ばすために脚から骨を移すことが含まれる。その結果、身体構造はいくぶん滑稽なものになるが、それでもなお効果的である。この能力によって、パレオヒモスは静止しているときに乱雑な骨の塊のように見えることもでき、守護者ではなく装飾品と間違われやすくなる。</p>\n<p>このようなコンストラクトを作り出す理由はさまざまである。パレオヒモスは、深く暗いダンジョンで邪悪な天才を守ることとしばしば結びつけられるが、他の場所でも大いに役立つ。より優雅なものは、上流階級の収集家の個人的な収集品を守るために使われることがある。スーヴィアは、自国のコンストラクト闘技場でパレオヒモスを大いに活用している。当初、パレオヒモスは戦うことを許可されていなかったが、抜け穴が利用されたことで、それ以来、闘技場の人気の呼び物となっている。</p>",
+      "items": {
+        "TTotdT50Y6eFIsHY": {
+          "name": "顎/Jaws"
+        },
+        "H67N9DPRmJmNMDeZ": {
+          "name": "スペクトラル・フレイム/Spectral Flame"
+        },
+        "nXUfkwitBNWhIe8d": {
+          "name": "フォッシライゼーション/Fossilization",
+          "description": "<p>各ラウンドに1回、クリーチャーがパレオヒモスの顎からダメージを受けた場合、対象は@Check[fortitude|dc:32|options:inflicts:slowed,inflicts:petrified]セーヴを行わなければならない。失敗し、かつこの能力によってすでにスロウ状態になっていない場合、そのクリーチャーは1分間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p>もしそのクリーチャーがすでにこの能力によってスロウ状態になっていた場合、セーヴに失敗すると、そのクリーチャーは永続的に@UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{石化}状態となる。</p>"
+        },
+        "OVl3aNgu2GTWV5wM": {
+          "name": "インコンプリート/Incomplete",
+          "description": "<p>スペクトラル・ファング・パレオヒモスは、体の一部が欠けており、そのため超大型ではなく大型であり、自身の顎の〈ストライク〉のリーチは10フィートに減少している。</p>"
+        },
+        "sMOW7L2I7HwP3CtJ": {
+          "name": "リアセンブル/Reassemble",
+          "description": "<p>パレオヒモスは自身の骨を再構成し、リーチを25フィートに増加させ、自身の移動速度を15フィートに減少させる。このアクションを再度行うことで、元の形態に戻ることができる。</p>"
+        }
+      }
+    },
+    "Kuchisake-Onna": {
+      "name": "口裂け女/Kuchisake-Onna",
+      "publicNotes": "<p>口裂け女は、不気味な優雅さで動く、背が高く仮面を着けた人影である。この恐怖の存在は、不運な定命の者を捕まえて「私、きれい？」と尋ねることで悪名高い。「いいえ」と答えれば、口裂け女が持ち歩く銀のハサミによって陰惨な死がもたらされる。「はい」と答えれば、口裂け女は仮面を外し、耳から耳まで走る傷痕と切り傷をあらわにする。それは、恐ろしい、常に消えることのない笑みのような印象を与える。その後、口裂け女は口を開けて、鋭い針のような歯を見せ、別の問いを投げかける。「これでも？」と。「いいえ」と答えれば同じ血みどろの死に至り、「はい」と答えれば、口裂け女は銀のハサミを使って対象の顔に同じ切り傷をつけながら、「それなら、あなたも私みたいにしてあげる」と繰り返す。</p>\n<p>この、ほかにはどうやっても勝ち目のない状況から抜け出す方法は、わずかながら存在する。どちらともつかない返事をする、口裂け女は「まあまあ」に見えると言う、あるいは米や菓子のような小さくて数えられる物をいくつか投げることで、多くの場合、怪物が気を散らしている間に逃げるのに十分な時間が得られる。口裂け女を攻撃するほど愚かな者はほとんどおらず、生き延びてその話を語る者は、剣豪の腕前にも匹敵する、ハサミの刃のきらめく連撃について語る。</p>",
+      "items": {
+        "V3rzyrOOf8B6y3I2": {
+          "name": "銀のハサミ/Silver Scissors"
+        },
+        "BX7sT7k5GNZuI9hc": {
+          "name": "銀のハサミ/Silver Scissors"
+        },
+        "d7MLmQG9ZkBIstUb": {
+          "name": "コンパルシブ・カウンティング/Compulsive Counting",
+          "description": "<p>多数の小さな品物が口裂け女の前にばらまかれると、口裂け女は衝動的にそれらを数え始める。口裂け女は[[/gmr 1d4 #Duration Off-Guard]]{1d4ラウンド}の間、すべてのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となる。</p>"
+        },
+        "9FHqdE5S2AJGokrP": {
+          "name": "アム・アイ・プリティ？/Am I Pretty?",
+          "description": "<p>口裂け女は、隣接する対象1体に「私、きれい？」と尋ねる。対象は@Check[will|dc:35|traits:mental]セーヴを試みなければならない。失敗した場合、対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}となり、クリティカル失敗した場合、対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺状態}となるが、それでも質問に答えることはできる。これは精神効果である。</p>\n<p>対象が「いいえ」と答えた場合、口裂け女は対象に対して銀のハサミの〈ストライク〉を2回行う。対象が「はい」と答えた場合、口裂け女はこのターンに〈ストライク〉を行わず、自身の次のアクションとしてイーブン・ナウ？を使用しなければならない（必要であれば、自身の次のターンの最初のアクションまで待つ）。それ以外で、対象が紛らわしい、またはどちらともつかない態度で答えた場合、口裂け女は1ラウンドの間、すべてのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となるが、それ以外は通常どおり行動できる。</p>"
+        },
+        "nRcZT1xJaPAlURaU": {
+          "name": "イーブン・ナウ？/Even Now?",
+          "description": "<p><strong>必要条件</strong>以前にアム・アイ・プリティ？の対象となった隣接するクリーチャーが「はい」と答えた</p>\n<hr />\n<p><strong>効果</strong>口裂け女は仮面を外し、裂けた顔をあらわにして「これでも？」と尋ねる。対象は@Check[will|dc:35|traits:mental]セーヴを試みなければならない。</p>\n<p>失敗した場合、対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}となり、クリティカル失敗した場合、対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺状態}となるが、それでも質問に答えることはできる。これは精神効果である。</p>\n<p>対象が「はい」と答えても「いいえ」と答えても、口裂け女は対象に対して銀のハサミの〈ストライク〉を2回行う。</p>"
+        },
+        "3zY8sXqA8CTtAm4D": {
+          "name": "リンガリング・エンミティ/Lingering Enmity",
+          "description": "<p>口裂け女の銀のハサミの〈ストライク〉は、口裂け女を生み出した毒々しい悪意の現れであり、口裂け女が破壊されると消える。</p>\n<p>口裂け女の残りのヒットポイントが最大ヒットポイントの半分未満になると、この凝縮された敵意が漏れ出し始め、口裂け女の攻撃をより残忍なものにする。口裂け女の銀のハサミの〈ストライク〉は、6d6の継続出血ダメージを与える。</p>\n<hr />\n<p><em>注：後に公開された正誤表により、この継続ダメージはクリティカルヒット時に2倍になる。このクリーチャーのレベルにしては潜在的なダメージが高いため、その相互作用は意図されたものではない可能性がある。</em></p>"
+        },
+        "nTIiE8RjvvPcUYEK": {
+          "name": "切り裂き/Rend",
+          "description": "<p>銀のハサミ</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Rend]</p>"
+        }
+      }
+    },
+    "Exhaling Portal": {
+      "name": "エクスヘイリング・ポータル/Exhaling Portal",
+      "description": "<p>扉の枠に刻まれた魔法のルーンが、扉が開けられるとその扉を風の次元界につなげ、つながっている廊下の先へクリーチャーを吹き飛ばす。</p>",
+      "disable": "<p>ルーンを削り取るための@Check[thievery|dc:30|name:Scratch Out Runes|traits:action:disable-a-device]（エキスパート）を2回、または次元界のルーンを打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}（5ランク；打ち消しDC 30）。扉が開いている場合に扉を閉めるための@Check[athletics|dc:32|name:Shut the Door]（《運動》を使用することは、トラップを止めるだけであり、完全に停止させるわけではない）</p>",
+      "reset": "<p>扉が閉まるとトラップはリセットされる。</p>",
+      "routine": "<p>（1アクション）このトラップは1アクションを使用して、廊下の先へ強力な風を吹き付ける。廊下にいる各クリーチャーは、ガストと同じ結果の@Check[fortitude|dc:32]セーヴを試みなければならない。この強制移動によって、クリーチャーが固い物体に衝突するか、階段の下または窓の外へ落下することになる場合、そのクリーチャーは追加で@Damage[(2d10 + 11)[bludgeoning]]ダメージ（または、落下による@Damage[20[bludgeoning]|options:fall-damage]ダメージ）を受ける。</p>",
+      "items": {
+        "0l35fQJcnzJb7vMi": {
+          "name": "ガスト/Gust",
+          "description": "<p><strong>トリガー</strong>クリーチャーが扉を開ける</p>\n<hr />\n<p><strong>効果</strong>扉が開いている限り、廊下は強力な風にさらされる。クリーチャーは、扉に向かって移動するためには@Check[athletics|dc:32]判定に成功しなければならない。この判定に失敗したクリーチャーは、5フィート押し戻され、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}となる。</p>\n<p>さらに、トリガーとなったクリーチャーは強力な突風に吹き飛ばされ、@Check[fortitude|dc:32]セーヴを試みなければならない。その後、このトラップはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは5フィート押し戻される。</p>\n<p><strong>失敗</strong>そのクリーチャーは10フィート押し戻される。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは10フィート押し戻され、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>"
+        }
+      }
+    },
+    "Verdure's Moonflower": {
+      "name": "ヴァーデュアズ・ムーンフラワー/Verdure's Moonflower",
+      "tokenName": "ムーンフラワー",
+      "publicNotes": "<p>この巨大な植物は、牙の生えた花で飾られた、太く節くれ立った幹を持つ。幹の頂上には大きく開いた口があり、ムーンフラワーより小さいほとんどのクリーチャーを丸呑みにすることができる。ムーンフラワーは、力強い根でゆっくりと移動したり、その根を攻撃に使用したりすることができるが、通常は周囲の地面に根を深く張り、動かずに獲物を待つ。</p>\n<p>ムーンフラワーは普通の意味で話すことはできないが、他のムーンフラワーとテレパシーで意思を伝え合う。したがって、1体のムーンフラワーに遭遇した探検家は、付近にいる他のどのムーンフラワーも自分たちに備えていると確信してよい。ムーンフラワーのテレパシーによる通信を傍受することに成功した者は、巨大な植物の生命に支配された、恐ろしい太古の密林の幻視に襲われる。これが過去の何らかの幻視なのか、それともすべてのムーンフラワーが共有する未来の夢なのかは、分かっていない。</p>\n<p>ムーンフラワーは、はるか昔に死んだ惑星から来た異星の生命体だが、星々の間の暗い場所から来た邪悪な異星の組織であるドミニオン・オブ・ザ・ブラックの策謀によって、銀河全体への繁殖が確実なものとなっている。</p>",
+      "hp": "ファスト・ヒーリング10",
+      "hpDetails": "ファスト・ヒーリング10",
+      "skillSpecialStealth": [
+        {
+          "base": 18,
+          "label": "生い茂る草木の中で",
+          "predicate": [
+            "terrain:vegetation"
+          ]
+        }
+      ],
+      "items": {
+        "SDF2zWv6zGkmcQH9": {
+          "name": "噛みつき/Bite"
+        },
+        "MvwGFLtsnf8ZFqhG": {
+          "name": "根/Root"
+        },
+        "7pxsxbazh1PpK8A4": {
+          "name": "ファスト・ヒーリング/Fast Healing 10",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "6Psn5RSYm8UGDpwM": {
+          "name": "ポッド・プリズン/Pod Prison",
+          "description": "<p><strong>必要条件</strong>クリーチャーがムーンフラワーに飲み込まれている</p><hr /><p><strong>効果</strong>ムーンフラワーは、飲み込んだクリーチャーを繭で包み、それを隣接するマスに押し出す。そのクリーチャーは引き続き丸呑みにされた状態であり、繭に与えられたダメージから半分のダメージを受ける。繭が破裂すると、繭はしぼんで朽ちる。</p>"
+        },
+        "Uoxf8sSuS6pG7QQF": {
+          "name": "ポッド・スポーン/Pod Spawn",
+          "description": "<p>小型以上のクリーチャーがポッド・プリズンの中で死亡した場合、そのさやは[[/gmr 1d4 #hours]]{1d4時間}の成長の後、完全なヒットポイントを持つ成体のムーンフラワーに変化する。死亡したクリーチャーの装備品は新しいムーンフラワーの中に残り、そのムーンフラワーが殺されれば取り戻すことができる。</p>"
+        },
+        "uOpDNZG0ysnNMkxM": {
+          "name": "スプレー・ブロッサムズ/Spray Blossoms",
+          "description": "<p>ムーンフラワーは、心を歪める花びらを@Template[type:cone|distance:30]に放出する。範囲内のクリーチャーは、@Damage[4d6[mental],4d6[poison]|options:area-damage]ダメージ（@Check[will|dc:26|basic|options:area-effect,inflicts:stupefied,inflicts:confused]セーヴ）を受ける。失敗したクリーチャーは1分間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2状態}となり、クリティカル失敗した場合は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱状態}となる。ムーンフラワーは、[[/gmr 1d4 #Recharge Spray Blossoms]]{1d4ラウンド}の間、再びスプレー・ブロッサムズを使用することができない。</p>"
+        },
+        "kjaeBRLTBCSOl9cS": {
+          "name": "スワロー・ホール/Swallow Whole",
+          "description": "<p>大型、@Damage[(2d10+10)[bludgeoning],2d6[acid]]、ラプチャー21</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "0D7DkzCzV4iv9Q0r": {
+          "name": "掴み/Grab",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Quartz-Spawned Shadow": {
+      "name": "クォーツスポーンド・シャドウ/Quartz-Spawned Shadow",
+      "publicNotes": "<p>シャドウとして知られる神秘的なアンデッドは、暗い場所に潜み、光から遠くへ迷い込みすぎた者を糧とする。シャドウは理想的な密偵であるため、通常は輝く武器で寄せ付けないようにしながらシャドウと交渉する者は、大いなる秘密を知ることができるかもしれない。</p>",
+      "items": {
+        "x47iDfIE9albveGl": {
+          "name": "シャドウ・ハンド/Shadow Hand"
+        },
+        "ACHlnYzXVxizzqPw": {
+          "name": "ライト・ヴァルネラビリティ/Light Vulnerability",
+          "description": "<p>（@UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{ライト}呪文などによる）魔法の光を放っている物体は、シャドウを攻撃するために使用されるとき、魔法的なものとして扱われる。</p>"
+        },
+        "LkqCkG3YFw362zdS": {
+          "name": "クリスタル・サイフォン/Crystal Siphon",
+          "description": "<p><strong>必要条件</strong>シャドウと対象が、両方とも、そのシャドウを生み出した水晶から40フィート以内におり、その水晶が覆われても遮られてもいない</p>\n<hr />\n<p><strong>効果</strong>触手の形をした影が対象の周囲に巻き付き、対象の生命力の一部を引き出して水晶の中へ吸い上げる。対象は@Damage[4d6[void]]ダメージ（@Check[fortitude|dc:21|basic]）を受ける。失敗した場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1状態}にもなる。この衰弱状態は、クォーツスポーンド・シャドウによる他の衰弱状態と、最大で衰弱4状態まで累積する。クリスタル・サイフォンがクリーチャーの衰弱状態の値を3以上に増加させた場合、対象の影は、シャドウの水晶の中へ完全に引き込まれる。</p>\n<p>対象の影が閉じ込められている間、対象は、自身と水晶をつなぐ@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}の綱を感じ、水晶から40フィートを超えて離れているときは常に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}となる。クリスタル・サイフォンによる衰弱状態は、水晶が壊されるまで減少させることができない。水晶が壊された場合、この効果は即座に終了する。</p>"
+        },
+        "0QWVJ7Of8cQNKp0N": {
+          "name": "スリンク・イン・シャドウズ/Slink in Shadows",
+          "description": "<p>シャドウは、クリーチャーまたは物体の影の中で、[[/act hide]]を行うこと、または自身の[[/act sneak]]を終えることができる。</p>"
+        }
+      }
+    },
+    "Disorienting Illusions": {
+      "name": "ディスオリエンティング・イリュージョンズ/Disorienting Illusions",
+      "description": "<p>この部屋を覆う幻影によって、部屋の壁とそのすべての中身は、傾き、不規則で、動いているように見える。</p>",
+      "disable": "<p>幻影にもかかわらず部屋の寸法を計算するための@Check[crafting|dc:17|name:Calculate the Room's Dimensions]（訓練済み）、または幻影を打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}（1ランク；打ち消しDC 17）</p>",
+      "reset": "<p>このトラップは、1分後に再設置される。</p>",
+      "items": {
+        "ZJEa0ERwBrbsozjF": {
+          "name": "ディスオリエント/Disorient",
+          "description": "<p><strong>トリガー</strong>クリーチャーが部屋に入る</p>\n<hr />\n<p><strong>効果</strong>幻影によって、部屋とその中の物体の外見は、1分間、絶えず反り、移り変わり、曲がり、歪む。部屋が歪んでいる間、部屋の中にいる各クリーチャーは、@Check[perception|dc:17]判定を試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは幻影を見破り、影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは幻影を見破るが、それでも幻影が見える。そのクリーチャーは部屋を移動困難地形として扱う。</p>\n<p><strong>失敗</strong>そのクリーチャーは幻影に騙される。そのクリーチャーは部屋を移動困難地形として扱い、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}となる。部屋の中にとどまっている限り、そのクリーチャーは自身の不調状態の値を1未満に減少させることができない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーは、移動アクションを試みるたびに@Check[flat|dc:5]判定に成功しなければならず、成功しなければそのアクションを失う。クリティカル失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}にもなる。</p>"
+        }
+      }
+    },
+    "The Weaver in Dreams": {
+      "name": "ザ・ウィーバー・イン・ドリームズ/The Weaver in Dreams",
+      "items": {
+        "lMprNG8h8WUaezg1": {
+          "name": "爪/Claw"
+        },
+        "UPEC8mJThmuoRkKJ": {
+          "name": "アストラル・シルク/Astral Silk"
+        },
+        "G4i0tp7lYajN7KwD": {
+          "name": "ドリームズ・アンラベリング/Dreams Unraveling",
+          "description": "<p>ウィーバーのヒットポイントが155未満になると、ウィーバーの姿は部分的にほどけ、身体的な傷を残すほど鋭い、純粋な恐怖の断片をあらわにする。これは10フィートの放射を作り出し、@Damage[3d6[mental],3d6[slashing]|options:area-damage]{3d6の精神ダメージおよび3d6の斬撃ダメージ}（@Check[will|dc:36|basic|options:area-effect]）を与える。@UUID[Compendium.pf2e.actionspf2e.Item.UWdRX1VelipCzrCg]{〈目をそらす〉}を行っているクリーチャーは、このオーラに対する完全耐性を持つ。</p>"
+        },
+        "GGttpO7eWtif6ZON": {
+          "name": "ネームレス・ナイトメア/Nameless Nightmare",
+          "description": "<p>ウィーバーは、恐怖の存在となるために自分自身の名前を引き剥がした。ウィーバーは、言語依存の効果と、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている状態}を課すあらゆる効果に対する完全耐性を持つ。名前がないため、さまざまな現象がウィーバーに影響を与えることは難しい。ウィーバーは、自身のターンの終了時に@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺状態}、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ状態}、および@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン状態}から回復し、継続ダメージを取り除くためのウィーバーのフラットチェックは@Check[flat|dc:5]{5}である。誰かがウィーバーの名前を口にするか、書くか、その他の方法で記録しようとした場合、そのクリーチャーは自動的に@Damage[10[mental]]ダメージを受け、その試みは失敗する。</p>",
+          "rules": [
+            {
+              "label": "{item|name}"
+            }
+          ]
+        },
+        "s0uQRVp56Th5lEsd": {
+          "name": "スティッチ・イントゥ・ザ・ウェブ/Stitch Into the Web",
+          "description": "<p><strong>トリガー</strong>ウィーバーが自身の意志に反して動かされるか、クリーチャーが、瞬間移動を含む何らかの手段によって、ウィーバーから20フィート以内のマスを離れようとする</p>\n<hr />\n<p><strong>効果</strong>ウィーバーの絹糸が、移動を防ぐために肉体をその場に縫い付ける。そのクリーチャーは移動を止め、そのアクションは阻害される。この阻害は、アストラル体には影響を与えない。</p>"
+        },
+        "PFLlpNCLFoMvvzjF": {
+          "name": "セパレート・アストラル・ボディ/Separate Astral Body",
+          "description": "<p>ウィーバーは対象の心に絹糸を埋め込んで引っ張り、対象のアストラルの姿を肉体からもぎ取る。対象が@Check[will|dc:36]セーヴに成功しない限り、対象のアストラルの姿は引き抜かれ、ウィーバーが選択した隣接するスペースに、対象の幽霊のような像が現れる。アストラル体は、物理ダメージに対する完全耐性を持つが、精神効果、フォース効果、および霊魂を直接対象とする効果からは通常どおり影響を受ける。対象は、銀の紐によって自身の肉体とつながったままであり、その紐は常に目に見え、〈隠れる〉試みを妨げる可能性がある。自身のアストラル体からの分離は精神に負担をかけ、肉体が分離されている限り、意志セーヴに-1のステータスペナルティを課し、@Damage[1d6[persistent,mental]]ダメージを与える。対象が自身のアストラル体から30フィートを超えて離れた場合、このダメージは3d6に増加する。対象は、精神集中トレイトを持つ1アクションを使用して、自身のアストラル体を、自身の移動速度に等しい距離まで移動させることができる。対象がこのアビリティによる継続精神ダメージを受けなくなると、アストラル体は肉体へ急激に戻り、この効果は終了する。対象が銀を持ち歩いている場合、このアビリティがその対象に初めて使用されたとき、このアビリティは失敗し、対象が持ち歩いている、硬貨より大きい銀はすべて変色する。これは、武器やソーマタージのインプルメントなどのアイテムを完全に破壊するわけではないが、それらのアイテムがこのアビリティから身を守ることができるのは1回だけになる。</p>"
+        },
+        "XcNlseVC4Ik7ETIX": {
+          "name": "セバー・アストラル・スレッズ/Sever Astral Threads",
+          "description": "<p>ウィーバーは爪を使って、クリーチャーのアストラル体と肉体をつなぐ銀の紐を切る。これは、セパレート・アストラル・ボディの影響を受けていて、その肉体またはアストラル体がウィーバーから10フィート以内にある対象に、@Damage[16d6[mental]]ダメージ（@Check[will|dc:37|basic]）を与える。このアビリティの対象となった後、アストラル体は対象の肉体へ激しく叩き込まれて戻り、対象の視界は揺らぎ、セーヴィング・スローにクリティカル成功していない限り、対象は自身の次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目状態}となる。</p>"
+        },
+        "5ziv4KKVkKAcChTU": {
+          "name": "ストーカー・イン・ドリームズ/Stalker in Dreams",
+          "description": "<p><strong>トリガー</strong>ウィーバーが、60フィート以内のすべてのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難状態}となるか、60フィート以内のどのクリーチャーからも視認されていない</p><hr /><p><strong>効果</strong>ユニバースにおけるウィーバーの存在は、ウィーバーに対する他者の知覚と結びついており、その知覚が揺らぐと、ウィーバーは新しい場所へ素早く逃げることができる。ウィーバーは、60フィート以内の、60フィート以内にいるどのクリーチャーの視線も通らない、占有されていないスペースに瞬間移動する。ウィーバーが、自身が行っていた移動アクションの一部として視認困難状態または視認されていない状態になった場合、ウィーバーは瞬間移動した後にその移動を再開することができる。ウィーバーから〈目をそらす〉を行っているクリーチャーは、ウィーバーを視認していない。</p>"
+        },
+        "4A7cNLcKMBz6WJiy": {
+          "name": "ストリング・アストラル・ボディ/String Astral Body",
+          "description": "<p>ウィーバーは、クリーチャーのアストラル体を動かすために、そこに糸を取り付ける。ウィーバーは、自身のアストラル・シルクの〈ストライク〉のリーチ内にある、むき出しのアストラル体を、セーヴィング・スローなしで最大20フィートまで力ずくで移動させる。</p>"
+        }
+      }
+    },
+    "Constricting Hall": {
+      "name": "コンストリクティング・ホール/Constricting Hall",
+      "description": "<p>クリーチャーが廊下の中間点に到達すると、廊下の四方の壁は流動的で弾力のあるものになる。</p>",
+      "disable": "<p>各壁を安定させるための@Check[thievery|dc:28|name:Stabilize Wall|traits:action:disable-a-device]（訓練済み）、または各壁を打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}（4ランク；打ち消しDC 26）</p>",
+      "reset": "<p>このトラップは、1時間後に再設置される。</p>",
+      "routine": "<p>（4アクション）このトラップは、停止した壁1枚ごとに、各ラウンドに1アクションを失う。各壁は1アクションを使用して素早く前後に激しく動き、壁の〈ストライク〉で廊下にいるクリーチャー1体を打ちのめす。命中した場合、対象はさらに@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}にされる。壁は、廊下にいるクリーチャーの間でできる限り均等に攻撃を割り振り、これらの〈ストライク〉にはトラップのマルチアタック・ペナルティは適用されない。</p>",
+      "items": {
+        "Q0howoIf0TfR9YuR": {
+          "name": "ルーズ・フォーム/Lose Form",
+          "description": "<p><strong>トリガー</strong>クリーチャーが廊下の中間点に到達する</p>\n<hr />\n<p><strong>効果</strong>廊下の壁は硬さを失い、流動的で弾力のあるものになる。廊下は移動困難地形となり、廊下にいる各クリーチャーは、@Check[reflex|dc:26]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}にされる。その後、このトラップはイニシアチブをロールする。</p>"
+        },
+        "URApeqv0vXz0Usnr": {
+          "name": "壁/Wall"
+        }
+      }
+    },
+    "Mother Mitera": {
+      "name": "マザー・ミテラ/Mother Mitera",
+      "hp": "クリスタル・バイタリティ・リンク",
+      "hpDetails": "クリスタル・バイタリティ・リンク",
+      "items": {
+        "nvyRpGOfcTh5qgcI": {
+          "name": "プライマル準備呪文/Primal Prepared Spells"
+        },
+        "zK7vXxc2zDaAlGVA": {
+          "name": "グラスピング・アース/Grasping Earth",
+          "description": "<p>岩と土でできた手のような突起がクリーチャーをつかみ、埋める。あなたがこの呪文を発動したときに範囲内にいる各クリーチャーと、この呪文の持続時間中に範囲内でターンを終了する各クリーチャーは、頑健セーヴを行わなければならない。各ラウンドであなたが最初にこの呪文を〈維持〉したとき、依然として大地によって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態の各クリーチャーは@Damage[1d6[bludgeoning]]ダメージを受け、大地によって@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態の各クリーチャーは@Damage[2d6[bludgeoning]]ダメージを受ける。クリーチャーは、あなたの呪文DCに対してロールして@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を行うことができる。</p>\n<hr />\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは大地によって掴まれている状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは大地によって拘束されている状態となる。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>あなたがこの呪文を〈維持〉した際に与える殴打ダメージが、掴まれている状態のクリーチャーに対しては1d6、拘束されている状態のクリーチャーに対しては2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "グラスピング・アース"
+        },
+        "QNKUEg6uwAsEwmwh": {
+          "name": "ライフドゥレイニング・ルーツ/Life-Draining Roots",
+          "description": "<p>棘のある根があなたの両手から絡み合う奔流となって噴き出し、伸びる先にいるクリーチャーを貫き、あなたを活気づける。あなたは直線内のクリーチャーに8d6の刺突ダメージを与える（基本反応セーヴ）。根がダメージを受けた者から養分をあなたへ移すため、あなたは直線内の生きているクリーチャー1体につき1d4の一時的ヒットポイントを得る。この一時的ヒットポイントは1分間持続する。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ライフドゥレイニング・ルーツ"
+        },
+        "27gvcHsNqsw223ci": {
+          "name": "アンフェタード・ムーブメント/Unfettered Movement",
+          "description": "<p>あなたは、クリーチャーを妨げたり移動を遅くしたりする効果を退ける。この呪文の効果を受けている間、対象は、移動速度に状況ペナルティを与える効果を無視する。対象は、自分を@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態、@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態、または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態にしている効果から@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を試みるとき、その効果が魔法であり、かつ<em>アンフェタード・ムーブメント</em>呪文よりランクが高い場合を除き、自動的に成功する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.CdAyAiMGESvgNQtz]{呪文 効果: アンフェタード・ムーブメント}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "アンフェタード・ムーブメント"
+        },
+        "7RuVy6QQbUz2IEqz": {
+          "name": "ライトニング・ボルト/Lightning Bolt",
+          "description": "<p>あなたの手から稲妻が放たれ、4d12の電撃ダメージを与える。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d12増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ライトニング・ボルト"
+        },
+        "p6bLwZ2urt9t45S2": {
+          "name": "テンペスト・クローク/Tempest Cloak",
+          "description": "<p>あなたは1体のクリーチャーを激しく唸る風のクロークで包み込み、攻撃から守り、近づくことを困難にする。この渦巻く風の盾は、対象の周囲の@Template[burst|distance:5]を移動困難地形にする。対象はまた、弓、ジャヴェリン、スリングなどを用いた物理的な遠隔攻撃に対して、自身のACに+2の状況ボーナスを得る。さらに、渦巻く嵐の音は対象が聞きたくないものを無視しやすくし、聴覚的効果に対するすべての防御に+2の状況ボーナスを対象に与える。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.8y6Ap9xIsnseYYvk]{呪文 効果: テンペスト・クローク}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "テンペスト・クローク"
+        },
+        "hKvDpjrSwg1EwNKf": {
+          "name": "エンタングリング・フローラ/Entangling Flora",
+          "description": "<p>植物や菌類が噴出し、あるいは急速に成長してクリーチャーを絡めとる。範囲内のすべての地表は移動困難地形となる。クリーチャーが範囲内でターンを開始するたび、そのクリーチャーは反応セーヴを行わなければならない。失敗した場合、そのクリーチャーはそこから出るまで移動速度に10フィートの状況ペナルティを受ける。クリティカル失敗した場合、そのクリーチャーはさらに@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、その効果は1ラウンド続く。クリーチャーはこれらの効果を取り除くために@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を行うことができる。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.rjM25qfw5BKj9h97]{呪文 効果: エンタングリング・フローラ}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "エンタングリング・フローラ"
+        },
+        "mgH92DEZacVAaFkD": {
+          "name": "ワン・ウィズ・プランツ/One with Plants",
+          "description": "<p>あなたは植物に変身するか、植物と一体化することができる。変身中、あなたは移動したり、植物の外にあるものに影響を及ぼしたりすることはできないが、植物の外への効果線を必要としない呪文であれば発動できる。あなたはこの呪文を〈解除〉できる。</p>\n<ul>\n<li><strong>植物との一体化</strong>この呪文の持続時間は10分である。発動中、あなたは自身と所持品を収められるだけの容積を持つ植物に触れていなければならず、そうでなければ呪文は中断される。一体化している間、あなたは植物の外で起きていることを聞くことはできるが、見ることはできない。あなたが内部にいる間に植物がダメージを受けた場合、あなたは植物から排出され、10d6ダメージを受ける。<em>マジック・パッセージ</em>はあなたを排出するが、ダメージを与えない。あなたが植物の外に出ると、この呪文は終了する。</li>\n<li><strong>植物への変身</strong>この呪文の持続時間は8時間である。あなたは大型の植物となる。通常は樹木である。《知覚》判定であなたの正体が見破られることはないが、あなたの呪文DCに対する《自然》判定または《生存術》判定に成功すると、あなたが、その場所には不自然なほど新しく現れた植物に見えることが分かる。この姿の間、あなたは通常の感覚を用いて周囲のすべてを観察できる。植物としてのあなたのACは20であり、ステータスボーナス、ステータスペナルティ、状況ボーナス、状況ペナルティのみがあなたに影響する。あなたが反応セーヴで出した成功とクリティカル成功は、いずれも失敗となる。\n</li>\n</ul>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ワン・ウィズ・プランツ"
+        },
+        "5hsi0VsOtAEtsdeO": {
+          "name": "リビーリング・ライト/Revealing Light",
+          "description": "<p>魔法の光の波が範囲を洗い流す。光の見た目は、色とりどりの熱のない炎やきらめく光の粒など、あなたが選択する。<em>リビーリング・ライト</em>の影響を受けたクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。そのクリーチャーが@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態だった場合、代わりに@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となる。そのクリーチャーが他の何らかの理由ですでに視認困難状態だった場合、視認困難状態ではなくなる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>光は2ラウンドの間、そのクリーチャーに影響を及ぼす。</p>\n<p><strong>失敗</strong>光は1分間、そのクリーチャーに影響を及ぼす。</p>\n<p><strong>クリティカル失敗</strong>光は10分間、そのクリーチャーに影響を及ぼす。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "リヴィーリング・ライト"
+        },
+        "BZ6ImkvcN7tkndVv": {
+          "name": "フロストバイト/Frostbite",
+          "description": "<p>鋭い冷気のオーブがあなたの対象の周囲に凝集し、その肉体を凍らせる。対象は基本の頑健セーヴを行い、2d4の冷気ダメージを受ける。クリティカル失敗した場合、対象はさらに殴打に対する弱点1をあなたの次のターンの開始時まで得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.DdqWMj7cuf4S1bgr]{呪文 効果: フロストバイト}</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d4増加し、クリティカル失敗時の弱点が1増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "フロストバイト"
+        },
+        "1w9Nr80CFnCiCwmU": {
+          "name": "ガイダンス/Guidance",
+          "description": "<p>あなたは超自然の存在に導きを求め、持続時間が終了するまでに対象が行う攻撃ロール、《知覚》判定、セーヴィング・スロー、スキル判定のいずれか1回に、対象に+1のステータスボーナスを与える。対象はロールを行う前に、どのロールにボーナスを使用するかを選ぶ。対象がボーナスを使用すると、この呪文は終了する。どちらの場合も、その後、対象は1時間、一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{呪文効果：ガイダンス}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3LyOkV25p7wA181H]{効果：ガイダンス完全耐性}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ガイダンス"
+        },
+        "LOSt89VL0JGiWlCa": {
+          "name": "ヒール/Heal",
+          "description": "<p>あなたは生命エネルギーを導き、生者を治癒するか、アンデッドにダメージを与える。対象が同意する生きているクリーチャーである場合、あなたは対象のヒットポイントを1d8回復させる。対象がアンデッドである場合、あなたは対象に同じ量の生命ダメージを与え、対象は基本頑健セーヴを行える。あなたがこの呪文の〈呪文の発動〉に費やすアクション数によって、対象、射程、範囲、その他の要素が決まる。</p>\n<p><span class=\"action-glyph\">1</span> この呪文の射程は接触である。</p>\n<p><span class=\"action-glyph\">2</span>（精神集中）この呪文の射程は30フィートとなる。あなたが生きているクリーチャーを治癒する場合、回復するヒットポイントが8増加する。</p>\n<p><span class=\"action-glyph\">3</span>（精神集中）あなたは@Template[emanation|distance:30]に生命エネルギーを拡散させる。これは爆発内の生きているクリーチャーとアンデッドクリーチャーすべてを対象とする。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>治癒量またはダメージが1d8増加し、2アクション版の追加の治癒量が8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "回復"
+        },
+        "swcdboevab9SEqlS": {
+          "name": "ライト/Light",
+          "description": "<p>あなたは、選択した色の明るい光を20フィートの半径に（さらにその先の20フィートに薄暗い光を）放つ光の球を作り出す。同意するクリーチャーと同じスペースに光を作り出した場合、光をそのクリーチャーに取り付け、移動に合わせて近くに浮かばせることができる。この呪文を〈維持〉して、光を最大60フィート移動させることができる。この移動の一部として、光をクリーチャーに取り付けたり取り外したりできる。</p>\n<p>この呪文は〈解除〉できる。すでに<em>ライト</em>呪文が4つ有効になっている間に〈呪文の発動〉を行った場合、既存の呪文のうち1つを選択して終了させなければならない。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{呪文 効果: ライト}</p>\n<hr />\n<p><strong>高位化 (4th)</strong>光の球は60フィートの半径に明るい光を（さらにその先の60フィートに薄暗い光を）放つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "軽装"
+        },
+        "XkKmROR7CCzvyCFi": {
+          "name": "メッセージ/Message",
+          "description": "<p>あなたは静かに言葉を口の形で示すが、その言葉はあなたの口から発せられる代わりに、対象の耳へと直接伝えられる。他の者は、あなたが普通に口だけを動かした場合よりもよくあなたの言葉を聞き取ることはできないが、対象はあなたの隣に立っているかのように、あなたの言葉を聞くことができる。対象はリアクションとして、あるいは望むなら自身の次のターンにフリーアクションとして、短い返答をすることができる。ただし、そうするには、対象はあなたを見ることができ、射程内にいなければならない。対象が返答した場合、その返答は元の伝言と同様に、あなたの耳へと直接届けられる。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>この呪文の射程は500フィートに増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "メッセージ"
+        },
+        "G95EfCljHVJJi6w5": {
+          "name": "タングル・ヴァイン/Tangle Vine",
+          "description": "<p>何もない空中から蔓が現れ、あなたの手から勢いよく伸びて対象に絡みつく。対象に対する呪文攻撃ロールを試みる。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.TwtUIEyenrtAbeiX]{呪文 効果: タングル・ヴァイン}</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、移動速度に-10フィートの状況ペナルティを受ける。対象は、あなたの呪文DCに対する@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を試みて、ペナルティと移動不能状態を取り除くことができる。</p>\n<p><strong>成功</strong>対象は1ラウンドの間、移動速度に-10フィートの状況ペナルティを受ける。対象は、あなたの呪文DCに対する〈エスケープ〉を試みて、ペナルティを取り除くことができる。</p>\n<p><strong>失敗</strong>対象は影響を受けない。</p>\n<hr />\n<p><strong>高位化 (2nd)</strong>効果は2ラウンド続く。</p>\n<p><strong>高位化 (4th)</strong>効果は1分間続く。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "タングル・ヴァイン"
+        },
+        "Dj3szMxIZ2hwkpbQ": {
+          "name": "ダガー/Dagger",
+          "description": "<p>この小型で刃のある武器は、片手で扱い、近接戦闘で生物を刺すために使う。投げることもできる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ダガー"
+        },
+        "cOno50AugBRsfxaZ": {
+          "name": "儀式用のローブ/Ceremonial Robes",
+          "description": "<p>貴族や王族にふさわしい上質な衣服は、高価な織物、貴金属、複雑な模様で作られている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "上等な衣服"
+        },
+        "SzPTvuxOEAOJsUZN": {
+          "name": "クリスタル・フラワー・クラウン/Crystal Flower Crown",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "宝石で飾られたドーンシルヴァーの冠"
+        },
+        "IWLtNJgGKZE4sql1": {
+          "name": "ダガー/Dagger"
+        },
+        "wOS1PPw34UfnTuPS": {
+          "name": "ダガー/Dagger"
+        },
+        "GTidGY6vXi9cj9yz": {
+          "name": "クリスタル・バイタリティ・リンク/Crystal Vitality Link",
+          "description": "<p>島の力が、ミテラの生命力をミテラの信奉者たちとつなげている。3つの石英の形成物のうちいずれかが無傷である限り、ミテラがダメージを受けるたびに、10マイル以内にいるミテラの信奉者は、同じ量のHPを失う。</p>"
+        },
+        "5n8EB4Rkx3GH7H9F": {
+          "name": "アセンション・イズ・ニア/Ascension is Near",
+          "description": "<p><strong>頻度</strong>昇天の儀式1回につき1回</p><hr /><p><strong>効果</strong>ミテラは、自身の信奉者たちとのムーンフラワーのつながりを起動する。@Template[emanation|distance:30]{30フィート}以内の、ムーンフラワーの茶に対するセーヴィング・スローに失敗した信奉者は、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}となる。クリティカル失敗し、解毒剤を受け取らなかった者は爆発する（PCたちが解毒剤を投与することに成功しなかった場合、これはミテラの会衆のおよそ半分である）。誰かの体が爆発した場合、ミテラは30の一時的HPを得て、3ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック状態}となる。ミテラは、この追加のアクションを、各ラウンドに〈ストライク〉および〈ストライド〉アクションにのみ使用できる。</p>"
+        },
+        "spFa0equ7phkEcc9": {
+          "name": "ルドヴィカ《専門知識》/Ludovica Lore"
+        }
+      }
+    },
+    "Shrouded Assailant": {
+      "name": "シュラウデッド・アセイラント/Shrouded Assailant",
+      "description": "<p>覆いをかけられた鏡から霊が踏み出し、布を引きはがしてそれに身を包み、鏡をあらわにする。布に包まれた人影は、布が引きはがされるまで生者を攻撃し、布が引きはがされると、形のない霊は放逐される。</p>",
+      "hp": "スピリット",
+      "hpDetails": "スピリット",
+      "disable": "<p>霊が姿を現す前に布を盗むための@Check[thievery|dc:43|name:Steal the Cloth|traits:action:disable-a-device]（マスター）、または霊が姿を現した後に霊から布を引きはがすための@Check[athletics|dc:47|name:Pull the Cloth Off]</p>",
+      "reset": "<p>このハーントは、鏡に再び覆いがかけられると再設置される。</p>",
+      "routine": "<p>（3アクション）霊は3アクションを使用して、任意の順序で〈ステップ〉、60フィートの飛行、または〈ストライク〉を行う。〈ストライク〉に成功した場合、霊の対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1状態}となり、クリティカル成功した場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2状態}となる。</p>",
+      "items": {
+        "ljtEKeEjWZpLfCLL": {
+          "name": "ドン・シュラウド/Don Shroud",
+          "description": "<p><strong>トリガー</strong>クリーチャーが範囲に入る</p>\n<hr />\n<p><strong>効果</strong>霊は、布を死装束としてまとい、鏡をあらわにして、鏡から踏み出す。トリガーとなったクリーチャーは、@Check[will|dc:38]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3状態}となる。その後、このハーントはイニシアチブをロールする。</p>"
+        },
+        "HOnJVrqXXtc3EGEu": {
+          "name": "シュラウデッド・タッチ/Shrouded Touch"
+        }
+      }
+    },
+    "K. H. W.'s Echo": {
+      "name": "K. H. W.のエコー/K. H. W.'s Echo",
+      "hp": "デスタビライズド・フォーム",
+      "hpDetails": "デスタビライズド・フォーム",
+      "items": {
+        "6LPHouUKdhwChveQ": {
+          "name": "ロープ・ダート/Rope Dart"
+        },
+        "hwQM6l4pirYi7vuV": {
+          "name": "ロープ・ダート/Rope Dart"
+        },
+        "g86YWdXagoWqk0OQ": {
+          "name": "デスタビライズド・フォーム/Destabilized Form",
+          "description": "<p>エコーのヒットポイントが140未満になると、エコーの姿は不安定になり、エコーの顔、四肢、胴体から大きな塊が崩れ落ちる。失われた部分からは白い蛾が絶えず流れ出し、@Damage[6d6[mental]|options:area-damage]ダメージ（@Check[will|dc:34|basic|options:area-effect]）を与える@Template[emanation|distance:10]を作り出す。</p>\n<p>このオーラが持続する限り、エコーは、自身の各ターンの開始時に、フリーアクションとして蛾の群れに溶けて、15フィート以内の別の場所で再び姿を成すことができる。これはオカルトおよびテレポーテーションのトレイトを持つ。</p>"
+        },
+        "p8vS3GT8MXVMDs8P": {
+          "name": "リアクティブ・ストライク（特殊）/Reactive Strike (Special)",
+          "description": "<p>リアクティブ・ストライクがトリガーされるかどうかを決定する目的と、リアクティブ・ストライクを行うときには、エコーはリーチ15フィートを持つ。</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "9AePbujsZky8xUjK": {
+          "name": "アストラル・スピンデル・インプルメント/Astral Spindel Implement",
+          "description": "<p>エコーは、赤いアストラルの糸を絶えず紡ぐ手紡ぎの錘を持ち歩いており、それはエコーのソーマタージのインプルメントであると同時に武器でもある。エコーの<em>ロープ・ダート</em>が失われるか壊れた場合、エコーは〈扱う〉アクションでそれを作り直すことができる。エコーが<em>ロープ・ダート</em>の〈ストライク〉にクリティカル成功した場合、圧倒的な思考と虚像が糸を伝って対象の心へ流れ込む。対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱状態}となる。</p>",
+          "rules": [
+            {
+              "text": "エコーがロープ・ダートの〈ストライク〉にクリティカル成功した場合、圧倒的な思考と虚像が糸を伝って対象の心へ流れ込む。対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱状態}となる。"
+            }
+          ]
+        },
+        "PSN0OsnaXCyM9qu3": {
+          "name": "アストラル・スレッド・コントロール/Astral Thread Control",
+          "description": "<p><strong>使用制限</strong>1ラウンドにつき1回</p>\n<p><strong>必要条件</strong>エコーの直前のアクションが、成功した投擲によるロープ・ダートの〈ストライク〉である</p>\n<hr />\n<p><strong>効果</strong>エコーは手首をひねり、最初の対象から30フィート以内の別の対象に対して、投擲によるロープ・ダートの追撃の〈ストライク〉を行う。このとき、エコーの直前の〈ストライク〉と同じマルチアタック・ペナルティを使用する。エコーの攻撃が命中したかどうかにかかわらず、その後、エコーは武器を回収する。</p>"
+        },
+        "gjGhslPt9ZQSI0yX": {
+          "name": "コンティンジェンシー・オースデイナインローヴァ/Contingency Oathday-Nine-Rova",
+          "description": "<p><strong>使用制限</strong>1日1回</p>\n<p><strong>トリガー</strong>エコーのターンが始まり、エコーがスタン状態、スロウ状態、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱状態}、@UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{支配状態}、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}、@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている状態}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺状態}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている状態}であるか、またはその他の理由で行動できない</p>\n<hr />\n<p><strong>効果</strong>エコーは、自身が危うい状況に陥った場合に備えて、数多くの不測の事態への備えを用意している。エコーの体の護符が砕け、トリガーとなった効果を打ち消す。エコーは、行動できない場合でも、このフリーアクションを使用できる。</p>"
+        },
+        "crjSzGgHUw6zPIVX": {
+          "name": "リコンスティテュート・フロム・ソート/Reconstitute from Thought",
+          "description": "<p><strong>必要条件</strong>エコーが、地図にある8つの大きな島の1つの上に立っており、その島が暗くなっていない</p><hr /><p><strong>効果</strong>エコーは、自身のロープ・ダートを島に投げ込み、それを使って精神世界から精神の本質を吸収し、自分自身を修復する。エコーは@Damage[45[healing]]ヒットポイントを回復し、その島は1日間、彩度の落ちた灰色に変わる。これは、将来の吸収を防ぎ、その島の@UUID[Compendium.pf2e.pathfinder-dark-archive.Actor.0AdtolhMWrPlzVZY]{コール・オブ・ザ・ボイド}のハザードを停止させる。</p>"
+        },
+        "vt810lsvoNHLaCNF": {
+          "name": "スピンドルズ・ウェブ/Spindle's Web",
+          "description": "<p>エコーの錘は、ぼやけて見えるほどますます速く回転し、あらゆる方向に赤い糸を打ち付ける。この糸は、@Template[emanation|distance:30]内のすべてのクリーチャーに@Damage[7d6[slashing],7d6[mental]|options:area-damage]{7d6の斬撃ダメージおよび7d6の精神ダメージ}（@Check[reflex|dc:34|basic|options:area-effect]）を与える。クリーチャーがセーヴに失敗した場合、糸はそのクリーチャーの中にある精神世界のアンカーを目覚めさせ、そのクリーチャーが精神世界の中心に到達するために使用したアンカーに応じて、異なる影響を与える。（たとえば、一行に5人以上のPCがいるなどの理由で、精神世界のアンカーを吸収しなかったPCがいる場合は、そのPCに最も近いPCのアンカーを使用する。）</p>\n<p>その後、エコーは[[/gmr 1d4 #Recharge Spindle's Web]]{1d4ラウンド}の間、スピンドルズ・ウェブを使用できない。</p><ul><li><strong>ランタン</strong>ランタンは、焼けつくような@UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{リビーリング・ライト}でそのクリーチャーの輪郭を浮かび上がらせ、@Damage[2d6[persistent,fire]]ダメージを与える。</li><li><strong>鏡</strong>鏡は、そのクリーチャーを別の場所へ反射し、現在の場所から25フィート以内の空いたスペースに瞬間移動させる。</li><li><strong>聖杯</strong>聖杯は生命力を吸い取り、与えたダメージの半分に等しい一時的HPをエコーに与える。</li><li><strong>書物</strong>書物は、そのクリーチャーの心を情報であふれさせる。対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}となる。</li></ul>"
+        },
+        "VdAYDEzY4gulPTVL": {
+          "name": "エソテリック《専門知識》/Esoteric Lore"
+        }
+      }
+    },
+    "Thalassophobia Pool": {
+      "name": "サラソフォビア・プール/Thalassophobia Pool",
+      "description": "<p>この水たまりは、中に落ちたクリーチャーを吸い込み、果てしない深みへ沈ませる。</p>",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>恐怖を静め、水たまりを落ち着かせるための@Check[diplomacy|dc:32|name:Calm the Pool]（マスター）、または水たまりに、恐れるべきさらに悪いものを与えるための@Check[intimidation|dc:35|name:Scare the Pool]。3回の成功が必要である。</p>",
+      "reset": "<p>このトラップは、中に動いているクリーチャーがいなくなると再設置される。</p>",
+      "routine": "<p>（3アクション）聖杯からの水が、1アクションごとに水の深さを10フィート増加させる。これが起こるたびに、水たまりの中のクリーチャーは10フィート下へ押され、@Damage[1d6[bludgeoning]]ダメージを受ける。この水たまりには底がないため、中にいるクリーチャーは際限なく落ちていくことがある。溺れることを避けるためには、クリーチャーは上へ向かって@UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{〈水泳〉}を行わなければならないが、水は特に荒れているため、《運動》DCは@Check[athletics|dc:25|traits:action:swim]である。この水たまりがあふれることは決してない。停止させるための判定に1回成功するごとに、水たまりのアクションは1減少し、水たまりが完全に停止すると、水は静まり、〈水泳〉のための《運動》DCは@Check[athletics|dc:10|traits:action:swim]になる。</p>",
+      "items": {
+        "GReYolkvohIlgdbM": {
+          "name": "ダウンポア/Downpour",
+          "description": "<p><strong>トリガー</strong>クリーチャーが水たまりに落ちる</p>\n<hr />\n<p><strong>効果</strong>聖杯からさらに多くの水が注ぎ出る。水たまりの中のクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1状態}となり、水たまりの中にとどまっている限り、自身のぎこちない状態を減少させることができない。その後、このトラップはイニシアチブをロールする。</p>"
+        }
+      }
+    }
+  }
+}

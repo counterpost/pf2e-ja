@@ -1,0 +1,1309 @@
+{
+  "label": "War of Immortals のクリーチャー",
+  "mapping": {
+    "tokenName": "prototypeToken.name",
+    "publicNotes": "system.details.publicNotes",
+    "privateNotes": "system.details.privateNotes",
+    "blurb": "system.details.blurb",
+    "description": "system.details.description",
+    "ac": "system.attributes.ac.details",
+    "hp": "system.attributes.hp.details",
+    "acDetails": "system.attributes.ac.details",
+    "hpDetails": "system.attributes.hp.details",
+    "allSaves": "system.attributes.allSaves.value",
+    "stealth": "system.attributes.stealth.details",
+    "disable": "system.details.disable",
+    "reset": "system.details.reset",
+    "routine": "system.details.routine",
+    "di": "system.traits.di.custom",
+    "dr": "system.traits.dr.custom",
+    "dv": "system.traits.dv.custom",
+    "ci": "system.traits.ci.custom",
+    "skillSpecialAcrobatics": "system.skills.acrobatics.special",
+    "skillSpecialAthletics": "system.skills.athletics.special",
+    "skillSpecialCrafting": "system.skills.crafting.special",
+    "skillSpecialDeception": "system.skills.deception.special",
+    "skillSpecialDiplomacy": "system.skills.diplomacy.special",
+    "skillSpecialStealth": "system.skills.stealth.special",
+    "skillSpecialSurvival": "system.skills.survival.special",
+    "gender": "system.details.gender.value",
+    "ethnicity": "system.details.ethnicity.value",
+    "familiarType": "system.details.creature.value",
+    "appearance": "system.details.biography.appearance",
+    "backstory": "system.details.biography.backstory",
+    "items": {
+      "path": "items",
+      "converter": "fromPack"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "Mythic Gogiteth": {
+      "name": "ミシック・ゴギテス/Mythic Gogiteth",
+      "tokenName": "ゴギテス",
+      "publicNotes": "<p>ゴギテスは、つかみかかるクモのような脚、きしらせる残忍な歯、そしてあまりにも多すぎる目を持つ、恐ろしい悪夢である。ゴラリオンのすべてのクリーチャーの中で、ミシックの力を得ることが他者にとって悪夢となり得るものとしては、ゴギテスは間違いなく最も恐ろしいものの1つである。</p>\n<p>通常、ゴギテスの犠牲者には、闇の中を自分に向かって這い寄ってくるゴギテスの関節がきしみ、はじける恐ろしい音を聞くという、救いの可能性が少なくともある。それは、自分を探すよだれを垂らした悪夢から逃げる機会となる。しかし、待ち伏せを行うミシック・ゴギテスは、不自然なほど静かである。このような怪物に狩られているとき、クリーチャーが最初に聞く音は、ゴギテスの顎が自分の周りでぱくりと閉じるときの、自分自身の消えゆく息の鋭いぜいぜいという音か、その脚の1本が自分を貫くときの、自分の肉と衣服が裂ける音かもしれない。</p>\n<p>ゴギテスの起源についてはほとんど知られていないが、ミシック・ゴギテスは一般に、他のクリーチャーと同じ方法でミシックの力を得る。ゴラリオンには、ゴギテスほど恐ろしくおぞましいクリーチャーにミシックの力の一片を授けることに残酷な喜びを覚えるかもしれない、卑劣な神格が不足していない。ダークランズにある伝統的な巣の住みかのため、ゴギテスがゴッズレインの影響を受けた可能性は低いが、流されたゴルムの血のしずくが割れ目を通って染み込み、これらの悪夢のような怪物の1体の渇いた顎の中まで下りていくことは、不可能ではない。</p>",
+      "ac": "全方位視覚",
+      "acDetails": "全方位視覚",
+      "skillSpecialSurvival": [
+        {
+          "base": 24,
+          "label": "〈追跡〉を行うため",
+          "predicate": [
+            "アクション：追跡"
+          ]
+        }
+      ],
+      "items": {
+        "YEfhznRCKL956Fzx": {
+          "name": "顎/Jaws"
+        },
+        "Bj9AvzdEeKXM1Lpy": {
+          "name": "脚/Leg"
+        },
+        "DU6qEQAoJyHOTOaM": {
+          "name": "リムーブ・ア・コンディション/Remove a Condition",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>そのクリーチャーは、自身に影響を与えている状態1つを終了する。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "7EDZA6PRAkgmOYfB": {
+          "name": "全方位視覚/All-Around Vision",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "U9YqCD8jxDiah3Yi": {
+          "name": "ハザード・イミュニティ/Hazard Immunity",
+          "description": "<p>待ち伏せを行うミシック・クリーチャーは、自身のねぐらにあるハザードのリアクションを決してトリガーせず、自身のねぐらにあるハザードによって作り出された、ダメージを与える範囲効果の不利な結果に対する完全耐性を持つ。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "EUEkEW5Pn57YJJ4e": {
+          "name": "ミシック・レジリエンス（反応・意志）/Mythic Resilience (Reflex and Will)",
+          "description": "<p>そのクリーチャーは、関連するセーヴでの自身のセーヴィング・スローを、ロールした結果より1段階良い成功段階として扱う。これは、（出目の1または20をロールした場合を除き）無力化トレイトのような、その成功段階を変える他の効果とは累積しない。モンスターがミシック・レジリエンスを得るたびに、1つのセーヴを選択する。このアビリティは、そのクリーチャーの最も高いセーヴから順に適用されるべきである。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "Qj4erun9wbqBExS0": {
+          "name": "スキッタリング・リポジション/Skittering Reposition",
+          "description": "<p><strong>トリガー</strong>ゴギテスのリーチの外側で移動を開始したクリーチャーが、そのリーチ内に移動する。</p>\n<hr />\n<p><strong>効果</strong>そのゴギテスは10フィート移動する。これはリアクションを誘発しない。</p>"
+        },
+        "drMUmP8Z6LhZyhRI": {
+          "name": "獲物をさらう/Carry Off Prey",
+          "description": "<p>ゴギテスは顎でクリーチャーを@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態にしている間も、その掴んでいるクリーチャーを連れて、自身の移動速度で移動できる。</p>"
+        },
+        "yHE4jDWkyfO5E7mM": {
+          "name": "絞め付け/Constrict",
+          "description": "<p>@Damage[(3d6+12)[bludgeoning]], @Check[fortitude|dc:32|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "19mriXy1nbmE5fBN": {
+          "name": "ミシック・パワー/Mythic Power",
+          "description": "<p>そのクリーチャーは3ミシックポイントのプールを持ち、自身が持つアクションのいずれにもそのミシックポイントを消費できる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "nfVMAEAuNWL4LEII": {
+          "name": "ミシック・スキル/Mythic Skill",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>ミシック・ゴギテスは、自身の次の《運動》または《隠密》のスキル判定を+4のボーナスで試み、その判定についてミシック習熟度を持つとみなされる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "fRkzUI9I50wuPJvX": {
+          "name": "這い回り攻撃/Skittering Assault",
+          "description": "<p>ゴギテスは3回ストライドを行う。各〈ストライド〉につき1回、その〈ストライド〉中の任意の時点で、リーチ内のクリーチャーに対して脚による〈ストライク〉を行うことができる。各攻撃は異なるクリーチャーに対して行わなければならないが、すべての〈ストライク〉を終えるまでマルチアタック・ペナルティは適用されない。いずれかの〈ストライク〉がクリティカル失敗に終わった場合、スキタリング・アサルトは終了する。</p>"
+        },
+        "zK2aR7Xwx6ctIIxv": {
+          "name": "掴み強化/Improved Grab",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Primal Chaos Aura": {
+      "name": "プライマル・カオス・オーラ/Primal Chaos Aura",
+      "description": "<p>アギラがねぐらとするエリアの近くでは、プライマル魔法は予測できないものになり、時には危険な効果をもたらす。</p>",
+      "stealth": "<p>または、空気中のうずきを感じ、はっきりした発生源のない、豊かな葉緑素の緑の香りを嗅ぐための@Check[perception|dc:26|traits:action:seek]</p>",
+      "disable": "<p>過剰な力を一時的に引き出し、周囲の地形へ戻すことによって、1ラウンドの間、このオーラの効果を無効化するための@Check[nature|dc:22|name:Draw Off Excess Power]、残留する魔法を完全に散らすための@Check[nature|dc:26|name:Disperse Lingering Magic]（エキスパート）</p>",
+      "reset": "<p>このハザードは、1ラウンドの間対象がいない場合、停止し、即座に再設置される。また、アギラが100フィート以内で1週間眠った場合にも再設置される。</p>",
+      "routine": "<p>（2アクション）自身のイニシアチブで、このハザードは最初のアクションとして、周囲からプライマルのエネルギーを集める。集められたエネルギーの種類を決定するために[[/gmr 1d6 #Energy Gathered]]をロールする。このハザードは、2回目のアクションを使用して、関連する呪文（2ランク、DC 23、呪文攻撃修正値[[/r 1d20+15 #Spell Attack]]{+15}）を再現する。その呪文の対象は、範囲内のクリーチャーから無作為に選択される。このハザードによって発動される呪文はすべてプライマルである。<strong>1</strong>風（@UUID[Compendium.pf2e.spells-srd.Item.g8QqHpv2CWDwmIm1]{ガスト・オブ・ウィンド}）；<strong>2</strong>電撃（@UUID[Compendium.pf2e.spells-srd.Item.zDJS8E66UI0himqV]{サンダーストライク}）；<strong>3</strong>火炎（@UUID[Compendium.pf2e.spells-srd.Item.ZxHC7V7HtjUsB8zH]{ブレイジング・ボルト}）；<strong>4</strong>毒（@UUID[Compendium.pf2e.spells-srd.Item.DYdvMZ8G2LiSLVWw]{スパイダー・スティング}）；<strong>5</strong>音波（@UUID[Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9]{シャッター}）；<strong>6</strong>水（@UUID[Compendium.pf2e.spells-srd.Item.jfVCuOpzC6mUrf6f]{ハイドローリック・プッシュ}）</p>",
+      "items": {
+        "mvL1ARPDkTinsFt4": {
+          "name": "ワイルド・サージ/Wild Surge",
+          "description": "<p><strong>トリガー</strong>キャラクターが、このハザードの範囲内でプライマル呪文を発動する</p><hr /><p><strong>効果</strong>範囲内の各生きているクリーチャーは、生命のエネルギーが自身の周囲に湧き上がるにつれて、1分間持続する[[/r 2d4 #Temporary Hit Points]]の一時的ヒットポイントを得て、このハザードはイニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Mythic Ogre Boss": {
+      "name": "ミシック・オーガ・ボス/Mythic Ogre Boss",
+      "tokenName": "オーガ・ボス",
+      "publicNotes": "<p>オーガにとって、仲間の中で最も大きく、最も強く、最も暴力的な者こそが、率いる権利を主張する者である。そのようなクリーチャーがミシックの力を得ると、その残酷さに匹敵するのは、おそらくその計り知れない耐久力だけになる。ミシック・オーガ・ボスは、途方もなく信じがたい力を使って巨大な恐竜のような強大な獲物さえオーガ・フックで引きずり倒し、ばらばらに引き裂いて倒すことができる。もしミシック・オーガ・ボスの一団が団結すれば、比較的簡単に村々、さらには小さな都市さえ征服する、恐るべき脅威となり得るだろう。幸いにも、何よりも暴力と力を重んじるその哲学のため、そのような者たちが接触するたびに、誰が最も強いのかを証明するために、即座に互いに戦争を始める可能性の方がはるかに高い。</p>",
+      "items": {
+        "XIkVmeuS2gFeVNkU": {
+          "name": "ジャベリン/Javelin",
+          "description": "<p>この細身の槍は投擲に向くように調整されているが、近接戦闘用には設計されていない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ジャヴェリン"
+        },
+        "RitGsF7yZIhQT5hh": {
+          "name": "ガットリッパー/Gut-Ripper",
+          "description": "<p>この<em>+1ストライキング・オーガフック</em>は、所有者にこの武器で行われた過去の殺人の夢を見させる。<em>ガット・リッパー</em>のミシックの魔法は、ミシックになった際にそれを保持していたオーガのボスの殺戮衝動と結びついている。もし<em>ガット・リッパー</em>が毎日深夜までにクリーチャーを殺害しなければ、それは非魔法のオーガフックとなる。</p><hr /><p><strong>起動—リップ・ガッツ！リップ・ガッツ！</strong> <span class=\"action-glyph\">2</span></p>\n<p><strong>コスト</strong>1ミシックポイント</p>\n<p><strong>効果</strong>あなたは<em>ガット・リッパー</em>を最大60フィートまでの任意の長さの直線状に投げ、その後それはあなたの手に戻る。直線上の各クリーチャーは@Damage[2d10[piercing]|options:area-damage]ダメージを受け、@Check[fortitude|dc:25|basic|options:area-effect]セーヴを行う。もし直線の端にクリーチャーがいるなら、代わりにあなたはそのクリーチャーに対して、このフックを用いた近接の〈ストライク〉を行い、追加で@Damage[2d10[persistent,bleed]]ダメージを与える。クリーチャーがこの出血ダメージを受けるたびに、あなたはその数値分だけHPを回復する。これは治癒の生命力効果である。この起動は[[/r 1d4 #Recharge Rip Guts! Rip Guts!]]{1d4ラウンド}の間、再使用できない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ガットリッパー"
+        },
+        "XZMvMwDa5X7MP0wR": {
+          "name": "ブレストプレート/Breastplate",
+          "description": "<p>ブレストプレートと呼ばれてはいるが、この種の防具は胴体、胸部、首、そして時には腰や下肢を保護する数枚のプレートや@UUID[Compendium.pf2e.equipment-srd.Item.pRoikbRo5HFW6YUB]{ハーフ・プレート}鎧で構成されている。この防具はプレート鎧の防護の一部を備えつつ、より高い柔軟性と移動速度を実現している。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ブレストプレート"
+        },
+        "K8rZwgv45XvIe8vL": {
+          "name": "オーガ・フック/Ogre Hook"
+        },
+        "BXuDhj7X68wG6zma": {
+          "name": "ジャベリン/Javelin"
+        },
+        "KsRzjvgnKEGVQcLO": {
+          "name": "タイタニック・マイト/Titanic Might",
+          "description": "<p>力自慢のミシック・クリーチャーは、@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉}または@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{〈足払い〉}のようなアクションを行うとき、サイズの制限を無視する。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "1D0MSMPriNOZ6DFm": {
+          "name": "ミシック・フェロシティ/Mythic Ferocity",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p>\n<p><strong>トリガー</strong>モンスターが0 HPに減少する</p><hr /><p><strong>効果</strong>モンスターは倒されることを避け、自身の最大HPの半分のままになるが、自身の負傷状態の値は1増加する。モンスターが@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷3状態}であるとき、モンスターはもはやこのアビリティを使用することができない。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "DqDajSBQROiv8iPO": {
+          "name": "リアクティブ・ストライク/Reactive Strike",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "KxNiF9bYl6kA6FRd": {
+          "name": "ベロウイング・コマンド/Bellowing Command",
+          "description": "<p>そのオーガのボスは仲間に急ぐよう命令を発する。この命令を聞いて理解した各オーガの味方は、その味方の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック}状態となるが、追加のアクションは〈ステップ〉または〈ストライド〉にしか使用できない。</p>"
+        },
+        "wagCR4sbZvJmqbwR": {
+          "name": "ミシック・パワー/Mythic Power",
+          "description": "<p>そのクリーチャーは3ミシックポイントのプールを持ち、自身が持つアクションのいずれにもそのミシックポイントを消費できる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "QLpCq8dGVOW9sDKZ": {
+          "name": "ミシック・スキル/Mythic Skill",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>ミシック・オーガ・ボスは、自身の次の《運動》のスキル判定を+4のボーナスで試み、その判定についてミシック習熟度を持つとみなされる。これは、このアビリティを得たときに1つのスキルに適用され、そのクリーチャーが12レベル以上の場合は2つ目のスキルに適用される。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "cg8c4dIdBFiff9le": {
+          "name": "スウィーピング・フック/Sweeping Hook",
+          "description": "<p><strong>トリガー</strong>オーガのボスが、オーガフックを使用してクリーチャーをうまく@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{〈足払い〉}させた。</p>\n<hr />\n<p><strong>効果</strong>オーガのボスは、自分が転倒させたクリーチャーに対して、オーガフックによる〈ストライク〉を行う。</p>"
+        }
+      }
+    },
+    "Oliphaunt of Jandelay": {
+      "name": "オリファント・オブ・ジャンデレイ/Oliphaunt of Jandelay",
+      "publicNotes": "<h3>滅亡の先触れ</h3><p>オリファント・オブ・ジャンデレイは、差し迫った滅亡へと突き進む世界に引き寄せられる。</p>",
+      "allSaves": "ミシック・レジリエンス（すべてのセーヴ）",
+      "items": {
+        "9mPx48jtEKu1Jfo9": {
+          "name": "ディバイン生得呪文/Divine Innate Spells"
+        },
+        "XoNVlNhbZOQkaSvG": {
+          "name": "カタクリズム/Cataclysm",
+          "description": "<p>あなたは世界を終わらせる破滅の想像を絶する力を呼び出し、それぞれの破滅から小さな断片を引き裂いて、それらを組み合わせて恐るべき強力な攻撃へと変える。以下の効果が範囲内のすべてのクリーチャーに降り注ぐ。この破滅のダメージを決定する際、範囲内のクリーチャーの耐性は10低いものとして扱う。各クリーチャーは、5つのダメージタイプすべてに適用される1回の基本反応セーヴを行う。</p>\n<ul>\n<li>肉を溶かす酸の雨は3d10の酸ダメージを与える。</li>\n<li>轟音を立てる地震が地面にいるクリーチャーを揺さぶり打ちのめし、3d10の殴打ダメージを与える。</li>\n<li>凍てつく風の突風が3d10の冷気ダメージを与える。</li>\n<li>すさまじい電撃が範囲を打ち据え、3d10の電撃ダメージを与える。</li>\n<li>打ち付ける風が空をかき乱し、範囲内で飛行しているクリーチャーに3d10の殴打ダメージを与える。</li>\n<li>瞬時に発生した津波が範囲内のクリーチャーを押し流し、水のトレイトを持つ3d10の殴打ダメージを与える（範囲内で水泳しているクリーチャーに対してはダメージが2倍になる）。</li>\n<li>巨大な山火事が突然の業火となって燃え上がり、3d10の火炎ダメージを与える。</li>\n</ul>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "カタクリズム"
+        },
+        "0OAlJLpmih9rnp4h": {
+          "name": "アンフェタード・ムーブメント（常時）/Unfettered Movement (Constant)",
+          "description": "<p>あなたは、クリーチャーを妨げたり移動を遅くしたりする効果を退ける。この呪文の効果を受けている間、対象は、移動速度に状況ペナルティを与える効果を無視する。対象は、自分を@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態、@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態、または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態にしている効果から@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を試みるとき、その効果が魔法であり、かつ<em>アンフェタード・ムーブメント</em>呪文よりランクが高い場合を除き、自動的に成功する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.CdAyAiMGESvgNQtz]{呪文 効果: アンフェタード・ムーブメント}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "アンフェタード・ムーブメント"
+        },
+        "4Jhl2RR490RdwQHK": {
+          "name": "牙/Tusk"
+        },
+        "IHp0ijMt8U8oZOcY": {
+          "name": "足/Foot"
+        },
+        "J2tE5i0AEs8vrir6": {
+          "name": "鼻/Trunk"
+        },
+        "2dPopGUG3ZmSG1cd": {
+          "name": "デブリス・トス/Debris Toss"
+        },
+        "B3zBOwUNfu3bLg2P": {
+          "name": "リムーブ・ア・コンディション/Remove a Condition",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>オリファント・オブ・ジャンデレイは、現在自身に影響を与えている任意の状態1つを取り除く。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "vtpTwsmfwcfLp9Eg": {
+          "name": "リジェネレーション/Regeneration",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "4vuIn0FH90IAXJZF": {
+          "name": "フライトフル・プレゼンス/Frightful Presence",
+          "description": "<p>300フィート。@Check[will|dc:46|options:area-effect,inflicts:frightened]</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "qmkJupy64foC4o23": {
+          "name": "レジェンダリー・ヴィガー/Legendary Vigor",
+          "description": "<p>オリファント・オブ・ジャンデレイは、自身の移動速度へのペナルティに対する完全耐性を持ち、移動困難地形および重度の移動困難地形を無視する。</p>"
+        },
+        "09zr2mkHYoa2dlrA": {
+          "name": "ミシック・イミュニティ/Mythic Immunity",
+          "description": "<p>オリファント・オブ・ジャンデレイは、ミシックではないクリーチャーが発動した有害な呪文、ミシックではない武器で行われた〈ストライク〉、およびミシックではないキャラクターによる素手の〈ストライク〉に対する完全耐性を持つ。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "N0tzcyXMdu07ek1R": {
+          "name": "ミシック・レジリエンス/Mythic Resilience",
+          "description": "<p>オリファントは、関連するセーヴでの自身のセーヴィング・スローを、実際より1段階良いものとして扱う（したがって、クリティカル失敗は失敗、失敗は成功、成功はクリティカル成功となる）。各ラウンドで初めて、キャラクターがオリファントに対してクリティカルヒットをロールしたとき、そのキャラクターは攻撃ロールを再ロールし、新しい結果を採用しなければならない。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "vAuHHRu15yY5K4k9": {
+          "name": "リアクティブ/Reactive",
+          "description": "<p>オリファント・オブ・ジャンデレイは、各ラウンドに3回のリアクションを得る。それでも、1つのトリガーに対して1回のリアクションしか使用できない。</p>"
+        },
+        "kBfKLrEg8pYRwhjs": {
+          "name": "リアクティブ・ストライク/Reactive Strike",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "bhysfIDJlRE46p1X": {
+          "name": "アンダイイング・ミス/Undying Myth",
+          "description": "<p><strong>コスト</strong>そのクリーチャーのすべてのミシックポイント</p>\n<p><strong>トリガー</strong>そのクリーチャーが死亡することになり、少なくとも1ミシックポイントを持っている</p><hr /><p><strong>効果</strong>オリファント・オブ・ジャンデレイが死亡することになるとき、少なくとも1ミシックポイントを持っている限り、オリファント・オブ・ジャンデレイは、即座に自身が持つ残りのすべてのミシックポイントを消費し、意識を保って立ち続け、@Damage[(floor(@actor.system.attributes.hp.max/2))[healing]]{自身の最大ヒットポイントの50%}を回復する。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "0iTTc5eoCUpSjskp": {
+          "name": "ブルータル・ドラッグ/Brutal Drag",
+          "description": "<p>オリファントが〈ストライド〉アクションを行うとき、オリファント・オブ・ジャンデレイの牙によって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}クリーチャーは、オリファントとともに、オリファントの終了位置から20フィート以内の場所へ移動させられる。そのクリーチャーは掴まれている状態のままであり、GMはそのクリーチャーがどのマスに行き着くかを決定する。</p>"
+        },
+        "vvltSOFKWwSN9pbb": {
+          "name": "デストラクティブ・フレンジー/Destructive Frenzy",
+          "description": "<p>オリファント・オブ・ジャンデレイは、牙の〈ストライク〉を2回、足の〈ストライク〉を2回、鼻の〈ストライク〉を1回、任意の順序で行う。</p>"
+        },
+        "SZPK1jhXDeTIsaJD": {
+          "name": "デバステーティング・ローンチ/Devastating Launch",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>オリファント・オブ・ジャンデレイは、自身から20フィート以内を中心とする@Template[type:burst|distance:15]で、自身の牙を地面に突き刺し、現在自身の牙の攻撃によって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}クリーチャーを含む、その範囲内のすべてのものをかき集め、そのすべてを最大120フィート離れた場所へ放り投げる。すべてのものは@Template[type:burst|distance:30]内に着地し、範囲内の各クリーチャーに@Damage[12d6[bludgeoning]|options:area-damage]ダメージ（@Check[reflex|dc:51|basic|options:area-effect]セーヴ）を与える。このダメージは、オリファントが放り投げたクリーチャー、乗り物、または物体にも適用される。放り投げられる範囲内にいるクリーチャーが、自身の反応セーヴに成功またはクリティカル成功した場合、そのクリーチャーは自身が最初にいたマスにとどまる。オリファントが飛ばしたものはすべて、GMが決定した、爆発内のマスに着地する。</p>"
+        },
+        "MGlsEYwduFGAn3fE": {
+          "name": "ミシック・パワー/Mythic Power",
+          "description": "<p>そのクリーチャーは3ミシックポイントのプールを持ち、自身が持つアクションのいずれにもそのミシックポイントを消費できる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "lccIEtDFEyprHwTS": {
+          "name": "蹂躙/Trample",
+          "description": "<p>超大型以下、足、@Check[reflex|dc:46|basic]</p>\n<p>オリファント・オブ・ジャンデレイが蹂躙を行うとき、オリファント・オブ・ジャンデレイは自身の移動速度の3倍まで〈ストライド〉を行うことができ、反応セーヴに失敗またはクリティカル失敗したクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}にされる。</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "Kvj9gEu0opp2KIbx": {
+          "name": "トランペティング・ブラスト/Trumpeting Blast",
+          "description": "<p>オリファント・オブ・ジャンデレイは、自身の鼻から@Template[type:cone|distance:120]に耳障りな轟音を放つ。範囲内の各クリーチャーは、@Check[fortitude|dc:49|options:area-effect,damaging-effect,inflicts:deafened,inflicts:slowed]セーヴを試みなければならない。オリファントがこの活動の一部として1ミシックポイントを消費した場合、DCは51になり、ダメージ・ダイスはd12に増加する。オリファント・オブ・ジャンデレイは、[[/gmr 1d4 #Recharge Trumpeting Blast]]{1d4ラウンド}の間、再びトランペティング・ブラストを使用することができない。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@Damage[7d10[sonic]|options:area-damage]ダメージを受け、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失状態}となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@Damage[14d10[sonic]|options:area-damage]ダメージを受け、2ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}となり、2ラウンドの間、聴覚喪失状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@Damage[28d10[sonic]|options:area-damage]ダメージを受け、2ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2状態}となり、4ラウンドの間、聴覚喪失状態となる。</p>"
+        }
+      }
+    },
+    "Vulot": {
+      "name": "ヴュロット/Vulot",
+      "publicNotes": "<h3>全か無か</h3><p>ヴュロットは、嘘、自己の喪失、および窒息の、生まれつつあるデーモン・ロードである。ヴュロットの姿の1つが破壊された場合、ヴュロットは1日後に、盗んだ多くの人格の1つとして再び肉体を得ることができる。</p>",
+      "ac": "ミシック完全耐性",
+      "acDetails": "ミシック完全耐性",
+      "items": {
+        "GY9bSpltM0UvevGk": {
+          "name": "ディバイン生得呪文/Divine Innate Spells"
+        },
+        "gqmH09BCarxTpdwn": {
+          "name": "マニフェステーション/Manifestation",
+          "description": "<p>あなたは魔法の根源から秘密を紡ぎ出し、ほぼ無限の可能性を持つ力へと形作る。あなたは、<em>マニフェステーション</em>を発動した系統の9ランク以下の呪文、または任意の系統の7ランク以下の呪文を複製する。通常は、コモンであるか、あなたが入手できる呪文のみを選択できるが、GMはより広い選択肢を認めてもよい。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "現れ方"
+        },
+        "ddvo3EfjZ9cMGd8Y": {
+          "name": "オーバーウェルミング・プレゼンス/Overwhelming Presence",
+          "description": "<p>あなたは超自然的な輝きであなた自身を包み込み、神やそれに類する威厳ある存在のように見えるようになる。その際、あなたの選択した外見、装束、図像を伴う。対象は意志セーヴを行わなければならない。結果にかかわらず、その対象はその後1分間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象はあなたに2回貢ぎ物をしなければならない。敬意を示すには、対象が1アクションを消費する必要がある。そのアクションは（お辞儀をするような）移動のトレイトか、（手にある供物を差し出すような）手作業のトレイトのいずれかを持つ。対象は可能であれば、自身のターンのたびに少なくとも1回は貢ぎ物を支払わなければならない。影響を受けている間、対象はあなたに@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となり、あなたに対して敵対行動を使用できない。</p>\n<p><strong>失敗</strong>〈成功〉と同様だが、対象は合計6回の貢ぎ物を支払わなければならない。</p>\n<p><strong>クリティカル失敗</strong>〈失敗〉と同様だが、対象はすべてのアクションを貢ぎ物の支払いに費やさなければならず、貢ぎ物が完全に支払われるまで他のアクションを行えない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "オーバーウェルミング・プレゼンス"
+        },
+        "GpFaCkF0sJ1mrPQ4": {
+          "name": "ディバイン・ディクリー/Divine Decree",
+          "description": "<p>あなたは自らの信仰に基づく強力なリタニーを唱える。それは、あなたの理想に反する者を傷つける命令である。あなたは範囲内のあなたの敵に7d10のスピリットダメージを与える。各敵は頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは全ダメージを受け、1分間、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受け、1分間、衰弱2状態となる。あなたが自身の故郷の次元界におり、そのクリーチャーがそうではない場合、そのクリーチャーは自身の故郷の次元界へ送り返される。10レベル以下のクリーチャーは、意志セーヴにも成功しなければならず、成功しなければ1分間、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺状態}となる。クリティカル失敗した場合、そのクリーチャーは死亡する（これは即死効果である）。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d10増加し、クリティカル失敗時に2回目のセーヴを行わなければならないクリーチャーのレベルが2増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ディバイン・ディクリー"
+        },
+        "6Ov85L8a4Yk4hqBp": {
+          "name": "ドミネート/Dominate",
+          "description": "<p>対象に命令を下し、従わせる。明らかに自滅的な命令を出した場合、対象はあなたが新しい命令を出すまで行動しない。効果は対象の意志セーヴによって決まる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象はあなたの命令に抵抗するため、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<p><strong>失敗</strong>あなたは対象を制御する。対象は@UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{支配}状態を得るが、各ターンの終了時に意志セーヴを行うことができる。成功すると、呪文は終了する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、対象はあなたがその本性に反する新しい命令（仲間を殺すなど）を出した場合にのみ、新たなセーヴを行うことができる。</p>\n<hr />\n<p><strong>高位化 (10th)</strong>持続時間は無制限である。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "支配"
+        },
+        "h6tjPRTQZUu9uieb": {
+          "name": "ミスリード/Mislead",
+          "description": "<p>あなたは自分自身を@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態にし、自分の幻の複製を作り出す。この呪文を〈維持〉するとき、そのラウンドに複製が従う行動方針を念じて指示できる。複製は、あなたと同じ数のアクションを持っているかのように行動するが、実際には環境内の何物にも影響を及ぼすことはできない。複製とあなたの不可視状態は、どちらも呪文の持続時間の間続く。4ランクの@UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{インビジビリティ}呪文と同様に、敵対行動を行っても<em>ミスリード</em>の不可視状態は終了しない。複製が幻術であると見抜いたクリーチャーが、あなたが不可視状態であることを知るとは限らず、あなたの不可視の姿を見ることができるクリーチャーが、複製が幻術であることを知るとも限らない。</p>\n<p>〈呪文の発動〉、攻撃、またはその他の方法で別のクリーチャーと関わる場合、そのアクションの一部として、見ている者の《知覚》DCに対する《欺瞞》判定を試み、複製がそのアクションを使用したと信じ込ませることができる。複製が幻術であると気づいている者を騙すことはできず、攻撃が明らかに複製から来たはずがない場合もうまくいかない。例えば、光線を放った場合、複製が適切な位置にいれば、複製から放たれたように見せることができる。しかし、剣で攻撃したときに複製が対象から見て部屋の反対側にいた場合、《欺瞞》判定は自動的に失敗する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ミスリード"
+        },
+        "0vdyO0h19IyVvYBK": {
+          "name": "リパルジョン/Repulsion",
+          "description": "<p><strong>範囲</strong>（続き）最大40フィートの放射</p><hr /><p>あなたは、クリーチャーが自分に近づくのを防ぐオーラを発現させる。呪文を発動するとき、範囲を最大40フィートまでの好きな半径にすることができる。クリーチャーは、〈呪文の発動〉を行ったときに範囲内にいる場合、または呪文が有効な間に範囲に入った時点で、意志セーヴを試みなければならない。一度セーヴを試みたクリーチャーは、その<em>リパルジョン</em>の発動に対して同じ結果を使用する。クリーチャーの移動に対する制限は、クリーチャーが自発的にあなたに向かって移動する場合にのみ適用される。あなたの方からクリーチャーに近づいた場合、そのクリーチャーが離れる必要はない。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーの移動は制限されない。</p>\n<p><strong>成功</strong>そのクリーチャーは、あなたに近づく移動をするとき、範囲内の各マスを移動困難地形として扱う。</p>\n<p><strong>失敗</strong>そのクリーチャーは、範囲内であなたに近づく移動ができない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "リパルジョン"
+        },
+        "kczBFCZducsXMWl4": {
+          "name": "トゥルーサイト（常時）/Truesight (Constant)",
+          "description": "<p>あなたは60フィート以内にあるものを、実際の姿で見る。GMは範囲内のあらゆる幻術、モーフ、ポリモーフの効果に対して非公開の打ち消し判定をロールする。ただし、この判定はあなたがその効果を見破れるかどうかを決める目的にのみ用いる（たとえば、ポリモーフ呪文に対する判定が成功した場合、あなたはそのクリーチャーの本来の姿を見ることができるが、あなたがそのポリモーフ呪文を終了させるわけではない）。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "真実の目"
+        },
+        "iW2BjX11BwcL7okM": {
+          "name": "シャドウ・ブラスト/Shadow Blast",
+          "description": "<p><strong>範囲</strong>変動</p>\n<p><strong>防御</strong>@Check[reflex|against:spell|basic|options:area-effect]または@Check[will|against:spell|basic|options:area-effect]（対象が選択）</p><hr /><p>あなたはネザーワールドの影の物質を爆風へと形作る。@Damage[(@item.rank+1)d8[acid]|options:area-damage]、@Damage[(@item.rank+1)d8[bludgeoning]|options:area-damage]、@Damage[(@item.rank+1)d8[cold]|options:area-damage]、@Damage[(@item.rank+1)d8[electricity]|options:area-damage]、@Damage[(@item.rank+1)d8[fire]|options:area-damage]、@Damage[(@item.rank+1)d8[force]|options:area-damage]、@Damage[(@item.rank+1)d8[piercing]|options:area-damage]、@Damage[(@item.rank+1)d8[slashing]|options:area-damage]、@Damage[(@item.rank+1)d8[sonic]|options:area-damage]、@Damage[(@item.rank+1)d8[spirit]|options:area-damage]のいずれかのダメージを選び、@Template[cone|distance:30]、120フィート以内の@Template[burst|distance:15]、@Template[line|distance:50]のいずれかを選ぶ。爆風は、範囲内の各クリーチャーに、あなたが選んだ種別のダメージを6d8与える。</p><hr /><p><strong>高位化 (+1)</strong>ダメージが1d8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "シャドウ・ブラスト"
+        },
+        "csTROw9NaZJzVDL5": {
+          "name": "トランスロケート（回数無制限）/Translocate (At Will)",
+          "description": "<p>あなたは、あなた自身と、あなたが着用しているアイテムおよび持っているアイテムすべてを、現在のスペースから、射程内にある、あなたが見ることのできる誰もいないスペースへ瞬時に移動させる。これによって別のクリーチャーも一緒に移動することになる場合、あなたがそのクリーチャーを異次元の容器に入れて運んでいたとしても、この呪文は失われる。</p>\n<hr />\n<p><strong>高位化 (5th)</strong>射程が1マイルに増加する。あなたが過去に目的地を訪れたことがあり、あなたから見た目的地の相対的な位置と距離を知っている限り、あなたは目的地を見ることができる必要はない。あなたはその後1時間、一時的な完全耐性を得る。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "トランスロケート"
+        },
+        "bpp2By5P4QhL7sW8": {
+          "name": "デイズ/Daze",
+          "description": "<p>あなたは対象の精神へと押し入り、精神的な衝撃で朦朧とさせる。この衝撃は1d6の精神ダメージを与える（基本意志セーヴ）。対象がセーヴにクリティカル失敗したなら、対象はさらに@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "デイズ"
+        },
+        "yckF5CWsyBsjb5i6": {
+          "name": "デモニック・パクト/Demonic Pact",
+          "description": "<p>DC 44</p>\n<p>あなたは、レベル2以下のデーモン1体、レベル0以下のデーモン2体、またはレベル–1以下のデーモン3体に頼み事をする。</p><hr /><p><strong>クリティカル成功</strong>あなたはそのデーモンを召喚する。デーモンはその任務の遂行に意欲的なため、見返りの頼み事をしない。</p>\n<p><strong>成功</strong>あなたはそのデーモンを召喚する。デーモンはその任務の遂行に意欲的ではないため、見返りとして頼み事を要求する。</p>\n<p><strong>失敗</strong>あなたはデーモンを1体も召喚しない。</p>\n<p><strong>クリティカル失敗</strong>デーモンはあなたに邪魔されたことに怒っている。デーモンはあなたの前に現れるが、即座にあなたを攻撃する。</p><hr /><p><strong>高位化（+1）</strong>それぞれの選択肢について、あなたが呼び出すデーモンのレベルを1増加させる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "デモニック・パクト"
+        },
+        "ftMPev87T0J7ZG5k": {
+          "name": "フィグメント/Figment",
+          "description": "<p>あなたは単純な幻の音または映像を作り出す。音の場合、呪文に聴覚のトレイトが加わり、その音に意味の分かる言葉や凝った音楽を含めることはできない。映像の場合、呪文に視覚のトレイトが加わり、大きさは最大で一辺5フィートの立方体までで、15フィート以内から見ると明らかに粗雑で細部を欠いている。この呪文を発動または〈維持〉するとき、あなたはこの幻を使って@UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{〈注意をそらす〉}を試みることができ、《欺瞞》判定に+2の状況ボーナスを得る。その試みがクリーチャーに対して失敗した場合、そのクリーチャーは<em>フィグメント</em>を信じない。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.2Hg3a06gZCSnUgSA]{呪文 効果: フィグメント}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "フィグメント"
+        },
+        "yMaQCaf9JtO8gDwp": {
+          "name": "爪/Claw"
+        },
+        "9B2azhtpVgbbXIsL": {
+          "name": "思考の棘/Thought Spike"
+        },
+        "Gy0EDiZwlGfdqcoC": {
+          "name": "アブソリュート・シュアティ/Absolute Surety",
+          "description": "<p>ヴュロットは、自身の目標を達成するために、欺瞞と魅了に依存している。たとえば、あるアクションが複製によるものだと見る者に信じ込ませるための、ミスリード呪文に関連する《欺瞞》判定に失敗するなど、ヴュロットが誰かを欺くことに失敗した場合、ヴュロットは@Damage[4d6[mental]]ダメージを受ける。このダメージは、ヴュロットの通常の完全耐性を無視する。</p>"
+        },
+        "SGBSRGfkh4r5hJXG": {
+          "name": "メニー・アイズ・イン・メニー・プレイシズ/Many Eyes in Many Places",
+          "description": "<p>ヴュロットは、自身が盗んだ人格の1つをまとっている狂信者がユニバースまたはアウターリフトにいる限り、その狂信者を通じて自身の感覚を広げることができる。ヴュロットは、同時に3人を超える狂信者を通じて注意を維持することはできない。ヴュロットは、これらの狂信者を通じて話すことはできない。</p>"
+        },
+        "8ynYZMajyCmXhUbq": {
+          "name": "リチャージ・スペル/Recharge Spell",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p>ヴュロットは、自身の生得呪文のいずれか1つの追加の使用回数を得る。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "bbDbjcell2ftzAxQ": {
+          "name": "リムーブ・ア・コンディション/Remove a Condition",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>ヴュロットは、現在自身に影響を与えている任意の状態1つを取り除く。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "U7vpjsB2h847KYxV": {
+          "name": "アナザー・フェイス/Another Face",
+          "description": "<p>ヴュロットが0ヒットポイントに減少したとき、ヴュロットは24時間後に、自身が選択した盗んだ人格から自身を再生する。ヴュロットに盗んだ人格が残っていないか、またはその他の理由でそれらに到達できない場合、ヴュロットは永続的に死亡する。</p>"
+        },
+        "yVuwDzx4JtpqtgpW": {
+          "name": "ミシック・イミュニティ/Mythic Immunity",
+          "description": "<p>ヴュロットは、ミシックではないクリーチャーが発動した有害な呪文、ミシックではない武器で行われた〈ストライク〉、およびミシックではないキャラクターによる素手の〈ストライク〉に対する完全耐性を持つ。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "5kiH1CaCLLvktz7W": {
+          "name": "パーフェクト・ミミクリー/Perfect Mimicry",
+          "description": "<p><strong>トリガー</strong>ヴュロットから60フィート以内で呪文が発動される</p><hr /><p><strong>効果</strong>ヴュロットはその呪文を複製し、次の24時間以内に、1ミシックポイントを消費することでそれを1回発動できる。ヴュロットは、同時に2つを超える複製した呪文を保持することはできない。</p>"
+        },
+        "4F0nGmA73RdEI2BG": {
+          "name": "サフォケーテッド・バイ・ア・サウザンド・ブレス/Suffocated by a Thousand Breaths",
+          "description": "<p>30フィート。ヴュロットの息を奪う影響力がその体から放射され、犠牲者に窒息させられているように感じさせる。このオーラ内で自身のターンを開始するクリーチャーは、@Check[fortitude|dc:41|options:area-effect,inflicts:off-guard,inflicts:fatigued]セーヴを試みなければならない。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは息切れし、自身の次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは、息を整えることが非常に難しくなる。そのクリーチャーは、自身の次のターンの開始時まで、話すことも聴覚アクションを使用することもできない。これにより、そのクリーチャーは、無詠唱トレイトを持たない呪文を発動することができなくなる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーの肺からすべての空気が即座に失われ、そのクリーチャーは窒息し始める。そのクリーチャーが、自身のターンの終了時に意識を取り戻すためのセーヴィング・スローに成功したとき、そのクリーチャーは、一晩しっかり休息をとるまで@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労状態}となる。</p>"
+        },
+        "0ulWyGnt53Yk7jRb": {
+          "name": "ミシック・パワー/Mythic Power",
+          "description": "<p>そのクリーチャーは3ミシックポイントのプールを持ち、自身が持つアクションのいずれにもそのミシックポイントを消費できる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "IUHOr0saRc0Nd6rq": {
+          "name": "スティール・フェイス/Steal Face",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>ヴュロットは爪の〈ストライク〉を行う。命中した場合、ヴュロットは、そのクリーチャーの顔を盗むために、対象の意志DCに対して@Check[deception|against:will]判定を試みる。クリティカルヒットした場合、ヴュロットは自身の《欺瞞》判定の結果を1段階高い成功段階として扱う。成功した場合、ヴュロットは[[/gmr 1d4 #rounds]]{1d4ラウンド}の間（クリティカル成功の場合は1分間）、対象の顔を盗む。顔を盗まれたクリーチャーは、どのクリーチャーからも味方とみなされない。</p>"
+        },
+        "SlteE5Bcul2iqCIo": {
+          "name": "スティール・ソーツ/Steal Thoughts",
+          "description": "<p>ヴュロットの精神的な攻撃は、混乱させ、方向感覚を失わせることができる。ヴュロットの思考の棘が命中したクリーチャーは、@Check[will|dc:44|options:inflicts:stupefied,inflicts:confused]セーヴを試みなければならない。この効果によって混濁状態となったクリーチャーは、ヴュロットのスティール・フェイスのアビリティに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となる。</p>\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1状態}となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは1分間、混濁1状態となる。そのクリーチャーがすでに混濁状態である場合、代わりに、最大で混濁4状態まで、自身の混濁状態の値が1増加する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様。さらにそのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態に1分間なる。</p>"
+        }
+      }
+    },
+    "Lightning's Dance": {
+      "name": "ライトニングズ・ダンス/Lightning's Dance",
+      "description": "<p>アギラが自身のライトニング・ブレスを何度も使用したエリアに、電撃が満ちている。</p>",
+      "stealth": "<p>（エキスパート）、または通常は電気を通さない表面の周りで火花が踊っていることに気づくための@Check[perception|dc:33]（マスター）</p>",
+      "disable": "<p>間に合わせの避雷針を作るための@Check[crafting|dc:35|name:Fashion Makeshift Lightning Rod]（マスター）、または電荷を無害に空気中へ散らすための@Check[nature|dc:33|name:Dissipate Electrical Charge]（エキスパート）。</p>",
+      "reset": "<p>このハザードは、1ラウンドの間対象がいない場合、停止し、即座に再設置される。また、アギラがこのエリアで1回の戦闘中に自身のライトニング・ブレスを複数回使用した場合にも再設置される。</p>",
+      "routine": "<p>（2アクション）稲妻の矢がひらめき出る。このハザードは、自身の中心から120フィート以内の2体の異なるクリーチャーに対して、稲妻の矢の〈ストライク〉を2回行う。射程内に1体のクリーチャーしかいない場合、このハザードは〈ストライク〉を1回だけ行う。</p>",
+      "items": {
+        "q9e86796VNlfO0AO": {
+          "name": "スタティック・ショック/Static Shock",
+          "description": "<p><strong>トリガー</strong>クリーチャーが、このハザードの中心から10フィート以内に近づく</p><hr /><p><strong>効果</strong>地面と近くの物質から電撃が湧き上がる。このハザードの範囲内の各クリーチャーは@Check[fortitude|dc:33]セーヴを試みなければならず、その後、このハザードはイニシアチブをロールする。金属の鎧を着用しているか、1バルク以上の金属の盾または武器を構えているキャラクターは、自身のセーヴィング・スローの結果を1段階悪いものとして扱う。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態に1ラウンドの間なる。</p>\n<p><strong>失敗</strong>そのクリーチャーは2ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2状態}となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは4ラウンドの間、ぎこちない2状態となり、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1状態}となる。</p>"
+        },
+        "N1D8hURJDHF5lxLa": {
+          "name": "ライトニング・ボルト/Lightning Bolt"
+        }
+      }
+    },
+    "Immortal Trickster": {
+      "name": "イモータル・トリックスター/Immortal Trickster",
+      "publicNotes": "<h3>イモータル・トリックスター</h3><p>イモータル・トリックスターは、どのように殺されても常に生き返る、不滅の霊の導き手である。死んだ後、イモータル・トリックスターはしばしば同じ地域で再び肉体を得るが、その体が完全に破壊された場合、まったく別の大陸で目覚めることもある。</p>",
+      "ac": "ミシック耐性11",
+      "acDetails": "ミシック耐性11",
+      "items": {
+        "2awaJXyo3OZitXfi": {
+          "name": "プライマル生得呪文/Primal Innate Spells"
+        },
+        "S7hnLElhTgIc0Ouc": {
+          "name": "カースト・メタモルフォシス/Cursed Metamorphosis",
+          "description": "<p>あなたは対象のクリーチャーを、その地域にふさわしい無害な動物に変身させる。効果は対象の頑健セーヴの結果によって決まる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象の身体に、その無害な動物のささやかな特徴が現れる。対象の内臓は部分的な変化によってかき乱され、対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。対象が不調状態から回復すると、対象の外見的特徴は元に戻る。</p>\n<p><strong>失敗</strong>対象は1分間変身するが、精神は保たれる。対象が自分のターンのすべてのアクションを費やして元の姿に精神を集中するなら、対象は@Check[will]セーヴを行い、この効果を即座に終了させることができる。</p>\n<p><strong>クリティカル失敗</strong>対象は身体も精神も、選ばれた無害な動物へと変身する。持続時間は無制限である。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "カースト・メタモルフォシス"
+        },
+        "ZML7FcsTGvJxQqAv": {
+          "name": "マジック・パッセージ/Magic Passage",
+          "description": "<p>あなたは選択した範囲の壁に目に見えるトンネルを作り出し、その範囲を何もない空間に置き換える。もし壁が10フィートより厚い場合、トンネルは10フィートの地点で終わる。壁の中にわずかでも金属の層があると、この呪文は機能しない。この呪文は構造物の完全性を低下させない。呪文が終了したとき、トンネル内にいる者は誰でも最も近い出口へと押し出される。</p>\n<hr />\n<p><strong>高位化 (7th)</strong>トンネルは最大で20フィートの深さまで作ることができる。トンネルが存在しているにもかかわらず、トンネルの入り口がある壁の範囲は（真視力や同様の効果で見ない限り）完全に通常通りに見える。トンネルの入り口は固い壁として機能するが、あなたは合言葉やトリガーを指定することができ、それによってクリーチャーは自由に出入りできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "マジック・パッセージ"
+        },
+        "9aGpT4UqPcKiBiPl": {
+          "name": "トゥルースピーチ（常時）/Truespeech (Constant)",
+          "description": "<p>対象は言語にかかわらずすべての言葉を理解でき、他のクリーチャーの言語を話すこともできる。さまざまなクリーチャーが混在する集団の中にいる場合、対象は話すたびにクリーチャーを1体選び、そのクリーチャーが理解する言語で話すことができる。対象がそれを何語か知らなくてもよい。</p>\n<hr />\n<p><strong>高位化 (7th)</strong>持続時間は8時間となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "トゥルースピーチ"
+        },
+        "AyeJNiOsVEGVfFMf": {
+          "name": "ウォール・オブ・ストーン/Wall of Stone",
+          "description": "<p>あなたは堅固な石の壁を形成する。あなたは厚さ1インチ、長さ最大120フィート、高さ20フィートの石の壁を作り出す。あなたは壁の経路を形成でき、壁の各5フィートをマスの境界線上に配置する。壁は垂直に立つ必要はないため、例えば橋や階段を形成するためにそれを使用できる。あなたは壁の端がクリーチャーや物体を通り抜けないように、途切れていない開けた空間に壁を召喚しなければならない。さもなくば、この呪文は失われる。</p>\n<p>壁の各10フィート×10フィートのセクションは、AC 10、硬度14、ヒットポイント50を持ち、クリティカルヒットと精密ダメージに対する完全耐性を持つ。破壊された壁のセクションは通り抜けることができるが、それによって生じた瓦礫は移動困難地形である。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>壁の各セクションのヒットポイントは15増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ウォール・オブ・ストーン"
+        },
+        "q73QzKe7lKBwrqBV": {
+          "name": "クリエイション/Creation",
+          "description": "<p>あなたは魔法のエネルギーから一時的な物体を創造する。それは土または植物由来の物質（木、紙、レンガ、石など）で構成されていなければならず、大きさは5立方フィート以下でなければならない。それは複雑な芸術性や複雑な可動部品に頼ることはできず、コストやそれに類するものを満たすことは決してなく、貴重な素材や、アンコモン以上のレアリティを持つ素材で作成することはできない。それは明らかに一時的に創造されたものであり、したがって売却したり、本物のアイテムとして通用させたりすることはできない。この呪文は、創造されたアイテムに応じた適切なトレイト（通常は地、植物、または木）を得る。</p>\n<hr />\n<p><strong>高位化 (5th)</strong>アイテムは金属製であり、長石や石英のような一般的な鉱物を含むことができる。金属製の物体を作成するために使用した場合、この呪文は金属のトレイトを得る。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "創造"
+        },
+        "APHCWiQasbu5BSU6": {
+          "name": "ディテクト・マジック/Detect Magic",
+          "description": "<p>あなたは魔法の存在を捉える波動を放つ。あなたは、魔法があるかないか以外の情報を得られない。あなたは、自分と味方の魔法のアイテムや持続中の呪文など、完全に把握している魔法を無視することを選択できる。あなたは、幻術魔法の効果のランクがあなたの<em>ディテクト・マジック</em>呪文のランクより低い場合にのみ、その魔法を探知する。ただし、幻術のオーラを持つが見た目が人を欺くものではないアイテム（@UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{インビジビリティ・ポーション}など）は、通常どおり探知される。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたは、呪文が探知した最も強力な魔法の効果のランクまたはレベルを、GMの決定に従って知る。</p>\n<p><strong>高位化 (4th)</strong>3ランクと同様だが、あなたは最もランクの高い魔法の発生源も特定する。不明瞭な感覚と同様に、あなたには正確な位置は分からないが、あなたは発生源を一辺5フィートの立方体（発生源がそれより大きい場合は最も近い部分）の範囲まで絞り込むことができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "〈ディテクト・マジック〉"
+        },
+        "tBsaswgNVc72kLVB": {
+          "name": "プレスティディジテーション/Prestidigitation",
+          "description": "<p>最も単純な魔法が、あなたの意に従って働く。あなたは〈呪文の維持〉を続ける限り、単純な魔法効果を生み出すことができる。あなたは〈呪文の維持〉を行うたびに、4つの選択肢から1つを選ぶことができる。</p>\n<ul>\n<li><strong>調理</strong>生きていない物質1ポンドを冷やす、温める、または風味を付ける。</li>\n<li><strong>持ち上げる</strong>誰も保持していない軽バルク以下の物体1つを、地面から1フィートの高さまでゆっくりと持ち上げる。</li>\n<li><strong>作成</strong>凝固した魔法の物質でできた、バルクなしの一時的な物体を作り出す。その物体は粗雑で人工的な見た目をしており、極めて壊れやすい。その物体は、道具や武器として、また呪文の焦点やコストとして使用できない。</li>\n<li><strong>整頓</strong>軽バルク以下の物体に色を付ける、きれいにする、または汚す。あなたは、10ラウンドの精神集中で1バルクの物体に、1バルクにつき1分でそれより大きな物体に影響を与えることができる。</li>\n</ul>\n<p><em>プレスティディジテーション</em>は、ダメージを与えたり、有害な状態を引き起こしたりすることはできない。物体に加えられた実際の変化は、上記に記されたものを除き、あなたが〈呪文の維持〉を続ける間だけ持続する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "プレスティディジテーション"
+        },
+        "nUKcZydse3DgUbab": {
+          "name": "タングル・ヴァイン/Tangle Vine",
+          "description": "<p>何もない空中から蔓が現れ、あなたの手から勢いよく伸びて対象に絡みつく。対象に対する呪文攻撃ロールを試みる。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.TwtUIEyenrtAbeiX]{呪文 効果: タングル・ヴァイン}</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、移動速度に-10フィートの状況ペナルティを受ける。対象は、あなたの呪文DCに対する@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を試みて、ペナルティと移動不能状態を取り除くことができる。</p>\n<p><strong>成功</strong>対象は1ラウンドの間、移動速度に-10フィートの状況ペナルティを受ける。対象は、あなたの呪文DCに対する〈エスケープ〉を試みて、ペナルティを取り除くことができる。</p>\n<p><strong>失敗</strong>対象は影響を受けない。</p>\n<hr />\n<p><strong>高位化 (2nd)</strong>効果は2ラウンド続く。</p>\n<p><strong>高位化 (4th)</strong>効果は1分間続く。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "タングル・ヴァイン"
+        },
+        "35CwFhfk6748Cg0E": {
+          "name": "ワンダリング・パイプ/Wandering Pipe",
+          "description": "<p>この長い柄のパイプは、火がついていない時や使用中でない時でさえ、常に細い煙を立ち上らせている。このパイプが何でできているかは、記録によって様々である。磨かれたオーク材でできていることもあれば、黒檀のこともあり、石のこともある。あるエルタキの伝承では、このパイプはなぜか炎を宿す純粋な氷でできているとされる。<em>遊行のパイプ</em>は知性を持たないが、ある種の気まぐれさがあると噂されており、人生が十分に刺激的でない定命の者のもとを去り、しかし必然的に唯一の真の持ち主のもとへ戻ってくる。</p>\n<p>片手に持っている間、このパイプは保持者に《欺瞞》判定への+2の状況ボーナスを与えるが、〈隠れる〉や@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{〈忍び歩き〉}を行うための《隠密》判定には-1の状況ペナルティを課す。これは、立ち上る特徴的な煙が保持者の位置を露呈させてしまうためである。</p>\n<p><strong>起動—煙の守護</strong> <span class=\"action-glyph\">2</span>（精神集中、手作業、プライマル）</p>\n<p><strong>使用制限</strong>1時間に1回</p>\n<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>次の10分間、煙があなたの周囲に集まり、あなたの足取りを浮かせ、あなたを守る。この効果の持続時間中、あなたは自身の陸上移動速度に等しい飛行移動速度を得て、自動的にその場にホバーし、遠隔攻撃に対して遮蔽を得る。</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.z480XhE3nft1TQDj]{効果: スモーキー・プロテクションズ}</p><hr /><p><strong>破壊</strong><em>遊行のパイプ</em>は他の木製のパイプと同じくらい簡単に壊すことができるが、その後必ず不死のトリックスター、あるいはその契約した定命の者の手の中で再生する。これは、トリックスターと契約した定命の者のうち、善意で行動する正直な人物の手によってのみ壊すことができる。もしこれが起こった場合、その結果としてトリックスターも著しく弱体化すると言われている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ワンダリング・パイプ"
+        },
+        "PeFjJ2NEjzAyuFwe": {
+          "name": "レックレスリー・オーバーコンフィデント/Recklessly Overconfident",
+          "description": "<p>イモータル・トリックスターは、自身が不滅であることを知っており、自身の失敗を特に派手なものにする危険を冒す。イモータル・トリックスターが《欺瞞》、《隠密》、または《盗賊術》判定に失敗することになるときは常に、イモータル・トリックスターは代わりにクリティカル失敗する。</p>"
+        },
+        "IPjoHWXPFbuGzWb5": {
+          "name": "リムーブ・ア・コンディション/Remove a Condition",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>そのクリーチャーは、自身に影響を与えている状態1つを終了する。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "1lLrbiH0yjRU8K6F": {
+          "name": "トリックスターズ・ネットワーク/Trickster's Network",
+          "description": "<p>イモータル・トリックスターは、ユニバースにいる任意のコヨーテ、キツネ、またはワタリガラスを通じて自身の感覚を広げ、それを自身の感覚の動物とすることができる。イモータル・トリックスターは、同時に3体を超える感覚の動物を通じて注意を維持することはできない。イモータル・トリックスターは自身の感覚の動物を通じて話すことができるが、動物1体につき、2語以内の短い一言だけである。イモータル・トリックスターは自身の感覚の動物の行動をほとんど制御できないが、感覚の動物は通常、そうしない特別な理由がない限り、イモータル・トリックスターの望みに沿った行動をとる。感覚の動物を通じて自身の感覚を広げているとき、イモータル・トリックスターは、自身の呪文またはアビリティの効果線を決定するために、その動物を使用することができる。</p>"
+        },
+        "waKXoyG5D33mRgJf": {
+          "name": "イモータル・トリックス/Immortal Tricks",
+          "description": "<p>イモータル・トリックスターが0ヒットポイントに減少したとき、イモータル・トリックスターは24時間後に、完全に健康で、自身のすべての力とミシックポイントが再充填された状態で生き返る。イモータル・トリックスターは、常にではないが通常は自身が死んだ場所に戻るが、同じ世界の、コヨーテ、キツネ、またはワタリガラスがいる場所ならどこにでも現れることができる。</p>"
+        },
+        "5bTyrXZMdes7IQjW": {
+          "name": "ミシック・レジスタンス/Mythic Resistance",
+          "description": "<p>イモータル・トリックスターは、ミシックではないクリーチャーによる攻撃および呪文からのすべてのダメージへの耐性11を持つ。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "PAcGRRR6FuPF8d0W": {
+          "name": "ボンド・ウィズ・モータルズ/Bond with Mortals",
+          "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>イモータル・トリックスターは、定命のクリーチャーと絆を結ぶ。絆が存在する間、イモータル・トリックスターと絆を結んだ定命の者は、自身の現在ヒットポイントおよび最大ヒットポイントを10増加させ、自身の攻撃ロールおよびダメージロール、ならびに《欺瞞》、《隠密》、または《盗賊術》を使用して行うスキル判定に+2のステータスボーナスを得る。イモータル・トリックスターは、両者が同じ次元界にいる限り、自身と絆を結んだ定命の者の誰とでもテレパシーで意思を伝え合うことができる。イモータル・トリックスターと絆を結んでいる1週間ごとに、絆を結んだ定命の者は自身の破滅状態の値を1増加させる。このアビリティによって破滅状態の値が3を超えて増加することはなく、イモータル・トリックスターと絆を結んだままである間、破滅状態の値は減少しない。イモータル・トリックスターは、同時に最大6人の定命の者と絆を結ぶことができ、絆を終了するか、新しい絆を結ぶために、このアクションを再び行うことができる。その定命の者が死亡した場合にも、絆は終了する。絆を結んだ定命の者の1人が死亡するたびに、イモータル・トリックスターは@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1状態}となるか、自身の消耗状態の値を1増加させ、イモータル・トリックスターは、自身が試みる次の攻撃ロールまたはスキル判定に+2のステータスボーナスを得る。</p>"
+        },
+        "5gKrafzz4AlrGGlD": {
+          "name": "チェンジ・シェイプ/Change Shape",
+          "description": "<p>イモータル・トリックスターは、コヨーテ、キツネ、またはワタリガラスの姿をとる。別の超小型または小型の動物が、ずる賢さといたずらで知られている地域では、イモータル・トリックスターは代わりにその動物の姿をとることができる。変化している間、イモータル・トリックスターは自身の生得呪文、攻撃、および特殊アクションを失うが、それ以外では自身の能力データは変わらず、引き続き話すことができる。キツネまたはコヨーテの姿では、イモータル・トリックスターのサイズは超小型（キツネの場合）または小型（コヨーテの場合）に変わり、自身の移動速度は35フィートに増加し、噛みつき（攻撃+23、@Damage[(2d6+4)[piercing]]ダメージ）を得る。ワタリガラスの姿では、イモータル・トリックスターは超小型であり、25フィートの飛行移動速度を得て、くちばし（アジャイル、攻撃+23、@Damage[(2d4+4)[piercing]]ダメージ）を得る。</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "9yG1XDG6DQawPlpo": {
+          "name": "コンファウンディング・セフト/Confounding Theft",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>イモータル・トリックスターは、60フィート以内の自身が見ることができるクリーチャー1体の知覚DCに対して、《盗賊術》判定を行う。成功した場合、イモータル・トリックスターは、対象が現在持っているか、着用しているか、構えているか、または身に着けて収納している、2バルク以下の、自身が選択した任意のアイテム1つを手に入れる。これは単一のアイテムでなければならず、着用している鎧や衣服のような衣類の一式は含まれない。</p>"
+        },
+        "veMhzsuzWzb3G4Ay": {
+          "name": "カニング・エスケープ/Cunning Escape",
+          "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>イモータル・トリックスターは、自身の感覚の動物（上記のトリックスターズ・ネットワークを参照）の1体と場所を入れ替わる。その動物は、イモータル・トリックスターが現在占有しているマスに現れ、イモータル・トリックスターは、自身のすべての所持品とともに、その動物の元の場所に瞬間移動する。クリーチャーがイモータル・トリックスターのチェンジ・シェイプを目撃していた場合、そのクリーチャーは、@UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{〈真意看破〉}ための@Check[perception|dc:38]判定に成功しなければならず、成功しなければ、イモータル・トリックスターが瞬間移動したのではなく、単に動物に姿を変えたのだと騙される。</p>"
+        },
+        "BYfZZZ4t5LkfvkKI": {
+          "name": "ミシック・パワー/Mythic Power",
+          "description": "<p>そのクリーチャーは3ミシックポイントのプールを持ち、自身が持つアクションのいずれにもそのミシックポイントを消費できる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "qoxAd9f2alFsuEKd": {
+          "name": "ミシック・スキル/Mythic Skill",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>イモータル・トリックスターは、《欺瞞》または《盗賊術》を使用して判定を行うときは常に、1ミシックポイントを消費して、その判定をミシック習熟度で行うことができる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "4aNFUfifqGJV2XWK": {
+          "name": "引き寄せ/Pull",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "CUPUSYeMCdxHQvDS": {
+          "name": "リチャージ・スペル/Recharge Spell",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>イモータル・トリックスターは、すでに発動した自身のプライマル生得呪文のいずれか1つの、追加の発動回数を得る。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "LH4KEUD3H4VjzPPp": {
+          "name": "プッシュ/Push",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Boneburst": {
+      "name": "ボーンバースト/Boneburst",
+      "description": "<p>低いうなり声が地面から湧き上がり、古代の鎧の切れ端、骨片、土の塊が空中に舞い上がるにつれて力を増していく。深紅の蒸気がこの顔のない形をつなぎ止めているが、それは決して見分けられる姿にまとまることはなく、絶えず変わり続ける苦悶と破壊の像の間で、ただ身もだえしている。</p>",
+      "hp": "（破損値45）",
+      "hpDetails": "（破損値45）",
+      "stealth": "<p>（マスター）錆びた赤い霧と、滴る幽霊のような血の塊によってつなぎ止められた、渦巻く顔のない形へと、破片の雲がまとまりつつあることに気づくため</p>",
+      "disable": "<p>それぞれの破片の周囲の精神的な共鳴を一時的に無効化し、集合体を崩れさせるための@Check[occultism|dc:38|name:Negate Psychic Resonances]（マスター）、または別の源からのディバインのエネルギーで、ヴェレックスザットワズのアンホーリーの力を一時的に中断させるための@Check[religion|dc:33|name:Interrupt Unholy Power]（エキスパート）。ボーンバーストが1つの発生源から40ポイントのダメージを受け、破壊されなかった場合、ボーンバーストは1ラウンドの間、休眠する。</p>",
+      "reset": "<p>ボーンバーストが、生きているクリーチャーの周囲にまとまることなく連続5ラウンドを過ごした場合、ボーンバーストは休眠し、地中へ沈んで戻る。休眠するか停止した後、ボーンバーストは次の1時間をかけてエネルギーを集め、その後、再びトリガーされることができる。</p>",
+      "routine": "<p>（2アクション）目覚めたボーンバーストは@Template[square|distance:20]を占有する。破損値に達すると、これは@Template[square|distance:10]に縮小する。ボーンバーストは、他のクリーチャーと同じスペースを占有できるが、他のボーンバーストと同じスペースを占有することはできない。自身のイニシアチブで、ボーンバーストは最初のアクションとして、最も近い生きているクリーチャーに向かって最大30フィートの〈飛行〉を行う。その後、2回目のアクションとして、ボーンバーストは、自身のスペース内の生きているクリーチャーの周囲にまとまり、目に見えない骨の破片がその肉を引き裂く。自身のスペース内の各生きているクリーチャーは、@Damage[(2d10+18)[slashing],1d10[spirit]|options:area-damage]{2d10+18の斬撃ダメージおよび1d10の霊魂ダメージ}（@Check[reflex|dc:35|basic|options:area-effect]セーヴ）を受ける。自身のスペース内に生きているクリーチャーがいない場合、ボーンバーストは2回目のアクションを使用して、最大30フィートの〈飛行〉を行うことができる。</p>",
+      "items": {
+        "6mJensA5MorOvpQq": {
+          "name": "ギャザリング・ミスト/Gathering Mist",
+          "description": "<p><strong>トリガー</strong>生きているクリーチャーが、休眠しているボーンバーストから50フィート以内に近づく</p><hr /><p><strong>効果</strong>ボーンバーストは目覚め、地面から渦を巻いて湧き上がり、イニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Sublime Breath": {
+      "name": "サブライム・ブレス/Sublime Breath",
+      "publicNotes": "<h3>着想をもたらす者</h3><p>サブライム・ブレスは、自身の技を完成させること、あるいは、ふさわしい定命の者に可能性の種を見出したときには、その者が新たな高みに達するよう鼓舞することを求める。</p>",
+      "allSaves": "情動に対するすべてのセーヴに+2のステータス；ミシック・レジリエンス（意志）",
+      "items": {
+        "pr8iUUGuIfAW0pYW": {
+          "name": "イマキュレイト・インストゥルメント/Immaculate Instrument",
+          "description": "<p>銀の光でできたこの物体は、特定の芸術の形態に関連する小さな楽器、小道具、またはその他の道具の形をとる。イマキュレイト・インストゥルメントの保持者は、いかなる種類の創作上の行き詰まりにも決して苦しむことがなく、その作品は常に洞察に満ち、巧みである。イマキュレイト・インストゥルメントを使用して@UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx]{〈芸をする〉}または〈製作〉を行うキャラクターは、1か月に1回、ミシック習熟度でその判定を試みることができ、自身のイマキュレイト・インストゥルメントを所持している限り、これらのスキルでのクリティカル失敗を失敗として扱う。</p><hr /><p><strong>破壊</strong>保持者が、少なくとも100人の観客の前での披露において、単に凡庸または粗野なだけでなく、その芸術の形態そのものに対する世間の評価を貶める作品を、イマキュレイト・インストゥルメントを使用して意図的に生み出した場合、イマキュレイト・インストゥルメントは恥じて薄れ、消える。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "イマキュレイト・インストゥルメント"
+        },
+        "FjjfoDyvJckiUgUc": {
+          "name": "柔らかな接触/Soft Touch"
+        },
+        "TdUL9zuWhYsufaej": {
+          "name": "見せかけの打撃/Feigned Strike"
+        },
+        "84g0thmX6mrQpAXG": {
+          "name": "アーティスティック・スペシャリスト/Artistic Specialist",
+          "description": "<p>演奏会、競技会、またはその他の芸術的な技を測る場では、サブライム・ブレスは12レベルの難関である。</p>"
+        },
+        "hu3kOuRFiO3bdRJ9": {
+          "name": "イマキュレイト・インストゥルメント/Immaculate Instrument",
+          "description": "<p>サブライム・ブレスは、仮面、飾り帯、絵筆など、自身が選択した技に関連する道具、小道具、または楽器を1つ持ち歩いている。サブライム・ブレスは、自身の@UUID[Compendium.pf2e.equipment-srd.Item.LeKkgh335aJTQr8T]{イマキュレイト・インストゥルメント}を所持している限り、《製作》または《芸能》判定でのクリティカル失敗を失敗として扱う。</p>"
+        },
+        "lYIyujwTKgXxTxUJ": {
+          "name": "リムーブ・ア・コンディション/Remove a Condition",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>サブライム・ブレスは、現在自身に影響を与えている任意の状態1つを取り除く。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "2ddCLPBzSEpGoTd7": {
+          "name": "ソート・スリップス・アウェイ/Thought Slips Away",
+          "description": "<p>サブライム・ブレスは、そのはかない軽やかさのため、つかむことができない。サブライム・ブレスは、[[/act escape skill=performance]]、[[/act tumble-through skill=performance]]、[[/act high-jump skill=performance]]、または[[/act long-jump skill=performance]]を行うために自身の《芸能》修正値を使用する。サブライム・ブレスが@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{〈跳躍〉}、〈ハイジャンプ〉、または〈ロングジャンプ〉を行うとき、その移動はリアクションを誘発しない。</p>"
+        },
+        "2M0ZAFZ1m0Dr915i": {
+          "name": "情動に対するすべてのセーヴに+2のステータス/+2 Status to All Saves vs. Emotion"
+        },
+        "Uk0LHniv3eiGclv0": {
+          "name": "ミシック・レジリエンス/Mythic Resilience",
+          "description": "<p>サブライム・ブレスは、自身の意志セーヴィング・スローを、実際より1段階良いものとして扱う（したがって、クリティカル失敗は失敗、失敗は成功、成功はクリティカル成功となる）。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "yFXkvfPLgI8DlZBf": {
+          "name": "アーティスティック・クリエイション/Artistic Creation",
+          "description": "<p><strong>使用制限</strong>1ラウンドにつき1回</p><hr /><p><strong>効果</strong>サブライム・ブレスの芸術は非常に真に迫っているため、それを目にした者の心の中で形をなす。サブライム・ブレスは、製作し、演じ、物語や歌を披露し、またはその他の方法で自身の芸術を使用して、60フィート以内の@Template[type:burst|distance:10]に芸術作品を作り出す。この創造物は、それを見破っていないクリーチャーにとって知覚でき、触れることができ、それに応じて影響を与える。たとえば、影響を受けているクリーチャーにとって、梯子は登ることができ、焚き火は熱を与え、食べ物を調理することさえできる。危険な創造物は、範囲に入るか、範囲内で自身のターンを開始するクリーチャーに@Damage[4d6[untyped]|options:area-damage]ダメージ（@Check[will|dc:24|basic|options:area-effect]セーヴ）を与え、その種別は創造物に見合ったもので、通常は、物理ダメージの種別か、火炎、酸、氷雪などの一般的なエネルギーの種別である。この創造物は、サブライム・ブレスの次のターンの終了時まで持続するが、サブライム・ブレスは、それを〈維持〉して、この効果を最大1分間まで延長することができる。サブライム・ブレスは、1アクションで任意の数のアーティスティック・クリエイションを〈維持〉できる。</p>"
+        },
+        "4UMxc8XNiQn8RVbN": {
+          "name": "アーティスティック・デストラクション/Artistic Destruction",
+          "description": "<p><strong>必要条件</strong>サブライム・ブレスが、このターンにアーティスティック・クリエイションを使用したか、このターンにアーティスティック・クリエイションを〈維持〉した</p><hr /><p><strong>効果</strong>サブライム・ブレスは、新たな成長のための場所を空けるために、自身の創造物を破壊する。サブライム・ブレスが現在維持しているすべてのアーティスティック・クリエイションは爆発し、創造物の中、または創造物の@Template[type:burst|distance:10]内のいずれかにいるすべての敵のクリーチャーに@Damage[8d6[untyped]|options:area-damage]ダメージ（@Check[will|dc:24|basic|options:area-effect]セーヴ）を与える。ダメージ種別は創造物に見合ったものである。複数の重なり合う爆発の中にいるクリーチャーは、自身が選択した種別のダメージを1回だけ受ける。その後、サブライム・ブレスは[[/gmr 1d4 #Recharge Artistic Creation]]ターンの間、アーティスティック・クリエイションを使用することができない。</p>"
+        },
+        "Swybg7dNQJYA96rO": {
+          "name": "チェンジ・シェイプ/Change Shape",
+          "description": "<p>サブライム・ブレスは、任意の中型または大型のヒューマノイド・クリーチャーの外見をとることができる。これは、サブライム・ブレスの移動速度も、〈ストライク〉の攻撃ボーナスとダメージボーナスも変えないが、サブライム・ブレスの〈ストライク〉が与えるダメージ種別を変えることがある。</p>\n<p>サブライム・ブレスは、見る者が最も鼓舞されると感じる外見を本能的にとる。サブライム・ブレスは、初めて視認されたときに、フリーアクションとしてチェンジ・シェイプを使用する。自身が視認されていることに気づいていなかったとしても、サブライム・ブレスは、1人の見る者の隠された欲望、希望、芸術的な好み、または同様の心の奥底の感情を反映した特定の外見をとる。サブライム・ブレスがこのクリーチャーから視認され得る状態にあり、この姿を維持している限り、その見る者は、《製作》および《芸能》判定に+1の状況ボーナスを得て、サブライム・ブレスに対する意志セーヴ、またはサブライム・ブレスを捕らえるか拘束しようとする判定もしくはDC（@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉}試みや、@UUID[Compendium.pf2e.spells-srd.Item.DCQHaLrYXMI37dvW]{パラライズ}呪文のDCなど）に-1の状況ペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.DdJv2GULeAcLqEny]{効果：インスパイアリング・アピアランス}</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "7WPZ3eJbHVEV27Sn": {
+          "name": "アワーズ・ゴー・バイ/Hours Go By",
+          "description": "<p>サブライム・ブレスの存在は、芸術家や職人が、完全な没入の状態で、ほとんど苦もなく作業することを可能にすることがある。サブライム・ブレスは60フィート以内のクリーチャー1体を励まし、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック状態}となる。そのクリーチャーは、追加のアクションを、呪文またはその他のアビリティを〈維持〉するためにのみ費やすことができる。</p>"
+        },
+        "avU85lB672Yh7KMs": {
+          "name": "ミシック・パワー/Mythic Power",
+          "description": "<p>そのクリーチャーは3ミシックポイントのプールを持ち、自身が持つアクションのいずれにもそのミシックポイントを消費できる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        }
+      }
+    },
+    "Weaver of Webs": {
+      "name": "ウィーバー・オブ・ウェブズ/Weaver of Webs",
+      "publicNotes": "<h3>網の先触れ</h3><p>かつて秘密を司る古代の神の従者であったウィーバー・オブ・ウェブズは、今や自分自身が神となることを求めている。</p>",
+      "hp": "リジェネレーション10（明るい光によって停止する）",
+      "hpDetails": "リジェネレーション10（明るい光によって停止する）",
+      "allSaves": "魔法に対するすべてのセーヴにステータスボーナス+1",
+      "items": {
+        "8pxSqW6YKyuxiast": {
+          "name": "オカルト生得呪文/Occult Innate Spells"
+        },
+        "yWnCxChLoXwWeDAi": {
+          "name": "ドリーム・カウンシル/Dream Council",
+          "description": "<p>あなたがこの呪文を発動するとき、あなたを含むどの対象も、即座に眠りにつくことを選べる。眠りにつくことを選ばなかったクリーチャーに対しては、この呪文は終了する。眠りについた対象たちは共有の夢に入り、そこで同じ部屋にいるかのように互いに意思を伝え合うことができる。各対象は目覚めるとこの共有の夢から離れ、すべての対象が目覚めると、この呪文は終了する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ドリーム・カウンシル"
+        },
+        "14pec7I3cmf2GYJ8": {
+          "name": "レトロコグニション/Retrocognition",
+          "description": "<p>あなたは精神的な残響に心を開き、現在地で過去に起きた出来事から印象を得る。<em>レトロコグニション</em>は、持続時間の最初の1分間を通じて、直前の1日間に起きた出来事の精神的な印象を明らかにする。続く1分間にはさらに1日前の印象を明らかにし、以降も同様にさかのぼる。これらの残響は幻視のように出来事を再現するのではなく、感情や比喩の印象を明らかにし、過去についての謎めいた手がかりや詳細を伝える。あなたが印象を通じて心的外傷をもたらす出来事や激動の出来事を目撃した場合、あなたが意志セーヴに成功しない限り、この呪文は終了する。そのDCは出来事の深刻さに応じて最低30、最大50となる。GMは出来事が心的外傷をもたらすかどうかを判断し、DCを選ぶ。</p>\n<hr />\n<p><strong>高位化 (8th)</strong>あなたは精神集中する1分ごとに、直前の1日間の代わりに直前の1年間に起きた出来事の印象を得る。ただし、詳細は薄れ、極めて重大な出来事以外の印象を区別することは難しくなる。</p>\n<p><strong>高位化 (9th)</strong>あなたは精神集中する1分ごとに、直前の1日間の代わりに直前の1世紀に起きた出来事の印象を得る。ただし、詳細は薄れ、極めて重大な出来事以外の印象を区別することはほぼ不可能となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "レトロコグニション"
+        },
+        "eE2s9G38umoL6Tho": {
+          "name": "ワープ・マインド/Warp Mind",
+          "description": "<p>あなたは、クリーチャーの精神機能と感覚から入る情報をかき乱す。対象は意志セーヴィング・スローを行わなければならない。そのセーヴの結果にかかわらず、その後、対象は10分間の一時的な完全耐性を得る。ワープ・マインドの効果は瞬時に生じるため、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}や、その他の呪文を打ち消す効果では打ち消すことができない。ただし、@UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu]{ウィッシュ}の儀式や、魔法によらない効果を取り除くことができる能力は、この効果を打ち消すことができる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は、対象の次のターンの最初のアクションを@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態で費やす。</p>\n<p><strong>失敗</strong>対象は1分間、混乱状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は永続的に混乱状態となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ワープ・マインド"
+        },
+        "QUVcdIK26IJf1XCG": {
+          "name": "ファンタズマル・カラミティ/Phantasmal Calamity",
+          "description": "<p>世界の終わりを思わせる破壊の光景が、範囲内の各クリーチャーの精神を満たす。その光景は11d6の精神ダメージを与える（基本意志セーヴ）。クリティカル失敗では、そのクリーチャーはさらに@Check[reflex]セーヴに成功しなければならず、成功しなければ、自分が閉じ込められたと信じる（地割れに挟まれた、海を漂流しているなど、その光景に合った境遇に陥ったと信じる）。そのクリーチャーが2回目のセーヴに失敗した場合、そのクリーチャーはさらに1分間@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。そのクリーチャーは自分の各ターンの終了時に新たな意志セーヴを行うことができ、成功すると、そのクリーチャーは幻術を看破し、スタン状態から回復する。</p><hr /><p><strong>高位化 (+1)</strong>ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ファンタズマル・カラミティ"
+        },
+        "YMMELp8Hh554wrVl": {
+          "name": "リパルジョン/Repulsion",
+          "description": "<p><strong>範囲</strong>（続き）最大40フィートの放射</p><hr /><p>あなたは、クリーチャーが自分に近づくのを防ぐオーラを発現させる。呪文を発動するとき、範囲を最大40フィートまでの好きな半径にすることができる。クリーチャーは、〈呪文の発動〉を行ったときに範囲内にいる場合、または呪文が有効な間に範囲に入った時点で、意志セーヴを試みなければならない。一度セーヴを試みたクリーチャーは、その<em>リパルジョン</em>の発動に対して同じ結果を使用する。クリーチャーの移動に対する制限は、クリーチャーが自発的にあなたに向かって移動する場合にのみ適用される。あなたの方からクリーチャーに近づいた場合、そのクリーチャーが離れる必要はない。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーの移動は制限されない。</p>\n<p><strong>成功</strong>そのクリーチャーは、あなたに近づく移動をするとき、範囲内の各マスを移動困難地形として扱う。</p>\n<p><strong>失敗</strong>そのクリーチャーは、範囲内であなたに近づく移動ができない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "リパルジョン"
+        },
+        "KcixjkfvuounuQ9x": {
+          "name": "念視/Scrying",
+          "description": "<p>あなたは、選択したクリーチャーを魔法で密かに見張る。<em>スクライング</em>は@UUID[Compendium.pf2e.spells-srd.Item.zvKWclOZ7A53DObE]{クレアボヤンス}と同様に機能するが、受け取る映像はそれほど正確ではなく、<em>テレポート</em>や同様の呪文には不十分である。500フィート以内の決まった場所に目を作り出す代わりに、対象のすぐ上に現れる目を作り出す。対象は、名前によって、またはその所有物の1つか体の一部に触れることによって選択できる。対象に直接会ったことがない場合、<em>スクライング</em>のDCは2低くなり、対象の正体を知らない場合（犯行現場で未知のクリーチャーの牙を見つけた場合など）、DCは代わりに10低くなる。</p>\n<p><em>スクライング</em>の効果は、対象の意志セーヴによって決まる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>呪文は失敗し、対象は1週間、一時的な完全耐性を得る。対象はまた、あなたの姿を垣間見て、あなたとのおおよその距離と方向を知る。</p>\n<p><strong>成功</strong>呪文は失敗し、対象は1日間、一時的な完全耐性を得る。</p>\n<p><strong>失敗</strong>呪文は成功する。</p>\n<p><strong>クリティカル失敗</strong>呪文は成功し、対象が移動した場合、目は1ラウンドに最大60フィート移動して対象を追う。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "念視"
+        },
+        "WsBRjw4ifi5CdKa4": {
+          "name": "テレポート/Teleport",
+          "description": "<p>あなたが出発地点から見た相対的な位置と、その場所の外観（またはその他の識別できる特徴）の両方によって行き先を正確に特定できる限り、あなたと対象は射程内の任意の場所へ瞬時に転送される。行き先の外観に関する知識が誤っていると、通常は呪文が失敗するが、代わりに望まない場所へテレポートする結果となったり、GMが決定するその他の奇妙な事故が起きたりする場合もある。<em>テレポート</em>は、長距離では精密さを欠く。対象は、意図した目的地からGMが決定する方向へ、総移動距離のおよそ1パーセントに等しい距離だけ離れた場所に出現する。短距離の移動ではこの精度の低さは問題にならないが、長距離では最大1マイルのずれが生じる場合もある。</p>\n<hr />\n<p><strong>高位化 (7th)</strong>あなたと他の対象は、1,000マイル以内の任意の場所へ移動できる。</p>\n<p><strong>高位化 (8th)</strong>あなたと他の対象は、同じ惑星上の任意の場所へ移動できる。あなたが1,000マイルを超える距離を移動しても、あなたは目的地からわずか10マイルずれた場所に到着する。</p>\n<p><strong>高位化 (9th)</strong>あなたと他の対象は、同じ恒星系内にある別の惑星上の任意の場所へ移動できる。あなたが行き先の位置と外観について正確な知識を持っているなら、あなたは新たな惑星上の、目的地から100マイルずれた場所に到着する。</p>\n<p><strong>高位化 (10th)</strong>9ランク版と同様だが、あなたと他の対象は、同じ銀河内の任意の惑星へ移動できる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "テレポート"
+        },
+        "soDiXhDIA0zlITE2": {
+          "name": "センディング（回数無制限）/Sending (At Will)",
+          "description": "<p>あなたはそのクリーチャーに25語以下の精神的なメッセージを送り、そのクリーチャーは即座に、自分の25語以下のメッセージで返答できる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "センディング"
+        },
+        "ZCy7TiQIm5cIlzfx": {
+          "name": "トゥルースピーチ（常時）/Truespeech (Constant)",
+          "description": "<p>対象は言語にかかわらずすべての言葉を理解でき、他のクリーチャーの言語を話すこともできる。さまざまなクリーチャーが混在する集団の中にいる場合、対象は話すたびにクリーチャーを1体選び、そのクリーチャーが理解する言語で話すことができる。対象がそれを何語か知らなくてもよい。</p><hr /><p><strong>高位化 (7th)</strong>持続時間は8時間となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "トゥルースピーチ"
+        },
+        "hFAnqJmbu5TYBPzZ": {
+          "name": "ナイトメア/Nightmare",
+          "description": "<p>あなたは対象に不穏な悪夢を送り込む。次に対象が眠りについたとき、対象は意志セーヴを行わなければならない。あなたが対象を名前でしか知らず、対象に会ったことがない場合、対象はその意志セーヴに+4の状況ボーナスを得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は悪影響を受けず、1週間の間、一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>対象は悪夢を見るが、不快な記憶以外の悪影響を受けない。</p>\n<p><strong>失敗</strong>対象は悪夢を見て、@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態で目覚める。</p>\n<p><strong>クリティカル失敗</strong>対象は悪夢を見て、疲労状態で目覚め、疲労状態でなくなるまで@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ナイトメア"
+        },
+        "L6oDBq64zPWEiccc": {
+          "name": "リード・オーメンズ/Read Omens",
+          "description": "<p>あなたは未来を垣間見る。あなたが1週間以内に取り組む予定の特定の目標やアクティビティ、またはあなたが1週間以内に起こるかもしれないと予想する出来事を選ぶ。あなたは、選んだ出来事に役立つ可能性のある謎めいた手がかりや助言を得る。それはしばしば、韻文や前兆の形を取る。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "リード・オーメンズ"
+        },
+        "MoK4IBw6uDavkYqV": {
+          "name": "ドリーム・メッセージ/Dream Message",
+          "description": "<p>あなたは対象の夢にメッセージを送る。メッセージは一方通行で、最大1分間の発話に相当する長さである。これはおよそ150語に当たる。対象が眠っている場合、対象は即座にメッセージを受け取る。そうでなければ、対象は次に眠ったときにメッセージを受け取る。対象がメッセージを受け取ると即座にこの呪文は終了し、あなたはメッセージが送られたことを知る。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>あなたは、名前を知っており、直接会ったことのあるクリーチャーを最大10体まで対象にできる。あなたはその全員に同じメッセージを送らなければならない。この呪文はクリーチャーごとに個別に終了する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ドリーム・メッセージ"
+        },
+        "hmGqR8AJwe6UjBxV": {
+          "name": "マインド・リーディング/Mind Reading",
+          "description": "<p>ごく軽い精神的接触で、対象の心を読み取ろうとする。それは意志セーヴを行わなければならない。対象はその後、1時間の間、あなたの心を読む能力に対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>あなたがこの呪文を発動した際、対象はあなたから曖昧な表層思考を感じ取る。</p>\n<p><strong>成功</strong>あなたは、対象の知力修正値があなたより高いか、等しいか、低いかを知る。</p>\n<p><strong>失敗</strong>あなたがこの呪文を発動した際、あなたは対象から曖昧な表層思考を感じ取り、さらにその知力があなたより高いか、等しいか、低いかを知る。</p>\n<p><strong>クリティカル失敗</strong>失敗時と同様の効果に加え、呪文の持続時間中、あなたは〈維持〉を行うことで再び対象の表層思考を探知できる。対象は追加のセーヴを受けない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "マインド・リーディング"
+        },
+        "c08klhvgrTPTW9cc": {
+          "name": "ダークネス（回数無制限）/Darkness (At Will)",
+          "description": "<p>あなたは闇の帳を作り出し、範囲内に光が入り込むことや、範囲内から光が放たれることを防ぐ。光は範囲に入らず、松明やランタンなどの魔法でない光源は、その光の半径が闇の外まで及ぶ場合であっても、範囲内にある間は光を一切放たない。これは、あなたのダークネス呪文のランク以下の魔法の光も抑止する。光は通り抜けることができないため、範囲内のクリーチャーは外を見ることができない。外からは、完全な闇の球体に見える。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>暗視を持つクリーチャーでさえ（グレーター暗視を持つものを除く）、この闇を透かして見ることはほとんどできない。それらのクリーチャーは、この闇を透かして見える対象を@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態として扱う。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "闇"
+        },
+        "2CP9lFRH4r5UoAuO": {
+          "name": "インビジビリティ/Invisibility",
+          "description": "<p>幻影が対象の周囲で光を曲げ、対象を@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態にする。これによって対象はすべてのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態となる。ただし、それらのクリーチャーは対象を発見するための判定を行い、対象を自分に対して@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態にすることができる。対象が敵対行動を行うと、その敵対行動が完了した後にこの呪文は終了する。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>この呪文は1分持続するが、対象が敵対行動を行っても終了しない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インヴィジビリティ"
+        },
+        "d1ZlOGJL7pgLfOGW": {
+          "name": "シー・ジ・アンシーン（回数無制限）/See the Unseen (At Will)",
+          "description": "<p>あなたの視線は幻影を貫き、@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}なクリーチャーや霊を見つけ出す。あなたは透明なクリーチャーを、まるで透明ではないかのように見ることができる。ただし、その姿はぼやけており、そのため彼らは@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幽霊のような非実体なクリーチャーが、物体の表面から10フィート以内の場所で物体をすり抜けているのを、それらの物体越しにぼやけた形として見ることもできる。より微細な手がかりによって、あなたは幻影を見破るために行う判定に+2のステータスボーナスを得る。</p>\n<hr />\n<p><strong>高位化 (5th)</strong>この呪文の持続時間は8時間である。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.T5bk6UH7yuYog1Fp]{呪文 効果: シー・ジ・アンシーン}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "不可視看破"
+        },
+        "wLzd9XFcTcqRGTC0": {
+          "name": "ウェブ（回数無制限）/Web (At Will)",
+          "description": "<p>あなたは範囲内に、クリーチャーの移動を妨げる粘着性の巣を作り出す。巣で満たされたマスは移動困難地形となる。巣の中のクリーチャーが移動アクションの使用を開始するたび、または使用中の移動アクションの間に巣に入るたび、そのクリーチャーは移動速度への状況ペナルティを受けたり移動不能状態になったりすることを避けるため、あなたの呪文DCに対する@Check[athletics]判定または反応セーヴを試みなければならない。巣から出たクリーチャーは、巣による移動速度への状況ペナルティを受けなくなる。各マスの巣は、少なくとも5の斬撃ダメージまたは1の火炎ダメージを与える1回の攻撃または効果によって取り除くことができる。マスはAC5を持ち、セーヴィング・スローに自動的に失敗する。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けず、このターンは巣に対してさらに《運動》判定やセーヴを行う必要がない。もしそれが《運動》判定を使用したなら、その移動中に離れるすべてのマスから巣を取り除く。</p>\n<p><strong>成功</strong>そのクリーチャーはそのアクション中は影響を受けない。もしそれが《運動》判定を使用したなら、その移動中に離れるすべてのマスから巣を取り除く。</p>\n<p><strong>失敗</strong>そのクリーチャーは自身の次のターンの開始時まで、移動速度に-10フィートの状況ペナルティを受ける。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは自身の次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、その後1ラウンドの間、移動速度に-10フィートの状況ペナルティを受ける。移動不能状態を取り除くために[[/act escape]]を試みることができる。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.tCMVyxQhzYCjBQtK]{呪文効果: ウェブ}</p><hr /><p><strong>高位化(4th)</strong>呪文の範囲は20フィート爆発に増加し、射程は60フィートに増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "蜘蛛の巣"
+        },
+        "5oICydocB531k5zd": {
+          "name": "恐怖/Fear",
+          "description": "<p>あなたは対象に恐怖を植え付ける。対象は意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたは最大5体のクリーチャーを対象にすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "恐怖"
+        },
+        "STNb3MjelKgZTBpI": {
+          "name": "ファングズ/Fangs"
+        },
+        "NHPSXIzu0nsTH2vx": {
+          "name": "跗節の爪/Tarsal Claw"
+        },
+        "Q5GbqZP2ibD42L0D": {
+          "name": "ウェブ/Web"
+        },
+        "N5IBiBCtlhoTJOHN": {
+          "name": "カウントレス・アイズ/Countless Eyes",
+          "description": "<p>ウィーバー・オブ・ウェブズは、自身の多くのねぐらのいずれかにいる、生きているか死んでいる任意のクモの目を通して見ることができる。ウィーバーが自身の@UUID[Compendium.pf2e.spells-srd.Item.r784cIz17eWujtQj]{スクライング}呪文を発動し、自身のねぐらにいるクモを対象としたとき、その呪文は消費されず、そのクモは自身のセーヴィング・スローに自動的にクリティカル失敗する。</p>"
+        },
+        "hfIbvWNd8c7ecysW": {
+          "name": "グレーター・ウェブ・センス/Greater Web Sense",
+          "description": "<p>ウィーバー・オブ・ウェブズの振動感知は、距離や範囲にかかわらず、自身のすべての網にも及び、その振動感知は、自身の網の1つに接触しているクリーチャーに対しては明瞭な感覚である。</p>"
+        },
+        "HAGvQq4k3RPk5G6r": {
+          "name": "リムーブ・ア・コンディション/Remove a Condition",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>ウィーバーは、現在自身に影響を与えている任意の状態1つを取り除く。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "5GhO6Eq1XWEL0ARL": {
+          "name": "ウェブド・コンベイアンス/Webbed Conveyance",
+          "description": "<p><strong>必要条件</strong>ウィーバーが、自身のナイトメア・コクーンの中で@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺状態}となっているクリーチャーから15フィート以内にいる</p><hr /><p><strong>効果</strong>ウィーバーは麻痺状態の対象をつかみ、自身の背中または脚の1本に網で貼り付け、その後、〈ストライド〉を行う。そのクリーチャーがウィーバーのナイトメア・コクーンによって@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}である限り、そのクリーチャーはウィーバーのスペースを共有し、ウィーバーとともに移動する。ナイトメア・コクーンから[[/act escape dc=36]]{〈エスケープ〉}を行うためのDCは36に増加する。</p>"
+        },
+        "vr1193FbzgbslN1N": {
+          "name": "魔法に対するすべてのセーヴに+1ステータス/+1 Status to All Saves vs. Magic",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "HBsI0TF2SoQZJFjt": {
+          "name": "リジェネレーション（明るい光によって停止する）/Regeneration (Deactivated by Bright Light)",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "SD2UsS1GCg4rmAB6": {
+          "name": "アドプテッド・ブルード/Adopted Brood",
+          "description": "<p><strong>トリガー</strong>クリーチャーがウィーバーに精密ダメージを与える</p><hr /><p><strong>効果</strong>開いた傷口から、より小さなクモの群れが噴き出す。これらのクモは、ウィーバーから15フィート以内のクリーチャー1体に@Damage[3d6[piercing]]ダメージを与え、そのクリーチャーをウィーバー・ヴェノムにさらした後、素早く逃げ去る。</p>"
+        },
+        "skUYH1Y6jeD5HfrJ": {
+          "name": "ミシック・レジスタンス/Mythic Resistance",
+          "description": "<p>ウィーバー・オブ・ウェブズは、ミシックではない武器で行われたすべての攻撃、およびミシックではないクリーチャーによる素手攻撃への耐性15を持つ。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "yFGi8rZPWBQ9mQjm": {
+          "name": "スピルド・シークレッツ/Spilled Secrets",
+          "description": "<p>このオーラ内で話すクリーチャーは、@Check[will|dc:34]セーヴに成功しなければならず、成功しなければ、話そうと意図していた内容の代わりに、何らかの秘密を漏らす。言語依存の呪文および効果は、まだ精神集中トレイトを持っていなかった場合はそれを得て、そのクリーチャーがこのセーヴに失敗した場合は無駄になる。</p>\n<p>クリティカル失敗した場合、そのキャラクターは、ウィーバーまたはその場にいる者に最も明かしたくない秘密を漏らす。</p>"
+        },
+        "xl1O0kUfXulOZvwB": {
+          "name": "ミシック・パワー/Mythic Power",
+          "description": "<p>そのクリーチャーは3ミシックポイントのプールを持ち、自身が持つアクションのいずれにもそのミシックポイントを消費できる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "CGWcm4Diiu9f0nbA": {
+          "name": "ナイトメア・コクーン/Nightmare Cocoon",
+          "description": "<p>ウィーバーの網の〈ストライク〉が命中したクリーチャーは、@Check[reflex|dc:34]セーヴに成功しなければならず、成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}となる（[[/act escape dc=34]]）。クリーチャーがこのセーヴに失敗したときに、ウィーバーがフリーアクションとして1ミシックポイントを消費した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺状態}にもなり、自身の最も深く抱いている不安の恐ろしい悪夢を経験する。ウィーバーは、〈維持〉アクションを使用してこれらの夢を見ることができ、これは、ウィーバーの次のターンの開始時まで、ウィーバーの呪文に対して対象が試みるすべての意志セーヴに-2の状況ペナルティを与える。麻痺状態の犠牲者は、自身のターンの終了時に、麻痺状態を終了するために@Check[will|dc:34]セーヴを試みることができる（ただし、〈エスケープ〉を行うまでは移動不能状態のままである）。</p>"
+        },
+        "z2YzZb7zeh41VhJV": {
+          "name": "ウィーバー・ヴェノム/Weaver Venom",
+          "description": "<p><strong>セーヴィング・スロー</strong>DC 34</p>\n<p><strong>最大持続時間</strong>6ラウンド</p>\n<p><strong>第1段階</strong> 2d10の毒（1ラウンド）</p>\n<p><strong>第2段階</strong> 2d10の毒および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}（2ラウンド）</p>\n<p><strong>第3段階</strong> 3d10の毒および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2状態}（1ラウンド）</p>\n<p><strong>第4段階</strong> 4d10の毒（1ラウンド）、および対象は、ウィーバーに関する以前のあらゆる言及を含めて、ウィーバーが存在することを永続的に忘れる。</p>"
+        }
+      }
+    },
+    "Verex-That-Was": {
+      "name": "ヴェレックスザットワズ/Verex-That-Was",
+      "publicNotes": "<h3>ローヴァググの血まみれの落とし子</h3><p>かつてオークの神であったヴェレックスザットワズは、めった切りにされた肉と骨からなる、そびえ立つクリーチャーに作り変えられた。</p>",
+      "hp": "リジェネレーション30（スラフストーンの武器によって停止する）",
+      "hpDetails": "リジェネレーション30（スラフストーンの武器によって停止する）",
+      "allSaves": "ミシック・レジリエンス（すべてのセーヴ）",
+      "items": {
+        "rh3d7LdJAYjTZRYM": {
+          "name": "爪/Claw"
+        },
+        "o0CSk2eMpM5SUUaF": {
+          "name": "顎/Jaws"
+        },
+        "90VlEvjgRHXiJg8o": {
+          "name": "尾/Tail"
+        },
+        "qASNHKaPm9S4XmC7": {
+          "name": "歯/Teeth"
+        },
+        "GXv0fK0nlpiW9eRS": {
+          "name": "リジェネレーション（スラフストーンの武器によって停止する）/Regeneration (Deactivated by Sloughstone Weapons)",
+          "rules": [
+            {
+              "label": "スラフストーンの武器が命中した"
+            }
+          ],
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "dGKajIVY53lSwxaH": {
+          "name": "フライトフル・プレゼンス/Frightful Presence",
+          "description": "<p>150フィート。@Check[will|dc:45|options:area-effect,inflicts:frightened]</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "RGQybNAvFA3SDkjw": {
+          "name": "ミシック・イミュニティ/Mythic Immunity",
+          "description": "<p>ヴェレックスザットワズは、ミシックではないクリーチャーが発動した有害な呪文、ミシックではない武器で行われた〈ストライク〉、およびミシックではないキャラクターによる素手の〈ストライク〉に対する完全耐性を持つ。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "9gKIQtI8kPnOv99m": {
+          "name": "ミシック・レジリエンス/Mythic Resilience",
+          "description": "<p>ヴェレックスザットワズは、関連するセーヴでの自身のセーヴィング・スローを、実際より1段階良いものとして扱う（したがって、クリティカル失敗は失敗、失敗は成功、成功はクリティカル成功となる）。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "1odL3qIXeArH9g8O": {
+          "name": "アンダイイング・ミス/Undying Myth",
+          "description": "<p><strong>コスト</strong>そのクリーチャーのすべてのミシックポイント</p>\n<p><strong>トリガー</strong>ヴェレックスザットワズが死亡することになり、少なくとも1ミシックポイントを持っている</p><hr /><p><strong>効果</strong>ヴェレックスは意識を保って立ち続け、@Damage[(floor(@actor.system.attributes.hp.max/2))[healing]]{自身の最大ヒットポイントの50%}を回復する。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "OuHFKcjzJlzQTflP": {
+          "name": "バトルフィールド・イラプション/Battlefield Eruption",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>ヴェレックスザットワズは地面に穴を掘って潜り、同じ次元界の、自身または自身の崇拝者が以前に戦闘で少なくとも10体の知性あるクリーチャーを殺した任意の場所に再び現れる。ヴェレックスが到着すると、血と砕けた骨の噴水が地面から噴き出し、@Template[type:emanation|distance:30]内に@Damage[16d10[piercing]|options:area-damage]ダメージ（@Check[reflex|dc:48|basic|options:area-effect]セーヴ）を与える。</p>"
+        },
+        "KteLz40XOMcgbe5f": {
+          "name": "ブラッドボイルズ/Bloodboils",
+          "description": "<p>ヴェレックスザットワズとの直接の接触によって引き起こされた傷は、血で満たされた痛ましい腫れ物となって噴き出す。ヴェレックスザットワズの顎または尾が命中したクリーチャーは、@Check[fortitude|dc:45]に成功しなければならず、成功しなければ、そのクリーチャーが別の傷を負うたびに腫れ物が汚らしく破裂するため、1日間、物理ダメージへの弱点10を得る。ブラッドボイルズは、3ランク（またはそれ以上）の@UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{クレンズ・アフリクション}呪文で打ち消すことができるが、犠牲者が、自身のヒットポイントを最大値にする魔法の治癒を受けた場合にも、この病気は終了する。</p>"
+        },
+        "W1UAHesyMDdlZ47C": {
+          "name": "リープ・イントゥ・ザ・フレイ/Leap into the Fray",
+          "description": "<p>ヴェレックスザットワズは、水平方向に最大20フィート、垂直方向に最大10フィートの〈跳躍〉を行い、その後、爪の〈ストライク〉を1回、顎の〈ストライク〉を1回、尾の〈ストライク〉を1回、任意の順序で行う。ヴェレックスザットワズがこのアクションの一部として1ミシックポイントを消費した場合、自身が@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{〈跳躍〉}を行うことができる距離は2倍になり、自身が隣接して着地した各クリーチャーは、自身のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となる。</p>"
+        },
+        "rYtWPeJTtunerGgw": {
+          "name": "ミシック・パワー/Mythic Power",
+          "description": "<p>そのクリーチャーは3ミシックポイントのプールを持ち、自身が持つアクションのいずれにもそのミシックポイントを消費できる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "4zHTrRFZ0GF5Urb5": {
+          "name": "スワロー・ホール/Swallow Whole",
+          "description": "<p>超大型、@Damage[(4d10+10)[bludgeoning]]、ラプチャー50</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "GXO9oeuX2PBBdqNd": {
+          "name": "シンフォニー・オブ・ペイン/Symphony of Pain",
+          "description": "<p><strong>トリガー</strong>ヴェレックスザットワズのフライトフル・プレゼンス内のクリーチャーが、ヴェレックスザットワズにダメージを与える</p><hr /><p><strong>効果</strong>ヴェレックスは、自身の周辺全体に精神的な苦痛のこだまを解き放ち、敵味方を問わず、150フィート以内のすべてのクリーチャーに、自身が受けたダメージの半分に等しい精神ダメージ（@Check[fortitude|dc:45|basic]セーヴ）を与える。</p>"
+        }
+      }
+    },
+    "Trump of the Oliphaunt": {
+      "name": "トランプ・オブ・ジ・オリファント/Trump of the Oliphaunt",
+      "description": "<p>圧倒的なラッパのような音がエリアを震わせて満たし、すべてのものを遅くする。</p>",
+      "stealth": "<p>（マスター）オリファントのラッパのような鳴き声が今にも放たれようとしていることから、エリアに生じつつある低い振動の緊張に気づくため</p>",
+      "disable": "<p>オリファント・オブ・ジャンデレイとのつながりを引き起こしている局所的な次元界の不安定さを認識し、それに対してエリアを補強するための@Check[arcana|dc:38|name:Shore Up the Area]（エキスパート）、@Check[maelstrom-lore|dc:38|name:Shore Up the Area]（エキスパート）、@Check[occultism|dc:38|name:Shore Up the Area]（マスター）、@Check[religion|dc:38|name:Shore Up the Area]（マスター）。このハザードを終わらせるのに十分なほど、不安定さに対してエリアを強化するには、4回の成功が必要である。</p>",
+      "reset": "<p>このエリアは、24時間後に再び不安定になる。</p>",
+      "routine": "<p>（1アクション）エリア内の各クリーチャーは、@Check[fortitude|dc:36]セーヴを試みなければならない。このハザードによるスロウ状態のクリーチャーは、この効果に対するさらなるセーヴに-2の状況ペナルティを受ける。</p><hr><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p><p><strong>成功</strong>そのクリーチャーは@Damage[(2d6+6)[sonic]]ダメージを受け、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失状態}となる。</p><p><strong>失敗</strong>そのクリーチャーは@Damage[(4d6+13)[sonic]]ダメージを受け、2ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}となる。</p><p><strong>クリティカル失敗</strong>そのクリーチャーは@Damage[(8d6+26)[sonic]]ダメージを受け、2ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2状態}となる。</p>",
+      "items": {
+        "13cgAF6tdEDdUGZg": {
+          "name": "ボーンシャッタリング・リズムズ/Bone-Shattering Rhythms",
+          "description": "<p><strong>トリガー</strong>3人以上のキャラクターが、次元界の不安定なエリアに入る</p><hr /><p><strong>効果</strong>別の世界から来た、うっ積した魔法のエネルギーが、圧倒的な音の波となって放たれ始める。このハザードはイニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Mythic Lich": {
+      "name": "ミシック・リッチ/Mythic Lich",
+      "tokenName": "リッチ",
+      "publicNotes": "<p>ミシック・リッチは、変化した後にミシックの力の源に触れたリッチであることもあれば、その変化が自身にミシックの力を吹き込むように設計されたリッチであることもある。そのような儀式には、ミシックのアーティファクトをソウル・ケージとして使用すること、ミシック・クリーチャーを殺すこと、またはミシックの存在を誘い込んで、呪文の使い手に致命の一撃を与えさせることが伴うかもしれない。囁きの道の信奉者の間では、囁く暴君が神エイローデンを騙して定命の者である自分を殺させ、エイローデンの力の一部を自身のソウル・ケージの作成に注ぎ込み、ミシック・リッチになることを可能にしたのだと、広く信じられている。</p>",
+      "hp": "虚無の回復、若返り",
+      "hpDetails": "虚無の回復、若返り",
+      "allSaves": "生命力に対するすべてのセーヴに+1のステータス；ミシック・レジリエンス（反応および意志）",
+      "items": {
+        "6Upo1ddHWd1c49bj": {
+          "name": "アーケイン準備呪文/Arcane Prepared Spells"
+        },
+        "oVfJcvPQF6T03acJ": {
+          "name": "チェイン・ライトニング/Chain Lightning",
+          "description": "<p>あなたは対象に強力な稲妻を放ち、8d12の電撃ダメージを与える。対象は基本反応セーヴを行わなければならない。電撃は最初の対象から30フィート以内にいる別のクリーチャーへ弧を描いて飛び、さらにその対象から30フィート以内にいる別のクリーチャーへと飛び移り、これを繰り返す。あなたはどの時点でもこの連鎖を終わらせることができる。あなたは同じクリーチャーを2回以上対象にすることはできず、すべての対象への効果線を確保していなければならない。ダメージは1回だけロールし、各対象に適用する（各対象のセーヴィング・スローの結果に応じて半分または2倍にする）。対象のいずれかがセーヴにクリティカル成功すると、連鎖は終了する。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d12増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "チェイン・ライトニング"
+        },
+        "pTsOm7Hc5u8RBC8f": {
+          "name": "ドミネート/Dominate",
+          "description": "<p>対象に命令を下し、従わせる。明らかに自滅的な命令を出した場合、対象はあなたが新しい命令を出すまで行動しない。効果は対象の意志セーヴによって決まる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象はあなたの命令に抵抗するため、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<p><strong>失敗</strong>あなたは対象を制御する。対象は@UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{支配}状態を得るが、各ターンの終了時に意志セーヴを行うことができる。成功すると、呪文は終了する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、対象はあなたがその本性に反する新しい命令（仲間を殺すなど）を出した場合にのみ、新たなセーヴを行うことができる。</p>\n<hr />\n<p><strong>高位化 (10th)</strong>持続時間は無制限である。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "支配"
+        },
+        "MsxJUnHeJ2sGOpLq": {
+          "name": "ヴァンパイアリック・エクスサングイネーション/Vampiric Exsanguination",
+          "description": "<p>あなたは広げた両腕を通じて、他のクリーチャーの血と生命力を吸い込む。範囲内の生きているクリーチャーに12d6の虚無ダメージを与える（基本頑健セーヴ）。</p>\n<p>あなたは、この呪文によって1体のクリーチャーが受けたダメージの半分に等しい一時的ヒットポイントを得る。この一時的ヒットポイントは、最も多くのダメージを受けたクリーチャーを用いて計算する。残っている一時的ヒットポイントは1分後にすべて失われる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ヴァンパイアリック・エクスサングイネーション"
+        },
+        "yKldI8WOGdYfuu6n": {
+          "name": "ハウリング・ブリザード/Howling Blizzard",
+          "description": "<p>凍てつく風があなたの手から広がり、強大な力であなたから遠ざけるように押し出す。もしあなたがこの呪文を2アクションで発動したなら、それは60フィートの円錐形の範囲を持つ。もしあなたがこの呪文を3アクションで発動したなら、それは500フィートの射程と30フィートの爆発の範囲を持つ。範囲内の各クリーチャーは、基本反応セーヴを行い、10d6の冷気ダメージを受ける。雪だまりと氷の強風があなたの次のターンの開始時までその範囲を満たし、その範囲を移動困難地形にする。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ハウリング・ブリザード"
+        },
+        "fakKeqC0hatb5JGJ": {
+          "name": "トキシック・クラウド/Toxic Cloud",
+          "description": "<p>あなたは有毒な霧を召喚する。これは@UUID[Compendium.pf2e.spells-srd.Item.9XHmC2JgTUIQ1CCm]{ミスト}と同様に機能するが、範囲は毎ラウンド、あなたから遠ざかる方向へ10フィート移動する。あなたは、この呪文の範囲内で自身のターンを開始する、呼吸をする各クリーチャーに6d8の毒ダメージを与える。あなたはこの呪文を〈解除〉できる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "トキシック・クラウド"
+        },
+        "ovsXdmKCyMFRpVyI": {
+          "name": "ウォール・オブ・アイス/Wall of Ice",
+          "description": "<p>あなたは、視界を遮り、砕かれると敵を凍えさせる氷の障壁を形作る。最大で長さ60フィート、高さ10フィートの直線状の厚さ1フィートの氷の壁（壁は垂直でなくてもよいが、両側が固い表面に固定されていなければならない）か、厚さ1フィート、半径10フィートの氷の半球のいずれかを作り出す。壁を構成する氷は不透明である。望むなら、壁の長さ、高さ、または半径をより小さくすることもできる。</p>\n<p>あなたは、壁の端がクリーチャーや物体を通り抜けないように、途切れのない開けた空間に壁を作り出さなければならず、そうでなければこの呪文は失われる。壁の10フィート×10フィートの各区画は、AC 10、硬度10、40ヒットポイントを持ち、クリティカルヒット、氷雪ダメージ、および精密ダメージに対する完全耐性を持つ。各区画は火炎への弱点15も持つ。火炎によって破壊された壁の区画は溶け、水と蒸気になって蒸発する。火炎以外の手段によって破壊された区画は、移動困難地形であり、それを通り抜けるクリーチャーに2d6の氷雪ダメージを与える、凍えるような氷の塊を残す。</p>\n<hr />\n<p><strong>高位化(+2)</strong>壁の各区画のヒットポイントは10増加し、破壊された区画を横切るクリーチャーに与えられる冷気ダメージは1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ウォール・オブ・アイス"
+        },
+        "lyPyO2pGbCy34F3K": {
+          "name": "ファイア・シールド/Fire Shield",
+          "description": "<p>あなたは、宙に浮かぶ炎の盾を作り出す。盾が持続している間、その熱はあなたに冷気への耐性5を与え、軽度および重度の環境の寒さに対する完全耐性を与える。<em>ファイア・シールド</em>で、通常の盾と同様に〈盾を構える〉を行い、ACに+1の状況ボーナスを得ることができる。<em>ファイア・シールド</em>で〈シールド・ブロック〉リアクションを使用できる。この盾は硬度10と40HPを持ち（破損値はない）、火炎に対する完全耐性を持つ。水のトレイトを持つ効果に対しては、硬度が半分になる。素手攻撃、または隣接している攻撃者による近接攻撃に対して〈シールド・ブロック〉を行った場合、その攻撃者は2d6の火炎ダメージを受ける。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.1RsScTvNdGD9zGWe]{呪文 効果: ファイア・シールド}</p>\n<hr />\n<p><strong>高位化 (+2)</strong>冷気への耐性は5増加し、HPは10増加し、火炎ダメージは1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ファイア・シールド"
+        },
+        "SUjB62d0yVimppV5": {
+          "name": "飛行/Fly",
+          "description": "<p>対象は空中を舞うことができ、自身の移動速度と20フィートのいずれか大きい方の飛行移動速度を得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.MuRBCiZn5IKeaoxi]{呪文 効果: 飛行}</p>\n<hr />\n<p><strong>高位化 (7th)</strong>持続時間が1時間に増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "飛行"
+        },
+        "16SGdNdJjRakoOI8": {
+          "name": "トランスロケート/Translocate",
+          "description": "<p>あなたは、あなた自身と、あなたが着用しているアイテムおよび持っているアイテムすべてを、現在のスペースから、射程内にある、あなたが見ることのできる誰もいないスペースへ瞬時に移動させる。これによって別のクリーチャーも一緒に移動することになる場合、あなたがそのクリーチャーを異次元の容器に入れて運んでいたとしても、この呪文は失われる。</p>\n<hr />\n<p><strong>高位化 (5th)</strong>射程が1マイルに増加する。あなたが過去に目的地を訪れたことがあり、あなたから見た目的地の相対的な位置と距離を知っている限り、あなたは目的地を見ることができる必要はない。あなたはその後1時間、一時的な完全耐性を得る。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "トランスロケート"
+        },
+        "pvHkx0pL3HTpZOeN": {
+          "name": "ブラインドネス/Blindness",
+          "description": "<p>あなたは対象を盲目状態にする。効果は対象の頑健セーヴによって決まる。その後、対象は1分間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n<p><strong>失敗</strong>対象は1分間、盲目状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は永続的に盲目状態となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ブラインドネス"
+        },
+        "w8zo0rYZH95wpNmD": {
+          "name": "ロケート/Locate",
+          "description": "<p>あなたは、対象への方向（“私の母の剣”など、特定の物体を選んだ場合）、または最も近い対象への方向（“剣”など、物体の種類を選んだ場合）を知る。対象が特定の物体である場合、あなたは自分の感覚でその物体を直接観察したことがなければならない。対象が物体の種類である場合でも、あなたはその種類の物体の正確なイメージを頭に思い描ける必要がある。あなたと対象の間に鉛や流水がある場合、この呪文はその物体の所在を突き止めることができない。このため、最も近い物体が鉛や流水の向こう側にある場合、あなたは同じ種類の、より遠くにある物体を見つけることがある。</p>\n<hr />\n<p><strong>高位化 (5th)</strong>あなたは物体の代わりに、特定のクリーチャーまたはアンセストリーを対象にすることができる。ただし、あなたは対象にしたいクリーチャーまたはアンセストリーに会ったことがあるか、間近で見たことがなければならない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ロケート"
+        },
+        "X5SncnKHN5kmq4ZO": {
+          "name": "ヴァンパイアリック・フィースト/Vampiric Feast",
+          "description": "<p>あなたの接触は対象から生命力を吸い取り、自身を強化する。あなたは対象に6d6の虚無ダメージを与える。あなたは、対象が受けた（耐性などを適用した後の）虚無ダメージの半分に等しい一時的ヒットポイントを得る。1分経過後、残っている一時的ヒットポイントはすべて失われる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ヴァンパイアリック・フィースト"
+        },
+        "UYlQmnzZCMYTffT5": {
+          "name": "ブラー/Blur",
+          "description": "<p>対象の姿がぼやけて見える。対象は@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となる。この効果の性質上、対象の位置は依然として明白なため、対象はこの視認困難状態を利用して〈隠れる〉や〈忍び歩き〉を行うことができない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ブラー"
+        },
+        "7bl7gwt2WJjpd8RZ": {
+          "name": "ディスペル・マジック/Dispel Magic",
+          "description": "<p>あなたは呪文や効果を生み出す魔法を解きほぐす。対象に対して打ち消し判定を行う。あなたが魔法のアイテムの打ち消しに成功した場合、そのアイテムは10分間、同じ種類の通常のアイテムとなる。これによって、そのアイテムの非魔法的な性質が変わることはない。対象がアーティファクトやそれに類するアイテムである場合、あなたは自動的に失敗する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ディスペル・マジック"
+        },
+        "6Njhp5hR1XusvlXV": {
+          "name": "フォールス・バイタリティ/False Vitality",
+          "description": "<p>あなたはアンデッドを操るために通常用いられるエネルギーで、自身の肉体を強化する。あなたは10の一時的ヒットポイントを得る。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>一時的ヒットポイントが3増加する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.PANUWN5xXC20WBg2]{呪文 効果: フォールス・バイタリティ}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "フォールス・バイタリティ"
+        },
+        "3RjCZkafjI2KuLHP": {
+          "name": "レジスト・エナジー/Resist Energy",
+          "description": "<p>エレメンタル・エネルギーの盾が、特定の種類のエネルギーダメージから対象を保護する。酸、冷気、電撃、火炎、または音波ダメージから1つを選択する。対象とその道具は、あなたが選択したダメージ種別に対して耐性5を得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.con2Hzt47JjpuUej]{呪文 効果: レジスト・エナジー}</p>\n<hr />\n<p><strong>高位化 (4th)</strong>耐性が10に上昇し、最大2体までのクリーチャーを対象にできる。</p>\n<p><strong>高位化 (7th)</strong>耐性が15に上昇し、最大5体までのクリーチャーを対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "レジスト・エナジー"
+        },
+        "aGasuhst6xonf93v": {
+          "name": "シー・ジ・アンシーン/See the Unseen",
+          "description": "<p>あなたの視線は幻影を貫き、@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}なクリーチャーや霊を見つけ出す。あなたは透明なクリーチャーを、まるで透明ではないかのように見ることができる。ただし、その姿はぼやけており、そのため彼らは@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幽霊のような非実体なクリーチャーが、物体の表面から10フィート以内の場所で物体をすり抜けているのを、それらの物体越しにぼやけた形として見ることもできる。より微細な手がかりによって、あなたは幻影を見破るために行う判定に+2のステータスボーナスを得る。</p>\n<hr />\n<p><strong>高位化 (5th)</strong>この呪文の持続時間は8時間である。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.T5bk6UH7yuYog1Fp]{呪文 効果: シー・ジ・アンシーン}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "不可視看破"
+        },
+        "pTWqCr3XoIkdIXk7": {
+          "name": "ディテクト・マジック/Detect Magic",
+          "description": "<p>あなたは魔法の存在を捉える波動を放つ。あなたは、魔法があるかないか以外の情報を得られない。あなたは、自分と味方の魔法のアイテムや持続中の呪文など、完全に把握している魔法を無視することを選択できる。あなたは、幻術魔法の効果のランクがあなたの<em>ディテクト・マジック</em>呪文のランクより低い場合にのみ、その魔法を探知する。ただし、幻術のオーラを持つが見た目が人を欺くものではないアイテム（@UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{インビジビリティ・ポーション}など）は、通常どおり探知される。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたは、呪文が探知した最も強力な魔法の効果のランクまたはレベルを、GMの決定に従って知る。</p>\n<p><strong>高位化 (4th)</strong>3ランクと同様だが、あなたは最もランクの高い魔法の発生源も特定する。不明瞭な感覚と同様に、あなたには正確な位置は分からないが、あなたは発生源を一辺5フィートの立方体（発生源がそれより大きい場合は最も近い部分）の範囲まで絞り込むことができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "〈ディテクト・マジック〉"
+        },
+        "iklIdZyaqwo86CRJ": {
+          "name": "エンフィーブル/Enfeeble",
+          "description": "<p>あなたは対象の頑健セーヴの結果に応じて、対象の力を奪う。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象はあなたの次のターンの開始時まで、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>\n<p><strong>失敗</strong>対象は1分間、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は1分間、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱3}状態となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "エンフィーブル"
+        },
+        "gsMzXD9GS59MdkUL": {
+          "name": "フリート・ステップ/Fleet Step",
+          "description": "<p>あなたはあなたの移動速度に+30フィートのステータスボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.ThFug45WHkQQXcoF]{呪文 効果: フリート・ステップ}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "フリート・ステップ"
+        },
+        "tCwrbBCDni9sq7yJ": {
+          "name": "フォース・バラージ/Force Barrage",
+          "description": "<p>あなたが見ることのできるクリーチャー1体に向けて、固まった魔力の破片を放つ。それは自動的に命中し、1d4+1のフォースダメージを与える。この呪文を発動する際に使用する追加のアクションごとに、放つ破片の数を1つ増やし、3アクションで最大3つの破片となる。各破片の対象は個別に選択する。同じ対象に複数の破片を撃ち込む場合、ダメージボーナスやペナルティ、耐性、弱点などを適用する前にダメージを合算する。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>あなたが費やすアクションごとに、追加で1つの破片を放つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "フォース・バラージ"
+        },
+        "6FQRzsyRELOcXBJY": {
+          "name": "フロストバイト/Frostbite",
+          "description": "<p>鋭い冷気のオーブがあなたの対象の周囲に凝集し、その肉体を凍らせる。対象は基本の頑健セーヴを行い、2d4の冷気ダメージを受ける。クリティカル失敗した場合、対象はさらに殴打に対する弱点1をあなたの次のターンの開始時まで得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.DdqWMj7cuf4S1bgr]{呪文 効果: フロストバイト}</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d4増加し、クリティカル失敗時の弱点が1増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "フロストバイト"
+        },
+        "eGTaoIJkxsjpenJZ": {
+          "name": "メッセージ/Message",
+          "description": "<p>あなたは静かに言葉を口の形で示すが、その言葉はあなたの口から発せられる代わりに、対象の耳へと直接伝えられる。他の者は、あなたが普通に口だけを動かした場合よりもよくあなたの言葉を聞き取ることはできないが、対象はあなたの隣に立っているかのように、あなたの言葉を聞くことができる。対象はリアクションとして、あるいは望むなら自身の次のターンにフリーアクションとして、短い返答をすることができる。ただし、そうするには、対象はあなたを見ることができ、射程内にいなければならない。対象が返答した場合、その返答は元の伝言と同様に、あなたの耳へと直接届けられる。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>この呪文の射程は500フィートに増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "メッセージ"
+        },
+        "TR1vsJNQZWYLsmzi": {
+          "name": "盾/Shield",
+          "description": "<p>あなたはフォースでできた魔法の盾を構える。これは〈盾を構える〉アクションを使用したものとして扱われ、あなたの次のターンの開始時まで、あなたのACに+1の状況ボーナスを与えるが、使用するために手は必要ない。</p>\n<p>呪文の効果が続いている間、あなたは魔法の盾で@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{〈シールド・ブロック〉}リアクションを使用できる。この盾の硬度は5である。あなたはこの呪文のリアクションを使用して、あらゆる呪文や魔法効果からのダメージを軽減でき、そのダメージが物理ダメージでなくてもよい。あなたが〈シールド・ブロック〉を使用すると、呪文は終了し、あなたは10分間、この呪文を再び発動できない。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{呪文効果：シールド}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.QF6RDlCoTvkVHRo4]{効果：シールドの完全耐性}</p>\n<hr />\n<p><strong>高位化 (+2)</strong>盾の硬度が5増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "盾"
+        },
+        "mkaZUdZffYZx9Obm": {
+          "name": "シュア・ストライク/Sure Strike",
+          "description": "<p>未来を垣間見ることで、あなたの次の一撃は確実に命中する。あなたのターンの終了時までに、あなたが次に攻撃ロールを行うとき、攻撃を2回ロールして良い方の結果を使用する。この攻撃は、攻撃ロールへの状況ペナルティと、対象が@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難状態}または@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている状態}であることによって必要となるフラットチェックを無視する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.fpGDAz2v5PG0zUSl]{呪文 効果: シュア・ストライク}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "シュア・ストライク"
+        },
+        "Z6lzhMO9ITKK4W5D": {
+          "name": "テレキネティック・ハンド/Telekinetic Hand",
+          "description": "<p>あなたは不可視か幽霊のような姿をした、浮遊する魔法の手を作り出す。この手は対象の物体をつかみ、任意の方向へ最大20フィート、ゆっくりと浮遊させて移動する。あなたがこの呪文を〈維持〉すると、あなたはその物体をさらに20フィート移動させることができる。呪文が終了したときに物体が空中にある場合、その物体は落下する。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたはバルクが1以下の誰も保持していない物体を対象にできる。</p>\n<p><strong>高位化 (5th)</strong>射程が60フィートに増加し、あなたは誰も保持していない、バルクが1以下の物体を対象にできる。</p>\n<p><strong>高位化 (7th)</strong>射程が60フィートに増加し、あなたは誰も保持していない、バルクが2以下の物体を対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "テレキネティック・ハンド"
+        },
+        "Uf1IggCzuoxipfcm": {
+          "name": "スタッフ・オブ・ファイア（グレーター）/Staff of Fire (Greater)",
+          "description": "<p>このスタッフは、黒く焼け焦げた灰色の木材のように見える。あなたは松明、火口、あるいは可燃物にこのスタッフの先端を接触させるために〈扱う〉ことができる。そうすることで火を点火できる。</p>\n<p><strong>起動</strong>〈呪文の発動〉</p>\n<p><strong>効果</strong>あなたはスタッフからチャージを消費して、そのリストにある呪文を発動する。</p>\n<hr />\n<ul>\n<li><strong>キャントリップ</strong>@UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]{イグニション}</li>\n<li><strong>1</strong>@UUID[Compendium.pf2e.spells-srd.Item.y6rAdMK6EFlV6U0t]{ブリーズ・ファイア}</li>\n<li><strong>2</strong>@UUID[Compendium.pf2e.spells-srd.Item.y6rAdMK6EFlV6U0t]{ブリーズ・ファイア}, @UUID[Compendium.pf2e.spells-srd.Item.2ZdHjnpEQJuqOYSG]{フローティング・フレイム}</li>\n<li><strong>3</strong>@UUID[Compendium.pf2e.spells-srd.Item.2ZdHjnpEQJuqOYSG]{フローティング・フレイム}, @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{ファイアボール}</li>\n</ul>\n<hr />\n<p><strong>製作必要条件</strong>記載されたすべての呪文について、記載されたすべてのランクの呪文の発動を1回ずつ供給すること。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "スタッフ・オブ・ファイア（グレーター）"
+        },
+        "1gPMlx2lbio15da1": {
+          "name": "インビジビリティ・ポーション/Invisibility Potion",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span>（手作業）</p>\n<hr />\n<p><em>透明化</em>のポーションは無色で、驚くほど軽量である。これを飲むと、あなたは2レベルの@UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{インビジビリティ}呪文の効果を得る。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "インビジビリティ・ポーション"
+        },
+        "bgmRRVSt00mOw4We": {
+          "name": "スクロール・オブ・テレポート（ランク6）/Scroll of Teleport (Rank 6)",
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.69L70wKfGDY66Mk9]{テレポート}</p><hr /><p>スクロールから呪文を発動するには、スクロールを片手に持ち、その呪文の通常の回数のアクションを使用して〈呪文の発動〉アクティビティで起動する必要がある。</p>\n<p>その呪文はあなたの呪文リストに載っていなければならない。あなたが呪文を発動する者であるため、あなたの呪文攻撃修正値と呪文DCを使用すること。その呪文はまた、あなたの系統（アーケイン、ディバイン、オカルト、またはプライマル）に応じた適切なトレイトを得る。</p>\n<p>物理的なコストはスクロールが作成された時点で支払われているため、スクロールから発動する際にそれらを支払う必要はない。もしその呪文が焦点具を必要とするなら、スクロールからその呪文を発動するためにはその焦点具を持っていなければならない。</p>\n<hr />\n<p><em>注: 特定の呪文のスクロールまたは杖を作成するには、コンペンディアまたはコンペンディアブラウザから呪文をPC、NPC、または戦利品アクターのインベントリへドラッグする。</em></p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "スクロール（6ランク呪文）"
+        },
+        "M05pu8jIHs0qEKzP": {
+          "name": "手/Hand"
+        },
+        "Bih7st41Mudf9FWL": {
+          "name": "リチャージ・スペル/Recharge Spell",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p>ミシック・リッチは、呪文を1つ取り戻す。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "CR60g6GASw833r3h": {
+          "name": "リムーブ・ア・コンディション/Remove a Condition",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>ミシック・リッチは、自身に影響を与えている状態1つを終了する。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "gakDYFEsPKyFUdIg": {
+          "name": "生命力に対するすべてのセーヴに+1のステータス/+1 Status to All Saves vs. Vitality",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "gSG1OZxFHX2zLrNP": {
+          "name": "カウンタースペル/Counterspell",
+          "description": "<p><strong>トリガー</strong>クリーチャーが、リッチが準備している呪文を発動する。</p>\n<hr />\n<p><strong>効果</strong>リッチは準備済みの呪文を消費して、トリガーとなったクリーチャーが同じ呪文を発動するのを打ち消す。リッチは、そのトリガーとなった呪文を発動したかのように、呪文スロットを失う。その後、リッチはそのトリガーとなった呪文に対して打ち消しを行う。</p>"
+        },
+        "lTAUfkDQ3VVnBakO": {
+          "name": "フライトフル・プレゼンス/Frightful Presence",
+          "description": "<p>60フィート。 @Check[will|dc:29|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "IZ5AuHJeZd0VSgCk": {
+          "name": "ミシック・レジリエンス（反応・意志）/Mythic Resilience (Reflex and Will)",
+          "description": "<p>そのクリーチャーは、関連するセーヴでの自身のセーヴィング・スローを、ロールした結果より1段階良い成功段階として扱う。これは、（出目の1または20をロールした場合を除き）無力化トレイトのような、その成功段階を変える他の効果とは累積しない。モンスターがミシック・レジリエンスを得るたびに、1つのセーヴを選択する。このアビリティは、そのクリーチャーの最も高いセーヴから順に適用されるべきである。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "CjdoOLjRkqyfp25v": {
+          "name": "リジュベネーション/Rejuvenation",
+          "description": "<p>リッチが破壊されたとき、その魂は即座に彼らの<em>@UUID[Compendium.pf2e.equipment-srd.Item.NEbr7nKuiluJgBHT]{リッチ・ソウル・ケージ}</em>へと転移する。リッチは、その<em>魂の檻</em>が見つけ出され、破壊されない限り、永続的に破壊されることはない。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "Jxw7RvEERHGRzycq": {
+          "name": "ボイド・ヒーリング/Void Healing",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "m6CbK52GoU471gez": {
+          "name": "ドレイン・ソウル・ケージ/Drain Soul Cage",
+          "description": "<p>第6ランク</p>\n<hr />\n<p><strong>使用制限</strong>1日1回</p>\n<hr />\n<p><strong>効果</strong>リッチは、自身の<em>@UUID[Compendium.pf2e.equipment-srd.Item.qFVPeeJ70B1u2n81]{ソウル・ケージ}</em>の力にアクセスし、リッチが発動可能な最高ランクまでの任意のアーケイン呪文を発動する。発動する呪文がリッチの準備済み呪文の1つでなくてもよい。リッチがこの能力を使用する際、リッチのソウル・ケージがその場にある必要はない。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "42HIcLjgX7XYgssy": {
+          "name": "ミシック・パワー/Mythic Power",
+          "description": "<p>そのクリーチャーは3ミシックポイントのプールを持ち、自身が持つアクションのいずれにもそのミシックポイントを消費できる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "IBX7Tix58PNMLskp": {
+          "name": "サイフォン・ライフ/Siphon Life",
+          "description": "<p>リッチの姿は、接触した者から生命を引き出す。リッチが素手攻撃で生きているクリーチャーにダメージを与えたとき、リッチは5の一時的ヒットポイントを得て、そのクリーチャーは@Check[fortitude|dc:34]セーヴに成功しなければ、@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となる。</p>\n<p>もしリッチが自身のターンの開始時に@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態であるなら、それを掴んでいるか拘束している各クリーチャーは、頑健セーヴに成功しなければ、消耗1状態となる。もしリッチが再びクリーチャーの生命を吸い取った場合、ドレインの値は1増加し、最大で@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗4}状態となる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "5TLoRDxeWBDh6a6e": {
+          "name": "ステディ・スペルキャスティング/Steady Spellcasting",
+          "description": "<p>もしリアクションがリッチの呪文発動アクションを妨害しようとするなら、リッチは@Check[flat|dc:15]判定を行う。成功すれば、そのアクションは妨害されない。</p>"
+        }
+      }
+    },
+    "Wind Surge": {
+      "name": "ウィンド・サージ/Wind Surge",
+      "description": "<p>アギラが飛び過ぎるとき、ハリケーンの強さの風がエリアを引き裂く。</p>",
+      "stealth": "<p>（エキスパート）風のざわめきに気づくため</p>",
+      "disable": "<p>風の進路から外れるように身をかがめ、ねじるための@Check[athletics|dc:27|name:Crouch and Contort]（エキスパート）または@Check[acrobatics|dc:27|name:Crouch and Contort]（エキスパート）（自分自身に対してのみハザードを停止させる）、最大3体のクリーチャーのために風からの安全なスペースを指し示すための@Check[survival|dc:30|name:Point Out a Safe Space]。</p>",
+      "items": {
+        "En76ig0d6noawf3J": {
+          "name": "ハリケーン・フライバイ/Hurricane Flyby",
+          "description": "<p><strong>トリガー</strong>アギラが、一直線に少なくとも120フィート頭上を飛行する</p><hr /><p><strong>効果</strong>超自然的に強力な風が、@Template[line|distance:120|width:30]{長さ120フィート、幅30フィート、高さ30フィート}の直線の範囲を打ちつける。直線内の各クリーチャーは、@Check[reflex|dc:29]セーヴを試みなければならない。1分間、直線の方向に逆らって地上を移動することは、重度の移動困難地形となる。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは、直線に沿って10フィート押される。</p>\n<p><strong>成功</strong>そのクリーチャーは@Damage[5d6[bludgeoning]]ダメージを受け、直線に沿って15フィート押される。</p>\n<p><strong>失敗</strong>そのクリーチャーは@Damage[10d6[bludgeoning]]ダメージを受け、直線に沿って30フィート押され、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}にされる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@Damage[20d6[bludgeoning]]ダメージを受け、直線に沿って45フィート押され、伏せている状態にされ、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1状態}となる。</p>\n<p>直線が水域と重なる場合、風は巨大な波を引き起こし、水の中または水際から15フィート以内のクリーチャーに@Damage[6d6[bludgeoning]]ダメージ（@Check[reflex|dc:29|basic]セーヴ）を与える。クリティカル失敗した場合、クリーチャーは、水際から30フィート離れ、水面下15フィートの所まで押し流されもする。</p>"
+        }
+      }
+    },
+    "Agyra": {
+      "name": "アギラ/Agyra",
+      "publicNotes": "<h3>永遠の嵐</h3><p>アギラは、スパインスカー島とその住民を守る、巨大な怪獣である。</p>",
+      "allSaves": "ミシック・レジリエンス（頑健および反応）",
+      "items": {
+        "Y7AJ4eWSGKUcPBbp": {
+          "name": "鉤爪/Talon"
+        },
+        "O7Y8m2HEl1XatWW8": {
+          "name": "顎/Jaws"
+        },
+        "des3C0uRIBkg98Gt": {
+          "name": "尾/Tail"
+        },
+        "3yVevLb8KUTnEyOi": {
+          "name": "棘/Spike"
+        },
+        "do4wjbcTNPYd9aN3": {
+          "name": "リムーブ・ア・コンディション/Remove a Condition",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>アギラは、現在自身に影響を与えている任意の状態1つを取り除く。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "Yr4xs4UuKzBLJ4Fg": {
+          "name": "ストームサイト/Stormsight",
+          "description": "<p>風、降水、および雲は、アギラの視覚を損なわない。アギラは、嵐、霧、降水などによる@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難状態}を無視する。</p>"
+        },
+        "0Dkm3fkoph5mYGDZ": {
+          "name": "リジェネレーション/Regeneration",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "nqaKv0W54jagF4tQ": {
+          "name": "エレクトリファイド・リバース/Electrified Rebirth",
+          "description": "<p><strong>使用制限</strong>1年に1回</p><hr /><p><strong>効果</strong>アギラが死亡すると、その死体は電撃のエネルギーでパチパチと音を立て、火花を散らす。アギラの死から1時間以内にアギラの体に触れたクリーチャーは、@Damage[11d6[electricity]]ダメージ（@Check[reflex|dc:43|basic]セーヴ）を受ける。1分間死亡した状態でいた後、アギラは、完全に健康で、すべてのアビリティが完全に回復した状態で、同じ場所で即座に復活する。アギラは通常、この復活を利用して安全な場所へ逃げ、サンダラス・ディパーチャーを使用して退却する。アギラが同じ年にすでに死亡して生まれ変わっている場合、アギラは2回目に殺されたとき、永続的に死亡したままとなる。</p>"
+        },
+        "Umcrow6uqGwmnu8G": {
+          "name": "ミシック・イミュニティ/Mythic Immunity",
+          "description": "<p>打撃</p><hr /><p>そのクリーチャーは、ミシックではないクリーチャーが発動した有害な呪文、またはミシックではない武器で行われた〈ストライク〉およびミシックではないキャラクターによる素手の〈ストライク〉のいずれかに対する完全耐性を持つ。最も強力なクリーチャー（通常は25レベル）のみが、両方に対する完全耐性を持つべきである。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "tyORXsrZpDl68qjz": {
+          "name": "ミシック・レジリエンス/Mythic Resilience",
+          "description": "<p>アギラは、頑健セーヴおよび反応セーヴでの自身のセーヴィング・スローを、実際より1段階良いものとして扱う（したがって、クリティカル失敗は失敗、失敗は成功、成功はクリティカル成功となる）。キャラクターがアギラに対してクリティカルヒットをロールするたびに、そのキャラクターは攻撃ロールを再ロールし、新しい結果を採用しなければならない。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "e7l4EXmShMIlfCfe": {
+          "name": "ブラインディング・フラッシュ/Blinding Flash",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>アギラは、地面に立っている間に自身の翼を広げることで、100フィート以内のすべてのクリーチャーを対象とする、目もくらむ閃光を作り出すことができる。影響を受けたクリーチャーは、@Check[fortitude|dc:43]判定に成功しなければならない。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は[[/gmr 1d4 #rounds]]{1d4ラウンド}の間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ状態}および@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1状態}となる。</p>\n<p><strong>失敗</strong>対象は1分間、@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目状態}および@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2状態}となる。</p>\n<p><strong>クリティカル失敗</strong>対象は10分間、盲目状態および混濁2状態となる。</p>"
+        },
+        "lyPuKy6Ut0SMcXFS": {
+          "name": "コンジュア・ハリケーン/Conjure Hurricane",
+          "description": "<p><strong>使用制限</strong>1日1回</p>\n<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>アギラは、半径4マイルにわたって広がり、24時間持続するハリケーンを発生させ、その中心には500フィートの穏やかな嵐の目がある。ハリケーンが形成されたとき、アギラはその中心にいるが、その後、ハリケーンは（周囲の気象条件とGMの裁量に従って）通常どおり移動する。</p>"
+        },
+        "oOuC0cWK8o9RXqgS": {
+          "name": "ライトニング・ブレス/Lightning Breath",
+          "description": "<p>アギラは、自身の2つの頭のそれぞれから電撃の直線を吐き出す。それぞれの直線は@Template[line|distance:120|width:10]{長さ120フィート、幅10フィート}であり、2つの直線は異なる方向に向けることができる。直線内のクリーチャーは、@Damage[22d6[electricity]|options:area-damage]ダメージ（@Check[reflex|dc:44|basic|options:area-effect]セーヴ）を受ける。セーヴに失敗した場合、対象は[[/gmr 1d4 #rounds]]{1d4ラウンド}の間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}にもなる。クリーチャーは、重なり合う範囲にいる場合でも、直線から1回しか影響を受けることがない。アギラのライトニング・ブレスによって殺されたキャラクターは、死亡後[[/gmr 2d4 #rounds]]{2d4ラウンド}の間、帯電したままとなる。そのような死体に触れたクリーチャーは、@Damage[3d6[electricity]]ダメージ（セーヴなし）を受ける。アギラは、[[/gmr 1d4 #rounds]]{1d4ラウンド}の間、ライトニング・ブレスを使用することができない。</p>"
+        },
+        "KPiyOSSZLYzEbtPS": {
+          "name": "ミシック・パワー/Mythic Power",
+          "description": "<p>そのクリーチャーは3ミシックポイントのプールを持ち、自身が持つアクションのいずれにもそのミシックポイントを消費できる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "uWPXm4AmK6MPKcvJ": {
+          "name": "リチャージ・アビリティ/Recharge Ability",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>アギラは、ライトニング・ブレスの追加の使用回数を得る。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "UwjIkW4TqzeSFhpR": {
+          "name": "ストームフライト/Stormflight",
+          "description": "<p>アギラは、強い風の中を容易に移動することができる。アギラは、風を移動困難地形として扱わず、強風の中で〈飛行機動〉を行う必要もない。</p>"
+        },
+        "I5ft0MrsCOlxysfk": {
+          "name": "サンダラス・ディパーチャー/Thunderous Departure",
+          "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>アギラは、少なくとも120フィート、最大1マイル移動する信じがたい速さで、一直線に〈飛行〉を行う。この移動はリアクションを誘発しない。アギラが飛び立った後には、雷鳴のような衝撃波音が残り、アギラが飛び立った地点を中心とする@Template[type:burst|distance:100]を作り出す。範囲内のすべてのクリーチャーは、@Damage[15d10[sonic]|options:area-damage]ダメージ（@Check[fortitude|dc:46|basic|options:area-effect]セーヴ）を受ける。失敗したクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}にもされ、クリティカル失敗したクリーチャーは、伏せている状態にされ、永続的に@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失状態}となる。</p>"
+        }
+      }
+    },
+    "Mythic Griffon": {
+      "name": "ミシック・グリフォン/Mythic Griffon",
+      "tokenName": "グリフォン",
+      "publicNotes": "<p>グリフォンは、多くの文化で自由と力の象徴として崇められている、威厳ある獣である。グリフォンは、ライオンの後半身と、大型の猛禽（通常はワシだが、代わりにタカ、ハヤブサ、さらにはミサゴやハゲワシの特徴を持つものもいる）の頭、翼、前肢を持つ、人目を引く体つきをしている。まれな場合には、グリフォンの後半身は、ヒョウやトラなど、別の大型のネコ科動物のものに似ていることがある。この変異は、グリフォンの環境に適応しているようである。たとえば、アヴィスタン北部の特に珍しいグリフォンは、グルンギルのオオヤマネコの後半身と、シロフクロウの上半身を持つ。</p>\n<p>野生のグリフォンは、自身を空中に支える力強い翼と、獲物を見つけ出す鋭い視力に頼っている。グリフォンが地面に向かって急降下し、犠牲者をさらう速さは驚くべきものである。グリフォンはしばしば、かみそりのように鋭いくちばしで仕留めた獲物の肉を引き裂くが、その前に、邪魔されることなく食事を楽しめる人目につかない場所に降り立つ。雛に食べさせるために狩りをするグリフォンはより用心深く、生きているクリーチャーを巣に持ち帰る危険を冒すのではなく、獲物を引き裂く。</p>\n<p>熟練の動物調教師たちは、はるか昔に、軍隊や有力な個人のための乗騎としてグリフォンを育てる方法を学んだ。そのような乗騎は、その力、勇敢さ、そして揺るぎない忠誠心で知られている。グリフォンは動物の中で最も賢いものの1つであり、グリフォンの変種の多くは、代わりに知性あるビーストとみなされている。乗り手がグリフォンを選ぶのと同じくらい、グリフォンも自分の乗り手を選ぶと考えられている。飛行中に乗り手を受け入れて運ぶようにグリフォンを訓練する過程は、長く、費用のかかる試練である。グリフォンの調教師は、その仕事に対して多額の料金を請求し、グリフォンの厩舎を所有していることを誇れる支配者は、大いなる尊敬と羨望の的となる。</p>",
+      "items": {
+        "oN5KE37Rg66tMPMp": {
+          "name": "くちばし/Beak"
+        },
+        "hTNAzHRu1qlREBai": {
+          "name": "鉤爪/Talon"
+        },
+        "r9cb3wi4i5kmkIVZ": {
+          "name": "翼/Wing"
+        },
+        "KW0x3Cl4mTqJiDHP": {
+          "name": "デッドリー・ストライカー/Deadly Striker",
+          "description": "<p>襲撃を行うミシック・クリーチャーは、〈ストライド〉で10フィート以上移動する（または、〈穴掘り〉、〈登攀〉、もしくは〈飛行〉で10フィート以上移動する）アクションを使用するたびに、自身の次の〈ストライク〉で追加で1d6の精密ダメージを与える。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "GCyLSeOtTMt3wLur": {
+          "name": "フライング・ストレーフ/Flying Strafe",
+          "description": "<p>そのグリフォンは自身の飛行移動速度まで飛行し、その移動中の任意の時点で2回の鉤爪の〈ストライク〉を行う。各〈ストライク〉は異なるクリーチャーを対象としなければならない。これらの攻撃には通常のマルチアタック・ペナルティが適用される。</p>"
+        },
+        "1dlt86M0ny3isB6u": {
+          "name": "ミシック・パワー/Mythic Power",
+          "description": "<p>ミシック・グリフォンは3ミシックポイントのプールを持ち、自身が持つアクションのいずれにもそのミシックポイントを消費できる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "dbNX6N5owjlagLLT": {
+          "name": "ミシック・スキル/Mythic Skill",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>ミシック・グリフォンは、自身の次の《軽業》のスキル判定を+4のボーナスで試み、その判定についてミシック習熟度を持つとみなされる。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        },
+        "OAt8guQQNXMQRYHW": {
+          "name": "パウンス/Pounce",
+          "description": "<p>グリフォンはストライドを行い、その移動の終了時に爪による〈ストライク〉を行う。もしグリフォンがこのアクションを開始した時点で@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態であったなら、攻撃の後まで隠れている状態のままである。</p>"
+        },
+        "zbeji4Adkt0WFV5B": {
+          "name": "リーガル・シュリーク/Regal Shriek",
+          "description": "<p>そのグリフォンは叫び声を放ち、それが恐ろしい咆哮へと変化する。 @Template[emanation|distance:60]内の各クリーチャーは@Check[will|dc:20]セーヴを行わなければならない。結果にかかわらず、クリーチャーは10分間、すべてのグリフォンのリーガル・シュリークに対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。動物は恐れている状態である限り、 @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。動物は恐れている状態である限り、 @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。</p>"
+        },
+        "k2pu69kyQbd0J164": {
+          "name": "アンインピーディド/Unimpeded",
+          "description": "<p><strong>コスト</strong>1ミシックポイント</p><hr /><p><strong>効果</strong>ミシック・グリフォンは、自身の移動速度に状況ペナルティを与えることになる効果1つを自動的に終了する。ミシック・グリフォンが、自身を@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}、@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている状態}、または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている状態}にしている効果から@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を試みるとき、ミシック・グリフォンは自動的に成功する。</p>",
+          "_sourcePack": "bestiary-family-ability-glossary"
+        }
+      }
+    }
+  }
+}

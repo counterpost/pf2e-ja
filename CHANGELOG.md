@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.37（2026-12-30）
+
+- 新しく6つのコンペンディウム（145件）に対応しました: The Enmity Cycle・Dark Archive・Malevolence・Rusthenge・War of Immortals・ワンショット・シナリオのクリーチャー。
+- ハザードの名前2つ（ヒドゥン・ピット、ハンマー・オブ・フォービダンス）などの訳の誤りを直しました。
+
 ## 0.5.36（2026-12-30）
 
 - 新しく6つのコンペンディウム（211件）に対応しました: キングメーカーの王国と軍隊、NPCギャラリー、Dawn of the Frogs・Fall of Plaguestone・Troubles in Otari・The Slithering のクリーチャー。

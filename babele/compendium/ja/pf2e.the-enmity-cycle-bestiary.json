@@ -1,0 +1,948 @@
+{
+  "label": "The Enmity Cycle のクリーチャー",
+  "mapping": {
+    "tokenName": "prototypeToken.name",
+    "publicNotes": "system.details.publicNotes",
+    "privateNotes": "system.details.privateNotes",
+    "blurb": "system.details.blurb",
+    "description": "system.details.description",
+    "ac": "system.attributes.ac.details",
+    "hp": "system.attributes.hp.details",
+    "acDetails": "system.attributes.ac.details",
+    "hpDetails": "system.attributes.hp.details",
+    "allSaves": "system.attributes.allSaves.value",
+    "stealth": "system.attributes.stealth.details",
+    "disable": "system.details.disable",
+    "reset": "system.details.reset",
+    "routine": "system.details.routine",
+    "di": "system.traits.di.custom",
+    "dr": "system.traits.dr.custom",
+    "dv": "system.traits.dv.custom",
+    "ci": "system.traits.ci.custom",
+    "skillSpecialAcrobatics": "system.skills.acrobatics.special",
+    "skillSpecialAthletics": "system.skills.athletics.special",
+    "skillSpecialCrafting": "system.skills.crafting.special",
+    "skillSpecialDeception": "system.skills.deception.special",
+    "skillSpecialDiplomacy": "system.skills.diplomacy.special",
+    "skillSpecialStealth": "system.skills.stealth.special",
+    "skillSpecialSurvival": "system.skills.survival.special",
+    "gender": "system.details.gender.value",
+    "ethnicity": "system.details.ethnicity.value",
+    "familiarType": "system.details.creature.value",
+    "appearance": "system.details.biography.appearance",
+    "backstory": "system.details.biography.backstory",
+    "items": {
+      "path": "items",
+      "converter": "fromPack"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "Scorching Sun Cultist": {
+      "name": "スコーチング・サンの狂信者/Scorching Sun Cultist",
+      "items": {
+        "OhkhXOxfhAqRvfqL": {
+          "name": "シミター/Scimitar",
+          "description": "<p>この片手用の曲刀は片刃になっている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "シミター"
+        },
+        "mww28pcBKy1tCRtC": {
+          "name": "スコーピオン・ウィップ/Scorpion Whip",
+          "description": "<p>スコーピオン・ウィップは、その先端に沿って一連の剃刀のように鋭い刃が備わっている。通常のウィップとは異なり、スコーピオン・ウィップは非致死のトレイトを持たないため、戦闘ではより致命的だが、使い手が敵を生け捕りにしようとする場合には効果が低い。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "スコーピオン・ウィップ"
+        },
+        "qbGllzuR9XLyFWNM": {
+          "name": "サーレンレイの粗末な木製の聖印/Crude Wooden Religious Symbol of Sarenrae",
+          "description": "<p>この木または銀の品には、神格を表す図像があしらわれている。クレリックのような一部のディバイン呪文の使い手は、特定のアビリティを使用し、一部の呪文を発動するために、自身の神格の聖印をディバインの焦点として使用できる。聖印を使用するには、片手に持っていなければならない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "聖印（木製）"
+        },
+        "sExRnZA4va127CMN": {
+          "name": "ローブ/Robes",
+          "description": "<p>通常の衣服は、農民の服、修道士の法衣、作業着のように、基本的な仕立てが施された機能的なものである。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "普通の衣服"
+        },
+        "tK1F4laIpRTelcMk": {
+          "name": "シミター/Scimitar"
+        },
+        "2QU4tOSu9tR38Ro9": {
+          "name": "スコーピオン・ウィップ/Scorpion Whip"
+        },
+        "N5oTdCVRhrTfOkNo": {
+          "name": "ショートボウ/Shortbow"
+        }
+      }
+    },
+    "Mechanical Assistant": {
+      "name": "メカニカル・アシスタント/Mechanical Assistant",
+      "items": {
+        "HNyPPQQNvgFOnMLp": {
+          "name": "拳/Fist"
+        },
+        "0grfiYAJ2NOSZt9G": {
+          "name": "格納式の刃/Retractable Blade"
+        },
+        "nyTcR9Gj5Ckmlaqy": {
+          "name": "インスパイアード・レシテーション/Inspired Recitation",
+          "description": "<p>メカニカル・アシスタントは心を奮い立たせる詩を朗唱し、味方を決意と活力で満たす。@Template[emanation|distance:60]{60フィート}以内のすべての味方は、1分間、セーヴィング・スローへの+1のステータスボーナスと10の一時的ヒットポイントを得る。味方がこのアビリティの恩恵を受けると、その味方は10分間、インスパイアード・レシテーションに対する一時的な完全耐性を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.MT5gxuuxBaN2RdYf]{効果：インスパイアード・レシテーション}</p>"
+        },
+        "rQmhmhuTVH5AiYN7": {
+          "name": "ポエトリー《専門知識》/Poetry Lore"
+        }
+      }
+    },
+    "Entangling Shredder Trap": {
+      "name": "エンタングリング・シュレッダー・トラップ/Entangling Shredder Trap",
+      "description": "<p>少なくとも2体のクリーチャーが敷物を踏むと、鋼鉄の棘が埋め込まれた何十本ものロープが壁から飛び出す。</p>",
+      "hp": "棘付きのロープを切り、トラップを停止させるため",
+      "hpDetails": "棘付きのロープを切り、トラップを停止させるため",
+      "stealth": "<p>（エキスパート）敷物の下の感圧板に気づくため</p>",
+      "disable": "<p>感圧板に対する@Check[thievery|dc:24|traits:action:disable-a-device]（エキスパート）。</p>",
+      "reset": "<p>手動</p>",
+      "items": {
+        "oj4X2MYRgm5gUKYT": {
+          "name": "エンタングリング・ロープス/Entangling Ropes",
+          "description": "<p><strong>トリガー</strong>2体のクリーチャーが廊下に入るか、廊下で自身のターンを終了する</p>\n<hr />\n<p><strong>効果</strong>このトラップは、トリガーとなったクリーチャーに対して棘付きのロープの〈ストライク〉を行う。このトラップはマルチアタック・ペナルティを受けない。</p>"
+        },
+        "TfW9LKBoEvQYFHOu": {
+          "name": "棘付きのロープ/Barbed Rope",
+          "description": "<p>マルチアタック・ペナルティなし</p>"
+        },
+        "P4xO2tdYE2joExgv": {
+          "name": "グラスピング・ロープス/Grasping Ropes",
+          "description": "<p>ロープが対象の手足に巻き付く。対象は@Check[reflex|dc:25|options:inflicts:off-guard,inflicts:immobilized]セーヴを試みなければならない。</p><hr /><p><strong>成功</strong>対象は影響を受けない。</p>\n<p><strong>失敗</strong>対象は、ロープを切るか[[/act escape dc=25]]{〈エスケープ〉}を行うまで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、対象は@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}にもなる。</p>"
+        }
+      }
+    },
+    "Krashk": {
+      "name": "クラシュク/Krashk",
+      "items": {
+        "8VpTdYYk8B0o5avI": {
+          "name": "ディバイン準備呪文/Divine Prepared Spells"
+        },
+        "Xpe7N3ipOgCz6Pv7": {
+          "name": "ヴァンパイアリック・タッチ/Vampiric Touch",
+          "description": "<p>あなたの接触は対象から生命力を吸い取り、自身を強化する。あなたは対象に6d6の虚無ダメージを与える。あなたは、対象が受けた（耐性などを適用した後の）虚無ダメージの半分に等しい一時的ヒットポイントを得る。1分経過後、残っている一時的ヒットポイントはすべて失われる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ヴァンパイアリック・フィースト"
+        },
+        "IGENRSu9ve2EVKlR": {
+          "name": "闇/Darkness",
+          "description": "<p>あなたは闇の帳を作り出し、範囲内に光が入り込むことや、範囲内から光が放たれることを防ぐ。光は範囲に入らず、松明やランタンなどの魔法でない光源は、その光の半径が闇の外まで及ぶ場合であっても、範囲内にある間は光を一切放たない。これは、あなたのダークネス呪文のランク以下の魔法の光も抑止する。光は通り抜けることができないため、範囲内のクリーチャーは外を見ることができない。外からは、完全な闇の球体に見える。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>暗視を持つクリーチャーでさえ（グレーター暗視を持つものを除く）、この闇を透かして見ることはほとんどできない。それらのクリーチャーは、この闇を透かして見える対象を@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態として扱う。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "闇"
+        },
+        "bTa543VyXJenJeZc": {
+          "name": "スピリチュアル・ウェポン/Spiritual Weapon",
+          "description": "<p>純粋な魔法の力でできた武器が実体化し、射程内のあなたが指定した敵を攻撃する。この武器は幽霊のような外見をしており、クラブ、ダガー、またはあなたの神格の好む武器として現れる。</p>\n<p>あなたがこの呪文を発動したとき、武器は射程内のあなたが選んだ敵の隣に出現し、それに対して〈ストライク〉を行う。あなたが〈呪文の維持〉を行うたびに、武器を（必要であれば）射程内の新たな対象へ移動させ、それに対して〈ストライク〉を行うことができる。このスピリチュアル・ウェポンはあなたのマルチアタック・ペナルティを使用し、またそれに寄与する。</p>\n<p>この武器の〈ストライク〉は近接呪文攻撃である。外見にかかわらず、この武器は2d8のフォースダメージを与える。あなたはフォースダメージの代わりに、その武器が通常与える種類のダメージ（またはバーサタイル武器が持つ利用可能なダメージ種別のいずれか）を与えることができる。武器の他の能力値やトレイトは適用されず、遠隔武器であっても隣接するクリーチャーのみを攻撃する。呪文攻撃を行うにもかかわらず、スピリチュアル・ウェポンはトリガー、耐性などの目的においては武器として扱われる。</p>\n<p>この武器は空間を占有せず、挟撃を付与せず、クリーチャーが持つ他のいかなる属性も持たない。この武器は自身の〈ストライク〉以外の攻撃を行うことはできず、武器に影響を与える特技や呪文はこの武器には適用されない。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>この武器のダメージは1d8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "スピリチュアル・ウェポン"
+        },
+        "67aZ37gwTqqAwMuO": {
+          "name": "コマンド/Command",
+          "description": "<p>あなたは、無視しがたい命令を叫ぶ。あなたは対象に、自分に近づく、逃げる（@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走状態}であるかのように）、持っているものを手放す、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}になる、またはその場に立っているよう命令できる。対象は、あなたの命令に従うまで、〈待機する〉を行うことも、リアクションを行うこともできない。効果は、対象の意志セーヴによって決まる。</p>\n<hr /><p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは次の自身のターンの最初のアクションとして、1アクションを使用し、あなたの命令どおりに行動しなければならない。</p>\n<p><strong>クリティカル失敗</strong>対象は次の自身のターンのすべてのアクションを使用し、あなたの命令に従わなければならない。</p>\n<hr /><p><strong>高位化 (5th)</strong>あなたは最大10体のクリーチャーを対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "命令"
+        },
+        "R70cDS8ViJbn93kI": {
+          "name": "デイズ/Daze",
+          "description": "<p>あなたは対象の精神を曇らせ、精神的な衝撃で朦朧とさせる。この衝撃は、あなたの呪文発動能力値修正値に等しい精神ダメージを与える。対象は基本意志セーヴを試みなければならない。対象がセーヴにクリティカル失敗した場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1状態}にもなる。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "デイズ"
+        },
+        "pA39Z01Yn6is3eGm": {
+          "name": "ディテクト・マジック/Detect Magic",
+          "description": "<p>あなたは魔法の存在を捉える波動を放つ。あなたは、魔法があるかないか以外の情報を得られない。あなたは、自分と味方の魔法のアイテムや持続中の呪文など、完全に把握している魔法を無視することを選択できる。</p>\n<p>あなたは、幻術魔法の効果のレベルがあなたのディテクト・マジック呪文のランクより低い場合にのみ、その魔法を探知する。ただし、幻術のオーラを持つが見た目が人を欺くものではないアイテム（インビジビリティ・ポーションなど）は、通常どおり探知される。</p>\n<hr />\n<p><strong>高位化（3rd）</strong>あなたは、この呪文が探知した射程内で最も高いレベルの効果の魔法の学派を知る。複数の効果が同じ強さである場合、あなたがどれを知るかはGMが決定する。</p>\n<p><strong>高位化（4th）</strong>3レベルと同様だが、あなたは最も高いレベルの魔法の発生源も特定する。不明瞭感覚の場合と同様に、あなたは正確な場所を知ることはないが、発生源を5フィートの立方体の範囲内（発生源がそれより大きい場合は、最も近いもの）に絞り込むことができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "〈ディテクト・マジック〉"
+        },
+        "tT45TJxmXMZP7yI4": {
+          "name": "恐怖/Fear",
+          "description": "<p>あなたは対象に恐怖を植え付ける。対象は意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたは最大5体のクリーチャーを対象にすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "恐怖"
+        },
+        "8nbR4oe97EolMhh9": {
+          "name": "ハーム/Harm",
+          "description": "<p>あなたは虚無エネルギーを放ち、生者に害を与えるか、アンデッドを癒す。対象が生きているクリーチャーである場合、あなたはそれに1d8の虚無ダメージを与え、それは基本頑健セーヴを行う。対象が協力的なアンデッドクリーチャーである場合、その分のヒットポイントを回復する。あなたが費やすアクションの数によって、この呪文を発動する際の対象、射程、範囲、その他のパラメーターが決まる。</p>\n<p><span class=\"action-glyph\">1</span> <strong>（動作）</strong>この呪文の射程は接触となる。</p>\n<p><span class=\"action-glyph\">2</span> <strong>（音声、動作）</strong>この呪文の射程は30フィートとなる。あなたがアンデッド・クリーチャーを癒す場合、回復するヒットポイントを8増加させる。</p>\n<p><span class=\"action-glyph\">3</span> <strong>（物質、音声、動作）</strong>あなたは30フィートの放射に虚無のエネルギーを拡散させる。これは、範囲内の生きているクリーチャーとアンデッド・クリーチャーすべてを対象とする。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>治癒量またはダメージが1d8増加し、2アクション版の追加の治癒量が8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ハーム"
+        },
+        "S5H5mDj7r51wQhzB": {
+          "name": "ライト/Light",
+          "description": "<p>その物体は光り、松明のように、20フィートの半径に明るい光を（さらにその先の20フィートに薄暗い光を）放つ。あなたが2つ目の物体にこの呪文を再び発動した場合、最初の物体にかかっているライト呪文は終了する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{呪文 効果: ライト}</p>\n<hr />\n<p><strong>高位化（4th）</strong>その物体は、60フィートの半径に明るい光を（さらにその先の60フィートに薄暗い光を）放つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "軽装"
+        },
+        "XRJVHGWoCXG1fDnk": {
+          "name": "マジック・ウェポン/Magic Weapon",
+          "description": "<p>武器は魔法とエネルギーできらめく。対象は+1ストライキングの武器となり、攻撃ロールに+1のアイテムボーナスを得て、武器ダメージ・ダイスの数が2つに増加する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.GnWkI3T3LYRlm3X8]{呪文 効果: ルーニック・ウェポン}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ルーニック・ウェポン"
+        },
+        "yyqjX3bzyoEpZaee": {
+          "name": "リード・オーラ/Read Aura",
+          "description": "<p>あなたは対象の物体に意識を集中し、心を開いて魔法のオーラを知覚する。発動が完了したとき、あなたはそのアイテムが魔法のものかどうかを知り、魔法のものである場合、あなたはその魔法の学派を知る。</p>\n<p>その物体が幻術である場合、あなたは、その効果のレベルがあなたのリード・オーラ呪文のランクより低い場合にのみ、それを探知する。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>最大10個の物体を対象とすることができる。</p>\n<p><strong>高位化 (6th)</strong>任意の数の物体を対象とすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "リード・オーラ"
+        },
+        "ivG1wtvgC6SHSkka": {
+          "name": "シジル/Sigil",
+          "description": "<p>あなたは、対象としたクリーチャーまたは物体に、約1平方インチの大きさの、あなた独自の魔法のシジルを害を与えずに付ける。この印は見えるものにも見えないものにもでき、あなたは〈扱う〉アクションを使用して対象に触れることで、一方の状態からもう一方の状態へ変えることができる。この印は、5分間の作業でこすり落とすか削り落とすことができる。印がクリーチャーに付いている場合、印は1週間かけて自然に消える。印が消えるまでの時間は、あなたの高位化したランクに応じて増加する。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>シジルは代わりに1ヶ月後に消える。</p>\n<p><strong>高位化 (5th)</strong>シジルは代わりに1年後に消える。</p>\n<p><strong>高位化 (7th)</strong>シジルは決して消えない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "シジル"
+        },
+        "dqxoqskVHMvIDTpe": {
+          "name": "ファルシオン/Falchion",
+          "description": "<p>この武器は、湾曲した刃を持つシミターの、より重い両手用バージョンである。刃の先端側に重心があるため、強力な斬撃武器となっている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ファルシオン"
+        },
+        "LluIjiTpvZ5t9yRk": {
+          "name": "スタッフ・オブ・コンジュレーション/Staff of Conjuration",
+          "description": "<p>このトネリコのスタッフは動物の飾りが施されている。これを構えている間、あなたは召喚術魔法を識別するための判定に+2の状況ボーナスを得る。</p>\n<p><strong>起動</strong>〈呪文の発動〉</p>\n<hr />\n<p><strong>効果</strong>あなたはスタッフからチャージを消費して、そのリストにある呪文を発動する。</p>\n<ul>\n<li><strong>キャントリップ</strong>@UUID[Compendium.pf2e.spells-srd.Item.uZK2BYzPnxUBnDjr]{タングル・ヴァイン}</li>\n<li><strong>1st</strong> @UUID[Compendium.pf2e.spells-srd.Item.lKcsmeOrgHtK4xQa]{サモン・コンストラクト}、@UUID[Compendium.pf2e.spells-srd.Item.xqmHD8JIjak15lRk]{ファンタズマル・ミニオン}</li>\n<li><strong>2nd</strong> @UUID[Compendium.pf2e.spells-srd.Item.9XHmC2JgTUIQ1CCm]{ミスト}、@UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{マーベラス・マウント}、@UUID[Compendium.pf2e.spells-srd.Item.lKcsmeOrgHtK4xQa]{サモン・コンストラクト}、@UUID[Compendium.pf2e.spells-srd.Item.lpT6LotUaQPfinjj]{サモン・エレメンタル}</li>\n</ul>\n<p><strong>製作必要条件</strong>リストされているすべての呪文の、リストされているすべてのレベルの呪文を1回分供給すること。</p>",
+          "rules": [
+            {
+              "label": "スタッフ・オブ・コンジュレーション（召喚術魔法の識別）"
+            }
+          ],
+          "_sourcePack": "equipment-srd"
+        },
+        "ndKyt9rtJFBQQLtZ": {
+          "name": "ハイド・アーマー/Hide Armor",
+          "description": "<p>この鎧は、毛皮や丈夫な革、ときに成形したボイルド・レザーを組み合わせ、その革の層によって身を守るが、そのかさばりのために着用者の速度が落ち、機動力も低下する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ハイド・アーマー"
+        },
+        "HLihtp5Ew2uQqkOI": {
+          "name": "聖印（木製）/Religious Symbol (Wooden)",
+          "description": "<p>この木または銀の品には、神格を表す図像があしらわれている。クレリックのような一部のディバイン呪文の使い手は、特定のアビリティを使用し、一部の呪文を発動するために、自身の神格の聖印をディバインの焦点として使用できる。聖印を使用するには、片手に持っていなければならない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "聖印（木製）"
+        },
+        "E0s2jeqU7yrIlbs6": {
+          "name": "ファルシオン/Falchion"
+        },
+        "U8p4b6jmLdTrDe4s": {
+          "name": "顎/Jaws"
+        },
+        "eKwU3JNxz5DedrUc": {
+          "name": "パック・アタック/Pack Attack",
+          "description": "<p>クラシュクは、自身の味方のうち少なくとも2体のリーチ内にいるクリーチャーに、追加で1d4のダメージを与える。</p>"
+        },
+        "dKMfAMjDZdmIHr7L": {
+          "name": "ラギッド・トラベル/Rugged Travel",
+          "description": "<p>クラシュクは、〈ステップ〉または〈ストライド〉を行うたびに、自身が入る最初の1マスの移動困難地形を無視する。</p>"
+        }
+      }
+    },
+    "Clockwork Dancers": {
+      "name": "クロックワーク・ダンサーズ/Clockwork Dancers",
+      "description": "<p>回転する刃を備えた数体のクロックワークの人型の像が、範囲中を動き回る。</p>",
+      "stealth": "<p>（エキスパート）</p>",
+      "disable": "<p>制御盤からクロックワークを停止させるための@Check[thievery|dc:25|traits:action:disable-a-device]（エキスパート）。トラップを停止させるには2回の成功が必要である。</p>",
+      "reset": "<p>このトラップは4ラウンド後に停止し、1分後に再設置される。</p>",
+      "routine": "<p>（1アクション）クロックワーク・ダンサーズは、舞台上の、柱から10フィート以内にいる各クリーチャーを対象として、回転する刃の〈ストライク〉を行う。</p>",
+      "items": {
+        "MCD0B0cSb8Ch2SKo": {
+          "name": "スプリング・アタック/Spring Attack",
+          "description": "<p><strong>トリガー</strong>クリーチャーが<strong>F2</strong>で自身のターンを終了する</p>\n<hr />\n<p><strong>効果</strong>クロックワークの像が柱から飛び出し、舞台上の者全員を回転する刃の〈ストライク〉で攻撃する。その後、このトラップはイニシアチブをロールする。</p>"
+        },
+        "V4iUIyuyHcob97ps": {
+          "name": "回転する刃/Spinning Blade"
+        }
+      }
+    },
+    "Sand Wolf": {
+      "name": "サンド・ウルフ/Sand Wolf",
+      "publicNotes": "<p>サンド・ウルフは、風の次元界へ漂ってくるか、風の次元界に作り出された、元素の地からなる砂の砂漠に棲むエレメンタル・クリーチャーである。時折、このクリーチャーは次元界の裂け目を通って入り込むか、物質界の元素使いによって召喚される。サンド・ウルフは、比較的高い知性、鋭い知覚、そして砂漠の地形の移りゆく砂に容易に溶け込んで自らを偽装する能力により、守護者として珍重されている。狡猾で俊敏なサンド・ウルフは、獲物がどれほど素早くても、待ち伏せしたクリーチャーを激しく追跡する。サンド・ウルフは、美しく、心に残る歌を歌う驚くべき能力も持ち、その音楽は、風の次元界に住むジンの間で高尚な娯楽とみなされている。多くのジンニの宰相や、同輩の注目を求める物質界の一部の支配者さえも、特別な催しや儀式で披露するために、このクリーチャーを少なくとも1体は雇っている。サンド・ウルフの言葉のない歌は、大地の強さと、それを浸食する風の力の両方を呼び起こす。</p>\n<h2>永遠の砂時計</h2>\n<p>地の次元界にある洞窟の奥深くに、小さな都市ほどの大きさの、巨大で破壊不可能に見える砂時計があり、その上部は何千体ものサンド・ウルフで満たされている。それぞれのサンド・ウルフは、下部への開口部に達すると砂に変わり、元の姿に戻ることなく、巨大な山となって積み重なっていく。誰がこの砂時計を作ったのか、あるいは置いたのか、サンド・ウルフがどのようにしてそこに来たのか、この砂時計が何かを計っているとすれば何を計っているのかは、はっきりしていない。砂が尽きたとき、サンド・ウルフが解き放たれて自由に暴れ回ると主張する者もいれば、この砂時計は時そのものの終わりまでを数えているのだと信じる者もいる。</p>",
+      "skillSpecialStealth": [
+        {
+          "base": 13,
+          "label": "砂漠で",
+          "predicate": [
+            "terrain:desert"
+          ]
+        }
+      ],
+      "items": {
+        "EiWfNYaOT81z5MOH": {
+          "name": "顎/Jaws"
+        },
+        "5g3dFwJlNyf7l5pp": {
+          "name": "サンド・ブラスト/Sand Blast"
+        },
+        "BINQnRb17qHO6cFr": {
+          "name": "振動感知30フィート/Tremorsense 30 feet",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "k4UJqygV0IIOz6gu": {
+          "name": "コラプス・イントゥ・サンド/Collapse Into Sand",
+          "description": "<p><strong>トリガー</strong>サンド・ウルフに攻撃が命中する</p>\n<hr />\n<p><strong>効果</strong>サンド・ウルフの体は崩れて砂の雲になる。サンド・ウルフはトリガーとなった攻撃からダメージを受けず、自身の耐性は8に増加する。サンド・ウルフは、移動または攻撃を行うことができるようになる前に、1アクションを費やして自身の体を元の姿に戻さなければならない。</p>"
+        },
+        "CSxBQgkOH3OC3Wpm": {
+          "name": "ウォーター・バルネラビリティ/Water Vulnerability",
+          "description": "<p>サンド・ウルフは、水のトレイトを持つ攻撃と効果から、追加で5のダメージを受ける。</p>"
+        },
+        "Qwa6uCGVwCVxgKZg": {
+          "name": "チョーキング・サンズ/Choking Sands",
+          "description": "<p>サンド・ウルフは体を失い、渦巻く砂の雲となる。サンド・ウルフは、占有されているスペースを自由に通り抜けて〈ストライド〉を行うことができる。それらのスペース内のクリーチャーは、@Damage[2d10[untyped]|options:area-damage]ダメージを受け、@Check[reflex|dc:19|options:damaging-effect,area-effect,inflicts:sickened]セーヴを試みなければならない。</p><hr /><p><strong>クリティカル成功</strong>対象はダメージを受けない。</p>\n<p><strong>成功</strong>対象は半分のダメージを受ける。</p>\n<p><strong>失敗</strong>対象は完全なダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、効果は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調3状態}に増加する。</p>"
+        },
+        "WkSKKlly7gJ0yJlm": {
+          "name": "ササレイティング・ソング/Susurrating Song",
+          "description": "<p>サンド・ウルフは、短く、魅惑的な歌を歌う。@Template[emanation|distance:30]{30フィート}以内の、サンド・ウルフではないクリーチャーは、@Check[will|dc:19|options:inflicts:stupefied,inflicts:slowed]セーヴを試みなければならない。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けず、24時間、さらなるササレイティング・ソングにさらされることに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1状態}となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様であり、対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}となる。</p>"
+        },
+        "MbyCGuh3pY2i7iG0": {
+          "name": "掴み/Grab",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Scrapborn": {
+      "name": "スクラップボーン/Scrapborn",
+      "publicNotes": "<p>魔法、錬金術、工学が交わる場所では、環境とそこに住む者に、しばしば予期せぬ副作用が生じる。スクラップボーンは、この奇妙な交わりから生まれることがある。たいていの場合、スクラップボーンは、無作為に組み立てられたかのような、さまざまながらくたの歩く山に見える。スクラップボーンの実際の体は、繊細で海綿のような緑色の皮膚を持つ、おぼろげに人型のものである。スクラップボーンは粘着物を分泌し、それによってごみを集め、身を守るために体に付けることができる。これらの廃材がやがて剥がれ落ちると、スクラップボーンはそれを付け直すか、何か新しいものに取り替える。その結果としてかさばった外見になるにもかかわらず、スクラップボーンは力強い泳ぎ手であり続け、水中でも敏捷さをほとんど失わない。スクラップボーンは中央集権的な社会を持たないが、生き残るために協力する小さな集団に集まることがある。多くの場合、これは、スクラップボーンが互いの恨みを糧とし、自らを狂乱へと駆り立てるにつれて、近くの集落に対する、激しさを増し続ける攻撃につながる。スクラップボーンは、自分が生き残る可能性を高められるように、しばしば高品質の鎧がある場所を最初に狙う。</p>\n<h2>騎士のふりをする者たち</h2>\n<p>一部のスクラップボーンは、粘つく皮膚に付ける鎧の部品やその他の小片を慎重に選ぶことに、多くの時間を費やす。そのようなスクラップボーンは、特定の色や素材を好み、それに応じて収集品を育て、時とともに統一感のある意匠を目指すことがある。非常に勤勉で忍耐強い、あるいは特に裕福なスクラップボーンは、この方法で鎧一式を作り上げることさえでき、騎士として通用することさえあるかもしれない。そのようなスクラップボーンは、都市や城を歩きながら、自分を疑うかもしれない者を、かさばる鎧姿を使って欺き、威圧する。</p>",
+      "skillSpecialStealth": [
+        {
+          "base": 15,
+          "label": "下水道と廃品置き場で",
+          "predicate": [
+            {
+              "or": [
+                "terrain:scrapyard",
+                "地形：下水道"
+              ]
+            }
+          ]
+        }
+      ],
+      "items": {
+        "VQJA1YBZSal2ryC7": {
+          "name": "爪/Claw"
+        },
+        "6Dw2y2wTjQtAwZrH": {
+          "name": "投げつけられた廃材/Thrown Scrap"
+        },
+        "uyPLq5ud3u2abZOm": {
+          "name": "サクリファイス・アーマー/Sacrifice Armor",
+          "description": "<p><strong>トリガー</strong>スクラップボーンが、物理ダメージを与える攻撃によってダメージを受ける</p>\n<hr />\n<p><strong>効果</strong>スクラップボーンは、自身の体に付いている廃材の1つにダメージを向けさせ、トリガーとなった攻撃に対する耐性15を得るが、自身のACは24時間、2低下する。この方法でスクラップボーンのACが16未満に減少することはない。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.1wCgwFLJByW8YKyM]{効果：サクリファイス・アーマー}</p>"
+        },
+        "NMF7f7BxrI9NQtIA": {
+          "name": "リビルド・アーマー/Rebuild Armor",
+          "description": "<p><strong>必要条件</strong>スクラップボーンの直前のアクションが、鎧を着用している対象に対する成功した爪の〈ストライク〉であり、その鎧が破損状態ではない</p>\n<hr />\n<p><strong>効果</strong>スクラップボーンは対象の鎧を引っ張り、引き裂く。対象は@Check[reflex|dc:20]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象の鎧は、その硬度を無視して@Damage[1d8[piercing]]ダメージを受ける。</p>\n<p><strong>失敗</strong>対象の鎧は、その硬度を無視する@Damage[2d8[piercing]]ダメージを受ける。これによって鎧が破損状態となった場合、スクラップボーンは、剥ぎ取った鎧の部品を自身の体に組み込み、自身のACを1増加させることができる（最大22）。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、ダメージの代わりに、対象の鎧は自動的にその破損値まで減少し、スクラップボーンは自身のACを2増加させる。</p>"
+        }
+      }
+    },
+    "The Enmity Cycle": {
+      "name": "ジ・エンミティ・サイクル/The Enmity Cycle",
+      "description": "<p>不協和な音楽、踊り、詩が組み合わさって、見知らぬ者に対する深い疑念と不信を作り上げる。</p>",
+      "stealth": "<p>（エキスパート）または@UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{ディテクト・マジック}</p>",
+      "disable": "<p>上演を打ち消すための@Check[performance|dc:26]、または霊的なエネルギーを阻害するための@Check[religion|dc:27]もしくは@Check[occultism|dc:27]。トラップを停止させるには、合計3回の成功が必要である。</p>",
+      "reset": "<p><em>ジ・エンミティ・サイクル</em>の新しい公演を手配しなければならない。この過程には通常、少なくとも1週間かかる。</p>",
+      "routine": "<p>（1アクション）上演は、その範囲内の者に敵意、不和、不信の種をまき続ける。その場にいる、ズリディ以外のすべてのクリーチャーは、@Check[will|dc:25|options:inflicts:frightened]セーヴを試みなければならない。</p><hr><p><strong>クリティカル成功</strong>対象は影響を受けず、1日間、この効果に対する完全耐性を得る。</p><p><strong>成功</strong>対象は2ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1状態}となる。</p><p><strong>失敗</strong>対象は1分間、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2状態}となり、この恐怖の源が自分の同胞の市民、特に自分の故郷以外の場所から来た者であると確信する。1週間の間、対象は、スーヴィアの他の都市から来た人々に対するすべての《交渉》スキル判定に-2のペナルティを受け、それらの都市のいずれかにいるときは常に、再び恐れている2状態となる。</p><p><strong>クリティカル失敗</strong>失敗と同様だが、対象は次の1週間、<em>ジ・エンミティ・サイクル</em>の運び手となる。対象は、自身がそれにさらされた都市以外の都市へ旅をし、思い出せる限り多くのアンバリトの台詞を朗唱するよう強いられる。その上演を聞くか目撃した者は、<em>ジ・エンミティ・サイクル</em>の公演に居合わせたかのように扱われるが、@Check[will|dc:23]セーヴを行う</p>",
+      "items": {
+        "Sx078ND9MugfxEIm": {
+          "name": "ディスコーダント・パフォーマンス/Discordant Performance",
+          "description": "<p><strong>トリガー</strong>ズリディが、エリア<strong>F2</strong>にいる間に、1アクションを費やして<em>ジ・エンミティ・サイクル</em>を起動する</p>\n<hr />\n<p><strong>効果</strong><strong>F2</strong>にいる、ズリディ以外のすべてのクリーチャーは、@Damage[(2d8+9)[mental]]ダメージ（@Check[will|dc:25|basic]セーヴ）を受ける。その後、このトラップはイニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Corrupted Draft": {
+      "name": "コラプテッド・ドラフト/Corrupted Draft",
+      "description": "<p>不協和な音楽、踊り、詩が組み合わさって、見知らぬ者に対する深い疑念と不信を作り上げる。</p>",
+      "stealth": "<p>（エキスパート）または@UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{ディテクト・マジック}</p>",
+      "disable": "<p>上演を打ち消すための@Check[performance|dc:28]、または霊的なエネルギーを阻害するための@Check[religion|dc:28]もしくは@Check[occultism|dc:28]。トラップを停止させるには、合計2回の成功が必要である。機械の頭は、インスパイアード・レシテーションを2回使用することで、自動的にトラップを停止させることができる。</p>",
+      "reset": "<p>このハザードは、エリア<strong>E3</strong>に意識のあるクリーチャーがいないときに止まり、1分後に再設置される。</p>",
+      "routine": "<p>（1アクション；情動、恐怖、精神、オカルト）こだまは反響し続け、範囲内の者を引き裂き、他者への不信で満たす。範囲内のすべてのクリーチャーは@Damage[(2d10+11)[mental]|options:area-damage]ダメージを受け、@Check[will|dc:28|traits:emotion,fear,mental,occult|options:area-effect,damaging-effect,inflicts:sickened]セーヴを試みなければならない。</p><hr><p><strong>クリティカル成功</strong>対象は影響を受けず、1分間、この効果に対する完全耐性を得る。</p><p><strong>成功</strong>対象は半分のダメージを受ける。</p><p><strong>失敗</strong>対象は完全なダメージを受け、不信と不安の感情によって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}となる。</p><p><strong>クリティカル失敗</strong>対象は2倍のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2状態}となる。</p>",
+      "items": {
+        "mPAzQkbngGpRu3L1": {
+          "name": "シックニング・パフォーマンス/Sickening Performance",
+          "description": "<p><strong>トリガー</strong>2体以上のキャラクターがエリア<strong>E3</strong>に入り、何らかの音を立てる</p>\n<hr />\n<p><strong>効果</strong>音または話し声が増幅され、ゆがめられて、恐ろしい金切り声の叫びになる。範囲内のすべてのクリーチャーは@Damage[(2d10+11)[mental]]ダメージ（@Check[will|dc:28|basic]セーヴ）を受ける。その後、このトラップはイニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Vulpinal Twin": {
+      "name": "ヴァルピナルの双子/Vulpinal Twin",
+      "blurb": "変種のヴァルピナル",
+      "items": {
+        "goZfV30oUhQQOMzj": {
+          "name": "ディバイン生得呪文/Divine Innate Spells"
+        },
+        "XFny5zaIcxOklLoH": {
+          "name": "チャンピオン・フォーカス呪文/Champion Focus Spells"
+        },
+        "zT2X2SAyoAb6SNY0": {
+          "name": "タングズ（常時）/Tongues (Constant)",
+          "description": "<p>対象は言語にかかわらずすべての言葉を理解でき、他のクリーチャーの言語を話すこともできる。さまざまなクリーチャーが混在する集団の中にいる場合、対象は話すたびにクリーチャーを1体選び、そのクリーチャーが理解する言語で話すことができる。対象がそれを何語か知らなくてもよい。</p>\n<hr />\n<p><strong>高位化 (7th)</strong>持続時間は8時間となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "トゥルースピーチ"
+        },
+        "rMO2LkDgd3DoRYOm": {
+          "name": "ディメンション・ドア/Dimension Door",
+          "description": "<p>あなたは、通常の空間を迂回する扉を開き、自分自身と、自分が着用しているアイテムおよび持っているアイテムを、自分の現在のスペースから、射程内の見ることができる空いたスペースへ瞬時に移動させる。これによって他のクリーチャーもあなたと一緒に移動することになる場合、たとえあなたがそのクリーチャーを異次元の容器に入れて運んでいるとしても、この呪文は失われる。</p>\n<hr />\n<p><strong>高位化（5th）</strong>射程は1マイルに増加する。あなたが過去に目的地へ行ったことがあり、あなたから見た目的地の相対的な位置と距離を知っている限り、あなたは目的地を見ることができる必要はない。あなたは1時間、一時的な完全耐性を得る。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "トランスロケート"
+        },
+        "ua5zc2wcPQasXFns": {
+          "name": "ディバイン・ラス/Divine Wrath",
+          "description": "<p>あなたは神の怒りを敵に向けて放つ。あなたは頑健セーヴの結果に応じて、範囲内の敵に4d10のスピリットダメージを与える。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは完全なダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは完全なダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。そのクリーチャーは不調状態である間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態でもある。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d10増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ディバイン・ラス"
+        },
+        "QyX6TVBVz9KtkUu0": {
+          "name": "アゴナイジング・ディスペア/Agonizing Despair",
+          "description": "<p>対象の心は恐怖の深い井戸へと転がり落ち、心の奥底に根ざした恐れに、苦痛を感じるほど強く囚われる。対象は@Damage[4d6[mental]]ダメージを受け、意志セーヴィング・スローを行う。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は半分のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は完全なダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は2倍のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>\n<hr />\n<p><strong>高位化（+1）</strong>ダメージを@Damage[2d6[mental]]増加させる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "アゴナイジング・ディスペア"
+        },
+        "HGmZX99yyEedZUpw": {
+          "name": "ブラインドネス/Blindness",
+          "description": "<p>あなたは対象を盲目状態にする。効果は対象の頑健セーヴによって決まる。その後、対象は1分間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n<p><strong>失敗</strong>対象は1分間、盲目状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は永続的に盲目状態となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ブラインドネス"
+        },
+        "8XT4jHAwVhHhZl7q": {
+          "name": "デフネス/Deafness",
+          "description": "<p>対象は聴覚を失う。対象は頑健セーヴを行わなければならない。その後、対象は1分間、その効果に対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態に1ラウンドの間なる。</p>\n<p><strong>失敗</strong>対象は聴覚喪失状態に10分の間なる。</p>\n<p><strong>クリティカル失敗</strong>対象は永続的に聴覚喪失状態となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "デフネス"
+        },
+        "fXt0yd6ktNmXBaqu": {
+          "name": "インビジビリティ（回数無制限）（自分自身のみ）/Invisibility (At Will) (Self Only)",
+          "description": "<p>幻影に包まれ、対象は@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視状態}となる。これにより、対象はすべてのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知状態}となるが、それらのクリーチャーは対象を見つけようと試みることができ、対象を代わりに自分に対して@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている状態}にすることができる。対象が敵対行動を使用した場合、その敵対行動が完了した後にこの呪文は終了する。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>この呪文は1分持続するが、対象が敵対行動を行っても終了しない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インヴィジビリティ"
+        },
+        "Xtsp6Jvr4Hb1fzjb": {
+          "name": "サウンド・バースト/Sound Burst",
+          "description": "<p>耳障りな騒音が炸裂し、2d10音波ダメージを与える。各クリーチャーは頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは完全なダメージを受けるし、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる（期間は1ラウンド）。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受け、1分間、聴覚喪失状態となり、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1状態}となる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d10増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ノイズ・ブラスト"
+        },
+        "TFfCLY3ncKfL4GFE": {
+          "name": "スピーク・ウィズ・アニマルズ（常時）/Speak with Animals (Constant)",
+          "description": "<p>あなたは動物に質問し、答えを得て、動物に対して《交渉》スキルを使用することができる。この呪文によって、動物の態度を友好的にすることはない。狡猾な動物は簡潔で話をはぐらかすことが多く、知能の低いものはしばしば愚かなことを口にする。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "スピーク・ウィズ・アニマルズ"
+        },
+        "54fksB6rqAuZumrD": {
+          "name": "ディテクト・アラインメント（善のみ）（回数無制限）/Detect Alignment (Good Only) (At Will)",
+          "description": "<p>属性を帯びたオーラを感知すると、あなたの目は光る。混沌、悪、善、または秩序を選択する。あなたはその属性のオーラを探知する。あなたは、あるかないか以外の情報を得られない。あなたは、その属性を持つと自分が把握しているクリーチャーまたは効果を探知しないことを選択できる。</p>\n<p>ディバイン呪文の使い手、アンデッド、またはアウタースフィアの存在でない限り、属性のオーラを持つのは6レベル以上のクリーチャーだけである。</p>\n<hr />\n<p><strong>高位化（2nd）</strong>あなたは、各オーラの位置と強さを知る。</p>",
+          "_sourcePack": "spells-srd"
+        },
+        "EFLpsBB9MlbLPXvy": {
+          "name": "タッチ・オブ・コラプション/Touch of Corruption",
+          "description": "<p>あなたは対象に虚無のエネルギーを注ぎ込む。対象が生きている場合、これは1d6の虚無ダメージ（基本頑健セーヴ）を与える。セーヴに失敗した場合、対象は1ラウンドの間、ACに-2のステータスペナルティも受ける。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.GhNVAYtoF5hK3AlD]{呪文効果：タッチ・オブ・コラプション}</p>\n<p>対象が同意するアンデッド・クリーチャーの場合、代わりに対象は6ヒットポイントを回復し、あなた自身がアンデッドの対象である場合、あなたは1ラウンドの間、ダメージロールに+2のステータスボーナスも得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.GhNVAYtoF5hK3AlD]{呪文効果：タッチ・オブ・コラプション（治癒）}</p>\n<hr />\n<p><strong>高位化（+1）</strong>生きているクリーチャーに与えるダメージを1d6増加させるか、アンデッドが回復するヒットポイントを6増加させる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "タッチ・オブ・ザ・ボイド"
+        },
+        "VSVr10hi6oNLqKAw": {
+          "name": "楽器（携帯型）/Musical Instrument (Handheld)",
+          "description": "<p>手持ち楽器には、バグパイプ、小型のチャイム、小型のドラム、フィドルやヴィオール、フルートやリコーダー、小型のハープ、リュート、トランペット、および同程度のサイズの楽器が含まれる。GMは、特に大きな手持ち楽器（チューバなど）は、より大きなバルクを持つと裁定するかもしれない。大型ドラム、チャイム一式、鍵盤楽器などの重い楽器は携行性が低く、一般的に演奏中は据え置く必要がある。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "楽器（携帯型）"
+        },
+        "MYkjO6RpnPJnSkIl": {
+          "name": "顎/Jaws"
+        },
+        "RLb0ZTw2qZPk6632": {
+          "name": "爪/Claw"
+        },
+        "9lwUFHn5fGEZ1bha": {
+          "name": "コンスタント・スペルズ/Constant Spells",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "kpbrWPglhL7JPNCJ": {
+          "name": "フォクシズ・カニング/Fox's Cunning",
+          "description": "<p>ヴァルピナルの中心となる価値は狡猾さである。ヴァルピナルは、広範な旅で得た知識と物語を、ほとんどどのような状況にも瞬時に当てはめることができる。自身のターンに他のアクションを費やす前に、ヴァルピナルはフリーアクションとして@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{〈思い出す〉}を行うことができる。</p>"
+        },
+        "leYdA2DMrvlgvy19": {
+          "name": "ニルヴァーナ《専門知識》/Nirvana Lore"
+        }
+      }
+    },
+    "Usij Cultist": {
+      "name": "ウシジの狂信者/Usij Cultist",
+      "items": {
+        "PqZ5SEOQKojUEMSn": {
+          "name": "シミター/Scimitar",
+          "description": "<p>この片手用の曲刀は片刃になっている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "シミター"
+        },
+        "dRqEr6ASd9zLYSXT": {
+          "name": "ウィップ/Whip",
+          "description": "<p>この厚い革の長い紐は、多くの場合編み込まれており、遠距離から痛みを伴うが非致死的な斬撃を与える。通常、特徴的な破裂音を伴う。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ウィップ"
+        },
+        "GoS1KaD18NCwqAIM": {
+          "name": "レザー・アーマー/Leather Armor",
+          "description": "<p>柔軟な煮込み革と成形された煮込み革を組み合わせたこの種の鎧は、最大の可動性を保ちながら一定の防護を提供する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "レザー・アーマー"
+        },
+        "AjA8NquthUNOI7wa": {
+          "name": "アーリマンの聖印/Religious Symbol of Ahriman",
+          "description": "<p>この木または銀の品には、神格を表す図像があしらわれている。クレリックのような一部のディバイン呪文の使い手は、特定のアビリティを使用し、一部の呪文を発動するために、自身の神格の聖印をディバインの焦点として使用できる。聖印を使用するには、片手に持っていなければならない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "聖印（木製）"
+        },
+        "RfQ92lJeVbJ6OXDs": {
+          "name": "シミター/Scimitar"
+        },
+        "OFLLirqKTnoPcrbj": {
+          "name": "ウィップ/Whip"
+        },
+        "g6fEsZWFGgN3qMQy": {
+          "name": "トリッピング・ウィップ/Tripping Whip",
+          "description": "<p><strong>必要条件</strong>ウシジの狂信者が、手にウィップを持っている</p>\n<p><strong>トリガー</strong>クリーチャーが、ウシジの狂信者のリーチ内のマスから出る</p>\n<hr />\n<p><strong>効果</strong>ウシジの狂信者は、自身のウィップを使って、トリガーとなったクリーチャーに対して@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{〈足払い〉}を試みる。</p>"
+        }
+      }
+    },
+    "Seddek": {
+      "name": "セデク/Seddek",
+      "blurb": "男性のジャンニの用心棒",
+      "items": {
+        "Z6mATQ2SImcEU3oC": {
+          "name": "アーケイン生得呪文/Arcane Innate Spells"
+        },
+        "1Z63U5zjQKyB6fLu": {
+          "name": "プレーン・シフト（アストラル界、元素の次元界、または物質界へのみ）/Plane Shift (to Astral Plane, Elemental Planes, or Material Plane only)",
+          "description": "<p>あなたと味方は、存在の次元界の間の障壁を越える。対象は、火の次元界、ネザーワールド、アウターリフトなど、別の次元界へ移動する。あなたは、目的地の次元界についての具体的な知識を持っていなければならず、その次元界の素材から作られた魔法の音叉を、この呪文の焦点具として使用しなければならない。ほとんどの主要な次元界の音叉は、プレーン・シフト呪文と同様にアンコモンだが、より知られていない次元界や半次元界の音叉は、レアであることが多い。この呪文は非常に不正確であり、あなたは、（あなたが選択する）対象のうち1体が前回その次元界へ移動したときに最後にいた場所から1d20x25マイル離れた場所に現れる。すべての対象にとって特定の次元界への初めての移動である場合、あなたはその次元界の無作為な場所に現れる。プレーン・シフトは帰還の手段を提供しないが、酌量すべき事情がない限り、プレーン・シフトを再び発動することで、あなたは前の次元界に戻ることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インタープレーナー・テレポート"
+        },
+        "5HdXAdrzpuR602Mz": {
+          "name": "クリエイト・フード/Create Food",
+          "description": "<p>あなたは、中型クリーチャー6体の1日分の食事に十分な食べ物を作り出す。この食べ物は味気なく、食欲をそそらないが、栄養はある。1日が経過した時点で誰もその食べ物を食べていなければ、その食べ物は腐敗して食べられなくなる。ほとんどの小型クリーチャーが食べる量は、中型クリーチャーの4分の1である（ほとんどの超小型クリーチャーは16分の1）。ほとんどの大型クリーチャーが食べる量は、中型クリーチャーの10倍である（超大型クリーチャーは100倍となり、以降も同様に増える）。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>あなたは中型クリーチャー12体を養うことができる。</p>\n<p><strong>高位化 (6th)</strong>あなたは中型クリーチャー50体を養うことができる。</p>\n<p><strong>高位化 (8th)</strong>あなたは中型クリーチャー200体を養うことができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "クリエイト・フード"
+        },
+        "i4FWr49lA90eCChw": {
+          "name": "インビジビリティ/Invisibility",
+          "description": "<p>幻影に包まれ、対象は@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視状態}となる。これにより、対象はすべてのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知状態}となるが、それらのクリーチャーは対象を見つけようと試みることができ、対象を代わりに自分に対して@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている状態}にすることができる。対象が敵対行動を使用した場合、その敵対行動が完了した後にこの呪文は終了する。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>この呪文は1分持続するが、対象が敵対行動を行っても終了しない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インヴィジビリティ"
+        },
+        "RZeIyBLFZinceItC": {
+          "name": "スピーク・ウィズ・アニマルズ/Speak with Animals",
+          "description": "<p>あなたは動物に質問し、答えを得て、動物に対して《交渉》スキルを使用することができる。この呪文によって、動物の態度を友好的にすることはない。狡猾な動物は簡潔で話をはぐらかすことが多く、知能の低いものはしばしば愚かなことを口にする。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "スピーク・ウィズ・アニマルズ"
+        },
+        "qhTBQ6AIPUU0zUgr": {
+          "name": "クリエイト・ウォーター/Create Water",
+          "description": "<p>あなたが両手を椀状に合わせると、そこから水が流れ出す。あなたは2ガロンの水を作り出す。誰もその水を飲まなければ、その水は1日後に蒸発する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "クリエイト・ウォーター"
+        },
+        "OLv9lvlpOukmIaJt": {
+          "name": "コンポジット・ショートボウ/Composite Shortbow",
+          "description": "<p>このショートボウは、角・木材・腱を貼り合わせて作られており、より強く引くことができるため、矢の威力も高い。その携帯性と威力は騎乗弓使いに好まれている。ある能力がショートボウに限定されている場合、特記がない限りコンポジット・ショートボウにも適用される。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "コンポジット・ショートボウ"
+        },
+        "aeuDm6iLFWOe0PDf": {
+          "name": "シミター/Scimitar",
+          "description": "<p>この片手用の曲刀は片刃になっている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "シミター"
+        },
+        "K1xxTPaGxgn26xVn": {
+          "name": "マーダラーズ・ノット/Murderer's Knot",
+          "description": "<p><strong>使用法</strong>武器に装着する</p>\n<p><strong>起動</strong> <span class=\"action-glyph\">F</span> 命令</p>\n<p><strong>トリガー</strong>あなたが、装着した武器を使用した〈ストライク〉で、無防備状態のクリーチャーにダメージを与える</p>\n<p><strong>必要条件</strong>あなたは装着した武器にエキスパートである</p>\n<p>この黒い革の紐は、武器が収納されているときは、武器を抜けないように留める結び目に見えるように結ばれているが、武器を抜く妨げにはならない。あなたがこの結び目を起動すると、あなたがダメージを与えたクリーチャーは@Damage[1d6[bleed]]を受ける。</p>\n<p>もしあなたが@UUID[Compendium.pf2e.feats-srd.Item.5Jc2ySGLVi053qpz]{ツイスト・ザ・ナイフ}の特技を持っているなら、このタリスマンは代わりに、あなたのスニーク・アタックダメージに等しい継続出血ダメージを与える。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "マーダラーズ・ノット"
+        },
+        "wnMXovcrt1MnI9ZE": {
+          "name": "アローズ/Arrows",
+          "description": "<p>これらは弓で使用する弾である。矢の軸は木でできている。一端に矢羽が付いて飛行が安定し、反対側に金属製の頭が付いている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "矢"
+        },
+        "9vq43VZaedYDQcDg": {
+          "name": "シミター/Scimitar"
+        },
+        "Crs2IbTJDC4SgSNC": {
+          "name": "拳/Fist"
+        },
+        "zwIIXTWKiWxc0HQI": {
+          "name": "コンポジット・ショートボウ/Composite Shortbow"
+        },
+        "Uh6PzrwRpiHFbs57": {
+          "name": "エレメンタル・エンデュアランス/Elemental Endurance",
+          "description": "<p>ジャンニは、どの元素の次元界でも最大48時間生き延びることができ、その後は、そこを離れるか死ぬまで、1時間ごとに@Damage[1[untyped]]ダメージを受ける。</p>"
+        },
+        "ExArN3kiUKJOadE8": {
+          "name": "チェンジ・サイズ/Change Size",
+          "description": "<p><strong>使用制限</strong>1日1回</p>\n<hr />\n<p><strong>効果</strong>ジャンニは、クリーチャー1体のサイズを変える。これは4ランクの@UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]{エンラージ}または@UUID[Compendium.pf2e.spells-srd.Item.PjhUmyKnq6K5uDby]{シュリンク}呪文として機能するが、同意しないクリーチャーを対象とすることができる（@Check[fortitude|dc:24]セーヴで無効）。</p>"
+        }
+      }
+    },
+    "Deadly Workshop": {
+      "name": "デッドリー・ワークショップ/Deadly Workshop",
+      "description": "<p>刃の付いた揺れる鎖が、工房全体を薙ぎ払う。</p>",
+      "hp": "鎖を破壊し、トラップを停止させるため",
+      "hpDetails": "鎖を破壊し、トラップを停止させるため",
+      "stealth": "<p>（エキスパート）鎖に埋め込まれた刃と、それらをつなぐ複雑な滑車の仕組みに気づくため</p>",
+      "disable": "<p>高くなった台の上の制御盤に対する@Check[thievery|dc:20|traits:action:disable-a-device]（エキスパート）は、トラップを停止させる。</p>",
+      "reset": "<p>このトラップは1分後に無効化されリセットされる。</p>",
+      "routine": "<p>（1アクション）このトラップは、1アクションとして、工房内のすべてのクリーチャーに対して切り裂く刃1つを振るう。切り裂く鎖の数があまりに多いため、工房全体は移動困難地形として扱われる。このトラップはマルチアタック・ペナルティを受けない。</p>",
+      "items": {
+        "vKCIt7XaOuoahYj4": {
+          "name": "スウィンギング・ブレーズ/Swinging Blades",
+          "description": "<p><strong>トリガー</strong>2体以上のクリーチャーが工房に入るか、工房で自身のターンを終了する</p>\n<hr />\n<p><strong>効果</strong>このトラップは、トリガーとなったクリーチャーに対して切り裂く刃の〈ストライク〉を行い、その後、イニシアチブをロールする。</p>"
+        },
+        "0c0oBsEpkYrULGK2": {
+          "name": "切り裂く刃/Slashing Blade",
+          "description": "<p>マルチアタック・ペナルティなし</p>"
+        }
+      }
+    },
+    "Amar": {
+      "name": "アマル/Amar",
+      "items": {
+        "pd4JmNbUqn9kvqRy": {
+          "name": "オカルト任意発動呪文/Occult Spontaneous Spells"
+        },
+        "ppAVJDlqtzoGMSm8": {
+          "name": "アゴナイジング・ディスペア/Agonizing Despair",
+          "description": "<p>対象の心は恐怖の深い井戸へと転がり落ち、心の奥底に根ざした恐れに、苦痛を感じるほど強く囚われる。対象は@Damage[4d6[mental]]ダメージを受け、意志セーヴィング・スローを行う。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は半分のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は完全なダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は2倍のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>\n<hr />\n<p><strong>高位化（+1）</strong>ダメージを@Damage[2d6[mental]]増加させる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "アゴナイジング・ディスペア"
+        },
+        "yD5PDpiaEN0v72eE": {
+          "name": "ロアリング・アプローズ/Roaring Applause",
+          "description": "<p>あなたの華やかな見せ場は、観客に非常に強い感情を呼び起こし、あなたは歓声と拍手を引き起こす。この呪文の対象は、あなたを見るか、聞くか、またはその他の方法であなたを理解できなければならない。対象は意志セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象はあなたの見せ物に軽く気を散らされ、完全に手がふさがっていない間、拍手する。対象はリアクションを使用できない。</p>\n<p><strong>失敗</strong>対象はあまりに熱烈にあなたに拍手するため、リアクションを使用できず、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。拍手は非常に大がかりなため、手作業のトレイトを持つ。これは対象のターンの開始時に、手作業のトレイトに基づくリアクションを誘発する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、さらに対象は、あなたへの熱烈な拍手に夢中になるあまり、あなたに@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた}状態となる。</p>\n<hr />\n<p><strong>高位化 (6th)</strong>最大10体のクリーチャーを対象とすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ロアリング・アプローズ"
+        },
+        "PRjv3JlcXbj9IfAx": {
+          "name": "スロウ/Slow",
+          "description": "<p>あなたは対象の周囲の時間の流れを引き延ばし、対象の行動を遅くする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p><strong>失敗</strong>対象は1分間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は1分間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる。</p>\n<hr />\n<p><strong>高位化 (6th)</strong>最大10体のクリーチャーを対象とすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "スロウ"
+        },
+        "pgwpEEWJlZoucvhJ": {
+          "name": "ディスペル・マジック/Dispel Magic",
+          "description": "<p>あなたは呪文や効果を生み出す魔法を解きほぐす。対象に対して打ち消し判定を行う。あなたが魔法のアイテムの打ち消しに成功した場合、そのアイテムは10分間、同じ種類の通常のアイテムとなる。これによって、そのアイテムの非魔法的な性質が変わることはない。対象がアーティファクトやそれに類するアイテムである場合、あなたは自動的に失敗する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ディスペル・マジック"
+        },
+        "SpdAgEvjKEAHNnQL": {
+          "name": "フォールス・ライフ/False Life",
+          "description": "<p>あなたは死霊術のエネルギーから生命力の蓄えを作り出し、6+あなたの呪文発動能力値修正値に等しい数の一時的ヒットポイントを得る。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>一時的ヒットポイントが3増加する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.PANUWN5xXC20WBg2]{呪文効果：フォールス・ライフ}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "フォールス・バイタリティ"
+        },
+        "fWNJs5QjVlFTbIqt": {
+          "name": "ミラー・イメージ/Mirror Image",
+          "description": "<p>あなたの3体の幻像があなたのスペースを取り巻き、あなたを攻撃する者の攻撃を、あなたの代わりに幻像の1体に命中させることがある。あなたに命中するはずの攻撃はすべて、一定の確率であなたの代わりに幻像の1体に命中する。3体の幻像がすべて残っている場合、あなたに命中する確率は4分の1となる（[[/r 1d4 #Mirror Image]]で1）。2体の幻像が残っている場合、あなたに命中する確率は3分の1となる（[[/r 1d6 #Mirror Image]]で1–2）。幻像が1体だけの場合、その確率は2分の1となる（[[/r 1d6 #Mirror Image]]で1–3）。</p>\n<p>幻像に攻撃が命中すると、その幻像は破壊される。攻撃ロールがあなたのACに命中しなかったものの、クリティカル失敗ではなかった場合、その攻撃は幻像を1体破壊するが、追加の効果は生じない（通常なら失敗時にも効果を及ぼす攻撃であっても同様）。攻撃ロールがクリティカル成功となり、幻像の1体に命中するはずの場合、幻像の1体が破壊され、その攻撃ロールはあなたに対する成功となる。すべての幻像が破壊されると、この呪文は終了する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.0PO5mFRhh9HxGAtv]{呪文効果：ミラー・イメージ}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ミラー・イメージ"
+        },
+        "hGohd1y7hpzXwhbS": {
+          "name": "バイティング・ワーズ/Biting Words",
+          "description": "<p>あなたは声に魔法を織り交ぜ、あなたの挑発や嘲りによってあなたの敵を物理的に傷つける。あなたはこの呪文の発動を終えたときに1回、言葉で攻撃できる。また、あなたはそれ以降のあなたの各ターンに1回、1アクションを行うことでこの攻撃を繰り返すことができる。このアクションは攻撃、精神集中、言語依存のトレイトを持つ。あなたが合計3回目の攻撃を行った後、この呪文は終了する。</p>\n<p>あなたがバイティング・ワーズで攻撃するとき、30フィート以内のクリーチャー1体に対して遠隔呪文攻撃ロールを行う。あなたが命中させた場合は2d6の音波ダメージを、クリティカルヒットの場合はその2倍のダメージを与える。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "バイティング・ワーズ"
+        },
+        "gkzdzAJiRSITas2O": {
+          "name": "ブルホーン/Bullhorn",
+          "description": "<p>あなたは声を増幅し、遠くからでもあなたの声が容易に聞こえるほど大きくする。持続時間中、あなたの声は500フィート以内のすべての聞き手に、大きく明瞭に聞こえる。通常なら声をかき消すような周囲の騒音があっても同様である。音量が大きくても、これによってあなたの声が耳障りになったり、気を散らしたりすることはない。これはほかの聴覚効果や言語依存効果の射程や範囲を増加させず、壁や扉などの物理的な障壁は、通常どおりあなたの声を遮ったり弱めたりする。</p>\n<p>あなたの大きな声は、他者に〈強要する〉を行うことを容易にし、その音響は、大きな会場で〈芸をする〉を行う助けとなる。あなたは、〈強要する〉ための判定と、大きな会場で〈芸をする〉ための聴覚に関わる《芸能》判定に+1のステータスボーナスを得る。あなたはこの呪文を〈解除〉できる。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.9yzlmYUdvdQshTDF]{呪文効果：ブルホーン}</p>\n<hr />\n<p><strong>高位化 (5th)</strong>あなたの声は、最大1,200フィート離れた場所まで明瞭に聞こえる。</p>\n<p><strong>高位化 (7th)</strong>あなたの声は、最大1マイル離れた場所まで明瞭に聞こえる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ブルホーン"
+        },
+        "f0wtKLc8lL78Ul29": {
+          "name": "チャーム/Charm",
+          "description": "<p>対象にとって、あなたの言葉は蜜のように甘く、あなたの顔は夢のような霞に包まれているように見える。対象は意志セーヴを行わなければならない。あなたまたはあなたの味方が最近、対象を脅したり、対象に対して敵対行動を使用したりしていた場合、対象はこのセーヴに+4の状況ボーナスを得る。</p>\n<p>あなたはこの呪文を〈解除〉できる。あなたが対象に対して敵対行動を使用すると、この呪文は終了する。この呪文が終了しても、対象は、自分とあなたとの友情や、あなたに説得されて取った行動が自分の想定と食い違わない限り、必ずしも自分が魅了されていたとは気づかない。そのため、あなたは魔法を使わない手段で対象を説得し、引き続きあなたの友人でいてもらえる可能性がある。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、あなたが魅了しようとしたことに気づく。</p>\n<p><strong>成功</strong>対象は効果を受けないが、その呪文を識別しない限り、あなたの呪文は魅了ではなく無害なものだったと考える。</p>\n<p><strong>失敗</strong>あなたに対する対象の態度は@UUID[Compendium.pf2e.conditionitems.Item.v66R7FdOf11l94im]{友好的}となる。対象が友好的だった場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.v44P3WUcU1j0115l]{協力的}となる。対象はあなたに対して敵対行動を使用できない。</p>\n<p><strong>クリティカル失敗</strong>あなたに対する対象の態度は協力的となり、対象はあなたに対して敵対行動を使用できない。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>持続時間は、あなたが次に日課の準備を行うまでとなる。</p>\n<p><strong>高位化 (8th)</strong>持続時間は、あなたが次に日課の準備を行うまでとなり、あなたは最大10体のクリーチャーを対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "チャーム"
+        },
+        "R0WrRoqim4AM69e5": {
+          "name": "恐怖/Fear",
+          "description": "<p>あなたは対象に恐怖を植え付ける。対象は意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたは最大5体のクリーチャーを対象にすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "恐怖"
+        },
+        "eGYUs8GWQfnX4stb": {
+          "name": "ゴースト・サウンド/Ghost Sound",
+          "description": "<p>あなたは単純な音の聴覚的な幻を作り出す。その最大音量は、普通の人間4人が叫ぶ声に等しい。音は、あなたが射程内で指定したマスから発せられる。あなたは意味の通じる言葉や、音楽などの複雑な音を作り出すことはできない。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>射程が60フィートに増加する。</p>\n<p><strong>高位化 (5th)</strong>射程が120フィートに増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ゴースト・サウンド"
+        },
+        "T6Umvj5hqQIPJbuD": {
+          "name": "ハーンティング・ヒム/Haunting Hymn",
+          "description": "<p>あなたは、範囲内のクリーチャーだけに聞こえる耳障りな賛歌を響かせる。賛歌は1d8の音波ダメージを与える（基本頑健セーヴ）。セーヴにクリティカル失敗した対象は、さらに1分間@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ハーンティング・ヒム"
+        },
+        "okIU513TWVlz8VRo": {
+          "name": "ライト/Light",
+          "description": "<p>その物体は光り、松明のように、20フィートの半径に明るい光を（さらにその先の20フィートに薄暗い光を）放つ。あなたが2つ目の物体にこの呪文を再び発動した場合、最初の物体にかかっているライト呪文は終了する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{呪文 効果: ライト}</p>\n<hr />\n<p><strong>高位化（4th）</strong>その物体は、60フィートの半径に明るい光を（さらにその先の60フィートに薄暗い光を）放つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "軽装"
+        },
+        "zBoFJ4GmDCs0rzpc": {
+          "name": "サモン・インストゥルメント/Summon Instrument",
+          "description": "<p>あなたは自分の手の中に楽器（携帯型）を実体化させる。楽器はその種類として標準的なものだが、あなただけが演奏できる。呪文が終了すると消える。再び<em>サモン・インストゥルメント</em>を発動した場合、以前に召喚した楽器は消える。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.oarBuzYXLl10pcO9]{呪文効果: サモン・インストゥルメント}</p><hr /><p><strong>高位化 (5th)</strong>その楽器は代わりに名人用の携帯型の楽器となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "サモン・インストゥルメント"
+        },
+        "f9CPSr28pueyTwVy": {
+          "name": "レイピア/Rapier",
+          "description": "<p>レイピアは籠手状の鍔を備えた、細長い刀身の刺突武器だ。多くの者に決闘用武器として重宝される。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "レイピア"
+        },
+        "4btYZOIhcSwzLoyi": {
+          "name": "レザー・アーマー/Leather Armor",
+          "description": "<p>柔軟な煮込み革と成形された煮込み革を組み合わせたこの種の鎧は、最大の可動性を保ちながら一定の防護を提供する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "レザー・アーマー"
+        },
+        "PtQizA4J69ND5gdl": {
+          "name": "リュート/Lute",
+          "description": "<p>手持ち楽器には、バグパイプ、小型のチャイム、小型のドラム、フィドルやヴィオール、フルートやリコーダー、小型のハープ、リュート、トランペット、および同程度のサイズの楽器が含まれる。GMは、特に大きな手持ち楽器（チューバなど）は、より大きなバルクを持つと裁定するかもしれない。大型ドラム、チャイム一式、鍵盤楽器などの重い楽器は携行性が低く、一般的に演奏中は据え置く必要がある。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "楽器（携帯型）"
+        },
+        "6kWMv2asNCVXpweA": {
+          "name": "レイピア/Rapier"
+        },
+        "3jpOaMVqNFkPk4GY": {
+          "name": "クルーエル・パフォーマンス/Cruel Performance",
+          "description": "<p><strong>使用制限</strong>1日1回</p>\n<hr />\n<p><strong>効果</strong>アマルは、血を流させる残酷で辛辣な言葉を口にする。30フィート以内のすべての敵は、@Damage[7d6[slashing]]ダメージ（@Check[fortitude|dc:24|basic]セーヴ）を受ける。</p>"
+        }
+      }
+    },
+    "Jimbilin": {
+      "name": "ジンビリン/Jimbilin",
+      "blurb": "アーリマンに仕える男性のハーフリングの神官",
+      "items": {
+        "JVC3rz8wBQBMMDnb": {
+          "name": "ディバイン準備呪文/Divine Prepared Spells"
+        },
+        "7cNnakuEyntfGSfI": {
+          "name": "ボーンシェイカー/Boneshaker",
+          "description": "<p>あなたは手を伸ばして離れた所からクリーチャーの骨格を掴み、その体を傷つけ、場合によっては骨をねじって、意志に反して動かす。〈呪文の発動〉に費やすアクションの数によって、呪文の効果が決まる。〈呪文の発動〉に費やしたアクションの数にかかわらず、対象は頑健セーヴを試みなければならない。</p>\n<p><span class=\"action-glyph\">2</span>（動作、音声）あなたは拳を握り締め、対象の骨を苦痛とともに圧迫し、3d8の殴打ダメージを与える。</p>\n<p><span class=\"action-glyph\">3</span>（物質、動作、音声）2アクション版と同様だが、さらに対象の骨を引っ張り、不格好な操り人形のように体を動かす。この移動は強制移動のルールに従う。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は半分のダメージを受ける。3アクション版を発動した場合、対象を最大5フィート移動させることができる。対象は移動を避けるために、倒れて@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となることを選択できる。</p>\n<p><strong>失敗</strong>対象は完全なダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。3アクション版を発動した場合、対象を最大15フィート移動させることができる。対象は移動を避けるために、倒れて伏せている状態となることができる。</p>\n<p><strong>クリティカル失敗</strong>対象は2倍のダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。3アクション版を発動した場合、対象を最大25フィート移動させ、その後、対象を倒して伏せている状態にすることができる。酸の池の中や崖の外など、危険な場所へ対象を移動させようとした場合、対象は移動を避けるために、倒れて伏せている状態となることができる。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>ダメージが3d8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ボーンシェイカー"
+        },
+        "sD34GfX2rYfXlUJY": {
+          "name": "暗視/Darkvision",
+          "description": "<p>あなたはあなた自身に暗闇の領域における超自然的視力を与える。あなたは暗視を得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.IXS15IQXYCZ8vsmX]{呪文 効果: 暗視}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.inNfTmtWpsxeGBI9]{呪文 効果: 暗視（24時間）}</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>この呪文の射程は接触であり、1体の同意するクリーチャーを対象とする。</p>\n<p><strong>高位化 (5th)</strong>この呪文の射程は接触であり、1体の同意するクリーチャーを対象とする。持続時間は次に日課の準備を行うまでである。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "暗視"
+        },
+        "k86E7CzckMXqiW12": {
+          "name": "ベイン/Bane",
+          "description": "<p>あなたは敵の心を疑念で満たす。</p>\n<p>範囲内の敵は意志セーヴに成功しなければならず、失敗すると、範囲内にいる限り、攻撃ロールに-1のステータスペナルティを受ける。</p>\n<p>ターンに1回、あなたがベインを発動した次のターンから、あなたは、精神集中のトレイトを持つ1アクションを使用して、放射の半径を5フィート増加させ、範囲内のまだ影響を受けていない敵にもう一度セーヴィング・スローを試みさせることができる。</p>\n<p>ベインは打ち消しことができる@UUID[Compendium.pf2e.spells-srd.Item.XSujb7EsSwKl19Uu]{ブレス}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.UTLp7omqsiC36bso]{呪文 効果: ベイン}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ベイン"
+        },
+        "i5bCnDGQd9cEJ9aM": {
+          "name": "チル・タッチ/Chill Touch",
+          "description": "<p>虚無のエネルギーを自分の中に吸い上げると、あなたの手は青白い闇を放つ。あなたの接触は、生きている者を弱らせ、アンデッドを混乱させ、場合によってはアンデッドを逃げ出させさえする。その効果は、対象が生きているかアンデッドかによって決まる。</p>\n<ul>\n<li><strong>生きているクリーチャー</strong>この呪文は、1d4+あなたの呪文発動修正値に等しい虚無ダメージを与える。対象は基本頑健セーヴを試みるが、クリティカル失敗した場合、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1状態}にもなる。</li>\n<li><strong>アンデッド・クリーチャー</strong>頑健セーヴに失敗した場合、対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となる。クリティカル失敗した場合、対象は意志セーヴに成功しない限り、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走状態}にもなる。</li>\n</ul>\n<hr />\n<p><strong>高位化（+1）</strong>生きているクリーチャーへの虚無ダメージは1d4増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ボイド・ワープ"
+        },
+        "H243t9NZeZXLp6m6": {
+          "name": "ディバイン・ランス/Divine Lance",
+          "description": "<p>あなたはディバインのエネルギーの光線を放つ。対象のACに対して遠隔呪文攻撃を行う。命中時、対象は2d4のスピリットダメージを受ける（クリティカルヒット時にはダメージは2倍）。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d4増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ディバイン・ランス"
+        },
+        "484JLkKSdCLeqg6c": {
+          "name": "恐怖/Fear",
+          "description": "<p>あなたは対象に恐怖を植え付ける。対象は意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたは最大5体のクリーチャーを対象にすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "恐怖"
+        },
+        "shccHgjjuQwSuxY3": {
+          "name": "ハーム/Harm",
+          "description": "<p>あなたは虚無エネルギーを放ち、生者に害を与えるか、アンデッドを癒す。対象が生きているクリーチャーである場合、あなたはそれに1d8の虚無ダメージを与え、それは基本頑健セーヴを行う。対象が協力的なアンデッドクリーチャーである場合、その分のヒットポイントを回復する。あなたが費やすアクションの数によって、この呪文を発動する際の対象、射程、範囲、その他のパラメーターが決まる。</p>\n<p><span class=\"action-glyph\">1</span> <strong>（動作）</strong>この呪文の射程は接触となる。</p>\n<p><span class=\"action-glyph\">2</span> <strong>（音声、動作）</strong>この呪文の射程は30フィートとなる。あなたがアンデッド・クリーチャーを癒す場合、回復するヒットポイントを8増加させる。</p>\n<p><span class=\"action-glyph\">3</span> <strong>（物質、音声、動作）</strong>あなたは30フィートの放射に虚無のエネルギーを拡散させる。これは、範囲内の生きているクリーチャーとアンデッド・クリーチャーすべてを対象とする。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>治癒量またはダメージが1d8増加し、2アクション版の追加の治癒量が8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ハーム"
+        },
+        "QzcvXFjeXVxS78dx": {
+          "name": "ハーンティング・ヒム/Haunting Hymn",
+          "description": "<p>あなたは、範囲内のクリーチャーだけに聞こえる耳障りな賛歌を響かせる。賛歌は1d8の音波ダメージを与える（基本頑健セーヴ）。セーヴにクリティカル失敗した対象は、さらに1分間@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ハーンティング・ヒム"
+        },
+        "D3KQ9sQL07pfJJm0": {
+          "name": "盾/Shield",
+          "description": "<p>あなたはフォースでできた魔法の盾を構える。これは〈盾を構える〉アクションを使用したものとして扱われ、あなたの次のターンの開始時まで、あなたのACに+1の状況ボーナスを与えるが、使用するために手は必要ない。</p>\n<p>この呪文が効果を発揮している間、あなたは魔法の盾で@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{〈シールド・ブロック〉}リアクションを使用できる。この盾は硬度5を持つ。あなたが〈シールド・ブロック〉を使用した後、この呪文は終了し、あなたは10分間、この呪文を再び発動できない。通常の〈シールド・ブロック〉とは異なり、あなたはこの呪文のリアクションを@UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{フォース・バラージ}呪文に対して使用できる。</p>\n<p>この呪文を高位化すると、盾の硬度が増加する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{呪文効果：シールド}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.QF6RDlCoTvkVHRo4]{効果：シールドの完全耐性}</p>\n<hr />\n<p><strong>高位化（3rd）</strong>この盾は硬度10を持つ。</p>\n<p><strong>高位化（5th）</strong>この盾は硬度15を持つ。</p>\n<p><strong>高位化（7th）</strong>この盾は硬度20を持つ。</p>\n<p><strong>高位化（9th）</strong>この盾は硬度25を持つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "盾"
+        },
+        "7mmGD8tHpblliO5T": {
+          "name": "スコーピオン・ウィップ/Scorpion Whip",
+          "description": "<p>スコーピオン・ウィップは、その先端に沿って一連の剃刀のように鋭い刃が備わっている。通常のウィップとは異なり、スコーピオン・ウィップは非致死のトレイトを持たないため、戦闘ではより致命的だが、使い手が敵を生け捕りにしようとする場合には効果が低い。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "スコーピオン・ウィップ"
+        },
+        "KQBjGIBw6d7Y19H2": {
+          "name": "チェイン・メイル/Chain Mail",
+          "description": "<p>チェイン・メイル一式は、保護用のメッシュ状に連結された小さな金属の輪で構成される複数の鎧の部品からなる。これには通常、チェイン・シャツ、レギンス、両腕用の部品、コイフが含まれ、身体の大部分を保護する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "チェイン・メイル"
+        },
+        "47MzNPDRPjNVXyj1": {
+          "name": "聖印（木製）/Religious Symbol (Wooden)",
+          "description": "<p>この木または銀の品には、神格を表す図像があしらわれている。クレリックのような一部のディバイン呪文の使い手は、特定のアビリティを使用し、一部の呪文を発動するために、自身の神格の聖印をディバインの焦点として使用できる。聖印を使用するには、片手に持っていなければならない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "聖印（木製）"
+        },
+        "qo8OoIR8eJk2KzZj": {
+          "name": "スコーピオン・ウィップ/Scorpion Whip"
+        },
+        "giy28Fg04joyCqnc": {
+          "name": "プレイア・オブ・オブリビオン/Prayer of Oblivion",
+          "description": "<p>この神官は自身の神格に祈りを唱え、無の力を呼び起こす。</p>\n<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>@Template[emanation|distance:30]{30フィート}以内のすべての敵は、@Damage[5d6[void]|options:area-damage]ダメージ（@Check[will|dc:21|basic|options:area-effect]セーヴ）を受ける。</p>"
+        }
+      }
+    },
+    "Zridi": {
+      "name": "ズリディ/Zridi",
+      "blurb": "女性のパイラカ",
+      "allSaves": "魔法に対するすべてのセーヴにステータスボーナス+1",
+      "items": {
+        "WWuCEMdh1f9UfjG5": {
+          "name": "ディバイン生得呪文/Divine Innate Spells"
+        },
+        "CNtl3K99Cg6GkOXR": {
+          "name": "ディメンション・ドア（回数無制限）/Dimension Door (At Will)",
+          "description": "<p>あなたは、通常の空間を迂回する扉を開き、自分自身と、自分が着用しているアイテムおよび持っているアイテムを、自分の現在のスペースから、射程内の見ることができる空いたスペースへ瞬時に移動させる。これによって他のクリーチャーもあなたと一緒に移動することになる場合、たとえあなたがそのクリーチャーを異次元の容器に入れて運んでいるとしても、この呪文は失われる。</p>\n<hr />\n<p><strong>高位化（5th）</strong>射程は1マイルに増加する。あなたが過去に目的地へ行ったことがあり、あなたから見た目的地の相対的な位置と距離を知っている限り、あなたは目的地を見ることができる必要はない。あなたは1時間、一時的な完全耐性を得る。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "トランスロケート"
+        },
+        "FYGqPKjfoN6SWVVq": {
+          "name": "アウトキャストズ・カース（回数無制限）/Outcast's Curse (At Will)",
+          "description": "<p>あなたは対象に、その存在を不快で近寄りがたいものにする呪いをかける。対象は意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>10分間、対象は《欺瞞》、《交渉》、《威圧》、《芸能》のいずれかの判定を行うたびに2回ロールし、悪い方の結果を使用しなければならない。また、対象が出会うクリーチャーの対象に対する最初の態度は1段階悪くなる（例えば、@UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{無関心}ではなく@UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{非友好的}となる）。</p>\n<p><strong>失敗</strong>成功と同様だが、効果は永続する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様であり、対象が出会うクリーチャーの対象に対する最初の態度は2段階悪くなる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "アウトキャストズ・カース"
+        },
+        "HxJATFwDMXJ0mZ9N": {
+          "name": "サジェスチョン（回数無制限）/Suggestion (At Will)",
+          "description": "<p>あなたの甘い言葉にクリーチャーが抗うのは難しい。あなたは対象に行動方針を提案する。その提案は、対象にとって理にかなった行動方針に思える言い回しにしなければならず、自滅的なものや、対象自身の利益に明らかに反するものにはできない。対象は意志セーヴを行わなければならない。</p>\n<hr /><p><strong>クリティカル成功</strong>対象は影響を受けず、あなたが対象を操ろうとしたことを知る。</p>\n<p><strong>成功</strong>対象は影響を受けず、あなたが対象に呪文を発動したのではなく、普通に話しかけていたと考える。</p>\n<p><strong>失敗</strong>対象は直ちにあなたの暗示に従う。この呪文の持続時間は1分である。ただし、対象が完了可能な暗示を完了した場合や、暗示が自滅的になった場合、またはその他の明らかな悪影響を及ぼすようになった場合は、その時点で終了する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、基本の持続時間は1時間となる。</p>\n<hr /><p><strong>高位化 (8th)</strong>あなたは最大10体までのクリーチャーを対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "サジェスチョン"
+        },
+        "Dr6cVFviV7Q2miU8": {
+          "name": "ミスディレクション（回数無制限）（自分自身のみ）/Misdirection (At Will) (Self Only)",
+          "description": "<p>あなたは、クリーチャー1体または物体1つの魔法のオーラを、別のもののオーラに似るように作り変える。あなたは、1つの対象を主要対象、もう1つの対象を副次対象として指定する。主要対象のオーラを探知することになる効果は、代わりに副次対象から同じ種類のオーラを探知する。そのオーラを読み取るクリーチャーは、この幻影を見破ろうと試みることができる。あなたは、最大1マイル離れた場所からこの呪文を〈解除〉できる。</p>",
+          "_sourcePack": "spells-srd"
+        },
+        "qN44n77ldhgasoHM": {
+          "name": "チャーム（回数無制限）/Charm (At Will)",
+          "description": "<p>対象にとって、あなたの言葉は蜜のように甘く、あなたの顔は夢のような霞に包まれているように見える。対象は意志セーヴを行わなければならない。あなたまたはあなたの味方が最近、対象を脅したり、対象に対して敵対行動を使用したりしていた場合、対象はこのセーヴに+4の状況ボーナスを得る。</p>\n<p>あなたはこの呪文を〈解除〉できる。あなたが対象に対して敵対行動を使用すると、この呪文は終了する。この呪文が終了しても、対象は、自分とあなたとの友情や、あなたに説得されて取った行動が自分の想定と食い違わない限り、必ずしも自分が魅了されていたとは気づかない。そのため、あなたは魔法を使わない手段で対象を説得し、引き続きあなたの友人でいてもらえる可能性がある。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、あなたが魅了しようとしたことに気づく。</p>\n<p><strong>成功</strong>対象は効果を受けないが、その呪文を識別しない限り、あなたの呪文は魅了ではなく無害なものだったと考える。</p>\n<p><strong>失敗</strong>あなたに対する対象の態度は@UUID[Compendium.pf2e.conditionitems.Item.v66R7FdOf11l94im]{友好的}となる。対象が友好的だった場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.v44P3WUcU1j0115l]{協力的}となる。対象はあなたに対して敵対行動を使用できない。</p>\n<p><strong>クリティカル失敗</strong>あなたに対する対象の態度は協力的となり、対象はあなたに対して敵対行動を使用できない。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>持続時間は、あなたが次に日課の準備を行うまでとなる。</p>\n<p><strong>高位化 (8th)</strong>持続時間は、あなたが次に日課の準備を行うまでとなり、あなたは最大10体のクリーチャーを対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "チャーム"
+        },
+        "lOsbYt0dE9gtPuiJ": {
+          "name": "ディテクト・マジック/Detect Magic",
+          "description": "<p>あなたは魔法の存在を捉える波動を放つ。あなたは、魔法があるかないか以外の情報を得られない。あなたは、自分と味方の魔法のアイテムや持続中の呪文など、完全に把握している魔法を無視することを選択できる。</p>\n<p>あなたは、幻術魔法の効果のレベルがあなたのディテクト・マジック呪文のランクより低い場合にのみ、その魔法を探知する。ただし、幻術のオーラを持つが見た目が人を欺くものではないアイテム（インビジビリティ・ポーションなど）は、通常どおり探知される。</p>\n<hr />\n<p><strong>高位化（3rd）</strong>あなたは、この呪文が探知した射程内で最も高いレベルの効果の魔法の学派を知る。複数の効果が同じ強さである場合、あなたがどれを知るかはGMが決定する。</p>\n<p><strong>高位化（4th）</strong>3レベルと同様だが、あなたは最も高いレベルの魔法の発生源も特定する。不明瞭感覚の場合と同様に、あなたは正確な場所を知ることはないが、発生源を5フィートの立方体の範囲内（発生源がそれより大きい場合は、最も近いもの）に絞り込むことができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "〈ディテクト・マジック〉"
+        },
+        "ZLxVWxFmanv1gB3j": {
+          "name": "ディヴ・パクト/Div Pact",
+          "description": "<p>あなたはアバドンの力に呼びかけ、ディヴの助力を得る。あなたは、レベルが<em>ディヴ・パクト</em>の呪文ランクの2倍以下のディヴ1体、レベルがそれぞれ呪文ランクの2倍より2以上低いディヴ2体、またはレベルがそれぞれ呪文ランクの2倍より3以上低いディヴ3体を呼び出す。</p>\n<hr />\n<p><strong>クリティカル成功</strong>あなたはディヴを呼び出し、それらは働きに対して何の見返りも求めない。</p>\n<p><strong>成功</strong>あなたはディヴを呼び出す。それらは仕事に乗り気ではないため、見返りとして頼みごとを1つ求める。</p>\n<p><strong>失敗</strong>あなたはディヴを呼び出せない。</p>\n<p><strong>クリティカル失敗</strong>あなたはディヴを呼び出せず、それらは霊的なバックラッシュを送りつけ、あなたは24時間の間、ディバインのイネイト呪文を使用できなくなる。自分のディバインのイネイト呪文の効果を受けている場合、その持続時間は終了する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ディヴ・パクト"
+        },
+        "69Yqd9iU5oJfTHwA": {
+          "name": "ホーン・オブ・フォグ/Horn of Fog",
+          "description": "<p>この大きな雄羊の角笛は、結露によく似た小さな水滴で絶えず光っている。</p>\n<p><strong>起動</strong> <span class=\"action-glyph\">2</span> 〈扱う〉</p>\n<p><strong>使用制限</strong>1時間に1回</p>\n<hr />\n<p><strong>効果</strong>あなたは角笛に深く息を吹き込んで起動し、低い音を響かせて2ランクの@UUID[Compendium.pf2e.spells-srd.Item.9XHmC2JgTUIQ1CCm]{ミスト}呪文を発動させる。あなたは、〈扱う〉アクションを使用して角笛で2つ目の音を吹くことで、いつでもその霧を〈解除〉できる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "クラウド・パウチ"
+        },
+        "esW1tqtfAQ8q94YU": {
+          "name": "爪/Claw"
+        },
+        "vw7CqLS1fQ7CXlLL": {
+          "name": "魔法に対するすべてのセーヴに+1ステータス/+1 Status to All Saves vs. Magic",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "UGUWALd2VlYF2YHm": {
+          "name": "ヘイトレッド・オブ・レッド/Hatred of Red",
+          "description": "<p>パイラカは赤い色を憎む。ズリディはその色を身に着けず、赤く塗られた場所に自ら進んで入ることもない。選べるのであれば、ズリディは赤いものを着用しているクリーチャーを最初に攻撃する。力ずくで、または何らかの魔法の効果によって、その色に対する不快感を表すことを妨げられた場合、ズリディは自身のターンの終了時に@Damage[2d6[mental]]ダメージを受ける。</p>"
+        },
+        "4NDYGQ0N2hZuDmLa": {
+          "name": "ブボニック・プレイグ/Bubonic Plague",
+          "description": "<p>クリーチャーは、感染している間、疲労状態を取り除くことができない</p>\n<p><strong>セーヴィング・スロー</strong>頑健@Check[fortitude|dc:24]</p>\n<hr />\n<p><strong>発症</strong>1日</p>\n<p><strong>第1段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労状態}（1日）</p>\n<p><strong>第2段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2状態}および疲労状態（1日）</p>\n<p><strong>第3段階</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱3状態}、疲労状態、および[[/br 1d20 #Persistent Damage Interval]]{1d20分}ごとに@Damage[1d6[bleed]]を受ける（1日）</p>"
+        },
+        "4FWJV0JycabbbM9J": {
+          "name": "チェンジ・シェイプ/Change Shape",
+          "description": "<p>ズリディは、小型または中型のヒューマノイドまたは動物の外見をとることができる。これは、ズリディの移動速度も、〈ストライク〉の攻撃修正値とダメージ修正値も変えないが、ズリディの〈ストライク〉が与えるダメージ種別を変えることがある。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "osoaSGKfsC1ynbq1": {
+          "name": "コンペルド・パフォーマンス/Compelled Performance",
+          "description": "<p><strong>使用制限</strong>1日1回</p>\n<hr />\n<p><strong>効果</strong>ズリディは、1週間、《芸能》判定への+2のステータスボーナスを対象に与える。対象は@Check[will|dc:26]セーヴを試みなければならない。</p>\n<p><strong>クリティカル成功</strong>それ以上の効果はない。</p>\n<p><strong>成功</strong>対象は、自身の次のターンに、1アクションの間、@UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx]{〈芸をする〉}を行わなければならない。</p>\n<p><strong>失敗</strong>対象は、自身の次のターンに、3アクションの間、〈芸をする〉を行い、ズリディが定めた芸の課題に取り組まなければならない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、ズリディはこの効果を遅らせることを選択し、次の1週間の任意の時点で、リアクションとしてこの効果をトリガーできる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Yb5rg3MEojIHQX8H]{効果：コンペルド・パフォーマンス}</p>"
+        },
+        "u6YxDEh3edTAjJSk": {
+          "name": "トーメンティング・ドリームズ/Tormenting Dreams",
+          "description": "<p><strong>使用制限</strong>1日1回</p>\n<hr />\n<p><strong>効果</strong>ズリディは、100フィート以内の眠っているクリーチャーを、愛する者や友人による裏切りの幻で苦しめる。対象は@Check[will|dc:26]セーヴを試みなければならず、@UUID[Compendium.pf2e.spells-srd.Item.Uqj344bezBq3ESdq]{ナイトメア}呪文の効果を受ける。</p>"
+        }
+      }
+    },
+    "Noolik": {
+      "name": "ヌーリク/Noolik",
+      "blurb": "ジンキンの頭目",
+      "skillSpecialCrafting": [
+        {
+          "base": 12,
+          "label": "トラップ",
+          "predicate": [
+            "trap"
+          ]
+        }
+      ],
+      "items": {
+        "TMrd9GXKDXvR55F2": {
+          "name": "プライマル生得呪文/Primal Innate Spells"
+        },
+        "vTZpkyDJc10fE8qC": {
+          "name": "プレスティディジテーション/Prestidigitation",
+          "description": "<p>最も単純な魔法が、あなたの意に従って働く。あなたは、〈呪文の維持〉を行う限り、単純な魔法の効果を発揮できる。あなたは〈呪文の維持〉を行うたびに、4つの選択肢から1つを選択できる。</p>\n<ul>\n<li><strong>調理</strong>生きていない物質1ポンドを冷やす、温める、または風味を付ける。</li>\n<li><strong>持ち上げる</strong>誰も保持していない軽バルク以下の物体1つを、地面から1フィートの高さまでゆっくりと持ち上げる。</li>\n<li><strong>作成</strong>凝固した魔法の物質でできた、無視できるバルクの一時的な物体を作り出す。その物体は粗雑で人工的に見え、極めて壊れやすい。道具、武器、または呪文の構成要素として使用することはできない。</li>\n<li><strong>整頓</strong>軽バルク以下の物体に色を付ける、きれいにする、または汚す。あなたは、10ラウンドの精神集中で1バルクの物体に、1バルクにつき1分でそれより大きな物体に影響を与えることができる。</li>\n</ul>\n<p>プレスティディジテーションは、ダメージを与えることや、有害な状態を引き起こすことはできない。物体への実際の変化（上記に記されたものを除く）は、あなたが〈呪文の維持〉を行う間だけ持続する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "プレスティディジテーション"
+        },
+        "T894mJ55BpbBgizx": {
+          "name": "ショートソード/Shortsword",
+          "description": "<p>これらの刃はさまざまな形状や様式で存在するが、通常は長さが2フィートである。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ショートソード"
+        },
+        "FTQxRR29z5xX3uvr": {
+          "name": "トラベラーズ・エニーツール/Traveler's Any-Tool",
+          "description": "<p>起動する前、このアイテムは両端に鋼鉄のキャップが被せられたトネリコの杖のように見える。</p>\n<p><strong>起動</strong> <span class=\"action-glyph\">2</span> 〈扱う〉、想像</p>\n<hr />\n<p><strong>効果</strong>あなたは特定の単純な道具を想像し、エニーツールはその道具に変化する（通常、あなたは第6章に記載された道具から選択できる）。これは、木の部分を任意の柄に、金属のキャップをシャベルやハンマーの頭などに変化させ、ほとんどの基本的な道具を可能にするが、それより複雑なものは不可能である。あなたは〈扱う〉アクションで、このアイテムを棒の形に戻すことができる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "トラベラーズ・エニーツール"
+        },
+        "VgrSRyAc5yo8oEDH": {
+          "name": "ショートソード/Shortsword"
+        },
+        "q3mCqdHIM3h7Dygf": {
+          "name": "スニーク・アタック/Sneak Attack",
+          "description": "<p>ヌーリクは、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}のクリーチャーに追加で2d6の精密ダメージを与える。</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "7QPS7Bzoo5c8BwL3": {
+          "name": "修繕屋/Tinker",
+          "description": "<p>6体のジンキンの集団は、1時間協力して、60フィートの射程でアイテムに呪いを吹き込むことができる。この過程は長いが、目立つものではなく、@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{〈隠れる〉}を行っている間に実行できる。ジンキンは、このアビリティを魔法のアイテムに使用することを好む。この呪いは、そのアイテムを信頼できないものにするか（@Check[flat|dc:5]。失敗すると、そのアイテムに〈扱う〉を行うか、そのアイテムを〈起動〉するためのアクションが無駄になる）、そのアイテムを使用するための奇妙な必要条件を加えるか、または同程度のその他の呪いを与える。</p>"
+        },
+        "TfpnMepCP7CcT5q0": {
+          "name": "トラップ・ティンカー/Trap Tinker",
+          "description": "<p>ヌーリクは、複雑な機械的トラップを、通常の持続時間より長く続けさせることができる。ヌーリクは自身の移動速度まで移動し、トラップに〈扱う〉を行う。そのトラップは、自身の次のラウンドの間、手順に加えてリアクションも使用できるが、自身のイニシアチブは変わらない。</p>"
+        }
+      }
+    }
+  }
+}

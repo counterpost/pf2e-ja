@@ -1,0 +1,819 @@
+{
+  "label": "Malevolence のクリーチャー",
+  "mapping": {
+    "tokenName": "prototypeToken.name",
+    "publicNotes": "system.details.publicNotes",
+    "privateNotes": "system.details.privateNotes",
+    "blurb": "system.details.blurb",
+    "description": "system.details.description",
+    "ac": "system.attributes.ac.details",
+    "hp": "system.attributes.hp.details",
+    "acDetails": "system.attributes.ac.details",
+    "hpDetails": "system.attributes.hp.details",
+    "allSaves": "system.attributes.allSaves.value",
+    "stealth": "system.attributes.stealth.details",
+    "disable": "system.details.disable",
+    "reset": "system.details.reset",
+    "routine": "system.details.routine",
+    "di": "system.traits.di.custom",
+    "dr": "system.traits.dr.custom",
+    "dv": "system.traits.dv.custom",
+    "ci": "system.traits.ci.custom",
+    "skillSpecialAcrobatics": "system.skills.acrobatics.special",
+    "skillSpecialAthletics": "system.skills.athletics.special",
+    "skillSpecialCrafting": "system.skills.crafting.special",
+    "skillSpecialDeception": "system.skills.deception.special",
+    "skillSpecialDiplomacy": "system.skills.diplomacy.special",
+    "skillSpecialStealth": "system.skills.stealth.special",
+    "skillSpecialSurvival": "system.skills.survival.special",
+    "gender": "system.details.gender.value",
+    "ethnicity": "system.details.ethnicity.value",
+    "familiarType": "system.details.creature.value",
+    "appearance": "system.details.biography.appearance",
+    "backstory": "system.details.biography.backstory",
+    "items": {
+      "path": "items",
+      "converter": "fromPack"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "Ixirizmid": {
+      "name": "イクシリズミド/Ixirizmid",
+      "skillSpecialDeception": [
+        {
+          "base": 21,
+          "label": "〈なりすます〉ため",
+          "predicate": [
+            "action:impersonate"
+          ]
+        }
+      ],
+      "items": {
+        "sj8UGI7qmgJm9fs5": {
+          "name": "エクストラクト・ブレイン/Extract Brain",
+          "description": "<p>あなたは、同意しているクリーチャー、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態のクリーチャー、または死体に複雑な魔法の手術を施す。頭蓋骨を慎重に切り開き、そのクリーチャーの脳を傷つけずに取り出す。あなたは空のブレイン・シリンダーを手元に持っている場合、この儀式の一環として、摘出した脳をそのブレイン・シリンダーに入れることができる（これには、以前の脳を取り除き、シリンダーを機能させるために必要な保存液で満たすなど、ブレイン・シリンダーを使用できるように準備することも含まれる）。</p>\n<p>または、GMの裁量により、あなたは完成間近のキャリオン・ゴーレムを手元に持っている場合、摘出した脳をそのゴーレムに入れることができる。この儀式を受けた生きているクリーチャーの肉体は、儀式の結果にかかわらず死亡する。摘出した脳も、3ラウンド以内にゴーレムやシリンダーに入れられなかった場合（または他の方法で保存されなかった場合）、死亡する。</p>\n<hr />\n<p><strong>クリティカル成功</strong>生きているクリーチャー、または儀式開始時点で死後8時間以内の死体に対して、儀式が成功する。あなたが脳をゴーレムに入れた場合、そのゴーレムは、その脳の記憶に加え、精神能力値、属性、関連するスキルを保持する。</p>\n<p><strong>成功</strong>生きているクリーチャー、または儀式開始時点で死後1時間以内の死体に対して、儀式が成功する。</p>\n<p><strong>失敗</strong>儀式は失敗し、脳は死亡する。</p>\n<p><strong>クリティカル失敗</strong>儀式は成功したように見えるが、脳は原形をとどめないほど歪み、敵対的な存在と化す。異質な知性がその脳に入り込む可能性がある。</p>\n<hr />\n<p><strong>高位化 (8th)</strong>あなたはクリティカル成功時に、摘出した脳を稼働していないフレッシュ・ゴーレムに入れることができる。</p>\n<p><strong>高位化 (9th)</strong>あなたはクリティカル成功時に、摘出した脳を稼働していないアルケミカル・ゴーレムに入れることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "エクストラクト・ブレイン"
+        },
+        "G0gVWOYLReMpFQrP": {
+          "name": "爪/Claw"
+        },
+        "4a4AwC6MVxafM5dq": {
+          "name": "振動感知（明瞭）30フィート/Tremorsense (Precise) 30 feet",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "OpIusm2cr2cYc7x5": {
+          "name": "クレバー・ディスガイジズ/Clever Disguises",
+          "description": "<p>イクシリズミドは、《欺瞞》を使用して、任意の中型ヒューマノイド・クリーチャーに〈なりすます〉ことができるが、そのような変装を作り上げるには1時間かかる。イクシリズミドは、このアビリティで特定の個人になりすますことはできない。</p>"
+        },
+        "m3a767DfQxokefnk": {
+          "name": "ノー・ブレス/No Breath",
+          "description": "<p>イクシリズミドは呼吸をせず、（吸入式の毒など）呼吸を必要とする効果に対する完全耐性を持つ。</p>"
+        },
+        "FeDt6jCafBdwS5tk": {
+          "name": "イビセレート/Eviscerate",
+          "description": "<p>イクシリズミドは、自身が掴んでいるか拘束しているクリーチャー、またはその他の理由で移動不能状態のクリーチャーに対し、素早く苦痛に満ちた手術を行う。イクシリズミドは、対象の頑健DCに対して@Check[medicine|defense:fortitude]判定をロールする。結果にかかわらず、その後、対象は24時間、イビセレートに対する一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は@Damage[8d6[slashing]]ダメージを受け、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}となり、24時間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1状態}、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1状態}、または@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1状態}（ミ＝ゴが選択する）となる。</p>\n<p><strong>成功</strong>対象は@Damage[5d6[slashing]]ダメージを受け、苦痛によって1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}となる。</p>\n<p><strong>失敗</strong>対象は@Damage[3d6[slashing]]ダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>対象はダメージを受けない。</p>"
+        },
+        "uffOMQdKncfhcXF7": {
+          "name": "スニーク・アタック/Sneak Attack",
+          "description": "<p>イクシリズミドは、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}のクリーチャーに追加で1d6の精密ダメージを与える。</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "pEzlMP5bZb18T57c": {
+          "name": "掴み/Grab",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Tanglebones": {
+      "name": "タングルボーンズ/Tanglebones",
+      "publicNotes": "<p>殺人者が多数の犠牲者を集団墓地に埋めると、殺された者たちの復讐心に満ちた霊も、同じように絡み合うことがある。これらの霊がほどけることができないとき、霊は代わりに自分たちの亡骸に戻り、骨と黒いタールのような汚泥からなる、1つの恐ろしい塊、タングルボーンズへと融合する。</p>\n<p>ある恐ろしい話は、法律の抜け穴によって、自分の地所の所有権が疎遠になった娘に戻ることを知った、恨みを抱いた老いた貴族の未亡人について語っている。未亡人は13人の使用人を殺し、その死体を家の地下室に埋め、その後、定められた時に慈悲深い母親を演じて屋敷の鍵を渡した。ある夜、未亡人の残虐な行為から生まれたタングルボーンズが、娘とその家族を殺した。当局が何が起こったのかを知った頃には、未亡人は国から逃亡し、身元を変え、（話によれば）時を無駄にすることなく財産を築き直した。今度は女王になることで。</p>",
+      "hp": "ボイド・ヒーリング",
+      "hpDetails": "ボイド・ヒーリング",
+      "items": {
+        "iB4FIdMc9Bnj1cOR": {
+          "name": "爪/Claw"
+        },
+        "WwHuWnYG7Z1eRfCv": {
+          "name": "投げつけられた骨/Hurled Bone"
+        },
+        "qBfZKEJPVngf5Zs4": {
+          "name": "エクトプラズミック・フィラメント/Ectoplasmic Filament",
+          "description": "<p><strong>トリガー</strong>タングルボーンズのリーチ内のクリーチャーが、手作業トレイトを持つアクションまたは移動アクションを使用するか、使用している移動アクションの間にマスから出る</p>\n<hr />\n<p><strong>効果</strong>黒く油っぽいエクトプラズムの細い糸が、トリガーとなったクリーチャーに打ちかかり、@Damage[(2d8+8)[slashing]]ダメージ（@Check[reflex|dc:25|basic]セーヴ）を与える。この糸がダメージを与えた場合、タングルボーンズは[[/gmr 2d8 #Temporary Hit Points]]{2d8の一時的ヒットポイント}を得る。</p>"
+        },
+        "WarDVWwMegYTdbUM": {
+          "name": "イーリー・フレキシビリティ/Eerie Flexibility",
+          "description": "<p>タングルボーンズは、自身の塊をずらして調整し、より小さい範囲に収めることができ、自身が中型クリーチャーであるかのように狭いスペースを通り抜けることができる。@UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{〈無理矢理入り込む〉}を行っている間、タングルボーンズは自身の完全な移動速度で移動できる。</p>"
+        },
+        "iHIW94X3Fnp31s1a": {
+          "name": "ボイド・ヒーリング/Void Healing",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "7GZSmH33lacIjGRG": {
+          "name": "ノー/Gnaw",
+          "description": "<p><strong>必要条件</strong>タングルボーンズが敵を掴んでいる</p>\n<hr />\n<p><strong>効果</strong>タングルボーンズは、自身の多くの頭蓋骨で掴んでいる対象をかじって噛み砕き、@Damage[(2d6+8)[piercing]]ダメージ（@Check[fortitude|dc:23|basic|options:inflicts:sickened]セーヴ）を与える。クリティカル失敗した場合、そのクリーチャーは苦痛によって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}にもなる。</p>"
+        },
+        "uWMjBNMf2i8vkJza": {
+          "name": "スケルタル・ストーム/Skeletal Storm",
+          "description": "<p>タングルボーンズは、リーチ内のすべてのクリーチャーに対して、爪の〈ストライク〉を1回ずつ行う。これらの攻撃はタングルボーンズのマルチアタック・ペナルティに数えられるが、タングルボーンズがすべての攻撃を行うまで、マルチアタック・ペナルティは増加しない。</p>"
+        },
+        "dvswlRsKg8EGBzsU": {
+          "name": "スプロールド・ボーンズ/Sprawled Bones",
+          "description": "<p>次に行動するまで、タングルボーンズは、散らばった骨の塊のように見える。タングルボーンズは、陰惨だが一見無害な残骸として通用するための《欺瞞》判定およびDCに対して、自動的に35の結果を得る。</p>"
+        },
+        "J7SGCpmm8PUjDGsg": {
+          "name": "掴み/Grab",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Xarwin Caul": {
+      "name": "ザーウィン・コール/Xarwin Caul",
+      "description": "<p>コールは、屋敷の外側の表面に張り付いた、透明で湿ったクモの巣状の薄い層である。それは、触れるとぬるぬるしていて不自然に冷たく感じられ、コールに触れるために使用した指やその他の物体を引き離すと、張り付いて伸びる。</p>",
+      "stealth": "<p>（マスター）</p>",
+      "disable": "<p>コールを祓うための@Check[occultism|dc:32|name:Exorcise the Caul]（マスター）または@Check[religion|dc:34|name:Exorcise the Caul]（エキスパート）</p>",
+      "reset": "<p>1週間。ザーウィンの幽霊を安らかに眠らせると、このハーントは永続的に破壊される。</p>",
+      "items": {
+        "gC6DuEJGIr039QO0": {
+          "name": "バースト・オブ・ハトリッド/Burst of Hatrid",
+          "description": "<p><strong>トリガー</strong>クリーチャーがザーウィン・マナーに通じる扉または窓を開けるか、クリーチャーまたは物体が外からコールを通り抜けて屋敷に入る</p>\n<hr />\n<p><strong>効果</strong>コールは油っぽい泡のように即座に破裂し、悪臭を放つ煙となって一瞬で消え去る。ざわめきの波が範囲を這うように進み、すべての知性あるクリーチャーは、鼓動1回分の間、鳥類に対する完全な憎悪の感覚を突然経験する。ザーウィン・マナーから@Template[emanation|distance:300]内にいるすべての自然の鳥類（ただし、屋敷の中または地下にいるものを除く）は、@Damage[15d6[mental]]ダメージ（@Check[fortitude|dc:33|basic|name:Xarwin Caul]セーヴ）を受ける。</p>"
+        }
+      }
+    },
+    "Esobok Ghoul": {
+      "name": "エソボク・グール/Esobok Ghoul",
+      "items": {
+        "gNWihCAV5FquZrvT": {
+          "name": "ディバイン生得呪文/Innate Divine Spells"
+        },
+        "PVvyMGCape7oiInX": {
+          "name": "インビジビリティ（自分自身のみ）/Invisibility (Self Only)",
+          "description": "<p>幻影に包まれ、対象は@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視状態}となる。これによって、対象はすべてのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知状態}となるが、クリーチャーは対象を発見しようと試みることができ、発見した場合、対象は代わりにそのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている状態}となる。対象が敵対的なアクションを使用した場合、その敵対的なアクションが完了した後、この呪文は終了する。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>この呪文は1分持続するが、対象が敵対行動を行っても終了しない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インヴィジビリティ"
+        },
+        "FdSJMVwpVdTAipaD": {
+          "name": "顎/Jaws"
+        },
+        "h2Pe9lhvR2cmDEIG": {
+          "name": "爪/Claw"
+        },
+        "GqSUGGDq0PMDoaK4": {
+          "name": "ライフセンス60フィート/Lifesense 60 feet",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "JLT0Zn4WkF51Fz5B": {
+          "name": "ボイド・ヒーリング/Void Healing",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "IS7sAzIDvMgfptk8": {
+          "name": "コンシューム・フレッシュ/Consume Flesh",
+          "description": "<p><strong>必要条件</strong>エソボク・グールが、過去1時間以内に死亡したクリーチャーの死体に隣接している。</p>\n<hr />\n<p><strong>効果</strong>グールは死体の一部を貪り食い、@Damage[3d6[healing]]のヒットポイントを回復する。</p>\n<p>グールは特定の1つの死体からヒットポイントを回復できるのは1回のみである。</p>"
+        },
+        "iFqu2IfRpOfYJiI2": {
+          "name": "コラプテッド・タッチ/Corrupted Touch",
+          "description": "<p>エソボク・グールの〈ストライク〉は、生きているクリーチャーに@Damage[1d6[void]]ダメージを与える。エソボク・グールの〈ストライク〉がクリティカルヒットしたクリーチャーは、@Check[fortitude|dc:18]セーヴを試みなければならず、失敗すると、腐敗が肉全体に広がるにつれて@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1状態}（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2状態}）となる。</p>"
+        },
+        "ewbuoRukTnN5HwAa": {
+          "name": "グール・フィーバー/Ghoul Fever",
+          "description": "<p><strong>セーヴィング・スロー</strong>@Check[fortitude|dc:22]</p>\n<p><strong>第1段階</strong>悪影響のないキャリアー（1日）</p>\n<p><strong>第2段階</strong>@Damage[2d6[void]]ダメージ、およびすべての回復から得られるヒットポイントが半分になる（1日）</p>\n<p><strong>第3段階</strong>段階2と同じ（1日）</p>\n<p><strong>第4段階</strong>@Damage[2d6[void]]ダメージ、および回復から恩恵を得られない（1日）</p>\n<p><strong>第5段階</strong>段階4と同じ（1日）</p>\n<p><strong>第6段階</strong>死亡し、次の真夜中にグールとして蘇る。</p>"
+        },
+        "i02LjkO2d05n1YxC": {
+          "name": "パラリシス/Paralysis",
+          "description": "<p>グールの攻撃が命中した、エルフではない生きているクリーチャーは、@Check[fortitude|dc:22|options:inflicts:paralyzed]セーヴに成功しなければならず、成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺状態}となる。</p>\n<p>そのクリーチャーは、自身の各ターンの終了時に新たなセーヴを試みることができ、そのようなセーヴのたびに、DCは累積的に1減少する。</p>"
+        },
+        "iT8h3OAVXFRozXkw": {
+          "name": "パウンス/Pounce",
+          "description": "<p>エソボク・グールは〈ストライド〉を行い、その後、爪の〈ストライク〉を行う。エソボク・グールが隠れている状態でこのアクションを始めた場合、エソボク・グールはこの〈ストライク〉の後まで隠れている状態のままである。</p>"
+        }
+      }
+    },
+    "Xarwin Portraits": {
+      "name": "ザーウィン・ポートレイツ/Xarwin Portraits",
+      "description": "<p>絵画が突然血を流し始め（イオセフ・ザーウィンは左手首から、他の3人のザーウィンは額を横切る線状に）、見る者は、この一家が耐え忍んだ心の傷を垣間見る。</p>",
+      "stealth": "<p>（エキスパート）</p>",
+      "disable": "<p>絵画の1枚を祓うための@Check[religion|dc:25|name:Exorcise Painting]（クリティカル成功すると、すべての絵画を一度に祓う）、または絵画を素早く外套で覆うか、取り外して壁の方へ向けるための@Check[thievery|dc:21|name:Cover a Painting|traits:action:disable-a-device]</p>",
+      "reset": "<p>1時間。ザーウィンの幽霊を安らかに眠らせると、このハーントは永遠に破壊される。</p>",
+      "routine": "<p>（4アクション）このハーントは最大4アクションを使用して、エリアB22にいる異なるクリーチャーに出血する傷を負わせる。これらの血まみれの傷は、対象がその効果への抵抗に成功したかどうかにかかわらず、対象がインフリクト・アゴニーによる痛みを感じたはずの場所に現れる。クリーチャーがこの手順の対象となるのは1回だけである。影響を受けた各クリーチャーは、@Check[fortitude|dc:24|traits:emotion,fear,mental,necromancy,occult]セーヴを試みなければならない。</p>\n<p>このハーントは、停止または破壊された絵画1枚ごとに1アクションを失う。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@Damage[(1d8+3)[slashing]]ダメージを受け、これらの傷が愛する者によって負わされたという確信によって@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1状態}となる。</p>\n<p><strong>失敗</strong>成功と同様だが、@Damage[(2d8+6)[slashing]]ダメージ、@Damage[1d6[bleed]]、および@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2状態}となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@Damage[(4d8+12)[slashing]]ダメージ、@Damage[2d6[bleed]]、および@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3状態}となる。そのキャラクターのマレヴォレンス状態の値を1増加させる。</p>",
+      "items": {
+        "b68UvpyZkS1b4VZG": {
+          "name": "インフリクト・アゴニー/Inflict Agony",
+          "description": "<p><strong>トリガー</strong>少なくとも4人のキャラクターがエリアB22にいるか、誰かが絵画に触れるか、絵画にダメージを与えようとする</p>\n<hr />\n<p><strong>効果</strong>エリアB22にいるすべてのキャラクターは、突然の耐えがたい苦痛に抵抗するために@Check[will|dc:27]セーヴを試みなければならない（【知力】が最も高いPCはこの痛みを左手首に感じ、その他の者は頭に感じる）。失敗した場合、PCは苦痛によって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2状態}）となる。その後、このハーントはイニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Carrion Vortex": {
+      "name": "キャリオン・ヴォーテックス/Carrion Vortex",
+      "description": "<p>床の上の無数の骨と羽根が、部分的に復元された骸骨の鳥たちの、カタカタと音を立てる群れとなって空中に渦巻く。その悲しげな歌は、切り裂くくちばしと鉤爪と同じほど確実に、範囲を満たす。</p>",
+      "stealth": "<p>（エキスパート）</p>",
+      "disable": "<p>PCたちに悪意がないことをキャリオン・ヴォーテックスに納得させるための@Check[nature|dc:23|name:Convince Carrion You Pose No Threat]、またはこのハーントを祓うための@Check[religion|dc:20|name:Exorcise the Haunt]</p>",
+      "reset": "<p>24時間。エリアD5とE4にいる堕落したサイコポンプを打ち倒すと、このハーントは永遠に破壊される。</p>",
+      "routine": "<p>（1アクション；力術、オカルト）くちばしと骨の激しく渦巻く渦は、エリアD2全体で自身のアクションを行い、範囲内のあらゆるクリーチャーを爪で引っかき、ついばむ。エリアD2にいるすべてのクリーチャーは、@Damage[(2d8+9)[slashing]]ダメージ（@Check[reflex|dc:24|basic|traits:evocation,occult]セーヴ）を受ける。</p>",
+      "items": {
+        "4adbMachVzb84sGG": {
+          "name": "サイコポンプ・ダージ/Psychopomp Dirge",
+          "description": "<p><strong>トリガー</strong>3体以上のクリーチャーがエリアD2に入るか、誰かが鳥の亡骸を集めるか破壊しようとする</p>\n<hr />\n<p><strong>効果</strong>キャリオン・ヴォーテックスは、何千羽ものホイップアーウィルヨタカのように聞こえる圧倒的な鳴き声でエリアD2を満たすが、この不協和音はこの部屋の外では聞こえない。エリアD2にいるクリーチャーは、@Check[will|dc:21]セーヴを試みなければならない（ファラズマの崇拝者、またはサイコポンプとつながりのある者は、このセーヴに+4の状況ボーナスを得る）。その後、このハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは、この哀歌が警告と、赦しを求める必死の願いをも意図したものであることを理解する。そのクリーチャーは24時間、ロケート呪文の効果を受けているかのように、エリアD5とE4にいる堕落したサイコポンプの存在を感じ取ることができる。この効果が持続する限り、そのキャラクターは、これらのエリアにいる堕落したサイコポンプに対して行う攻撃ロール、セーヴィング・スロー、およびスキル判定に+1のステータスボーナスを得る。</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、ロケートの効果は10分間しか持続しない。そのクリーチャーは、悲しみと絶望の圧倒的な感情によって@Damage[2d8[mental]]ダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは、悲しみと絶望の圧倒的な感情によって@Damage[4d8[mental]]ダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは、悲しみと絶望の圧倒的な感情によって@Damage[6d8[mental]]ダメージを受け、ハーントが有効であり続け、そのキャラクターがエリアD2にとどまっている限り、そのキャラクターは毎ラウンド1アクションの間、すすり泣くこと以外何もできなくなるため、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}となる。</p>"
+        }
+      }
+    },
+    "Lured to Ashes": {
+      "name": "ルアード・トゥ・アッシズ/Lured to Ashes",
+      "description": "<p>家具の備わった書斎の幻影の光景が、この部屋の実際の外見を覆っている。それは揺らめいて薄れ、焼け焦げた部屋をあらわにする。直後、焼かれる犠牲者たちの悲鳴が部屋を満たし、燃え盛る骸骨の腕が、灰と黒焦げの壁から伸びて、引っかき、爪を立てる。</p>",
+      "stealth": "<p>（エキスパート）</p>",
+      "disable": "<p>この部屋に憑りついている霊たちに黙るよう命じるための@Check[intimidation|dc:26|name:Silence the Spirits|traits:action:coerce]、またはこのハーントを祓うための@Check[religion|dc:23|name:Exorcise the Haunt]</p>",
+      "reset": "<p>8時間。エリアE3のタングルボーンズを破壊すると、このハーントは永遠に破壊される。</p>",
+      "routine": "<p>1アクション：このハーントが自身のアクションを行うときに、エリアB18内に対象がいない場合、このハーントは、自身のルアーのリアクションを使用して、近くの犠牲者を再び中に入れようとすることができる。このハーントは、燃えている数本の骸骨の腕を出現させ、その腕は、荒れ果てた床から上へ、または焼けた壁から外へ伸びて、エリアB18にいるすべてのクリーチャーに爪を立てる。これらのクリーチャーは、@Check[reflex|dc:22|name:Lured to Ashes Fire|traits:damaging-effect,fire,necromancy,occult]セーヴを試みなければならない（ソファーに座っているクリーチャーは、このセーヴィング・スローに-2の状況ペナルティを受ける）。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーはダメージを受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@Damage[1d8[fire]]ダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは@Damage[2d8[fire]]ダメージを受け、火炎への弱点5を得る。この弱点は、そのクリーチャーが完全に治癒されるまで持続する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@Damage[4d8[fire]]ダメージを受け、火炎への弱点10を得る。</p>",
+      "items": {
+        "tcBafn7uVyBovL1F": {
+          "name": "ルアー/Lure",
+          "description": "<p><strong>トリガー</strong>クリーチャーが部屋の中へ5フィートを超えて移動する</p>\n<hr />\n<p><strong>効果</strong>エリアB18にいるすべてのクリーチャーと、エリアB18に隣接する開いた扉または窓から10フィート以内のすべてのクリーチャーは、チェリアックス中央部へ戻る将来の引っ越しについて話し合うために部屋に入るよう招く、抗いがたい声を聞く。</p>\n<p>各クリーチャーは、@Check[will|dc:22|name:Lure to Ashes]セーヴを試みなければならない（エリアB18の外にいるクリーチャーは、このセーヴに+2の状況ボーナスを得る）。失敗した場合、そのクリーチャーは、エリアB18に移動してソファーの1つに座るよう強いられる。</p>\n<p>セーヴに成功したクリーチャーは、強いられることはなく、この部屋を、ありのままの焼けた廃墟として見る。その後、このハーントはイニシアチブをロールする。</p>"
+        }
+      }
+    },
+    "Architect and Hunter": {
+      "name": "アーキテクト・アンド・ハンター/Architect and Hunter",
+      "description": "<p>10代の幽霊の2人組であるザーウィンの双子は、自分たちの脳が頭の中に戻されると、苦痛の叫びを上げる。2人の心の傷が逆転するかのように、最初の苦痛は薄れ、2人は遊びたいという願いを口にする。</p>",
+      "stealth": "<p>（エキスパート）</p>",
+      "disable": "<p>このハーントの気を散らし、なだめられるまで楽しませるための@Check[performance|dc:21|name:Distract the Haunt]（訓練済み）、またはこのハーントを祓うための@Check[religion|dc:25|name:Exorcise Haunt]（訓練済み）</p>",
+      "reset": "<p>このハーントは、打ち倒されてから、またはエリア内に一緒に遊ぶ生きているクリーチャーがいなくなってから1時間後に、自動的に再設置される。エリアE9の脳収集者の像からマーニーとミラの脳を取り除くと、このハーントは破壊される。</p>",
+      "routine": "<p>（2アクション）建築家（ミラ・ザーウィン）はシャックルド・メモリーズを使用して、無作為に決定した対象の周囲に、固体のエクトプラズムでできた、奇妙な、家のような檻を出現させる。この家は、対象が育った家に不気味なほどよく似ている。その後、狩人（マーニー・ザーウィン）は、その対象に対してハンティング・ショットの〈ストライク〉を試みる。</p>",
+      "items": {
+        "oK4LvqyDL68kzmhe": {
+          "name": "ブレイン・ペイン/Brain Pain",
+          "description": "<p><strong>トリガー</strong>生きているクリーチャーが、子どもたちの部屋のいずれかへ通じる扉を開けてから、1ラウンドが経過する</p>\n<hr />\n<p><strong>効果</strong>部屋へ通じる両方の扉が激しく開き、PCたちは、双子の頭の上部が見えない刃によって切り取られ、続いて、中の空の頭蓋骨に脳が置かれるおぞましい光景の幻視を経験する。C14a、C14b、または部屋の外の廊下にいるすべてのクリーチャーは、@Check[will|dc:24]セーヴを試みなければならない。その後、このハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは苦痛によって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@Damage[(2d8+9)[mental]]ダメージを受け、自身のマレヴォレンス状態の値を1増加させる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@Damage[(4d8+9)[mental]]ダメージを受け、苦痛によって@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1状態}となり、自身のマレヴォレンス状態の値を2増加させる。</p>"
+        },
+        "32fQ0dIndWnIstKW": {
+          "name": "シャックルド・メモリーズ/Shackled Memories",
+          "description": "<p>対象は、自身が子どもの頃に住んでいた家の小型版が自身の周囲に組み上がり、自身をその場に閉じ込めたと信じる。対象は@Check[will|dc:24]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、24時間、シャックルド・メモリーズに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>対象は、自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となる。</p>\n<p><strong>失敗</strong>対象は、自身の次のターンの終了時まで無防備状態および@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}となる。</p>\n<p><strong>クリティカル失敗</strong>対象は1分間、または対象が〈エスケープ〉を行うまで、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている状態}となる。</p>"
+        },
+        "oxpej8ulU4Gn399c": {
+          "name": "ハンティング・ショット/Hunting Shot",
+          "description": "<p>対象は、自身が失血死しつつあると想像する。</p>"
+        }
+      }
+    },
+    "Undead Brain Collector": {
+      "name": "アンデッド・ブレイン・コレクター/Undead Brain Collector",
+      "hp": "ボイド・ヒーリング",
+      "hpDetails": "ボイド・ヒーリング",
+      "allSaves": "魔法に対するすべてのセーヴにステータスボーナス+1",
+      "items": {
+        "2hOUtgCM9lj7z4TB": {
+          "name": "顎/Jaws"
+        },
+        "wIfegH9lKXPcfiA2": {
+          "name": "鉤爪/Claws"
+        },
+        "SqGN2C6WwW664mJx": {
+          "name": "アブソーブ・ファントム・ブレイン/Absorb Phantom Brain",
+          "description": "<p><strong>トリガー</strong>アンデッド・ブレイン・コレクターが、ブレインラッシュを使用した後、少なくとも1つの幻の脳を持っている</p>\n<hr />\n<p><strong>効果</strong>アンデッド・ブレイン・コレクターは、自身の幻の脳を[[/r 1d4 #Phantom Brains]]{1d4}個吸収し、吸収した脳1つにつき[[/r 1d8 #Temporary Hit Points]]{1d8の一時的ヒットポイント}を得る。</p>"
+        },
+        "wsEjPohcBZ0DGWS5": {
+          "name": "魔法に対するすべてのセーヴに+1ステータス/+1 Status to All Saves vs. Magic",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "zDmN2GNIClzY8q9J": {
+          "name": "ボイド・ヒーリング/Void Healing",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "CDTtHeFOvz7H1Jqo": {
+          "name": "ブレインラッシュ/Brainlash",
+          "description": "<p>アンデッド・ブレイン・コレクターは、自身の破裂した脳の水ぶくれから、うごめくエクトプラズムの絡まりを押し出す。これらのエクトプラズムの糸は、30フィート以内のすべての生きている対象に打ちかかる。この範囲内の対象は、@Check[will|dc:25]セーヴを試みなければならない。</p>\n<p>アンデッド・ブレイン・コレクターがこのアビリティを使用した後、かつて脳の水ぶくれがあった場所で、7つの幻の脳が光り、揺らめく。アンデッド・ブレイン・コレクターは、7つの幻の脳がすべて吸収されるまで、再びブレインラッシュを使用することができない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@Damage[4d6[mental]]ダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは@Damage[8d6[mental]]ダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは@Damage[8d6[mental]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱状態}となる。</p>"
+        },
+        "MMSZxMrXIdeCFlFq": {
+          "name": "マインドロッティング・トキシン/Mind-Rotting Toxin",
+          "description": "<p><strong>セーヴィング・スロー</strong>@Check[fortitude|dc:25|basic]</p>\n<p><strong>最大持続時間</strong>6ラウンド</p>\n<hr />\n<p><strong>第1段階</strong> @Damage[1d6[void]]および@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1状態}（1ラウンド）</p>\n<p><strong>第2段階</strong> @Damage[1d6[void]]、混濁1状態、および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}（1ラウンド）</p>\n<p><strong>第3段階</strong> @Damage[2d6[void]]、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2状態}、およびスロウ1状態（1ラウンド）</p>"
+        }
+      }
+    },
+    "Ioseff Xarwin": {
+      "name": "イオセフ・ザーウィン/Ioseff Xarwin",
+      "hp": "ボイド・ヒーリング、リジュベネーション",
+      "hpDetails": "ボイド・ヒーリング、リジュベネーション",
+      "items": {
+        "gBE8Z8acvqFsiw0Z": {
+          "name": "オカルト生得呪文/Innate Occult Spells"
+        },
+        "zPjV1ZAzpCHAWFM2": {
+          "name": "バニッシュメント/Banishment",
+          "description": "<p>あなたは対象をその故郷の次元界へ送り返す。対象は意志セーヴを試みなければならない。あなたは、この〈呪文の発動〉を行う間に追加で1アクションを費やし、物質構成要素を加えることで、そのクリーチャーのセーヴに-2の状況ペナルティを与えることができる。この構成要素は、そのクリーチャーにとって禁忌である、特別に集められた物体でなければならず、物質構成要素ポーチから取り出したものであってはならない。あなたがこの呪文を発動するときに、あなたが自身の故郷の次元界にいない場合、この呪文は失敗する。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は追放に抵抗し、あなたは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<p><strong>成功</strong>対象は追放に抵抗する。</p>\n<p><strong>失敗</strong>対象は追放される。</p>\n<p><strong>クリティカル失敗</strong>対象は追放され、1週間の間、いかなる手段によっても、追放元の次元界に戻ることができない。</p>\n<hr />\n<p><strong>高位化（9th）</strong>あなたは、最大10体のクリーチャーを対象とすることができる。追加の物質構成要素は、それが禁忌である対象に影響を与える。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "バニッシュメント"
+        },
+        "xGY7GCQOzgOM1SMh": {
+          "name": "サモン・エンティティー/Summon Entity",
+          "description": "<p>あなたは、あなたのために戦う異形を召喚する。これは、サモン・アニマルと同様に機能するが、あなたは、異形トレイトを持ち、レベルが5以下のコモンのクリーチャーを召喚する。</p>\n<hr />\n<p><strong>高位化（6th）</strong>レベル7</p>\n<p><strong>高位化（7th）</strong>レベル9</p>\n<p><strong>高位化（8th）</strong>レベル11</p>\n<p><strong>高位化（9th）</strong>レベル13</p>\n<p><strong>高位化（10th）</strong>レベル15</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "サモン・エンティティー"
+        },
+        "jG6GxmsEvSUZnXxj": {
+          "name": "エクストラクト・ブレイン/Extract Brain",
+          "description": "<p>あなたは、同意しているクリーチャー、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態のクリーチャー、または死体に複雑な魔法の手術を施す。頭蓋骨を慎重に切り開き、そのクリーチャーの脳を傷つけずに取り出す。あなたは空のブレイン・シリンダーを手元に持っている場合、この儀式の一環として、摘出した脳をそのブレイン・シリンダーに入れることができる（これには、以前の脳を取り除き、シリンダーを機能させるために必要な保存液で満たすなど、ブレイン・シリンダーを使用できるように準備することも含まれる）。</p>\n<p>または、GMの裁量により、あなたは完成間近のキャリオン・ゴーレムを手元に持っている場合、摘出した脳をそのゴーレムに入れることができる。この儀式を受けた生きているクリーチャーの肉体は、儀式の結果にかかわらず死亡する。摘出した脳も、3ラウンド以内にゴーレムやシリンダーに入れられなかった場合（または他の方法で保存されなかった場合）、死亡する。</p>\n<hr />\n<p><strong>クリティカル成功</strong>生きているクリーチャー、または儀式開始時点で死後8時間以内の死体に対して、儀式が成功する。あなたが脳をゴーレムに入れた場合、そのゴーレムは、その脳の記憶に加え、精神能力値、属性、関連するスキルを保持する。</p>\n<p><strong>成功</strong>生きているクリーチャー、または儀式開始時点で死後1時間以内の死体に対して、儀式が成功する。</p>\n<p><strong>失敗</strong>儀式は失敗し、脳は死亡する。</p>\n<p><strong>クリティカル失敗</strong>儀式は成功したように見えるが、脳は原形をとどめないほど歪み、敵対的な存在と化す。異質な知性がその脳に入り込む可能性がある。</p>\n<hr />\n<p><strong>高位化 (8th)</strong>あなたはクリティカル成功時に、摘出した脳を稼働していないフレッシュ・ゴーレムに入れることができる。</p>\n<p><strong>高位化 (9th)</strong>あなたはクリティカル成功時に、摘出した脳を稼働していないアルケミカル・ゴーレムに入れることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "エクストラクト・ブレイン"
+        },
+        "2RdmSsdUu4VVJeUD": {
+          "name": "グリム・テンドリルズ/Grim Tendrils",
+          "description": "<p>闇の触手があなたの指先から渦を巻いて伸び、空中を駆け抜ける。あなたは、直線内の生きているクリーチャーに8d4の虚無ダメージおよび@Damage[4[bleed]]ダメージを与える。直線内の各生きているクリーチャーは、頑健セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分の虚無ダメージを受け、継続出血ダメージは受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは完全なダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍の虚無ダメージと2倍の継続出血ダメージを受ける。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>虚無ダメージが2d4増加し、継続出血ダメージが1増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "グリム・テンドリルズ"
+        },
+        "1tOcTw3wNC7NrglW": {
+          "name": "ナイトメア/Nightmare",
+          "description": "<p>あなたは対象に不穏な悪夢を送り込む。次に対象が眠りについたとき、対象は意志セーヴを行わなければならない。あなたが対象を名前でしか知らず、対象に会ったことがない場合、対象はその意志セーヴに+4の状況ボーナスを得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は悪影響を受けず、1週間の間、一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>対象は悪夢を見るが、不快な記憶以外の悪影響を受けない。</p>\n<p><strong>失敗</strong>対象は悪夢を見て、@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態で目覚める。</p>\n<p><strong>クリティカル失敗</strong>対象は悪夢を見て、疲労状態で目覚め、疲労状態でなくなるまで@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2}状態となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ナイトメア"
+        },
+        "H5Sc3OUYVruVA11R": {
+          "name": "ファンタズマル・キラー/Phantasmal Killer",
+          "description": "<p>あなたは、対象が想像しうる最も恐ろしいクリーチャーの幻像を作り出す。この殺し手を見ることができるのは呪文の対象だけだが、あなたは幻術が攻撃しようと駆け出す際に、そのぼんやりとした姿を見ることができる。殺し手の効果は、対象の意志セーヴの結果によって決まる。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@Damage[4d6[mental]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@Damage[(max(8,@item.rank*2))d6[mental]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は死にかねないほど恐怖する。対象は@Check[fortitude|against:spell|options:damaging-effect,inflicts:fleeing,inflicts:frightened|traits:incapacitation]セーヴを行わなければならず、対象が失敗した場合、対象は死亡する。頑健セーヴに成功した場合、対象は@Damage[(max(12,@item.rank*3))d6[mental]]ダメージを受け、自分の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、さらに@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている4}状態となる。この効果は無力化のトレイトを持つ。</p><hr /><p><strong>高位化 (+1)</strong>失敗時のダメージが2d6、クリティカル失敗時のダメージが3d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ファンタズマル・キラー"
+        },
+        "k0tz1zO3741bUf4t": {
+          "name": "ドリーム・メッセージ/Dream Message",
+          "description": "<p>あなたは対象の夢にメッセージを送る。メッセージは一方通行で、最大1分間の発話に相当する長さである。これはおよそ150語に当たる。対象が眠っている場合、対象は即座にメッセージを受け取る。そうでなければ、対象は次に眠ったときにメッセージを受け取る。対象がメッセージを受け取ると即座にこの呪文は終了し、あなたはメッセージが送られたことを知る。</p>\n<hr />\n<p><strong>高位化（4th）</strong>あなたは、名前を知っており、直接会ったことのあるクリーチャーを最大10体まで対象とすることができる。あなたは、そのすべてに同じメッセージを送らなければならない。この呪文は、各クリーチャーについて個別に終了する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ドリーム・メッセージ"
+        },
+        "RMeZLKNUGmML9MMb": {
+          "name": "パラライズ/Paralyze",
+          "description": "<p>あなたは、対象の運動の衝動が対象の心を離れる前に遮断し、対象をその場に凍りつかせようとする。対象は意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<p><strong>失敗</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は4ラウンドの間麻痺状態となる。対象は自身の各ターンの終了時に新たに意志セーヴを行うことができ、成功すると残りの持続時間が1ラウンド減少し、クリティカル成功すると完全に終了する。</p>\n<hr />\n<p><strong>高位化 (7th)</strong>あなたは最大10体のクリーチャーを対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "パラライズ"
+        },
+        "O4Mr0yKvMMqCmW8o": {
+          "name": "スロウ/Slow",
+          "description": "<p>あなたは対象の周囲の時間の流れを引き延ばし、対象の行動を遅くする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p><strong>失敗</strong>対象は1分間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は1分間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる。</p>\n<hr />\n<p><strong>高位化 (6th)</strong>最大10体のクリーチャーを対象とすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "スロウ"
+        },
+        "dVDPfUT8kiPIvoRR": {
+          "name": "ジェントル・リポーズ/Gentle Repose",
+          "description": "<p>対象となった死体は腐敗せず、アンデッドに変えられることもない。その死体が、一定の時間内に死亡していることを必要とする呪文（たとえばレイズ・デッド）を受ける場合、ジェントル・リポーズの持続時間をその時間に数えない。この呪文は、普通の虫や害虫（ウジなど）がその死体を食べることも防ぐ。</p>\n<hr />\n<p><strong>高位化（5th）</strong>この呪文の持続時間は無制限になるが、この呪文を発動するにはさらに1アクションが必要であり、物質構成要素とコスト（6 gp相当の防腐液）を必要とする。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ピースフル・レスト"
+        },
+        "KthzgQs9ltfFOXje": {
+          "name": "インベーグル/Inveigle",
+          "description": "<p>あなたは対象の心を掴み、自分を親しく信頼できる友人とみなさせ、あらゆる提案をもっともなものと思わせる。対象はあなたに対して協力的になり、わざわざ骨を折ってあなたを助けようとする。他の協力的なクリーチャーと同様に、頼めることには限度がある。対象の本性に完全に反することや、対象またはその利益に不必要に害を及ぼすことを頼んだ場合、対象は拒否するだけでなく、効果を早期に終わらせるために意志セーヴを試みることもできる。発動時間と射程のため、対象が同意している（儀式に別の効果があると信じ込んでいる場合など）か拘束されていない限り、この儀式を発動するのは通常難しい。クリーチャーが儀式を受け入れることに同意しない場合、効果を無効にするために意志セーヴを試みることができる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>儀式は成功し、対象は効果を終わらせるための意志セーヴに-4のステータスペナルティを受ける。</p>\n<p><strong>成功</strong>儀式は成功する。</p>\n<p><strong>失敗</strong>儀式は失敗する。</p>\n<p><strong>クリティカル失敗</strong>儀式は失敗し、対象は逆にあなたを憎み、持続時間の間、あなたに対して敵対的になる。</p>\n<hr />\n<p><strong>高位化（6th）</strong>あなたは、対象のクリーチャーの髪の房、血の一滴、またはその他の体の一部を持っており、それをコストで使用する油に混ぜる限り、発動の間を通して最大1マイル離れたクリーチャーに<em>インベーグル</em>を使用することができる。基本コストは100 gpに増加する。持続時間は、あなたが使用するクリーチャーの体の一部の大きさに基づいて、通常より短くなる。血、髪、鱗などの場合、この儀式は1週間持続し、手またはその他の体のかなりの部分の場合、この儀式は1か月間持続する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インベーグル"
+        },
+        "v18aXJpIKaCd5Fh4": {
+          "name": "ミラー・イメージ/Mirror Image",
+          "description": "<p>あなたの3体の幻像があなたのスペースを取り巻き、あなたを攻撃する者の攻撃を、あなたの代わりに幻像の1体に命中させることがある。あなたに命中するはずの攻撃はすべて、一定の確率であなたの代わりに幻像の1体に命中する。3体の幻像がすべて残っている場合、あなたに命中する確率は4分の1となる（[[/r 1d4 #Mirror Image]]で1）。2体の幻像が残っている場合、あなたに命中する確率は3分の1となる（[[/r 1d6 #Mirror Image]]で1–2）。幻像が1体だけの場合、その確率は2分の1となる（[[/r 1d6 #Mirror Image]]で1–3）。</p>\n<p>幻像に攻撃が命中すると、その幻像は破壊される。攻撃ロールがあなたのACに命中しなかったものの、クリティカル失敗ではなかった場合、その攻撃は幻像を1体破壊するが、追加の効果は生じない（通常なら失敗時にも効果を及ぼす攻撃であっても同様）。攻撃ロールがクリティカル成功となり、幻像の1体に命中するはずの場合、幻像の1体が破壊され、その攻撃ロールはあなたに対する成功となる。すべての幻像が破壊されると、この呪文は終了する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.0PO5mFRhh9HxGAtv]{呪文効果：ミラー・イメージ}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ミラー・イメージ"
+        },
+        "Zuk6QTTjLxTqpsmn": {
+          "name": "テレキネティック・マニューバー/Telekinetic Maneuver",
+          "description": "<p>テレキネシスの力のほとばしりで、あなたは敵または敵が持ち運んでいるものを動かす。あなたは、《運動》判定の代わりに呪文攻撃ロールを使用して、対象に対する〈武装解除〉、〈押し出す〉、または〈足払い〉を試みることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "テレキネティック・マニューバー"
+        },
+        "b0l2Gm0R1DvcrgZ5": {
+          "name": "コマンド/Command",
+          "description": "<p>あなたは、無視しがたい命令を叫ぶ。あなたは対象に、あなたに近づくか、（@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走状態}であるかのように）逃げるか、持っているものを手放すか、倒れて@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}となるか、その場に立っているよう命令することができる。対象は、あなたの命令に従うまで、〈待機する〉を行うことも、リアクションを行うこともできない。この効果は、対象の意志セーヴによって決まる。</p>\n<hr /><p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは次の自身のターンの最初のアクションとして、1アクションを使用し、あなたの命令どおりに行動しなければならない。</p>\n<p><strong>クリティカル失敗</strong>対象は次の自身のターンのすべてのアクションを使用し、あなたの命令に従わなければならない。</p>\n<hr /><p><strong>高位化 (5th)</strong>あなたは最大10体のクリーチャーを対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "命令"
+        },
+        "9eFYrddEvpqOrkV1": {
+          "name": "デイズ/Daze",
+          "description": "<p>あなたは対象の心を曇らせ、精神的な衝撃で対象をぼうっとさせる。この衝撃は、あなたの呪文発動能力値修正値に等しい精神ダメージを与える。対象は基本意志セーヴを試みなければならない。対象がセーヴにクリティカル失敗した場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1状態}にもなる。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "デイズ"
+        },
+        "T8Ezcv87hdPtSDbb": {
+          "name": "恐怖/Fear",
+          "description": "<p>あなたは対象に恐怖を植え付ける。対象は意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたは最大5体のクリーチャーを対象にすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "恐怖"
+        },
+        "rDSOwL68OFUeJvZ6": {
+          "name": "ゴースト・サウンド/Ghost Sound",
+          "description": "<p>あなたは単純な音の聴覚的な幻を作り出す。その最大音量は、普通の人間4人が叫ぶ声に等しい。音は、あなたが射程内で指定したマスから発せられる。あなたは意味の通じる言葉や、音楽などの複雑な音を作り出すことはできない。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>射程が60フィートに増加する。</p>\n<p><strong>高位化 (5th)</strong>射程が120フィートに増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ゴースト・サウンド"
+        },
+        "z7Nv1OqOVa9DbSZ6": {
+          "name": "ライト/Light",
+          "description": "<p>この物体は光り、松明のように半径20フィートに明るい光（およびその先の20フィートに薄暗い光）を放つ。あなたがこの呪文を2つ目の物体に再び発動した場合、最初の物体のライト呪文は終了する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{呪文 効果: ライト}</p>\n<hr />\n<p><strong>高位化（4th）</strong>この物体は、半径60フィートに明るい光（およびその先の60フィートに薄暗い光）を放つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "軽装"
+        },
+        "pRTmfeSKQ4X7TjNd": {
+          "name": "メイジ・ハンド/Mage Hand",
+          "description": "<p>あなたは、見えない、または幽霊のような魔法の手を1つ作り出し、その手は対象の物体をつかみ、最大20フィートまでゆっくりと動かす。あなたはこの物体を浮遊させているため、任意の方向に動かすことができる。あなたが〈呪文の維持〉を行うとき、あなたはこの物体をさらに20フィート動かすことができる。呪文が終了したときに物体が空中にある場合、その物体は落下する。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたはバルクが1以下の誰も保持していない物体を対象にできる。</p>\n<p><strong>高位化 (5th)</strong>射程が60フィートに増加し、あなたは誰も保持していない、バルクが1以下の物体を対象にできる。</p>\n<p><strong>高位化 (7th)</strong>射程が60フィートに増加し、あなたは誰も保持していない、バルクが2以下の物体を対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "テレキネティック・ハンド"
+        },
+        "86FYT85gjLly1PDK": {
+          "name": "レイ・オブ・エンフィーブルメント/Ray of Enfeeblement",
+          "description": "<p>敵の力を奪う光線が、あなたの手からきらめき出る。対象に対して遠隔呪文攻撃を試みる。成功した場合、そのクリーチャーは、この呪文の効果を決定するために頑健セーヴを試みる。あなたの攻撃ロールがクリティカル成功だった場合、そのセーヴの結果より1段階悪い成功段階の結果を使用する。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1状態}となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2状態}となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱3状態}となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "エンフィーブル"
+        },
+        "c4l0gDl6BEK2CaVa": {
+          "name": "テレキネティック・プロジェクタイル/Telekinetic Projectile",
+          "description": "<p>あなたは、射程内にある、誰も管理していない、1バルク以下の固定されていない物体を対象に投げつける。対象に対して呪文攻撃ロールを行う。命中した場合、あなたは、あなたが投げつけた物体に応じて、1d6+あなたの呪文発動能力値修正値に等しい殴打、刺突、または斬撃ダメージを与える。投げつけたアイテムの特定のトレイトや魔法的な特性は、この攻撃にもダメージにも影響を与えない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>ダメージを2倍にする。</p>\n<p><strong>成功</strong>ダメージをそのまま与える。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "テレキネティック・プロジェクタイル"
+        },
+        "AwvX8r0Dpmhamr4F": {
+          "name": "血まみれのエクトプラズムの鞭/Bloody Ectoplasmic Lash"
+        },
+        "OPfyi9ivt0InaEXb": {
+          "name": "サイト・バウンド/Site Bound",
+          "description": "<p>イオセフ・ザーウィンは、自身の研究室に縛られている。</p>"
+        },
+        "66dtKIUqfelqC7kk": {
+          "name": "リコイル/Recoil",
+          "description": "<p>キャラクターが、手作業トレイトを持つアクションとして、フルヴィアの指輪をイオセフに力強く突き付けた場合、イオセフは@Check[will|dc:26]セーヴを試みなければならない。その後、イオセフは24時間、リコイルに対する完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>イオセフは影響を受けない。</p>\n<p><strong>成功</strong>イオセフは@Damage[4d6[mental]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1状態}となる。</p>\n<p><strong>失敗</strong>イオセフは@Damage[8d6[mental]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2状態}となる。</p>\n<p><strong>クリティカル失敗</strong>イオセフは@Damage[8d6[mental]]ダメージを受け、恐れている2状態および@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン3状態}となる。</p>"
+        },
+        "AlPbxguovoxPTMet": {
+          "name": "リジュベネーション/Rejuvenation",
+          "description": "<p>ゴーストが破壊された場合、それは[[/br 2d4 #days]]{2d4日}後に、自身が縛られている場所に完全に回復した状態で再形成される。ゴーストが永久に破壊されるのは、誰かがその存在理由を突き止め、その霊が安らかに眠ることを妨げている何らかの事柄を正した時のみである。</p>\n<hr />\n<p>イオセフを安らかに眠らせるためには、イオセフを打ち倒した後、イオセフがリジュベネーションによって復活する前に、以下の3つの条件を満たさなければならない。</p>\n<ul>\n<li>エリアD6のアンデッド・ブレイン・コレクターが破壊されている。</li>\n<li>イオセフの妻と子どもたちの脳が、脳収集者の像から解放され、その魂がボーンヤードへ移ることができるようになっている。</li>\n<li>ボイド・ミラーが、コズミック・クリプトにある枠に戻されている。</li>\n</ul>"
+        },
+        "M7sVspfHZSCGkPB3": {
+          "name": "シェイム/Shame",
+          "description": "<p>イオセフは、フルヴィアの指輪を持ち歩いているキャラクターに対する攻撃ロールおよびセーヴィング・スローに-1のアイテムペナルティを受ける。このペナルティは、フルヴィアの指輪を着用しているキャラクターに対しては2倍の-2になる。フルヴィアの指輪を所持しているキャラクターは、自身のターンの開始時に、秘密の@Check[perception|dc:20|traits:secret]判定を試みることができる。成功した場合、そのキャラクターは、フルヴィアの指輪を幽霊に突き付けたいという、憤りに駆り立てられたかすかな衝動を感じる。</p>"
+        },
+        "W6oYW5b8Ylon2YvG": {
+          "name": "ボイド・ヒーリング/Void Healing",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "oaQPnXy17nhfdQcU": {
+          "name": "インサイト・インサレクション/Incite Insurrection",
+          "description": "<p><strong>トリガー</strong>イオセフから30フィート以内のクリーチャーが、イオセフの呪文の1つに対するセーヴィング・スローに失敗する</p>\n<hr />\n<p><strong>効果</strong>イオセフは、自身の死の苦痛を自身の呪文の魔法に吹き込む。トリガーとなった呪文によって引き起こされるあらゆる効果に加えて、対象は@Check[fortitude|dc:28|traits:disease]セーヴも試みなければならず、失敗するとインターナル・インサレクションの段階1（クリティカル失敗の場合は段階2）に罹患する</p>\n<p><strong>インターナル・インサレクション</strong>（病気）；<strong>レベル7</strong>。</p>\n<p>対象は、この病気が治癒するまで、インターナル・インサレクションによるぎこちない状態から回復できない</p>\n<p><strong>第1段階</strong>@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}状態（1日）</p>\n<p><strong>第2段階</strong>@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2}状態（1日）</p>\n<p><strong>第3段階</strong>ぎこちない2状態および@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態（1日）</p>\n<p><strong>第4段階</strong>@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない3}状態および無防備状態（1日）</p>\n<p><strong>第5段階</strong>死亡し、対象の体は無数の断片に裂ける。それらの断片は10フィートの放射の範囲へ外向きに這い広がってから死に絶え、血肉に囲まれたむき出しの骨格を残す。</p>"
+        },
+        "tq4v9Tm2A5wAIhYF": {
+          "name": "マレヴォレント・ポゼッション/Malevolent Possession",
+          "description": "<p>イオセフ・ザーウィンは、隣接する物質的なクリーチャーに憑依しようと試みる。これは@UUID[Compendium.pf2e.spells-srd.Item.wU6hNzK8Yfqdmc8m]{憑依}呪文と同じ効果を持つが、イオセフ・ザーウィンは肉体を持たないため、呪文のその制限の影響を受けない。</p>\n<p>対象は@Check[will|dc:28|traits:controlling]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>あなたは対象に憑依するが、支配することはできない。呪文が持続する間、あなたは肉体の中に同乗する。</p>\n<p><strong>失敗</strong>あなたは対象に憑依し、部分的に支配する。あなたは個別のターンを持たなくなる。その代わり、対象を支配できる可能性がある。対象の各ターンの開始時に、対象は再度意志セーヴを行う。失敗した場合、そのターン中、対象はあなたによって@UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{支配}状態となる。成功した場合、対象は自身のアクションを選択する。クリティカル成功した場合、対象はあなたを追い出し、呪文は終了する。</p>\n<p><strong>クリティカル失敗</strong>あなたは対象に完全に憑依し、対象は、あなたが対象を操り人形のように操るのをただ見ていることしかできない。対象はあなたに支配される。</p>\n<p>フルヴィアの指輪を身に着けて持ち歩いているキャラクターは、自身のセーヴに+4のアイテムボーナスを得て、セーヴの結果を、ロールした結果より1段階良い成功段階として扱う。イオセフが、フルヴィアの指輪を着用しているキャラクターにこのアビリティを使用しようとした場合、イオセフは、この試みを避けるのに間に合うように指輪に気づくために、指輪を着用している者の隠密DCに対して《知覚》判定を試みることができる。成功した場合、イオセフは、この試みを行うために費やした2アクションを失うが、それ以上の効果を避ける。イオセフが指輪に気づかず、指輪を着用している者に憑依しようとした場合、指輪を着用している者は、自身の意志セーヴで自動的にクリティカル成功を得て、イオセフは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン3状態}となり、24時間、再びマレヴォレント・ポゼッションを使用することができない。</p>"
+        },
+        "6mMJCH3VP87wzthp": {
+          "name": "ファンタズマル・アンピュテーション/Phantasmal Amputation",
+          "description": "<p><strong>使用制限</strong>1日1回</p>\n<hr />\n<p><strong>効果</strong>イオセフは左腕の断端を掲げ、流れ出る血は幽霊のような手を形作り始める。その後、イオセフはその手を使って、30フィート以内のヒューマノイド・クリーチャー1体を指さす。そのクリーチャーは@Check[fortitude|dc:28|traits:necromancy,occult]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは、左手の突然の耐えがたい痛みによって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}となる。</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、そのクリーチャーは、自身の左手がたった今手斧で切り落とされたかのように感じるため、@Damage[2d6[slashing]]ダメージも受け、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1状態}となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは、自身の左手がたった今手斧で切り落とされたかのように感じるため、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2状態}となり、@Damage[5d6[slashing]]ダメージを受け、1分間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2状態}となる。</p>\n<p><strong>クリティカル失敗</strong>PCは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調3状態}となり、自身の左手が離れて床に落ち、直後に即座に腐敗して骨になるように見えるため、@Damage[8d6[slashing],2d6[bleed]]{8d6の斬撃ダメージおよび2d6の出血ダメージ}を受ける。PCはぎこちない2状態および@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷1状態}となる。この負傷状態が取り除かれるとすぐに、PCの手は奇跡的に元に戻り、ぎこちない状態は終了する。</p>"
+        },
+        "GCPgpwElCHLQVIOo": {
+          "name": "アストロノミー《専門知識》/Astronomy Lore"
+        },
+        "PNqYkMjgT8qLINIr": {
+          "name": "チェリアックス《専門知識》/Cheliax Lore"
+        }
+      }
+    },
+    "Yianyin": {
+      "name": "イアンイン/Yianyin",
+      "allSaves": "魔法に対するすべてのセーヴにステータスボーナス+1",
+      "items": {
+        "tIxMu5g2VHNjODFz": {
+          "name": "オカルト生得呪文/Innate Occult Spells"
+        },
+        "BpKimI1gpvWTX7eW": {
+          "name": "タングズ（常時）/Tongues (Constant)",
+          "description": "<p>対象は言語にかかわらずすべての言葉を理解でき、他のクリーチャーの言語を話すこともできる。さまざまなクリーチャーが混在する集団の中にいる場合、対象は話すたびにクリーチャーを1体選び、そのクリーチャーが理解する言語で話すことができる。対象がそれを何語か知らなくてもよい。</p>\n<hr />\n<p><strong>高位化 (7th)</strong>持続時間は8時間となる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "トゥルースピーチ"
+        },
+        "GD9Vm4rE3FFfAMnU": {
+          "name": "混乱/Confusion",
+          "description": "<p>奇妙な衝動で対象を混乱させ、ランダムに行動させる。効果は対象の意志セーヴの結果によって決まる。あなたはこの呪文を〈解除〉できる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は支離滅裂にわめき、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<p><strong>失敗</strong>対象は1分間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。対象は自身の各ターンの終了時に新たなセーヴを行い、混乱状態を終了させることができる。</p>\n<p><strong>クリティカル失敗</strong>対象は混乱で1分間、混乱状態となる（早期に終了させるためのセーヴは行えない）。</p>\n<hr />\n<p><strong>高位化 (8th)</strong>あなたは最大10体までのクリーチャーを対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "混乱"
+        },
+        "12nhe14KoI1OPgY1": {
+          "name": "ファンタズマル・キラー/Phantasmal Killer",
+          "description": "<p>あなたは、対象が想像しうる最も恐ろしいクリーチャーの幻像を作り出す。この殺し手を見ることができるのは呪文の対象だけだが、あなたは幻術が攻撃しようと駆け出す際に、そのぼんやりとした姿を見ることができる。殺し手の効果は、対象の意志セーヴの結果によって決まる。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@Damage[4d6[mental]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@Damage[(max(8,@item.rank*2))d6[mental]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は死にかねないほど恐怖する。対象は@Check[fortitude|against:spell|options:damaging-effect,inflicts:fleeing,inflicts:frightened|traits:incapacitation]セーヴを行わなければならず、対象が失敗した場合、対象は死亡する。頑健セーヴに成功した場合、対象は@Damage[(max(12,@item.rank*3))d6[mental]]ダメージを受け、自分の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となり、さらに@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている4}状態となる。この効果は無力化のトレイトを持つ。</p><hr /><p><strong>高位化 (+1)</strong>失敗時のダメージが2d6、クリティカル失敗時のダメージが3d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ファンタズマル・キラー"
+        },
+        "5nEI4Q6Y0gy4QvGM": {
+          "name": "イリュージョリー・ディスガイズ/Illusory Disguise",
+          "description": "<p>あなたは、自分自身と同じ体形で、おおむね似た身長（6インチ以内）および体重（50ポンド以内）の別のクリーチャーとしてあなたを見せる幻影を作り出す。この変装は通常、あなたの正体を隠すには十分だが、特定の個人になりすますには十分ではない。この呪文は、あなたの声、匂い、または癖を変えない。あなたは、鎧をドレスのように見せるなど、あなたの衣服や着用しているアイテムの外見を変えることができる。手に持っているアイテムは影響を受けず、あなたが外した着用アイテムは本来の外見に戻る。</p>\n<p>イリュージョリー・ディスガイズを発動することは、《欺瞞》の@UUID[Compendium.pf2e.action-macros.Macro.k5nW4jGyXD0Oq9LR]{〈なりすます〉}使用のために変装を用意したものとして数えられる。これは、あなたが自分と似ていないクリーチャーに変装することによって受ける可能性のある状況ペナルティを無視し、他者があなたの変装を見破ることを防ぐための《欺瞞》判定に+4のステータスボーナスをあなたに与え、あなたは未訓練であっても自分のレベルを加える。あなたはこの呪文を〈解除〉できる。</p>\n<hr />\n<p><strong>高位化（2nd）</strong>この呪文はあなたの声と匂いも変装させ、聴覚および嗅覚のトレイトを得る。</p>\n<p><strong>高位化（3rd）</strong>あなたは、同じサイズの任意のクリーチャー、さらには特定の個人のように見せることができる。個人の外見をとるには、あなたはその個人を見たことがなければならない。この呪文はあなたの声と匂いも変装させ、聴覚および嗅覚のトレイトを得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3Ktyd5F9lOPo4myk]{呪文効果：イリュージョリー・ディスガイズ}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "イリュージョリー・ディスガイズ"
+        },
+        "Ya6FYtH9NcX7nL1K": {
+          "name": "インビジビリティ（回数無制限）（自分自身のみ）/Invisibility (At Will) (Self Only)",
+          "description": "<p>幻影に包まれ、対象は@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視状態}となる。これによって、対象はすべてのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知状態}となるが、クリーチャーは対象を発見しようと試みることができ、発見した場合、対象は代わりにそのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている状態}となる。対象が敵対的なアクションを使用した場合、その敵対的なアクションが完了した後、この呪文は終了する。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>この呪文は1分持続するが、対象が敵対行動を行っても終了しない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インヴィジビリティ"
+        },
+        "6Q6jnCdIFmIuL5q5": {
+          "name": "ダンシング・ライツ/Dancing Lights",
+          "description": "<p>あなたは、最大4つの浮遊する光を作り出す。そのうちのどの2つも、互いに10フィートを超えて離れることはない。それぞれの光は松明のように光を放つ。あなたが〈呪文の維持〉を行うとき、あなたは任意の数の光を最大60フィートまで動かすことができる。それぞれの光は、あなたから120フィート以内、かつ他のすべての光から10フィート以内にとどまらなければならず、そうでなければ消える。</p>",
+          "_sourcePack": "spells-srd"
+        },
+        "ir9prG2ljao7pdxi": {
+          "name": "拳/Fist"
+        },
+        "CZrdGP9D1n0eOI8A": {
+          "name": "テレパシー120フィート/Telepathy 120 feet",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "Z1kI1lIR3yl4kS3A": {
+          "name": "ライフセンス60フィート/Lifesense 60 feet",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "Ljd9PLTy03qKXfqC": {
+          "name": "コンスタント・スペルズ/Constant Spells",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "Zy5jqqY9EMBjp2KN": {
+          "name": "魔法に対するすべてのセーヴに+1ステータス/+1 Status to All Saves vs. Magic",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "Ls9yE1H6FkT1OJYn": {
+          "name": "アンナービング・プレゼンス/Unnerving Presence",
+          "description": "<p>30フィート。オーラ内で自身のターンを開始するクリーチャーは、@Check[will|dc:22|basic]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けず、24時間、アンナービング・プレゼンスに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーの攻撃ロールは、1ラウンドの間、-1のステータスペナルティを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは、目のないイアンインの視線が自身に向けられているのを感じるが、はるかに危険で怪物じみた何かが、その空の眼窩を通して自身を見ていることを知る。この異質な知性の圧倒的な存在によって、そのクリーチャーは恐怖で震えおののき、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、そのクリーチャーは代わりに@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1状態}となり、その空の目から見ているものの名前がチェクースであることを知る。</p>"
+        },
+        "45tIfcu3EgUSitRf": {
+          "name": "コンペル・コンデムド/Compel Condemned",
+          "description": "<p>イアンインは、キス・オブ・デスを使用する準備として、30フィート以内のクリーチャー1体に、近づいてイアンインが自身にキスすることを許すよう、テレパシーで強いる。対象は@Check[will|dc:25]セーヴを試みなければならない。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けず、24時間、コンペル・コンデムドに対する一時的な完全耐性を得る。</p>\n<p><strong>失敗</strong>そのクリーチャーは、明らかな危険を避けながら、できる限り素早くイアンインに近づくために、自身の各アクションを費やさなければならない。強いられたクリーチャーがイアンインに隣接している場合、そのクリーチャーはその場にとどまり、行動しない。そのクリーチャーが何らかのダメージを受けた場合、この効果は終了し、そのクリーチャーは24時間、コンペル・コンデムドに対する一時的な完全耐性を得る。この効果は1ラウンド持続するが、イアンインが後続のラウンドにこのアビリティを再び使用した場合、影響を受けているすべてのクリーチャーについて持続時間が1ラウンド延長される。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、ダメージによってこの効果は終了しない。</p>"
+        },
+        "NampMSngFfuFfsYt": {
+          "name": "コラプテッド・タッチ/Corrupted Touch",
+          "description": "<p>イアンインの〈ストライク〉は、生きているクリーチャーに@Damage[2d6[void]]ダメージを与える。イアンインの〈ストライク〉がクリティカルヒットしたクリーチャーは、@Check[fortitude|dc:18|traits:void]セーヴを試みなければならず、失敗すると、腐敗が肉全体に広がるにつれて@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1状態}（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2状態}）となる。</p>"
+        },
+        "kATbmBX9Ub3C8BqX": {
+          "name": "キス・オブ・デス/Kiss of Death",
+          "description": "<p>イアンインは、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶状態}または同意するクリーチャーに長く情熱的なキスをし、@Damage[4d6[void]]ダメージを与える。</p>\n<p>3ラウンド連続してイアンインのキス・オブ・デスによってダメージを受けたクリーチャーは、気絶状態となり、@UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{瀕死1状態}となる。</p>"
+        },
+        "CaUXX1KAzOzLwfmw": {
+          "name": "ボーンヤード《専門知識》/Boneyard Lore"
+        }
+      }
+    },
+    "Mouth of Tchekuth": {
+      "name": "マウス・オブ・チェクース/Mouth of Tchekuth",
+      "description": "<p>下の裂け目が移り変わって波打ち、無数の鋭い牙で満たされた、広大な、大きく開いた口に変わる。すぼまったざらざらの舌が、下の有害な、ごくりと飲み込むような深みから突き上がり、打ち付けて味わう。下の広大な喉から、2つの言葉がとどろき渡る。「イオ・チェクース！」</p>",
+      "disable": "<p>@Check[occultism|dc:28|name:Exorcise Phantasm]または@Check[religion|dc:28|name:Exorcise Phantasm]（この驚くべき幻を祓うため）</p>",
+      "reset": "<p>このハーントは24時間後に再設置され、イオセフの幽霊が安らかに眠らされると永続的に破壊される。</p>",
+      "items": {
+        "fQ7ZhBvjw23IrtUN": {
+          "name": "ハングリー・タング/Hungry Tongue",
+          "description": "<p><strong>トリガー</strong>クリーチャーが裂け目を渡る</p>\n<hr />\n<p><strong>効果</strong>牙の生えた広大な口が下で開くように見え、長くざらざらの舌が突然上に伸びて、トリガーとなったクリーチャーを攻撃する。そのクリーチャーは@Check[will|dc:24]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは、このハーントが、実際には自身を傷つけることのできない恐ろしい幻であることに気づき、危害を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーはざらざらの舌をかわすが、その結果として橋から落ち、落下によって10ダメージを受ける（そのクリーチャーは、@Check[reflex|dc:24|name:Grab an Edge|traits:damaging-effect]セーヴに成功すれば〈縁にしがみつく〉を行うことができる）。</p>\n<p><strong>失敗</strong>ほんの一瞬、そのクリーチャーは、ざらざらの舌が自身をかすめ、記憶をなめ取るときの恐ろしい感触を感じ、24時間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1状態}となる。その後、そのクリーチャーは落下する（上記の成功と同様）。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは、舌が自身に巻き付くのを感じ、その後、何日にも思える間、下へ引きずり込まれるという恐ろしさを経験するが、実際には、ほんの一瞬しか経過していない。そのクリーチャーは24時間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2状態}となり、その間、自分の名前を思い出すことができない。また、そのクリーチャーは自身のマレヴォレンス状態の値を1増加させ、その後、落下する（上記の成功と同様）。</p>"
+        }
+      }
+    },
+    "Xarwin's Manifestation": {
+      "name": "ザーウィンズ・マニフェステーション/Xarwin's Manifestation",
+      "allSaves": "生命力に対するすべてのセーヴにステータスボーナス+1",
+      "items": {
+        "CAI4Mth4W18hZyag": {
+          "name": "幽霊の手/Spectral Hand",
+          "rules": [
+            {
+              "text": "マニフェステーションの幽霊の手の〈ストライク〉がクリーチャーにクリティカルヒットした場合、そのクリーチャーのマレヴォレンス状態の値は1増加する。"
+            }
+          ]
+        },
+        "cWM3q0yWZ3nV2UKw": {
+          "name": "ドレイン・メモリー/Drain Memory",
+          "description": "<p>マニフェステーションが、自身の幽霊の手の〈ストライク〉で生きているクリーチャーにダメージを与えると、マニフェステーションは5の一時的ヒットポイントを得て、対象は@Check[fortitude|dc:23|basic]セーヴに成功しなければならず、成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1状態}となる。マニフェステーションがクリーチャーにダメージを与えるたびに、セーヴに失敗すると、そのクリーチャーの混濁状態は、最大で混濁4状態まで1増加する。</p>"
+        },
+        "erB7z23ENjwroBai": {
+          "name": "ライフセンス60フィート/Lifesense 60 feet",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "0AEJAJ3AgrV5j4kM": {
+          "name": "マナー・バウンド/Manor Bound",
+          "description": "<p>マニフェステーションは、ザーウィン・マナーまたはその下のダンジョンから離れることができない。</p>"
+        },
+        "AOPfqLyhf0Xvpueq": {
+          "name": "生命力に対するセーヴへの+1のステータスボーナス/+1 Status Bonus on Saves vs. Vitality"
+        },
+        "3f4ySQfrmtsGbvjo": {
+          "name": "リコイル/Recoil",
+          "description": "<p>キャラクターが、手作業トレイトを持つアクションとして、フルヴィアの指輪をザーウィンズ・マニフェステーションに力強く突き付けた場合、マニフェステーションは@Check[will|dc:26|traits:damaging-effect]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>ザーウィンズ・マニフェステーションは影響を受けない。</p>\n<p><strong>成功</strong>ザーウィンズ・マニフェステーションは@Damage[4d6[mental]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1状態}となる。</p>\n<p><strong>失敗</strong>ザーウィンズ・マニフェステーションは@Damage[8d6[mental]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2状態}となり、恐れている状態である限り@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走状態}となる。</p>\n<p><strong>クリティカル失敗</strong>ザーウィンズ・マニフェステーションは破壊される。</p>"
+        },
+        "zjasConlgzOqCTnt": {
+          "name": "ボイド・ヒーリング/Void Healing",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "yB0f6FaPo2u5bqwy": {
+          "name": "ハーンティング・タッチ/Haunting Touch",
+          "description": "<p>マニフェステーションの幽霊の手の〈ストライク〉がクリーチャーにクリティカルヒットした場合、そのクリーチャーのマレヴォレンス状態の値は1増加する。</p>"
+        }
+      }
+    },
+    "Algea": {
+      "name": "アルゲア/Algea",
+      "publicNotes": "<p>アルゲアは、他の存在に自分のものだと主張される危険のある魂を守り（時には取り戻し）、特に、異世界の力に手を出したものの、正式には自分の魂を捧げると誓わなかった呪文の使い手の魂を守る。</p>",
+      "allSaves": "魔法に対するすべてのセーヴへの+1のステータスボーナス",
+      "items": {
+        "XEk3qVgQOYlGTNiG": {
+          "name": "ディバイン生得呪文/Innate Divine Spells"
+        },
+        "MMUnQ4sqzntfVl13": {
+          "name": "プレーン・シフト（自分自身および魂を檻に入れられたクリーチャーのみ、ボーンヤードへのみ）/Plane Shift (Self and soul caged creatures only, to the Boneyard only)",
+          "description": "<p>あなたと味方は、存在の次元界の間の障壁を越える。対象は、火の次元界、ネザーワールド、アウターリフトなど、別の次元界へ移動する。あなたは、目的地の次元界についての具体的な知識を持っていなければならず、その次元界の素材から作られた魔法の音叉を、この呪文の焦点具として使用しなければならない。ほとんどの主要な次元界の音叉は、プレーン・シフト呪文と同様にアンコモンだが、より知られていない次元界や半次元界の音叉は、レアであることが多い。この呪文は非常に不正確であり、あなたは、（あなたが選択する）対象のうち1体が前回その次元界へ移動したときに最後にいた場所から1d20x25マイル離れた場所に現れる。すべての対象にとって特定の次元界への初めての移動である場合、あなたはその次元界の無作為な場所に現れる。プレーン・シフトは帰還の手段を提供しないが、酌量すべき事情がない限り、プレーン・シフトを再び発動することで、あなたは前の次元界に戻ることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インタープレーナー・テレポート"
+        },
+        "2tV1sL7T5nvhq5HB": {
+          "name": "コール・スピリット/Call Spirit",
+          "description": "<p>あなたは死後の世界への帳を引き裂き、霊をその最後の安息の場所から呼び出す。あなたは、その霊を名前で呼ばなければならず、所持品、衣服、またはその死体の一部など、その霊とのつながりを提供しなければならない。あなたの呼びかけに応じることを望まない霊は、それを避けるために意志セーヴを試みることができる。クリティカル成功した場合、いたずら好きの霊が、あなたが呼び出そうとした霊になりすます。あなたが生前のその霊に会ったことがない場合、この意志セーヴのDCは2低くなる。いずれの場合も、霊は、あなたが呼び出そうとしたクリーチャーのかすかな姿として現れる。持続時間の1分ごとに、あなたは霊に質問を1つすることができる。霊は好きなように答えることができ、答えを拒むことさえできる。その霊が死後の世界にいない場合（アンデッドである場合など）、クリティカル失敗以外のすべての結果は失敗の効果を使用する。</p>\n<hr />\n<p><strong>クリティカル成功</strong>霊は特に協力的であり、霊にあなたを欺く強い理由があっても、霊は自身の《欺瞞》判定に-2の状況ペナルティを受ける。</p>\n<p><strong>成功</strong>あなたは霊を呼び出す。</p>\n<p><strong>失敗</strong>あなたは霊を呼び出すことに失敗する。</p>\n<p><strong>クリティカル失敗</strong>1体以上の邪悪な霊が現れ、攻撃する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "コール・スピリット"
+        },
+        "4r1maXXyxWGQipcS": {
+          "name": "混乱/Confusion",
+          "description": "<p>奇妙な衝動で対象を混乱させ、ランダムに行動させる。効果は対象の意志セーヴの結果によって決まる。あなたはこの呪文を〈解除〉できる。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は支離滅裂にわめき、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<p><strong>失敗</strong>対象は1分間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。対象は自身の各ターンの終了時に新たなセーヴを行い、混乱状態を終了させることができる。</p>\n<p><strong>クリティカル失敗</strong>対象は混乱で1分間、混乱状態となる（早期に終了させるためのセーヴは行えない）。</p>\n<hr />\n<p><strong>高位化 (8th)</strong>あなたは最大10体までのクリーチャーを対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "混乱"
+        },
+        "tsYIT3Ju2m5Vh3eT": {
+          "name": "トーキング・コープス/Talking Corpse",
+          "description": "<p>あなたは対象の死体に仮初めの命を与え、死体はその命を使い、投げかけられた3つの質問への答えを話す。この呪文は死者の魂を呼び戻すのではなく、肉体に潜む記憶を呼び起こすため、呪文が機能するには死体がほぼ無傷でなければならない。死体が受けたダメージが多いほど、死体の答えは不正確になったり、つぎはぎになったりする。また、死体がそもそも話すには、死体に喉と口がなければならない。過去1週間以内に誰かがこの死体にこの呪文を発動していた場合、この呪文は自動的に失敗する。死体は質問への回答に抵抗するため、元のクリーチャーの死亡時のデータを使って意志セーヴを行うことができ、その結果は以下のとおりとなる。</p>\n<hr /><p><strong>クリティカル成功</strong>対象はあなたの質問に嘘を答えるか、回答を拒むことができる。さらに、対象の魂は24時間にわたってあなたに取り憑き、あなたを悩ませ、その間あなたが一切休息を得られないようにする。</p>\n<p><strong>成功</strong>対象はあなたの質問に偽りの情報を答えるか、回答を拒むことができる。</p>\n<p><strong>失敗</strong>対象は正直に答えなければならないが、対象の答えは短く、謎めいており、同じことの繰り返しでもよい。対象は依然としてあなたを誤解させることも、あなたがすべての質問をする前に呪文の持続時間が尽きるよう、時間稼ぎを行うこともできる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、対象の答えは依然として謎めいているものの、より直接的になり、繰り返しも少なくなる。対象はあなたを騙したり誤解させたりするための《欺瞞》判定に–2のステータスペナルティを受ける。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "トーキング・コープス"
+        },
+        "5y912SAFBFLKiEnk": {
+          "name": "インビジビリティ/Invisibility",
+          "description": "<p>幻影に包まれ、対象は@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視状態}となる。これによって、対象はすべてのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知状態}となるが、クリーチャーは対象を発見しようと試みることができ、発見した場合、対象は代わりにそのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている状態}となる。対象が敵対的なアクションを使用した場合、その敵対的なアクションが完了した後、この呪文は終了する。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>この呪文は1分持続するが、対象が敵対行動を行っても終了しない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インヴィジビリティ"
+        },
+        "Bu3EUUlbn17nZdKq": {
+          "name": "ライフセンス60フィート/Lifesense 60 feet",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "zaePCGVy6RdZ31CZ": {
+          "name": "シー・マジック/See Magic",
+          "description": "<p>アルゲアは、自身が視認できるクリーチャーまたは物体の魔法のオーラを見ることができる。自身の視界から隠されたクリーチャーまたは物体の魔法のオーラを見ることはできない。アルゲアは、クリーチャーに影響を与えているすべての呪文の魔法の学派を知る。</p>"
+        },
+        "gOTq88NERumC1U4Q": {
+          "name": "魔法に対するすべてのセーヴに+1ステータス/+1 Status to All Saves vs. Magic",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "iAp1BgBeTFhgvNEP": {
+          "name": "グリービング・オーラ/Grieving Aura",
+          "description": "<p>30フィート。オーラ内で自身のターンを開始するクリーチャーは、@Check[will|dc:27]セーヴを試みなければならない。アンデッドは、このセーヴィング・スローに-2の状況ペナルティを受ける。その後、そのクリーチャーは1時間、グリービング・オーラに対する一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>1ラウンドの間、そのクリーチャーはリアクションを使用できず、抑えきれずにすすり泣くため、そのターンの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、この効果は、そのクリーチャーがオーラ内にとどまっている間に加えて、さらに1分間持続する。</p>"
+        },
+        "idd2T28Lmct79QDu": {
+          "name": "ドレイン・マジック/Drain Magic",
+          "description": "<p>クリーチャーがフレンジード・ビークスに対するセーヴに失敗するたびに、アルゲアは、そのクリーチャーに対して有効な呪文効果1つを打ち消そうと試みる（6ランク、打ち消し判定+22）。アルゲアは、各クリーチャーについて、どの効果を打ち消そうと試みるかを選択できる。</p>"
+        },
+        "fmcgopzl3nvrBJkz": {
+          "name": "フレンジード・ビークス/Frenzied Beaks",
+          "description": "<p>スウォームのスペースにいる各敵は、@Damage[5d6[piercing]|traits:item:rune:property:ghost-touch]ダメージ（@Check[reflex|dc:30|basic]）を受け、ドレイン・マジックにさらされる。このダメージは、ゴースト・タッチのプロパティルーンの効果を持つかのように、非実体のクリーチャーに影響を与える。</p>"
+        },
+        "dCra4dM2DaOP8GAK": {
+          "name": "ソウル・ケージ/Soul Cage",
+          "description": "<p>フレンジード・ビークスによってダメージを受けた非実体のアンデッドは、@Check[will|dc:30]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのアンデッドは影響を受けず、24時間、一時的な完全耐性を得る。</p>\n<p><strong>成功</strong>そのアンデッドは1ラウンドの間、移動速度に-10フィートのステータスペナルティを受ける。</p>\n<p><strong>失敗</strong>成功と同様だが、そのアンデッドは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}にもなる。ただし、そのアンデッドは〈エスケープ〉（DC 30）を試みることができる。</p>\n<p><strong>クリティカル失敗</strong>そのアンデッドは1ラウンドの間、拘束されている状態となる。アルゲアは、そのクリーチャーが同意していなくても、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}クリーチャーとともにプレーン・シフトを試みることができるが、同意しないクリーチャーは、@UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{インタープレーナー・テレポート}に抵抗するために意志セーヴを試みることができる。そのクリーチャーが成功した場合、アルゲアはプレーン・シフトを行い、非実体のクリーチャーをその場に残し、そのクリーチャーは、その後、拘束されている状態ではなくなる。</p>"
+        },
+        "moosBrxtijnM7YuU": {
+          "name": "ボーンヤード《専門知識》/Boneyard Lore"
+        }
+      }
+    },
+    "Wrathful Hatchet": {
+      "name": "ラスフル・ハチェット/Wrathful Hatchet",
+      "description": "<p>机の上に突き刺さった手斧が小刻みに動き、震え、その後、女性の怒りに満ちた叫びとともに空中へ飛び上がる。</p>",
+      "stealth": "<p>（エキスパート）暗視</p>",
+      "disable": "<p>ハーントの憤怒をなだめるための@Check[diplomacy|dc:27|name:Soothe the Haunt's Wrath]、またはこのハーントを祓うための@Check[religion|dc:25|name:Exorcise the Haunt]</p>",
+      "reset": "<p>24時間。ザーウィンの幽霊を安らかに眠らせると、このハーントは永遠に破壊される。</p>",
+      "routine": "<p>（3アクション；力術、オカルト）憑りつかれた手斧は、1アクションを使用して、25フィート以内のクリーチャーに隣接するマスに移動するか、隣接するクリーチャーに対して怒れる手斧の〈ストライク〉を試みるか、移動不能状態または拘束されている状態から〈エスケープ〉を試みる。25フィート以内にクリーチャーがいない場合、手斧は無作為な方向に移動する。</p>\n<p>手斧が自身のターンを終了し、25フィート以内にクリーチャーがいない場合、手斧は地面に落ち、このハーントは終了する。</p>",
+      "items": {
+        "1dy3ttqcMMPzUzOo": {
+          "name": "フューリアス・シュリーク/Furious Shriek",
+          "description": "<p><strong>トリガー</strong>クリーチャーが手斧から5フィート以内に近づくか、4体以上のクリーチャーがエリアC10に入る</p>\n<hr />\n<p><strong>効果</strong>アセサナの激怒に満ちた猛烈な金切り声が部屋中に響き渡り、手斧から25フィート以内のすべてのクリーチャーは、@Check[will|dc:25]セーヴを試みなければならない。その後、このハーントはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1状態}となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2状態}となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは、怒れるハーントが自身に対して特に激怒しているかのように感じる。そのクリーチャーは恐れている2状態となる。ハーントが有効であり続ける限り、そのクリーチャーの恐れている状態は自動的に減少せず、手斧は、そのクリーチャーに対して試みるすべての怒れる手斧の〈ストライク〉に+2の状況ボーナスを得る。</p>"
+        },
+        "J88670eDfpomkkvm": {
+          "name": "ラスフル・ハチェット/Wrathful Hatchet"
+        }
+      }
+    },
+    "Anitoli Nostraema": {
+      "name": "アニトリ・ノストラエマ/Anitoli Nostraema",
+      "items": {
+        "mgipsToIbvBrXPfV": {
+          "name": "顎/Jaws"
+        },
+        "cpGnoTqfKreSjXiE": {
+          "name": "骨ばった手/Bony Hand"
+        },
+        "1ubiMFx1X0bEvumW": {
+          "name": "ボイド・ヒーリング/Void Healing",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "C6cMjmVitcFqX2HU": {
+          "name": "ウィスパード・ディスペア/Whispered Despair",
+          "description": "<p><strong>トリガー</strong>有効な情動効果を受けているクリーチャーが、アティック・ウィスパラーのオーラ・オブ・ソブズに入る</p>\n<hr />\n<p><strong>効果</strong>アティック・ウィスパラーは、+13の打ち消し修正値で、その情動効果を打ち消そうと試みる。</p>"
+        },
+        "NorEqWsgAqUEHrv0": {
+          "name": "オーラ・オブ・ソブズ/Aura of Sobs",
+          "description": "<p>10フィート。アニトリ・ノストラエマは、盗んだ声の織物で自身を包む。オーラに入るか、オーラ内で自身のターンを開始する各生きているクリーチャーは、@Check[will|dc:21]セーヴに成功しなければならず、成功しなければ、不安をかき立てる苦いすすり泣きによって取り乱し、オーラ内にとどまっている限り@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1状態}となる。成功したクリーチャーは、1時間、一時的な完全耐性を得る。</p>\n<p>アニトリ・ノストラエマは、精神集中トレイトを持つ1フリーアクションで、このオーラを起動または停止することができる。</p>"
+        },
+        "F58s1zGhxWZhyyU7": {
+          "name": "スティール・ブレス/Steal Breath",
+          "description": "<p>アニトリ・ノストラエマは、生きているクリーチャーから息を吸い取り、その力を奪う。顎の〈ストライク〉が命中した生きているクリーチャーは、@Check[fortitude|dc:24]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1状態}状態になる。</p>\n<p><strong>失敗</strong>対象は24時間、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1状態}および@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労状態}となる。</p>\n<p><strong>クリティカル失敗</strong>対象は24時間、衰弱1状態となり、疲労状態となり、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶状態}となる。</p>"
+        },
+        "FbJ6MpdH1KNP6DEP": {
+          "name": "スティール・ボイス/Steal Voice",
+          "description": "<p>アニトリ・ノストラエマの骨ばった手の〈ストライク〉が生きているクリーチャーに命中すると、アニトリ・ノストラエマは犠牲者の声を自身のオーラに引き込もうとする。犠牲者は@Check[will|dc:24]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象の声は1分間、弱くなる。対象は、聴覚トレイトを持つアクションを試みるときは常に、@Check[flat|dc:5]判定に成功しなければならず、成功しなければそのアクションは失われる。</p>\n<p><strong>失敗</strong>対象は、1時間、呪いが取り除かれるまで、またはアティック・ウィスパラーが破壊されるまでの、いずれか最も早い時点まで、話す能力を失う。この間、アティック・ウィスパラーは対象の声を完璧にまねることができ、対象は、そのアティック・ウィスパラーのオーラ・オブ・ソブズに対するセーヴィング・スローに-2の状況ペナルティを受ける。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、この効果は、アティック・ウィスパラーが破壊されるか、呪いが取り除かれるまで持続する。</p>"
+        }
+      }
+    },
+    "Corrupted Nosoi": {
+      "name": "コラプテッド・ノソイ/Corrupted Nosoi",
+      "hp": "ボイド・ヒーリング",
+      "hpDetails": "ボイド・ヒーリング",
+      "items": {
+        "62EEApSPWilOAJGE": {
+          "name": "くちばし/Beak"
+        },
+        "mj6SWij6O5cLmBul": {
+          "name": "ライフセンス60フィート/Lifesense 60 feet",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "RZfMWcVtBQVi2pCA": {
+          "name": "ボイド・ヒーリング/Void Healing",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "qarlOKy2gtbDmhfN": {
+          "name": "コラプテッド・タッチ/Corrupted Touch",
+          "description": "<p>コラプテッド・ノソイの〈ストライク〉は、生きているクリーチャーに@Damage[1d6[void]]ダメージを与える。コラプテッド・ノソイの〈ストライク〉がクリティカルヒットしたクリーチャーは、@Check[fortitude|dc:18]セーヴを試みなければならず、失敗すると、腐敗が肉に広がるにつれて@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1状態}（クリティカル失敗の場合は@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗2状態}）となる。</p>"
+        },
+        "THAwoUoO7vQWUsob": {
+          "name": "ハーンティング・メロディ/Haunting Melody",
+          "description": "<p>ノソイは「<em>主は下でまどろみ、お前は主の夢にすぎない。そして主が目覚めるとき、お前は万物の終わりを知るだろう！</em>」と口ずさむ。@Template[emanation|distance:60]内の、生きているかアンデッドである各クリーチャーは、@Check[will|dc:18]セーヴを試みなければならない。この効果は1ラウンド持続するが、ノソイは後続のラウンドにこのアビリティを再び使用して、影響を受けているすべてのクリーチャーについて持続時間を1ラウンド延長することができる。いずれかのセーヴに成功したクリーチャーは、24時間、一時的な完全耐性を得る。精神効果であるにもかかわらず、このアビリティはマインドレスのアンデッドに影響を与える。サイコポンプは、このアビリティに対する完全耐性を持つ。</p>\n<hr />\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた状態}となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様であり、さらに、そのクリーチャーは自身のターンに、明らかな危険を避けながら、できる限り手早くノソイに近づくために、自身の各アクションを費やさなければならない。@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{気を取られた状態}のクリーチャーがノソイに隣接している場合、そのクリーチャーはその場にとどまり、行動しない。そのクリーチャーが攻撃された場合、気を取られた状態は終了する。</p>"
+        }
+      }
+    },
+    "Haunted Nosoi": {
+      "name": "ハーンテッド・ノソイ/Haunted Nosoi",
+      "items": {
+        "62EEApSPWilOAJGE": {
+          "name": "くちばし/Beak"
+        },
+        "mj6SWij6O5cLmBul": {
+          "name": "ライフセンス60フィート/Lifesense 60 feet",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "WN5HCThXS1ilMtKI": {
+          "name": "トゥルースピーチ/Truespeech",
+          "description": "<p>ハーンテッド・ノソイはサイコポンプの言語であるレクイアン語を話すが、すべてのクリーチャーは、その言葉を自身の母語で聞く。</p>"
+        },
+        "IbqmLczDaT9GKEuW": {
+          "name": "ヴェンジフル・バースト/Vengeful Burst",
+          "description": "<p><strong>トリガー</strong>ハーンテッド・ノソイが破壊されるか、エリアD5にいる堕落したサイコポンプに隣接するマスに入る</p>\n<hr />\n<p><strong>効果</strong>ハーンテッド・ノソイは、生命のエネルギーの爆発となって破裂し、死亡する。これは、10フィート以内のすべての生きているクリーチャーを@Damage[3d6[vitality]]治癒する。エリアD5でトリガーされた場合、ヴェンジフル・バーストは、そのエリアにいるすべての堕落したサイコポンプに@Damage[2d12[void]]ダメージ（@Check[will|dc:18|basic]セーヴ）を与える</p>"
+        }
+      }
+    },
+    "Nils Kelveken": {
+      "name": "ニルス・ケルヴェケン/Nils Kelveken",
+      "hp": "ボイド・ヒーリング",
+      "hpDetails": "ボイド・ヒーリング",
+      "items": {
+        "uvkdzaUjo0rU2j1H": {
+          "name": "革製の大工のエプロン/Leather Carpenter's Apron",
+          "description": "<p>（レザー・アーマーとして機能する）</p>\n<p>柔軟な煮込み革と成形された煮込み革を組み合わせたこの種の鎧は、最大の可動性を保ちながら一定の防護を提供する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "レザー・アーマー"
+        },
+        "a3UAISu0TPVXbJ4A": {
+          "name": "槌/Hammer",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "槌"
+        },
+        "8OlcuXSogVDa374Y": {
+          "name": "ハンド・ドリル/Hand Drill"
+        },
+        "DTY8lCkw0ALXQYai": {
+          "name": "鍵束/Key Ring",
+          "gmnote": "<p>ニルスの鍵束には、1階にある、秘密ではないすべての扉の鍵が付いている。</p>"
+        },
+        "JBPlK9wlt3BY2QhE": {
+          "name": "ハンド・ドリル/Hand Drill"
+        },
+        "MmC60npHVmzvUVuO": {
+          "name": "ボイド・ヒーリング/Void Healing",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "5RVQgrRnkm4C0Y2q": {
+          "name": "ドリル・ディーパー/Drill Deeper",
+          "description": "<p><strong>必要条件</strong>ニルス・ケルヴェケンの直前のアクションであるハンド・ドリルの〈ストライク〉が、クリーチャーに命中した</p>\n<hr />\n<p><strong>効果</strong>ニルスはドリルをつかんでひねり、犠牲者をより深くえぐる。ニルスは自動的に@Damage[1d8[piercing]]ダメージを与え、ドリルでえぐられているクリーチャーは、追加の@Damage[1d6[bleed]]（クリティカル失敗の場合は@Damage[2d6[bleed]]）を受けることを避けるためには、@Check[fortitude|dc:22]セーヴに成功しなければならない。</p>"
+        },
+        "k5hfsPhHrFe43moo": {
+          "name": "アイ・シー・ワット・イェ・ディド！/I See What Ye Did!",
+          "description": "<p>ニルスは、30フィート以内の対象に向かって自身の移動速度まで〈ストライド〉を行い、近づきながら「お前のしたことを見たぞ！」と対象に向かって金切り声を上げる。対象は@Check[will|dc:22|name:I Seen What Ye Did!]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は、ニルスが見たかもしれないことに動揺し、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1状態}となる。</p>\n<p><strong>失敗</strong>成功と同様だが、対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2状態}となる。</p>\n<p><strong>クリティカル失敗</strong>対象は、走馬灯のように幻が移り変わる悪夢の状態に陥る。そこでは、対象が逃げること以外何も考えられないうちに時間が遅くなるように思われ、それでも、対象がどれほど速く逃げようとしても、ニルスはたやすく追いつくことができる。対象は、自身の次のターンの開始時に@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2状態}となり、自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走状態}となる。</p>"
+        }
+      }
+    },
+    "Xarwin Manor Phantasm": {
+      "name": "ザーウィン・マナー・ファンタズム/Xarwin Manor Phantasm",
+      "description": "<p>マレヴォレンスは、屋敷の危険に対する侵入者の抵抗力を揺さぶり、むしばむことを意図した、不穏な幻影を出現させる。ザーウィン・マナー・ファンタズム表で[[/r 1d12]]をロールして、どのような種類の幻影が起こるかを決定する。あるいは、表から適切なものを選ぶか、記載された結果を例または着想として使用して、自分自身で作り出す。</p>\n<h3><strong>ザーウィン・マナー・ファンタズム</strong></h3>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>[[/r 1d12]]</th>\n<th>ファンタズム</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>湿ったエクトプラズムの手形が窓または壁に現れ、束の間、表面から手を伸ばしてキャラクターの首を絞めようとする。その手は直後に消えるが、PCの左手は、拭き取るまで奇妙に湿っているように感じられる。</td>\n</tr>\n<tr>\n<td>2</td>\n<td>痛みも血も伴わない切り口がPCの額を横切って現れ、数秒かけて頭蓋骨を完全に一周する。切り口が一周し終えると、PCは、切り口が消える前に、一瞬の激しい頭痛を経験する。</td>\n</tr>\n<tr>\n<td>3</td>\n<td>PCは、反射する表面に映った影のような人影を垣間見る。その人影はPCを指さすかのように腕を上げるが、その腕には手がない。PCがその像に向き合おうと振り向くか、まばたきをすると、人影は消えている。</td>\n</tr>\n<tr>\n<td>4</td>\n<td>PCはよろめき、その後、部屋の中の固定されていない物体が揺れ、カーテンが揺らぎ、床板がずれることに気づく。窓が見える場合、風のない日であるにもかかわらず、外の木々が揺れる。すべてが静まると、PCは、下のどこかで何か巨大なものがたった今動いたという感覚を覚える。他のどのPCも、この感覚を経験しない。</td>\n</tr>\n<tr>\n<td>5</td>\n<td>PCは左手首に突然の痛みを感じ、自身の手が切り落とされたと確信する。傷と思われる場所を見ると、痛みは消え、手は無事に見える。</td>\n</tr>\n<tr>\n<td>6</td>\n<td>日中であるのに窓の外の空が完全に夜であるように見えるか、上の天井が突然薄れて消え、夜空があらわになる。PCは、星々の間のどこかから何かが自身を見返しているのを感じるが、まばたきをするか、目を離すか、夜空に注意を向けさせるとすぐに、その光景は普通に戻る。</td>\n</tr>\n<tr>\n<td>7</td>\n<td>PCは、自身がこの屋敷に何十年も住んでおり、他のPCたちは不法侵入者だという確信に突然襲われるが、その感覚は直後に消え去る。</td>\n</tr>\n<tr>\n<td>8</td>\n<td>PCは、他のPCの1人（できれば、そのPCと感情的に最も親しい間柄にある者）から裏切られたという圧倒的な感覚を突然覚える。鼓動1回分の後、その感覚は薄れて消える。</td>\n</tr>\n<tr>\n<td>9</td>\n<td>PCは、壁の中に閉じ込められ、逃げようともがく小さな鳥のような音を聞くことができる。他のどのPCも、それを聞くことはできない。しばらくして、PCは、自分がその閉じ込められた鳥であると感じ、その後、この幻は薄れて消える。</td>\n</tr>\n<tr>\n<td>10</td>\n<td>PCは突然すべての感覚を失い、ほんの一瞬、無重力のように感じる。闇の中で、PCは、何かが自身に視覚という贈り物を与えようとしているという、忍び寄る考えを抱くが、自身が見るものが恐ろしいものになることを知っている。その後、すべてが普通に戻る。</td>\n</tr>\n<tr>\n<td>11</td>\n<td>PCは、恐ろしいしばしの間、誰か他の者が自身の代わりに考えており、自身は自分の体の中にいないのに、中にいると思い込まされているのだと、突然確信する。</td>\n</tr>\n<tr>\n<td>12</td>\n<td>PCは、自身の過去または子どもの頃の恐ろしい記憶を突然思い出し、その後、その記憶が自身の心から引き抜かれるにつれて、安堵を感じる。PCは、何か悪いことが起こったことは思い出せるが、それが何であったかは思い出せない。</td>\n</tr>\n</tbody>\n</table>",
+      "disable": "<p>@Check[occultism|dc:15|name:Exorcise Phantasm]または@Check[religion|dc:15|name:Exorcise Phantasm]（この不穏な幻を祓うため）</p>",
+      "items": {
+        "6fhR4Gojdgr4b2mu": {
+          "name": "取り憑く幻影/Haunting Vision",
+          "description": "<p><strong>トリガー</strong>クリーチャーが幻から5フィート以内に入る</p>\n<hr />\n<p><strong>効果</strong>不穏な幻は、脳裏に焼き付く幻視を作り出す。トリガーとなったクリーチャーは、@Check[will|dc:19|name:Xarwin Manor Phantasm]セーヴを試みなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーがマレヴォレンス状態を持っていない場合、そのマレヴォレンス状態の値は1増加する。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは、自身のマレヴォレンス状態を1増加させる。</p>"
+        }
+      }
+    }
+  }
+}
