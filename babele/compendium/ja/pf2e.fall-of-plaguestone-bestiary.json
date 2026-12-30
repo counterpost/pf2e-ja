@@ -1,0 +1,860 @@
+{
+  "label": "Fall of Plaguestone のクリーチャー",
+  "mapping": {
+    "tokenName": "prototypeToken.name",
+    "publicNotes": "system.details.publicNotes",
+    "privateNotes": "system.details.privateNotes",
+    "blurb": "system.details.blurb",
+    "description": "system.details.description",
+    "ac": "system.attributes.ac.details",
+    "hp": "system.attributes.hp.details",
+    "acDetails": "system.attributes.ac.details",
+    "hpDetails": "system.attributes.hp.details",
+    "allSaves": "system.attributes.allSaves.value",
+    "stealth": "system.attributes.stealth.details",
+    "disable": "system.details.disable",
+    "reset": "system.details.reset",
+    "routine": "system.details.routine",
+    "di": "system.traits.di.custom",
+    "dr": "system.traits.dr.custom",
+    "dv": "system.traits.dv.custom",
+    "ci": "system.traits.ci.custom",
+    "skillSpecialAcrobatics": "system.skills.acrobatics.special",
+    "skillSpecialAthletics": "system.skills.athletics.special",
+    "skillSpecialCrafting": "system.skills.crafting.special",
+    "skillSpecialDeception": "system.skills.deception.special",
+    "skillSpecialDiplomacy": "system.skills.diplomacy.special",
+    "skillSpecialStealth": "system.skills.stealth.special",
+    "skillSpecialSurvival": "system.skills.survival.special",
+    "gender": "system.details.gender.value",
+    "ethnicity": "system.details.ethnicity.value",
+    "familiarType": "system.details.creature.value",
+    "appearance": "system.details.biography.appearance",
+    "backstory": "system.details.biography.backstory",
+    "items": {
+      "path": "items",
+      "converter": "fromPack"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "Giant Lightning Serpent": {
+      "name": "ジャイアント・ライトニング・サーペント/Giant Lightning Serpent",
+      "items": {
+        "9EZ1of6AEqFfdcOl": {
+          "name": "ファングズ/Fangs"
+        },
+        "YFTdFcS9k9nel5jX": {
+          "name": "コイルド・オポチュニティ（特殊）/Coiled Opportunity (Special)",
+          "description": "<p>アタック・オブ・オポチュニティと同様だが、サーペントは、とぐろを巻いている場合にのみこのリアクションを使用できる。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "zCmr3mFXGNUKM3R8": {
+          "name": "コイル/Coil",
+          "description": "<p>サーペントは1アクションを使用してとぐろを巻き、その牙のリーチを5フィートから10フィートに増加させる。サーペントは、牙で〈ストライク〉を行った後、とぐろを巻いていない状態になる。</p>"
+        },
+        "lsjcV8DgDyoEiHoK": {
+          "name": "ライトニング・ラトル/Lightning Rattle",
+          "description": "<p>サーペントは奇妙な金属の尾を鳴らし、@Template[line|distance:60]に稲妻を放つ。この稲妻は@Damage[2d10[electricity]|options:area-damage]ダメージ（@Check[reflex|dc:17|basic|options:area-effect]セーヴ）を与える。</p>\n<p>ジャイアント・ライトニング・サーペントは、このアビリティを使用すると、再び使用する前に[[/gmr 1d4 #Recharge Lightning Rattle]]{1d4ラウンド}待たなければならない。</p>"
+        }
+      }
+    },
+    "Stone Horse": {
+      "name": "ストーン・ホース/Stone Horse",
+      "items": {
+        "mVLpape73XGX3YNO": {
+          "name": "蹄/Hoof"
+        },
+        "3Ope7LQxbCtQSi9I": {
+          "name": "シャッタリング・フーヴズ/Shattering Hooves",
+          "description": "<p>ストーン・ホースの蹄は鉄のように硬い。ストーン・ホースが蹄の〈ストライク〉を行ってクリティカルヒットした場合、対象の鎧も損傷し、その攻撃は、対象に与えたのと同じだけのダメージを鎧に与える（硬度は通常どおり適用される）。対象がストーン・ホースの蹄の攻撃によるクリティカルヒットに対して〈シールド・ブロック〉を使用した場合、その盾の硬度を5ポイント低いものとして扱う（最低0）。</p>",
+          "rules": [
+            {
+              "text": "ストーン・ホースが蹄の〈ストライク〉を行ってクリティカルヒットした場合、対象の鎧も損傷し、その攻撃は、対象に与えたのと同じだけのダメージを鎧に与える（硬度は通常どおり適用される）。対象がストーン・ホースの蹄の攻撃によるクリティカルヒットに対して〈シールド・ブロック〉を使用した場合、その盾の硬度を5ポイント低いものとして扱う（最低0）。"
+            }
+          ]
+        }
+      }
+    },
+    "Lord Nar": {
+      "name": "ロード・ナー/Lord Nar",
+      "items": {
+        "uXWjQ43sokd88wt9": {
+          "name": "グレートクラブ/Greatclub",
+          "description": "<p>多くのグレートクラブには複雑な彫刻が施されているが、単なる頑丈な木の枝に過ぎないものもある。これらの巨大なクラブは重すぎて、片手で構えることはできない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "グレートクラブ"
+        },
+        "QZCm3LKQ5KlUdydM": {
+          "name": "ハチェット/Hatchet",
+          "description": "<p>この小型の斧は近接戦闘で使用することも、投擲することもできる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ハチェット"
+        },
+        "ISn39rVo3LNTBmaX": {
+          "name": "ハイド・アーマー/Hide Armor",
+          "description": "<p>この鎧は、毛皮や丈夫な革、ときに成形したボイルド・レザーを組み合わせ、その革の層によって身を守るが、そのかさばりのために着用者の速度が落ち、機動力も低下する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ハイド・アーマー"
+        },
+        "118sQ4tVvJdGHz7X": {
+          "name": "青銅の鍵/Bronze Key"
+        },
+        "09b0IlFnSJXdgoC2": {
+          "name": "+1グレートクラブ/+1 Greatclub"
+        },
+        "GCZ8JN24FbufHgGD": {
+          "name": "拳/Fist"
+        },
+        "AwlVudq6AfPfI2GF": {
+          "name": "ハチェット/Hatchet"
+        },
+        "MniHsuizLJt2egqu": {
+          "name": "フェロシティ/Ferocity",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "Jx2oL3c8t1JB3fOK": {
+          "name": "ノー・エスケープ/No Escape",
+          "description": "<p><strong>トリガー</strong>隣接する敵が離れる。</p>\n<hr />\n<p><strong>効果</strong>ロード・ナーは、自身の移動速度まで移動できるが、トリガーとなったクリーチャーのマスに入ることなく、そのクリーチャーにできる限り近い場所で移動を終えなければならない。</p>"
+        },
+        "3QorQFU1nCUU8HJK": {
+          "name": "レイジ/Rage",
+          "description": "<p>ロード・ナーは1分間続く激しい怒りに駆られ、8の一時的ヒットポイント、記載された攻撃への4の追加ダメージ、ACへの-1のペナルティを得る。</p>\n<p>ロード・ナーは、レイジ中、レイジのトレイトも持たない限り、精神集中のトレイトを持つアクションを使用できない。</p>\n<p>レイジが終了すると、ナーは1分間、再び〈レイジ〉を行うことができない。</p>"
+        }
+      }
+    },
+    "Fiery Leopard": {
+      "name": "ファイアリー・レパード/Fiery Leopard",
+      "items": {
+        "wq9Ba6Mh6YnXVsXK": {
+          "name": "顎/Jaws"
+        },
+        "KkLOOOl5y2bOv5Du": {
+          "name": "爪/Claw"
+        },
+        "GuqpbUegPq8TqK1N": {
+          "name": "ファイアリー・ペルト/Fiery Pelt",
+          "description": "<p>ファイアリー・レパードに掴まれている状態で自身のターンを開始したクリーチャーは、@Damage[1d4[fire]]ダメージを受ける。ファイアリー・レパードに〈組み付き〉を試みる者は、その試みごとに@Damage[1d4[fire]]ダメージを受ける。</p>"
+        },
+        "a0nLNPvUl4P2cTvt": {
+          "name": "掴み/Grab",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Blood Ooze": {
+      "name": "ブラッド・ウーズ/Blood Ooze",
+      "publicNotes": "<p>破裂寸前の泡のように膨れ上がったこのにじみ出るものは、全体が血でできているように見える。そのぬめる深紅の皮膚を損なうのは、表面に形成された血の塊のように見える斑点だけである。</p>\n<p>最も忌まわしい錬金術の儀式によって作り出されたブラッド・ウーズは、ただ1つのことだけを求める。それは、生きているものの血を貪って自身のかさを増やすことである。ブラッド・ウーズは犠牲者の体内に隠れ、次の獲物が近づいたときにだけ飛び出して攻撃し、後には以前の姿の抜け殻となった体を残す。</p>\n<p>このようなウーズを作り出す過程には、少なくとも4体の中型クリーチャーから血を抜き取り、集めたすべての血を、血の凝固を防ぐように作られた致命的な試薬とともに5体目のクリーチャーに与えることが含まれる。この間、宿主はゆっくりと死んでいき、ブラッド・ウーズが形を成して、2～6時間後に現れる。ブラッド・ウーズは自身を作り出した者に忠誠心を持たないが、一部の製作者は、新しく形成されたブラッド・ウーズが宿主となったクリーチャーの家族の他の者を傷つけるのを避けるようだと指摘している。</p>\n<p>既存のブラッド・ウーズが自身を半分に分裂させて増殖できることは、広く知られてはいない。ブラッド・ウーズがこの分裂を行うのは、半分に分裂すると、以下に記載されたもののような通常の大きさのブラッド・ウーズが2体できるほど大きく成長した場合だけである。</p>",
+      "skillSpecialStealth": [
+        {
+          "base": 12,
+          "label": "体の中に隠れている場合",
+          "predicate": [
+            "hiding-in-body"
+          ]
+        }
+      ],
+      "items": {
+        "5Vi9tC7C8cYMbNL6": {
+          "name": "偽足/Pseudopod"
+        },
+        "ZF9meCOzk6LPuLoK": {
+          "name": "インフューズ・コープス/Infuse Corpse",
+          "description": "<p>ブラッド・ウーズは、死体の傷口に染み込み、その本来の血と入れ替わることができる。ブラッド・ウーズは、フリーアクションとして死体から飛び出すことができる。</p>"
+        },
+        "HiQcVHR1RtpepohY": {
+          "name": "モーション・センス60フィート/Motion Sense 60 feet",
+          "description": "<p>ブラッド・ウーズは、振動と空気の動きを通じて近くの動きを感知できる。</p>"
+        },
+        "ir0EYaT4v6yUUAnh": {
+          "name": "ブラッド・プール/Blood Pool",
+          "description": "<p>ブラッド・ウーズに隣接するクリーチャーが出血ダメージを受けるたびに、ブラッド・ウーズは、与えられたダメージに等しい量のヒットポイントを回復する。</p>"
+        },
+        "SFYGEt1kIUwWpB3A": {
+          "name": "クロット/Clot",
+          "description": "<p><strong>トリガー</strong>ブラッド・ウーズが刺突または斬撃の攻撃によってダメージを受ける。</p>\n<hr />\n<p><strong>効果</strong>ブラッド・ウーズは傷口の周りに血の塊を形成し、受けるダメージを5減少させる（最低0）。</p>"
+        },
+        "63gZ6gnBQpFdDSNz": {
+          "name": "サイフォン・バイタリティ/Siphon Vitality",
+          "description": "<p>ブラッド・ウーズは近くのクリーチャーから血を引き出し、クリーチャーの肉を裂いて血を流れ出させ、その血がブラッド・ウーズを補充する。@Template[emanation|distance:15]{15フィート}以内の生きているクリーチャーはそれぞれ、@Damage[3d6[slashing]|options:area-damage]ダメージ（@Check[fortitude|dc:21|basic|options:area-effect]セーヴ）を受ける。</p>\n<p>ブラッド・ウーズは、サイフォン・バイタリティが最も多くのダメージを受けたクリーチャー1体に与えたダメージの半分に等しい量のヒットポイントを回復する。</p>"
+        }
+      }
+    },
+    "Drunken Farmer": {
+      "name": "酔った農夫/Drunken Farmer",
+      "items": {
+        "o3dSxVbe4AA2OziW": {
+          "name": "丈夫な農作業着/Durable Farm Clothes",
+          "description": "<p>この鎧は単なる厚手のキルティング生地の層に過ぎないが、非常に安価であるため使用されることがある。パデッド・アーマーは、他の種類の鎧よりも損傷や破壊を受けやすい。重装鎧には、その価格にパデッド・アーマーのアンダーコートが含まれているが、重装鎧の下に着用すると、快眠のトレイトは失われる。重装鎧が破壊された場合、またはその他の理由で完全な重装鎧を着用していないとき、あなたはそのパデッド・アーマーまたはアンダーコートだけを着用して眠ることができる。これにより、あなたは鎧を装着したままにし、関連する重装鎧にあるルーンの力から恩恵を得ることができるが、パデッド・アーマーのアンダーコートなしでは、他の誰もあなたの重装鎧を着用できない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "パデッド・アーマー"
+        },
+        "fbKIKZjIQpTae0Pq": {
+          "name": "拳/Fist"
+        },
+        "q93sqksg2eIzBk9b": {
+          "name": "椅子/Chair"
+        },
+        "yovNj4k8Vk5iGwAZ": {
+          "name": "マグ/Mug"
+        },
+        "0TskxCnjhFaz1Io4": {
+          "name": "ファーミング《専門知識》/Farming Lore"
+        }
+      }
+    },
+    "Bloodlash Bush": {
+      "name": "ブラッドラッシュ・ブッシュ/Bloodlash Bush",
+      "publicNotes": "<p>ブラッドラッシュ・ブッシュは敵を切り裂こうとし、そのしたたる傷を使って自身の周りの地面を潤す。ブラッドラッシュ・ブッシュの種子は、血に浸された土壌にしか根付くことができない。</p>\n<hr />\n<p>より明白な脅威の陰で見過ごされがちだが、一部の植物は野生の獣と同じくらい致命的で危険なことがある。</p>\n<p>最初は単なる低木に見えたものが、突然動き出す。</p>",
+      "items": {
+        "Lg8lgJjsoVFNbIn9": {
+          "name": "蔓/Vine"
+        },
+        "dbmjIDpE1N1vZOwC": {
+          "name": "振動感知（不明瞭）30フィート/Tremorsense (Imprecise) 30 feet",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "NpPubKpYdINZXyln": {
+          "name": "ブラッド・サイフォン/Blood Siphon",
+          "description": "<p>この低木の巻きひげは、最大20フィート離れた、継続出血ダメージを受けている犠牲者へ伸びて血を吸い取り、犠牲者に即座にその量の出血ダメージを受けさせる（@Check[reflex|dc:17|basic]）。</p>\n<p>この低木は、与えたダメージの2倍に等しい量のヒットポイントを回復する。</p>"
+        },
+        "Q7mhjwk9bupmhykG": {
+          "name": "スピニング・ストライク/Spinning Strike",
+          "description": "<p>この低木は円を描いて回転し、あらゆる方向を一度に打ち据える。この低木は攻撃ロールを1回行い、その結果を自身の近接のリーチ内の各クリーチャーのACと比較し、ダメージを1回だけロールして、命中した各クリーチャーに適用する。</p>"
+        },
+        "lkgQ9hctSS8DlLr1": {
+          "name": "ウィーピング・ウーンズ/Weeping Wounds",
+          "description": "<p>ブラッドラッシュ・ブッシュの蔓は、出血し続けるひどい裂傷を引き起こす。蔓の攻撃が命中したクリーチャーは、@Damage[1[bleed]]ダメージ（クリティカルヒットの場合は@Damage[2[bleed]]ダメージ）を受ける。</p>\n<p>他の形の継続ダメージとは異なり、このダメージは最大5の継続出血ダメージまで累積するが、他の継続出血ダメージと同様に止めることができる。</p>"
+        }
+      }
+    },
+    "Icy Rat": {
+      "name": "アイシー・ラット/Icy Rat",
+      "skillSpecialAthletics": [
+        {
+          "base": 5,
+          "label": "〈登攀〉または〈水泳〉のため",
+          "predicate": [
+            {
+              "or": [
+                "アクション：登攀",
+                "アクション：水泳"
+              ]
+            }
+          ]
+        }
+      ],
+      "items": {
+        "cdO3prxbJedebC1E": {
+          "name": "顎/Jaws"
+        },
+        "gUXTztO5KPImLwMr": {
+          "name": "アイシー・デス/Icy Death",
+          "description": "<p>アイシー・ラットが倒されると、その体は凍った毛皮と骨の爆発となって弾け、隣接するすべてのクリーチャーに@Damage[2d4[cold]]ダメージ（@Check[reflex|dc:14|basic]セーヴ）を与える。</p>"
+        }
+      }
+    },
+    "Vilree": {
+      "name": "ヴィルリー/Vilree",
+      "items": {
+        "pkUSoNTqgtnI9GU4": {
+          "name": "アルケミカル・クロスボウ/Alchemical Crossbow",
+          "description": "<p>このクロスボウは錬金術的に注入されたボルトを放つことができる。この奇妙な武器には、ストックの側面、弓の近くに金属製の架台が取り付けられている。アクションとして、あなたは1つのレッサーの錬金術爆弾を架台に装填できる。このボムはエネルギーダメージを与えるものでなければならない（アシッド・フラスク、アルケミストズ・ファイア、ボトルド・ライトニング、フロスト・バイアル、サンダーストーンなど）。</p>\n<p>このクロスボウで行う次の3回の攻撃は、クロスボウの通常のダメージに加えて、ボムのダメージ種別の[[/r 1d6]]ダメージを与える。2回目と3回目の攻撃が最初の攻撃から1分以内に行われない場合、ボムのエネルギーは無駄になる。これらの攻撃は飛散ダメージやボムのその他の特殊効果を与えることはなく、ボムの効果を追加または修正するいかなる能力によっても修正されない。</p>\n<p>架台を追加したことで武器のバランスが崩れ、射程が30フィートに減少する。それ以外は（ダメージ、装填などを決定する際）クロスボウとして機能する。クリーチャーは錬金術クロスボウを使用する際、そのクロスボウの習熟度を使用する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "錬金術・クロスボウ"
+        },
+        "EMEgEFhVpogHt1ou": {
+          "name": "ダガー/Dagger",
+          "description": "<p>この小型で刃のある武器は、片手で扱い、近接戦闘で生物を刺すために使う。投げることもできる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ダガー"
+        },
+        "4MqzrR0HiCRLqDYj": {
+          "name": "ダガー/Dagger",
+          "description": "<p>この小型で刃のある武器は、片手で扱い、近接戦闘で生物を刺すために使う。投げることもできる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ダガー"
+        },
+        "XrXyd2Jutclay3SY": {
+          "name": "アシッド・フラスク（モデレート、注入済み）/Acid Flask (Moderate, Infused)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈ストライク〉</p>\n<p>この腐食性の酸で満たされたフラスコは、1の酸ダメージ、2d6の継続酸ダメージ、そして2の酸飛散ダメージを与える。あなたは攻撃ロールに+1のアイテムボーナスを得る。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "アシッド・フラスク（モデレート）"
+        },
+        "8rEGphd48JD2zALZ": {
+          "name": "アルケミストズ・ファイア（モデレート、注入済み）/Alchemist's Fire (Moderate, Infused)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈ストライク〉</p>\n<p>アルケミストの火炎は、空気に触れると発火する揮発性液体の混合物である。アルケミストの火炎は2d8の火炎ダメージ、2の継続火炎ダメージ、および2の火炎の飛散ダメージを与える。あなたは攻撃ロールに+1のアイテムボーナスを得る。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "アルケミストズ・ファイア（モデレート）"
+        },
+        "TlTLpPCOdUagvCNY": {
+          "name": "ボトルド・ライトニング（モデレート、注入済み）/Bottled Lightning (Moderate, Infused)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈ストライク〉</p>\n<p>ボトルド・ライトニングには、空気に触れると電撃の炸裂を生み出す揮発性の試薬が詰められている。ボトルド・ライトニングは2d6の電撃ダメージと2の電撃の飛散ダメージを与える。命中時、対象はあなたの次のターンの開始時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。あなたは攻撃ロールに+1のアイテムボーナスを得る。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ボトルド・ライトニング（モデレート）"
+        },
+        "TUXQwzwuB2QRWdap": {
+          "name": "タングルフット・バッグ（レッサー、注入済み）/Tanglefoot Bag (Lesser, Infused)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">1</span> 〈ストライク〉</p>\n<hr />\n<p>タングルフット・バッグは、粘着性の物質で満たされている。あなたがタングルフット・バッグをクリーチャーに命中させたとき、そのクリーチャーは1分間、自身の移動速度に-10フィートのステータスペナルティを受ける。〈エスケープ〉のDCは17（[[/act escape dc=17]]）である。</p>\n<p>クリティカルヒットの場合、固い表面に接触しているクリーチャーは、その表面に張り付いて1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}となり、翼で飛行しているクリーチャーは、翼が絡まって安全に地面へ落下し、1ラウンドの間、再び〈飛行〉を行うことができなくなる。タングルフット・バッグは、水中にいるクリーチャーに使用しても効果がない。</p>\n<p>対象は、〈エスケープ〉を行うか、合計3アクションを費やして粘着性の物質を慎重に取り除くことで、すべての効果を終了させることができる。これらの〈扱う〉アクションは連続している必要はなく、他のクリーチャーがアクションを提供することもできる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "グルー・ボム（レッサー）"
+        },
+        "KlYyHT4ccpQLK0J6": {
+          "name": "レザー・アーマー/Leather Armor",
+          "description": "<p>柔軟な煮込み革と成形された煮込み革を組み合わせたこの種の鎧は、最大の可動性を保ちながら一定の防護を提供する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "レザー・アーマー"
+        },
+        "Tuo6zitGS0xOw476": {
+          "name": "ブレイサーズ・オブ・ミサイル・ディフレクション/Bracers of Missile Deflection",
+          "description": "<p>これらの腕甲は耐久性のあるドーンシルバーの板で作られており、夏の太陽のように輝いている。</p>\n<p><strong>起動</strong> <span class=\"action-glyph\">R</span> 〈扱う〉</p>\n<p><strong>使用制限</strong>1日1回</p>\n<p><strong>トリガー</strong>遠隔武器攻撃があなたに命中したが、クリティカルヒットではなかった。</p>\n<p><strong>必要条件</strong>あなたはその攻撃を認識しており、無防備状態ではない。</p>\n<hr />\n<p><strong>効果</strong>腕甲が飛来物を逸らす。あなたはそのトリガーとなった攻撃に対して、ACに+2の状況ボーナスを得る。もしこれにより攻撃が失敗となるなら、その攻撃はあなたを外れる。</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.PeiuJ951kkBPTCSM]{効果: ブレイサーズ・オブ・ミサイル・ディフレクション}</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ブレイサーズ・オブ・ミサイル・ディフレクション"
+        },
+        "DHbdQT264fOaCFxa": {
+          "name": "鍵/Key"
+        },
+        "oiHACGBUrWebvlA7": {
+          "name": "ポーション・オブ・ファイア・レジスタンス（レッサー）/Potion of Fire Resistance (Lesser)",
+          "description": "<p>この濃厚で滋養のあるポーションを飲むと、1時間の間、火炎ダメージへの耐性5を得る。</p>\n<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈扱う〉</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ポーション・オブ・ファイア・レジスタンス（レッサー）"
+        },
+        "iH1DW9SDoom5foXd": {
+          "name": "ジャガーノート・ミュータジェン（レッサー）/Juggernaut Mutagen (Lesser)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈扱う〉</p>\n<hr />\n<p>このミュータジェンを飲んだ後、あなたの体は太く頑丈になる。あなたは健康的な輝きを見せるが、動きが鈍く不注意になりがちである。</p>\n<p><strong>恩恵</strong>あなたは頑健セーヴに+1のアイテムボーナスを得て、5の一時的ヒットポイントを得る。あなたが少なくとも1分間、常に最大ヒットポイントの状態であるたびに、あなたは一時的ヒットポイントを回復する。</p>\n<p><strong>欠点</strong>あなたは意志セーヴ、《知覚》判定、イニシアチブ・ロールに-2のペナルティを受ける。</p>\n<p><strong>持続時間</strong>1分。</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.1l139A2Qik4lBHKO]{効果: ジャガーノート・ミュータジェン（レッサー）}</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ジャガーノート・ミュータジェン（レッサー）"
+        },
+        "fiVpkhoGCMxibpae": {
+          "name": "ストーン・ボディ・ミュータジェン（レッサー）/Stone Body Mutagen (Lesser)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈扱う〉</p>\n<hr />\n<p>このミュータジェンはあなたの体を石のように硬く石灰化させる。</p>\n<p><strong>恩恵</strong>あなたは物理ダメージ（殴打を除く）に対する耐性5を得る。</p>\n<p><strong>欠点</strong>あなたの移動速度は10フィート減少し（最低5フィート）、反応セーヴに-2のペナルティを受ける。</p>\n<p><strong>持続時間</strong>10分。</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.PEPOd38VfVzQMKG5]{効果: ストーン・ボディ・ミュータジェン（レッサー）}</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ストーン・ボディ・ミュータジェン（レッサー）"
+        },
+        "4W7aXiF7zzSQoKTr": {
+          "name": "エリクサー・オブ・ライフ（レッサー、注入済み）/Elixir of Life (Lesser, Infused)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈扱う〉</p>\n<p>エリクサー・オブ・ライフは、生きているクリーチャーの自然治癒の過程と免疫系を促進する。このエリクサーを飲むと、あなたは@Damage[(3d6+6)[healing]]ヒットポイントを回復し、10分間、病気と毒に対するセーヴィング・スローに+1のアイテムボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{効果: 生命のエリクサー}</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "エリクサー・オブ・ライフ（レッサー）"
+        },
+        "L5avC32kdFcZp2IS": {
+          "name": "アシッド・エナジー・ミュータジェン（モデレート）/Acid Energy Mutagen (Moderate)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span>（手作業）</p><hr /><p>作成時、このミュータジェンは酸、冷気、電撃、火炎の4つのエネルギー種別のいずれかに同調する。消費すると、このミュータジェンはあなたの身体をエネルギーで満たし、攻撃するたびにそのエネルギーが溢れ出る。高レベルになると、制御されたバーストとしてエネルギーを解き放つ能力さえ与えてくれる。</p>\n<p><strong>恩恵</strong>あなたは同調したエネルギー種別に対する耐性10を得る。あなたが近接武器で命中させるたびに、同調したエネルギー種別のダメージ[[/r 1d4]]を追加する。</p>\n<p><strong>欠点</strong>あなたは残りの3つのエネルギー種別に対する弱点5を得る。</p>\n<p><strong>持続時間</strong>10分。</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.na2gf5mSkilFoHXk]{効果: エナジー・ミュータジェン（モデレート）}</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "エナジー・ミュータジェン（モデレート）"
+        },
+        "HDtrQRjjDpEvzFOw": {
+          "name": "白金貨/Platinum Pieces",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "白金貨"
+        },
+        "f3gSMcRYKGBvH77r": {
+          "name": "金貨/Gold Pieces",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "金貨"
+        },
+        "09rrEhezjFtogVhe": {
+          "name": "銀貨/Silver Pieces",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "銀貨"
+        },
+        "u1zA8fSPZ0RdHY47": {
+          "name": "ベルト・ポーチ/Belt Pouch",
+          "_sourcePack": "equipment-srd"
+        },
+        "vACP18XqpwSKIwpu": {
+          "name": "ダガー/Dagger"
+        },
+        "yMAxt5X4yKHVkmRO": {
+          "name": "拳/Fist"
+        },
+        "Tk6rmGNBuVrHBJa3": {
+          "name": "アシッド・フラスク/Acid Flask"
+        },
+        "grCtKdzXEThkkEnh": {
+          "name": "アルケミストズ・ファイア/Alchemist's Fire"
+        },
+        "GUPfjrn8zA2wRtby": {
+          "name": "ボトルド・ライトニング/Bottled Lightning"
+        },
+        "mS0cgJYX09iGU6Dg": {
+          "name": "タングルフット・バッグ/Tanglefoot Bag"
+        },
+        "tJAcVBe69z7PlOrg": {
+          "name": "アルケミカル・クロスボウ/Alchemical Crossbow"
+        },
+        "s4Mw2UHu6wej4awv": {
+          "name": "錬金術/Alchemy",
+          "description": "<p>ヴィルリーは、自身の錬金術のアビリティを使用して、@UUID[Compendium.pf2e.equipment-srd.Item.SgtqZxt26BdjUmEB]{アシッド・フラスク（モデレート）}4個、@UUID[Compendium.pf2e.equipment-srd.Item.gWr4q4HiyGhETA8H]{アルケミストズ・ファイア（モデレート）}6個、@UUID[Compendium.pf2e.equipment-srd.Item.97QyNEOAyYLdGaYc]{ボトルド・ライトニング（モデレート）}2個、レッサーのエリクサー・オブ・ライフ@UUID[Compendium.pf2e.equipment-srd.Item.TZUskLT7yvP7N2co]{エリクサー・オブ・ライフ（レッサー）}3個、レッサーのタングルフット・バッグ@UUID[Compendium.pf2e.equipment-srd.Item.T6Appwwl6nUl56Xj]{タングルフット・バッグ（レッサー）}2個を作成している。これらは注入されたものである。ヴィルリーは1アクションを費やして、これらのアイテムのいずれか、または自身の本に製法として記載されているアイテムのいずれかの追加の小瓶1つを作成できる。</p>"
+        },
+        "UNvS4DCLAYyLk9BV": {
+          "name": "ファー・ロブ/Far Lob",
+          "description": "<p>ヴィルリーのボムは、30フィートの射程単位を持つ。</p>"
+        },
+        "CfawbSTZsSlWiCtA": {
+          "name": "アルケミカル・クロスボウ/Alchemical Crossbow",
+          "description": "<p>ヴィルリーのクロスボウは、錬金術で注入されたボルトを放つことができる。1アクションとして、ヴィルリーは錬金術ボム1つをクロスボウに装着でき、ヴィルリーがそのクロスボウで行う次の3回の攻撃は、そのボムが与える種別のダメージを1d6与える。これらの攻撃が飛散ダメージを与えることは決してない。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.ucAwSIZsGrpBLg6G]{効果：アルケミカル・クロスボウ}</p>"
+        },
+        "qTFM74fJettSOvPE": {
+          "name": "クイック・ボマー/Quick Bomber",
+          "description": "<p>ヴィルリーは、〈扱う〉を行ってボム1つを抜き、その後、それで〈ストライク〉を行うことができる。</p>"
+        }
+      }
+    },
+    "Hallod": {
+      "name": "ハロッド/Hallod",
+      "items": {
+        "PcXLvnZFHPu8YBc8": {
+          "name": "ヘビー・クロスボウ/Heavy Crossbow",
+          "description": "<p>この大型クロスボウは通常のクロスボウよりも装填が難しく、より頑丈だが、その分威力は大きい。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ヘヴィ・クロスボウ"
+        },
+        "6W8Gl41RFm1zVZnT": {
+          "name": "ククリ/Kukri",
+          "description": "<p>この1フィートの長さの短剣の刃は内側に湾曲しており、柄に鍔がない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ククリ"
+        },
+        "GSoMc84tQLeOcwHg": {
+          "name": "レザー・アーマー/Leather Armor",
+          "description": "<p>柔軟な煮込み革と成形された煮込み革を組み合わせたこの種の鎧は、最大の可動性を保ちながら一定の防護を提供する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "レザー・アーマー"
+        },
+        "7ChbBnE9NpIFnI3W": {
+          "name": "鍵/Key",
+          "gmnote": "<p>金庫の鍵</p>"
+        },
+        "58o7e9nxdNkBM1of": {
+          "name": "ヒーリング・ポーション（レッサー）/Healing Potion (Lesser)",
+          "description": "<p>ヒーリング・ポーションは、ルビーのように赤い液体の入った小瓶で、飲んだ者の傷が急速に癒えるにつれてうずくような感覚を与える。あなたがヒーリング・ポーションを飲んだとき、あなたは@Damage[(2d8+5)[healing]]ヒットポイントを回復する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ヒーリング・ポーション（レッサー）"
+        },
+        "6gjO0zL3ldOn7rgt": {
+          "name": "ジャガーノート・ミュータジェン（レッサー）/Juggernaut Mutagen (Lesser)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈扱う〉</p>\n<hr />\n<p>このミュータジェンを飲んだ後、あなたの体は太く頑丈になる。あなたは健康的な輝きを見せるが、動きが鈍く不注意になりがちである。</p>\n<p><strong>恩恵</strong>あなたは頑健セーヴに+1のアイテムボーナスを得て、5の一時的ヒットポイントを得る。あなたが少なくとも1分間、常に最大ヒットポイントの状態であるたびに、あなたは一時的ヒットポイントを回復する。</p>\n<p><strong>欠点</strong>あなたは意志セーヴ、《知覚》判定、イニシアチブ・ロールに-2のペナルティを受ける。</p>\n<p><strong>持続時間</strong>1分。</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.1l139A2Qik4lBHKO]{効果: ジャガーノート・ミュータジェン（レッサー）}</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ジャガーノート・ミュータジェン（レッサー）"
+        },
+        "absaDuPVtwrxZgJb": {
+          "name": "ボルツ/Bolts",
+          "description": "<p>ボルトは昔ながらの矢より短いものの構造は似ており、クロスボウの弾として使用する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ボルト"
+        },
+        "BxmH1fhCQ3U0b1Nz": {
+          "name": "ククリ/Kukri"
+        },
+        "dqQBS41Yru6Mb8AN": {
+          "name": "拳/Fist"
+        },
+        "bdzjSnMLtILLG0C0": {
+          "name": "ヘビー・クロスボウ/Heavy Crossbow"
+        },
+        "K2MWzRfYtb4a3g3b": {
+          "name": "アタック・オブ・オポチュニティ/Attack of Opportunity",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "xMemEoOgOymquil3": {
+          "name": "ダーティ・トリック/Dirty Trick",
+          "description": "<p><strong>トリガー</strong>ハロッドが近接攻撃でクリティカルヒットする。</p>\n<hr />\n<p><strong>効果</strong>ハロッドは、自身の攻撃の対象に@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}または@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{〈足払い〉}を行うための《運動》判定を試みることができる。これは、その攻撃と同じマルチアタック・ペナルティを使用するが、そのペナルティに関して追加の攻撃としては数えられない</p>",
+          "rules": [
+            {
+              "text": "<div class='compact-text' data-visibility='gm'><p><strong>{item|name}</strong> <span class=\"action-glyph\">F</span></p><p><strong>トリガー</strong>ハロッドが近接攻撃でクリティカルヒットする。</p><p><strong>効果</strong>ハロッドは、自身の攻撃の対象に@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}または@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{〈足払い〉}を行うための《運動》判定を試みることができる。これは、その攻撃と同じマルチアタック・ペナルティを使用するが、そのペナルティに関して追加の攻撃としては数えられない</p></div>"
+            }
+          ]
+        },
+        "9oxmm9BZ3rs5s1o5": {
+          "name": "ワンツー・ムーブ/One-Two Move",
+          "description": "<p>ハロッドは、それぞれの手で1回ずつ、2回の〈ストライク〉を行う。ハロッドは通常、最初にククリで攻撃する。この最初の攻撃が命中した場合、対象は2回目の攻撃（ハロッドの場合、通常は拳の〈ストライク〉）に対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となる。マルチアタック・ペナルティは、これらの攻撃に通常どおり適用される</p>"
+        },
+        "pwteaSOJloInqNGa": {
+          "name": "スニーク・アタック/Sneak Attack",
+          "description": "<p>ハロッドは、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}のクリーチャーに、追加で1d6の精密ダメージを与える。</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "The Sculptor": {
+      "name": "ザ・スカルプター/The Sculptor",
+      "items": {
+        "1D0fyBgX98vg1Vtg": {
+          "name": "オーク・ナックル・ダガー/Orc Knuckle Dagger",
+          "description": "<p>この頑丈なオーク製の金属刃は、水平なバスケット・ヒルトを備えており、両端から刃が突き出しているか、あるいは時にはカタールのような刃が1つ付いている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "オーク・ナックル・ダガー"
+        },
+        "nWZObmCdoI2whZKc": {
+          "name": "アルケミストズ・ファイア（モデレート、注入済み）/Alchemist's Fire (Moderate, Infused)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈ストライク〉</p>\n<p>アルケミストの火炎は、空気に触れると発火する揮発性液体の混合物である。アルケミストの火炎は2d8の火炎ダメージ、2の継続火炎ダメージ、および2の火炎の飛散ダメージを与える。あなたは攻撃ロールに+1のアイテムボーナスを得る。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "アルケミストズ・ファイア（モデレート）"
+        },
+        "Qng0P7o12DtXwhza": {
+          "name": "フロスト・バイアル（モデレート、注入済み）/Frost Vial (Moderate, Infused)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">1</span> 〈ストライク〉</p>\n<hr />\n<p>この小瓶の中の液体の試薬は、空気に触れると急速に熱を吸収する。フロスト・バイアルは、記載された冷気ダメージと冷気飛散ダメージを与える。命中した場合、対象は、自身の次のターンの終了時まで、自身の移動速度にステータスペナルティを受ける。多くの種類のフロスト・バイアルは、攻撃ロールへのアイテムボーナスも与える。</p>\n<p>あなたは攻撃ロールに+1のアイテムボーナスを得て、このボムは2d6の冷気ダメージと2の冷気飛散ダメージを与え、対象は-10フィートのペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.LdmzgBOTjCete4F7]{効果: フロスト・バイアル}</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "フロスト・バイアル（モデレート）"
+        },
+        "07TM5wTwt5fQ9ypI": {
+          "name": "スタッデッド・レザー・アーマー/Studded Leather Armor",
+          "description": "<p>このレザー・アーマーは金属の鋲、時には小さな金属板で補強されており、レザー・アーマーの柔軟性の大部分を保ちながらより堅牢な防護を提供する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "スタッデッド・レザー・アーマー"
+        },
+        "sfP77Z49y77mmDBE": {
+          "name": "クラフターズ・アイピース/Crafter's Eyepiece",
+          "description": "<p>この頑丈な金属製の対眼鏡は、四角い模様が刻まれており、片目に着用するように設計されている。レンズを回すと、作成または修理しようとしているアイテムの淡い3次元の輪郭が浮かび上がり、構成部品に役立つラベルが表示される。</p>\n<p>この片眼鏡は、着用している間、あなたに《製作》判定への+1のアイテムボーナスを与える。あなたがアイテムを〈修理〉するとき、回復するヒットポイントを、習熟ランクごとに10ではなく15増加させる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "クラフターズ・アイピース"
+        },
+        "SRmAby5RV9B2hDc5": {
+          "name": "ボマーズ・アイ・エリクサー（レッサー）/Bomber's Eye Elixir (Lesser)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈扱う〉</p>\n<p>このチンキは敵を正確に狙う助けとなる。次の5分間、あなたの錬金術爆弾による〈ストライク〉は、対象が遮蔽から得るACへの状況ボーナスを1減少させる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ボマーズ・アイ・エリクサー（レッサー）"
+        },
+        "ly7mQpnwRdZLf1Hd": {
+          "name": "エリクサー・オブ・ライフ（レッサー、注入済み）/Elixir of Life (Lesser, Infused)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈扱う〉</p>\n<p>エリクサー・オブ・ライフは、生きているクリーチャーの自然治癒の過程と免疫系を促進する。このエリクサーを飲むと、あなたは@Damage[(3d6+6)[healing]]ヒットポイントを回復し、10分間、病気と毒に対するセーヴィング・スローに+1のアイテムボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{効果: 生命のエリクサー}</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "エリクサー・オブ・ライフ（レッサー）"
+        },
+        "AJWjRyrAAIHiYhoC": {
+          "name": "オーク・ナックル・ダガー/Orc Knuckle Dagger"
+        },
+        "agzqqH3xx1cwPvYd": {
+          "name": "拳/Fist"
+        },
+        "TAU5ivcNMiNlO22I": {
+          "name": "アルケミストズ・ファイア/Alchemist's Fire"
+        },
+        "qy0FT7Uc1pkIw9VL": {
+          "name": "フロスト・バイアル/Frost Vial"
+        },
+        "ybVy82D41OJgh19C": {
+          "name": "アシッド・フラスク/Acid Flask"
+        },
+        "XaUIXvZNj4MAeDYh": {
+          "name": "ボトルド・ライトニング/Bottled Lightning"
+        },
+        "tRbuse2Nw4kFyQar": {
+          "name": "フェロシティ/Ferocity",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "DBlqCyXmWFAIQkEK": {
+          "name": "錬金術/Alchemy",
+          "description": "<p>ザ・スカルプターは、自身の錬金術のアビリティを使用して、@UUID[Compendium.pf2e.equipment-srd.Item.gWr4q4HiyGhETA8H]{アルケミストズ・ファイア（モデレート）}4個、@UUID[Compendium.pf2e.equipment-srd.Item.TZUskLT7yvP7N2co]{エリクサー・オブ・ライフ（レッサー）}2個、@UUID[Compendium.pf2e.equipment-srd.Item.nVvH1ZcM7OwIVIs8]{フロスト・バイアル（モデレート）}4個を作成している。これらは注入されたものである。ザ・スカルプターは1アクションを費やして、それらのいずれか、@UUID[Compendium.pf2e.equipment-srd.Item.AFR01HVd7DcZvkpP]{ボトルド・ライトニング（レッサー）}、または@UUID[Compendium.pf2e.equipment-srd.Item.M1k5QQc1qQLxzyCK]{アシッド・フラスク（レッサー）}の追加の小瓶1つを作成できる</p>"
+        },
+        "dCVpgXVgB9Cvbkk8": {
+          "name": "クイック・ボマー/Quick Bomber",
+          "description": "<p>ザ・スカルプターは、〈扱う〉を使用してボム1つを抜き、その後、それで〈ストライク〉を行うことができる。</p>"
+        }
+      }
+    },
+    "Ice Fall Trap": {
+      "name": "アイス・フォール・トラップ/Ice Fall Trap",
+      "description": "<p>天井の仕切りは、鍵を使わずに扉が開けられた場合、凍てつく錬金術の液体を部屋全体に落とすように仕掛けられている。</p>",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>扉に対する@Check[thievery|dc:20|name:Disable Ice Fall|traits:mechanical,trap]（訓練済み）により、トラップを作動させずに扉を開けることができる。</p>",
+      "items": {
+        "ctDUZ8gUdfvuUQoM": {
+          "name": "アイス・フォール/Ice Fall",
+          "description": "<p><strong>トリガー</strong>扉が攻撃されるか、鍵を使わずに開けられる。</p>\n<hr />\n<p><strong>効果</strong>凍てつく錬金術の泥状の液体が部屋にぶちまけられ、範囲内の全員に@Damage[4d6[cold]]ダメージ（@Check[reflex|dc:20|basic]セーヴ）を与える。</p>"
+        }
+      }
+    },
+    "The Behemoth": {
+      "name": "ザ・ベヒモス/The Behemoth",
+      "items": {
+        "WtfcXfbAXXdkKtTz": {
+          "name": "拳/Fist"
+        },
+        "hFW1o4do0v4GBG9f": {
+          "name": "エンパシー・リンク/Empathy Link",
+          "description": "<p>ベヒモスは話すことができないが、その心は製作者とつながっている。ベヒモスは、恐怖、喜び、怒りなどの基本的な感情の情報を製作者と共有できる。ベヒモスが破壊された場合、その主人は自動的にそのことを知る。このつながりの射程は1,500フィートである。</p>"
+        },
+        "nCqM4vxcz2ZtK9Ka": {
+          "name": "アタック・オブ・オポチュニティ/Attack of Opportunity",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "NRhJd4TWmu6ZArpW": {
+          "name": "マッシブ・ストライク/Massive Strike",
+          "description": "<p>ベヒモスは近接の〈ストライク〉を行い、その攻撃が命中した場合、そのクリーチャーを10フィート（クリティカルヒットの場合は20フィート）押し戻すことができる。対象は@Check[fortitude|dc:19|options:inflicts:prone]セーヴに成功しなければならず、失敗するとこの攻撃によって倒され、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}となる。</p>"
+        },
+        "A1XwGa6RjEXJGJQJ": {
+          "name": "ストンプ/Stomp",
+          "description": "<p>ベヒモスは地面を踏みつけ、@Template[emanation|distance:10]{10フィート}以内のすべてのクリーチャーを転倒させて@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}にすることができる（@Check[reflex|dc:19|options:inflicts:prone]セーヴで無効）。</p>"
+        }
+      }
+    },
+    "Spear Launcher": {
+      "name": "槍ランチャー/Spear Launcher",
+      "description": "<p>木製のスピアが装填された古いヘヴィ・クロスボウが、ごみの山の中に隠され、扉を留めているロープにつながれている。</p>",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>ロープに対する@Check[thievery|dc:18|traits:action:disable-a-device]{《盗賊術》（訓練済み）}により、PCは、ロープを縛って留め、トラップを作動させずに扉を開けることができる。</p>",
+      "items": {
+        "YapaAOg2pzlW9uPP": {
+          "name": "槍/Spear",
+          "description": "<p><strong>トリガー</strong>ロープが切られるか、その他の方法で扉からほどかれる</p>\n<hr />\n<p><strong>効果</strong>このトラップは、ロープを操作したクリーチャーに対して攻撃を行う</p>"
+        },
+        "ZizBeGklUEvX03AL": {
+          "name": "槍/Spear"
+        }
+      }
+    },
+    "Bee Swarm": {
+      "name": "ビー・スウォーム/Bee Swarm",
+      "items": {
+        "c7Nqataf1AM755gt": {
+          "name": "ビースティングズ/Beestings",
+          "description": "<p>そのクリーチャーは、@Check[fortitude|dc:16|options:damaging-effect,inflicts:clumsy]セーヴを試みなければならない。失敗した者は@Damage[1d4[poison]]ダメージを受け、1分間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1状態}となる。</p>"
+        },
+        "iiDAJrnwPIwjETpY": {
+          "name": "スウォーミング・スティングズ/Swarming Stings",
+          "description": "<p>スウォームのスペース内の敵はそれぞれ、@Damage[1d4[piercing]]ダメージ（@Check[reflex|dc:16|basic]セーヴ）を受ける。各ラウンドにクリーチャーがこのセーヴに初めて失敗して刺突ダメージを受けたとき、そのクリーチャーはビースティングズの効果も受ける。</p>\n<p>ビー・スウォームがこのアビリティを使用するたびに、スウォームは1ダメージを受ける。</p>"
+        }
+      }
+    },
+    "Mangy Wolf": {
+      "name": "マンジー・ウルフ/Mangy Wolf",
+      "items": {
+        "koc2s7ltYftll9WL": {
+          "name": "顎/Jaws"
+        },
+        "NImIftzNflSehe9o": {
+          "name": "フリーズ/Fleas",
+          "description": "<p>マンジー・ウルフに噛まれた者は、@Check[fortitude|dc:14|options:inflicts:sickened]セーヴに成功しない限り、1分間、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}となるが、〈扱う〉アクションを費やしてノミをかき落とし、この状態を取り除くことができる。</p>"
+        }
+      }
+    },
+    "The Amalgam": {
+      "name": "ザ・アマルガム/The Amalgam",
+      "allSaves": "数多くの心",
+      "items": {
+        "hAbzq1tpTvroGM7K": {
+          "name": "拳/Fist"
+        },
+        "07qei80LxKKiWNhz": {
+          "name": "爪/Claw"
+        },
+        "oiZuDwzyqsBfnEC8": {
+          "name": "顎/Jaws"
+        },
+        "JezMP2oZx98hZf5Q": {
+          "name": "尾/Tail"
+        },
+        "fr8P60Chpggm4lht": {
+          "name": "メニー・マインズ/Many Minds",
+          "description": "<p>アマルガムの心の中には多くの意識が漂っており、それらは精神の魔法によって等しく影響を受けるわけではない。アマルガムは常に、精神効果に対する自身のセーヴィング・スローを1段階良いものとして扱う。</p>"
+        },
+        "T9q5kmziWsJFwQ0c": {
+          "name": "トゥー・メニー・リムズ/Too Many Limbs",
+          "description": "<p>アマルガムは、記載された近接攻撃のそれぞれで1回ずつ、最大4回の〈ストライク〉を行うことができるが、1体の対象には2回までしか行えない。アマルガムは各攻撃に-2のペナルティを受けるが、マルチアタック・ペナルティは、すべての攻撃が行われるまで増加しない。</p>"
+        },
+        "LcZLS93hTrGELAY4": {
+          "name": "足払い/Trip",
+          "description": "<p><strong>必要条件</strong>あなたは、少なくとも片手が空いている。あなたの対象は、あなたより2段階以上大きいサイズであってはならない</p>\n<hr />\n<p>あなたはクリーチャーを地面に倒そうとする。対象の反応DCに対して[[/act trip]]{《運動》}判定を行う。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は転倒して@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になり、@Damage[1d6[bludgeoning]]ダメージを受ける。</p>\n<p><strong>成功</strong>対象は転倒して伏せている状態となる。</p>\n<p><strong>クリティカル失敗</strong>あなたはバランスを崩して転倒し、伏せている状態となる。</p>",
+          "_sourcePack": "actionspf2e",
+          "_sourceCanonicalName": "〈足払い〉"
+        }
+      }
+    },
+    "Graytusk": {
+      "name": "グレイタスク/Graytusk",
+      "items": {
+        "42sLUmbtmStf9x4W": {
+          "name": "コンポジット・ロングボウ/Composite Longbow",
+          "description": "<p>この射撃武器は、角・木材・腱を貼り合わせて作られており、引きの強さと射出物の威力を高めている。ほかの長弓と同様に、その大きさによりこの弓の射程と威力も増している。発射するには両手を使わなければならず、騎乗中は使用できない。エラスティルの好む武器のように、ある能力が特にロングボウに限定されている場合、特記がない限りコンポジット・ロングボウにも適用される。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "コンポジット・ロングボウ"
+        },
+        "uVFc6JtzT3YgqGcp": {
+          "name": "ショートソード/Shortsword",
+          "description": "<p>これらの刃はさまざまな形状や様式で存在するが、通常は長さが2フィートである。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ショートソード"
+        },
+        "9jSIXhTxiUMqX2pP": {
+          "name": "スタッデッド・レザー・アーマー/Studded Leather Armor",
+          "description": "<p>このレザー・アーマーは金属の鋲、時には小さな金属板で補強されており、レザー・アーマーの柔軟性の大部分を保ちながらより堅牢な防護を提供する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "スタッデッド・レザー・アーマー"
+        },
+        "k9Ezx3Sv32rdPLhh": {
+          "name": "アローズ/Arrows",
+          "description": "<p>これらは弓で使用する弾である。矢の軸は木でできている。一端に矢羽が付いて飛行が安定し、反対側に金属製の頭が付いている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "矢"
+        },
+        "CoerEJBile8XaZEr": {
+          "name": "ショートソード/Shortsword"
+        },
+        "Ys1W0Ct28xcay6x9": {
+          "name": "拳/Fist"
+        },
+        "o5S6ArjIn6h6ZhYc": {
+          "name": "コンポジット・ロングボウ/Composite Longbow"
+        },
+        "zwv0zKFXFGQKoz8c": {
+          "name": "フェロシティ/Ferocity",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "jzIm0oDcLsATrw2h": {
+          "name": "ダブル・ショット/Double Shot",
+          "description": "<p>グレイタスクは、2体の異なる対象に対して2回の遠隔の〈ストライク〉を、それぞれ-2のペナルティを受けて行うことができる。グレイタスクのマルチアタック・ペナルティは、両方の攻撃が行われた後にのみ増加する。</p>"
+        }
+      }
+    },
+    "Caustic Wolf": {
+      "name": "コースティック・ウルフ/Caustic Wolf",
+      "items": {
+        "WJyRm55Q5UYPHJEX": {
+          "name": "顎/Jaws"
+        },
+        "ibMVoNbGTJRctcSf": {
+          "name": "アシッド・ブレス/Acid Breath",
+          "description": "<p>ウルフは口から鮮やかな緑色の酸の流れを放ち、@Template[line|distance:30]内のすべてのクリーチャーに浴びせる。直線内のすべてのクリーチャーは、@Damage[3d6[acid]|options:area-damage]ダメージ（@Check[reflex|dc:16|basic|options:area-effect]セーヴ）を受ける。</p>\n<p>コースティック・ウルフは1分間、このアビリティを再び使用できない。</p>"
+        },
+        "4qqgHXd5u2hOYOxU": {
+          "name": "ハウル/Howl",
+          "description": "<p>ウルフは恐ろしい遠吠えを放ち、@Template[emanation|distance:30]{30フィート}以内のすべての敵に[[/act demoralize]]を行うことができる。@Template[emanation|distance:100]{100フィート}以内のウルフは、リアクションを費やしてこの遠吠えに加わることができ、効果をそのウルフからも放たせる。これは、それらのウルフから30フィート以内の追加の敵に影響を与え、コースティック・ウルフの《威圧》判定を-4の状況ペナルティを受けて使用する。</p>\n<p>敵は、たとえ遠吠えをしている複数のウルフの近くにいるとしても、この遠吠えの影響を2回以上受けることはない。この効果の対象となったすべてのクリーチャーは、24時間、一時的な完全耐性を得る。</p>"
+        },
+        "U7oXnn7vwcsPWhR0": {
+          "name": "ノックダウン/Knockdown",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Falling Debris": {
+      "name": "落下する瓦礫/Falling Debris",
+      "description": "<p>感圧式の床板が、狭い通路の天井の瓦礫を支えている梁につながっている。</p>",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>瓦礫が落ちる前に、床板に対する@Check[thievery|dc:15|name:Disable Trap|traits:mechanical,trap,hazard]（訓練済み）</p>",
+      "items": {
+        "HY2Pfqwkwhn3BmVF": {
+          "name": "落下する瓦礫/Falling Debris",
+          "description": "<p><strong>トリガー</strong>床板に圧力がかかる。</p>\n<hr />\n<p><strong>効果</strong>狭い通路の天井が、通路が曲がるマスと、隣接する2つのマスで崩れ落ちる。これら3つのマスにいる者は@Damage[3d6[bludgeoning]]ダメージを受け、ダメージを軽減するために@Check[reflex|dc:14|traits:damaging-effect]セーヴを試みることができる。トラップが作動した中央のマスにいるクリーチャーの場合、これは基本セーヴである。隣接する2つのマスにいるクリーチャーは、成功またはクリティカル成功の場合、落下する瓦礫を完全に避けるためダメージを受けないが、セーヴに失敗した場合は完全なダメージを、クリティカル失敗した場合は2倍のダメージを受ける。瓦礫からダメージを受けたクリーチャーは、押しつぶす重さの下に閉じ込められ、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}となる。</p>\n<p>1マスの瓦礫を片付けるには、@Check[athletics|dc:17|name:Clear Debris]スキル判定の成功が必要であり、効果は以下のとおりである。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのマスは1分で片付く。</p>\n<p><strong>成功</strong>そのマスは5分で片付く。</p>\n<p><strong>失敗</strong>そのマスは10分で片付く。</p>\n<p><strong>クリティカル失敗</strong>そのマスの上の天井がさらに崩れ落ち、そのマスを掘り出しているキャラクターと、そのマスに閉じ込められているすべてのキャラクターに、追加の@Damage[2d6[bludgeoning]]ダメージを与える。これには1分かかり、作業は進まない。</p>"
+        }
+      }
+    },
+    "Vine Lasher": {
+      "name": "ヴァイン・ラッシャー/Vine Lasher",
+      "publicNotes": "<p>ヴァイン・ラッシャーは群れで攻撃し、獲物を動けなくして、クリーチャーをゆっくりとばらばらに引き裂こうとする。</p>\n<hr />\n<p>最初は単なる低木に見えたものが、突然動き出す。</p>",
+      "items": {
+        "JWZ3MiXhWwFprWgn": {
+          "name": "蔓/Vine"
+        },
+        "HUSsHe6Sz3WV3nnH": {
+          "name": "振動感知（不明瞭）30フィート/Tremorsense (Imprecise) 30 feet",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "tgEiQ20X2hPkiyPM": {
+          "name": "ライト・ホールド/Light Hold",
+          "description": "<p>ヴァイン・ラッシャーに@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている状態}のクリーチャーは移動不能状態ではないが、掴まれているクリーチャーのスペースと隣接するすべてのマスは、移動困難地形のルールを使用する。そのクリーチャーが移動した場合、ヴァイン・ラッシャーは一緒に移動し、常に掴まれているクリーチャーを自身から10フィート以内に保つ。</p>\n<p>2体以上のヴァイン・ラッシャーがこの方法でクリーチャーを掴んでいる場合、対象のスペースと隣接するマスは、代わりに重度の移動困難地形のルールを使用する。</p>"
+        },
+        "mKyOknI17VKNArnE": {
+          "name": "掴み/Grab",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Mutant Wolf": {
+      "name": "ミュータント・ウルフ/Mutant Wolf",
+      "items": {
+        "Xw1S2BC5EEKdRyD5": {
+          "name": "顎/Jaws"
+        },
+        "DjVPq3PeaxxihodC": {
+          "name": "モーション・センス（明瞭）30フィート/Motion Sense (Precise) 30 feet",
+          "description": "<p>ミュータント・ウルフは、振動と空気の動きを通じて近くの動きを感知できる。</p>"
+        },
+        "LRUdI4Dxl52iFGfD": {
+          "name": "ゴア・スプレー/Gore Spray",
+          "description": "<p><strong>トリガー</strong>ミュータント・ウルフに隣接しているクリーチャーが、ミュータント・ウルフにクリティカルヒットする。</p>\n<hr />\n<p><strong>効果</strong>その傷により、破裂した膿疱から血糊が噴き出す。トリガーとなったクリーチャーは、@Damage[3d6[acid]]ダメージ（@Check[reflex|dc:19|basic]セーヴ）を受ける。これは、その攻撃がウルフを殺した場合でも発生する。</p>"
+        },
+        "AAfX9iCUSEremClg": {
+          "name": "テア/Tear",
+          "description": "<p><strong>トリガー</strong>ウルフが前のアクションの間に、顎でクリーチャーにダメージを与えた。</p>\n<hr />\n<p><strong>効果</strong>ウルフはそのクリーチャーの肉を引き裂き、@Damage[(1d6+2)[slashing],1[persistent,acid]]{1d6+2の斬撃ダメージと1の継続酸ダメージ}を与える。</p>"
+        }
+      }
+    },
+    "Orc Alchemist": {
+      "name": "オーク・アルケミスト/Orc Alchemist",
+      "items": {
+        "fZrhEBe04uyvQkjR": {
+          "name": "アシッド・フラスク（レッサー）/Acid Flask (Lesser)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈ストライク〉</p>\n<p>この腐食性の酸で満たされたフラスコは、1の酸ダメージ、1d6の継続酸ダメージ、および1の酸の飛散ダメージを与える。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "アシッド・フラスク（レッサー）"
+        },
+        "bZsVYsCeMAQXrbGQ": {
+          "name": "アルケミストズ・ファイア（レッサー）/Alchemist's Fire (Lesser)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈ストライク〉</p>\n<p>アルケミスツ・ファイアは、空気に触れると発火する揮発性液体の組み合わせである。アルケミスツ・ファイアは1d8の火炎ダメージ、1の継続火炎ダメージ、および1の火炎の飛散ダメージを与える。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "アルケミストズ・ファイア（レッサー）"
+        },
+        "2qY5xj5MQyV3S9W4": {
+          "name": "ボトルド・ライトニング（レッサー）/Bottled Lightning (Lesser)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈ストライク〉</p>\n<p>ボトルド・ライトニングは、空気に触れると電撃の爆発を引き起こす不安定な試薬が詰め込まれている。ボトルド・ライトニングは1d6の電撃ダメージと1の電撃の飛散ダメージを与える。命中した場合、対象はあなたの次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ボトルド・ライトニング（レッサー）"
+        },
+        "HdUMUQfl9KdhAA7l": {
+          "name": "オーク・ナックル・ダガー/Orc Knuckle Dagger",
+          "description": "<p>この頑丈なオーク製の金属刃は、水平なバスケット・ヒルトを備えており、両端から刃が突き出しているか、あるいは時にはカタールのような刃が1つ付いている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "オーク・ナックル・ダガー"
+        },
+        "FcfU2JJeDS5GyYnt": {
+          "name": "エリクサー・オブ・ライフ（マイナー）/Elixir of Life (Minor)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈扱う〉</p>\n<p>エリクサー・オブ・ライフは、生きているクリーチャーの自然治癒プロセスと免疫システムを加速させる。このエリクサーを飲むと、あなたは@Damage[1d6[healing]]ヒットポイントを回復し、10分間、病気と毒に対するセーヴィング・スローに+1のアイテムボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{効果: 生命のエリクサー}</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "エリクサー・オブ・ライフ（マイナー）"
+        },
+        "uIhA0oi2q9kLAXL6": {
+          "name": "オーク・ナックル・ダガー/Orc Knuckle Dagger"
+        },
+        "6ysECNVXKzoWcaF2": {
+          "name": "拳/Fist"
+        },
+        "EMOqcPy4SH9Nlfjf": {
+          "name": "アシッド・フラスク/Acid Flask"
+        },
+        "fViR8itFaogs7nbf": {
+          "name": "アルケミストズ・ファイア/Alchemist's Fire"
+        },
+        "hPj1DlCJj8213dpU": {
+          "name": "ボトルド・ライトニング/Bottled Lightning"
+        },
+        "LKJzKcaecbiR9cOe": {
+          "name": "フェロシティ/Ferocity",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Alchemical Drudge": {
+      "name": "アルケミカル・ドラッジ/Alchemical Drudge",
+      "items": {
+        "ethAMdKZUMrMbBL0": {
+          "name": "拳/Fist"
+        },
+        "xiU6BoUEXG3kg8X3": {
+          "name": "エンパシー・リンク/Empathy Link",
+          "description": "<p>アルケミカル・ドラッジは話すことができないが、その心は製作者とつながっている。アルケミカル・ドラッジは、恐怖、喜び、怒りなどの基本的な感情の情報を製作者と共有できる。ドラッジが破壊された場合、その主人は自動的にそのことを知る。このつながりの射程は1,500フィートである。</p>"
+        },
+        "lXxapm5M7WrzteiN": {
+          "name": "アルケミカル・ストライク/Alchemical Strike",
+          "description": "<p>アルケミカル・ドラッジには、酸、冷気、電撃、または火炎のダメージを与える錬金術ボム1つの中身を装填できる特別な貯蔵槽があり、これによりドラッジは、自身の拳の攻撃にこのダメージを付与できる。命中するごとに、ドラッジに装填されたボムと同じ種別のダメージを1d6ポイント与える。各ボムには、10回の命中に足りる液体が入っている。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.yrenENpzVgBKsnNi]{効果：アルケミカル・ストライク}</p>"
+        },
+        "ee8576IBzNlZf0VH": {
+          "name": "ヴォミット・アルケミー/Vomit Alchemy",
+          "description": "<p>アルケミカル・ドラッジは、腐食性の錬金術の試薬の溜まりを吐き出し、ドラッジに隣接する1マスの地面を満たすことができる。溜まりが作り出されたときにそのマスにいるクリーチャーは、@Damage[2d6[acid]]ダメージ（@Check[reflex|dc:17|basic]）を受ける。溜まりのあるマスで自身のターンを終了したクリーチャーは、@Damage[2d6[acid]]ダメージを受ける。溜まりは1分間残り、その後、効力を失う。</p>"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,677 @@
+{
+  "label": "Dawn of the Frogs",
+  "mapping": {
+    "tokenName": "prototypeToken.name",
+    "publicNotes": "system.details.publicNotes",
+    "privateNotes": "system.details.privateNotes",
+    "blurb": "system.details.blurb",
+    "description": "system.details.description",
+    "ac": "system.attributes.ac.details",
+    "hp": "system.attributes.hp.details",
+    "acDetails": "system.attributes.ac.details",
+    "hpDetails": "system.attributes.hp.details",
+    "allSaves": "system.attributes.allSaves.value",
+    "stealth": "system.attributes.stealth.details",
+    "disable": "system.details.disable",
+    "reset": "system.details.reset",
+    "routine": "system.details.routine",
+    "di": "system.traits.di.custom",
+    "dr": "system.traits.dr.custom",
+    "dv": "system.traits.dv.custom",
+    "ci": "system.traits.ci.custom",
+    "skillSpecialAcrobatics": "system.skills.acrobatics.special",
+    "skillSpecialAthletics": "system.skills.athletics.special",
+    "skillSpecialCrafting": "system.skills.crafting.special",
+    "skillSpecialDeception": "system.skills.deception.special",
+    "skillSpecialDiplomacy": "system.skills.diplomacy.special",
+    "skillSpecialStealth": "system.skills.stealth.special",
+    "skillSpecialSurvival": "system.skills.survival.special",
+    "gender": "system.details.gender.value",
+    "ethnicity": "system.details.ethnicity.value",
+    "familiarType": "system.details.creature.value",
+    "appearance": "system.details.biography.appearance",
+    "backstory": "system.details.biography.backstory",
+    "items": {
+      "path": "items",
+      "converter": "fromPack"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "Two Tusk": {
+      "name": "トゥー・タスク/Two Tusk",
+      "publicNotes": "<p>スラークは、地下のねぐらや洞窟で見つかる、粘つく体と牙を持つカエルの獣である。スラークは2本の巨大な牙を持ち、それを使って獲物を突き刺し、競合するスラークと争う。壁を登り、天井に楽々と張り付くスラークの生来の能力により、不用心な洞窟探検家は、いとも簡単にこれらの恐るべき象牙色の牙の餌食となることがある。</p>\n<p>スラークは、青白い皮膚から、非常に異なる2種類の悪臭を放つ分泌物をにじみ出させる。スラークの背中にある大きな膿疱は、空気に触れるとすぐに固まる、粘着性の樹脂のような粘液をしたたらせる。皮膚を収縮させることで、スラークはこれらの膿疱を侵入者の方向へ破裂させ、敵を粘つく汚物で覆って、もう1つの分泌物の効果を含む、このモンスターの他の攻撃に耐える能力を大きく制限できる。スラークの腹側に沿った分泌腺は、信じられないほど滑りやすい悪臭のする脂を分泌する。この脂は、スラークを自身の背中の粘液の動きを封じる効果から守るが、スラークに組み付いて捕らえることを極めて難しくするという追加の利点もある。近くにスラークがいるかどうかを知る最良の方法は、そのような脂の固い塊を探すことである。それは、スラークが食事の合間に休む洞窟の隅や岩の山の間に溜まって乾いている。</p>\n<p>スラークは、大型の地下のカエルを食料および労働用の動物として家畜化し繁殖させようとした、ドワーフの失敗した試みの子孫だと考えられている。この明らかな失敗にもかかわらず、地下に住む他の者たちはしばしばスラークと親しくなる。この粘つくカエルの獣は、コボルド（210ページ）にとって極めて望ましいものであることが分かり、コボルドは今では、強力な乗騎や護衛としてスラークを家畜化し、訓練している。他のクリーチャー、特にボガードもスラークを護衛として訓練することがあるが、これらのクリーチャーを最も多く使うのは依然としてコボルドである。スラークに乗ったコボルドは、しばしば洞窟の上の方の岩棚に隠れ、高さと不意打ちの利点を使って遠隔攻撃で敵を悩ませる。コボルドの乗り手は、スラークの登攀する能力も利用し、洞窟の壁から敵に突撃する。</p>",
+      "blurb": "特に巨大なスワンプ・スラーク",
+      "allSaves": "〈組み付き〉に対する頑健セーヴに+12",
+      "skillSpecialAcrobatics": [
+        {
+          "base": 8,
+          "label": "〈エスケープ〉のため",
+          "predicate": [
+            "〈エスケープ〉"
+          ]
+        }
+      ],
+      "items": {
+        "VbPuqIbRFyC07FPR": {
+          "name": "牙/Tusks"
+        },
+        "wWQxvSnjsgigotVl": {
+          "name": "スライム・スクワート/Slime Squirt"
+        },
+        "1ygPuCqpeh1zETGK": {
+          "name": "〈組み付き〉に対する頑健セーヴに+2/+2 to Fortitude Saves vs. Grapple"
+        },
+        "u2L6rUylbE6CgTN3": {
+          "name": "ベリー・グリース/Belly Grease",
+          "description": "<p>トゥー・タスクは腹側の分泌腺から滑りやすい脂を押し出して、自身の下のはしけと@Template[emanation|distance:5]を覆い、影響を受けた範囲を10分間、不安定な地面に変える。その後、脂は乾いて悪臭のするかさぶたになる。この脂の上で[[/act balance dc=18]]を行うDCは18である。</p>"
+        },
+        "VYCgWYqjaWNgcP24": {
+          "name": "エンタングリング・スライム/Entangling Slime",
+          "description": "<p>トゥー・タスクのスライム・スクワートが命中したクリーチャーは、1時間、または粘液が取り除かれるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1状態}となり、移動速度に-5フィートのペナルティを受ける。PCは、〈扱う〉アクションを使用して自分自身に沼の水をかけ、粘液を洗い流してこのペナルティを取り除くことができる。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.jQmfZcPD6xVYx5nb]{効果: Entangling Slime}</p>"
+        }
+      }
+    },
+    "Swamp Beetle": {
+      "name": "スワンプ・ビートル/Swamp Beetle",
+      "items": {
+        "iCeQ8f0DPwuIgfsg": {
+          "name": "大顎/Mandibles"
+        },
+        "fB4idqBMmP21T18A": {
+          "name": "スワンプ・スピット/Swamp Spit"
+        },
+        "5pAuPgTIkCjS4lIg": {
+          "name": "スプラッター/Splatter",
+          "description": "<p>スワンプ・ビートルが死ぬと、それは隣にいる全員に悪臭のする酸を撒き散らす。スワンプ・ビートルの隣にいるPCは@Damage[1[acid]|options:area-damage]ダメージを受ける。他のビートルは、このダメージに対する完全耐性を持つ。</p>"
+        }
+      }
+    },
+    "Hidden Crossbow Trap": {
+      "name": "隠されたクロスボウのトラップ/Hidden Crossbow Trap",
+      "description": "<p>カエルの頭蓋骨の中に隠されたクロスボウが、部屋の中央の床のタイルにつながっている。</p>",
+      "hp": "（破損値12）",
+      "hpDetails": "（破損値12）",
+      "stealth": "<p>（訓練済み）</p>",
+      "disable": "<p>床の感圧板を停止させるための@Check[thievery|dc:17]（訓練済み）</p>",
+      "items": {
+        "9Jm2fZrG2Oi4Kg6Z": {
+          "name": "槍/Spear",
+          "description": "<p><strong>トリガー</strong>床のタイルに圧力がかかる</p><hr /><p><strong>効果</strong>このトラップはクロスボウのボルトを放ち、床のタイルの上にいるクリーチャーまたは物体に対して攻撃を行う。</p>"
+        },
+        "fZJG7B3haBqr97ZT": {
+          "name": "クロスボウ/Crossbow"
+        }
+      }
+    },
+    "Boggard Guard (The Dragon's Crown)": {
+      "name": "ボガード・ガード（ザ・ドラゴンズ・クラウン）/Boggard Guard (The Dragon's Crown)",
+      "tokenName": "ボガード・ガード",
+      "publicNotes": "<p>ボガードは、沼地、湿地、さらには一部の雨林に栄える、攻撃的な人型の両生類である。ボガードは卵からオタマジャクシとして孵化し、食料をめぐって激しく競い合い、その争いの中で自分の兄弟姉妹さえも食べる。3年をかけて、生き残ったボガードは腕、脚、肺を発達させながら、狩り、工芸、戦いの基礎、つまり力が正義とされる社会で生き残るのに必要なすべてを学ぶ。ほとんどのボガードの階級制度の頂点には、邪悪なディバイン魔法を宿した、巨体のスワンプシーアが君臨している。</p>",
+      "skillSpecialStealth": [
+        {
+          "base": 9,
+          "label": "水中",
+          "predicate": [
+            "地形：水"
+          ]
+        }
+      ],
+      "items": {
+        "LmfEzmjyq3X5LKdQ": {
+          "name": "モーニングスター/Morningstar",
+          "description": "<p>この武器は短い縦坑の先に、スパイクが埋め込まれた金属球がついている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "モーニングスター"
+        },
+        "GgEKjVHZDj1ocZqe": {
+          "name": "レザー・アーマー/Leather Armor",
+          "description": "<p>柔軟な煮込み革と成形された煮込み革を組み合わせたこの種の鎧は、最大の可動性を保ちながら一定の防護を提供する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "レザー・アーマー"
+        },
+        "RcJXDsWGxSEYoNpF": {
+          "name": "鍵/Key"
+        },
+        "jL2ksRd3mnetwWV2": {
+          "name": "舌/Tongue"
+        },
+        "h9NntZWnyBt5BBja": {
+          "name": "モーニングスター/Morningstar"
+        },
+        "VxA7WerDGElBkdYj": {
+          "name": "スワンプ・パッセージ/Swamp Passage",
+          "description": "<p>ボガード・スカウトは、沼地の地形特徴によって引き起こされる移動困難地形を無視する。</p>"
+        },
+        "xhxEryV2rX50RWwN": {
+          "name": "テリファイング・クローク/Terrifying Croak",
+          "description": "<p>ボガード・ガードは恐ろしい鳴き声を放つ。30フィート以内のボガードではない者は、@Check[will|dc:17]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1状態}となる。クリティカル成功した者は、1分間、一時的な完全耐性を得る。</p>"
+        },
+        "kGQg9F0ZgW7fp4DB": {
+          "name": "タング・グラブ/Tongue Grab",
+          "description": "<p>ボガード・ガードが舌をクリーチャーに命中させた場合、そのクリーチャーは、そのボガードに@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている状態}となる。通常の〈掴み〉とは異なり、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}ではないが、ボガードの舌のリーチを越えて移動することはできない。クリーチャーは、AC13に命中させて少なくとも@Damage[2[slashing]]ダメージを与えることで、舌を切断できる。これはボガードにダメージを与えないが、この冒険の間、ボガードが舌の〈ストライク〉を再び使用することを防ぐ。</p>"
+        }
+      }
+    },
+    "Ratfolk Ambusher": {
+      "name": "ラットフォーク・アンブッシャー/Ratfolk Ambusher",
+      "items": {
+        "jleMuSDurVJXDvuv": {
+          "name": "ダガー/Dagger",
+          "description": "<p>この小型で刃のある武器は、片手で扱い、近接戦闘で生物を刺すために使う。投げることもできる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ダガー"
+        },
+        "q05Drh0RCi6hfeL3": {
+          "name": "ハンド・クロスボウ/Hand Crossbow",
+          "description": "<p>盗賊やならず者の間でアリー・ボウの愛称で呼ばれるこの小型のクロスボウは、小さなボルトを発射し、そのボルトは毒を塗布して使われたりすることもある。片手で撃てるほど小さいが、装填には両手が必要である。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ハンド・クロスボウ"
+        },
+        "iPaSDxxdKlgupizU": {
+          "name": "レザー・アーマー/Leather Armor",
+          "description": "<p>柔軟な煮込み革と成形された煮込み革を組み合わせたこの種の鎧は、最大の可動性を保ちながら一定の防護を提供する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "レザー・アーマー"
+        },
+        "QUqyZ8WdFqvKD5rk": {
+          "name": "ボルツ/Bolts",
+          "description": "<p>ボルトは昔ながらの矢より短いものの構造は似ており、クロスボウの弾として使用する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ボルト"
+        },
+        "ErU4hC1rNgRBB2in": {
+          "name": "ダガー/Dagger"
+        },
+        "1uchV7jFUntybKvP": {
+          "name": "ダガー/Dagger"
+        },
+        "E4IhD0b4b5YfqS4p": {
+          "name": "ハンド・クロスボウ/Hand Crossbow"
+        },
+        "kSUkd6tX25lCfpiB": {
+          "name": "顎/Jaws"
+        },
+        "JOokQPZk5tfD3Xeg": {
+          "name": "アンブッシュ・タクティクス/Ambush Tactics",
+          "description": "<p>戦闘の最初のラウンドに、ラットフォーク・アンブッシャーがイニシアチブに《隠密》をロールした場合、まだ行動していないクリーチャーは、ラットフォーク・アンブッシャーに対して@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となる。</p>"
+        },
+        "Shib7kfckG7f02h5": {
+          "name": "スニーク・アタック/Sneak Attack",
+          "description": "<p>ラットフォーク・アンブッシャーの〈ストライク〉は、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}のクリーチャーに1の追加の精密ダメージを与える。</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "oOWRz2ctRBKcASOj": {
+          "name": "スウォーミング/Swarming",
+          "description": "<p>ラットフォーク・アンブッシャーは味方とともにうまく戦い、戦闘で間近に迫ることを気にしない。その結果、ラットフォーク・アンブッシャーは、同じくこのアビリティを持つ味方と同じマスで移動を終えることができる。同じスペースを共有できるのは、そのようなクリーチャー2体までである。</p>"
+        }
+      }
+    },
+    "Boggard Guard": {
+      "name": "ボガード・ガード/Boggard Guard",
+      "publicNotes": "<p>ボガードは、沼地、湿地、さらには一部の雨林に栄える、攻撃的な人型の両生類である。ボガードは卵からオタマジャクシとして孵化し、食料をめぐって激しく競い合い、その争いの中で自分の兄弟姉妹さえも食べる。3年をかけて、生き残ったボガードは腕、脚、肺を発達させながら、狩り、工芸、戦いの基礎、つまり力が正義とされる社会で生き残るのに必要なすべてを学ぶ。ほとんどのボガードの階級制度の頂点には、邪悪なディバイン魔法を宿した、巨体のスワンプシーアが君臨している。</p>",
+      "skillSpecialStealth": [
+        {
+          "base": 6,
+          "label": "水中",
+          "predicate": [
+            "地形：水"
+          ]
+        }
+      ],
+      "items": {
+        "EM5YrIoWsyM75aDz": {
+          "name": "投石具/Sling",
+          "description": "<p>2本のストラップに取り付けられた革製のカップに過ぎないスリングは、滑らかな石やスリング・バレットを遠距離に投擲するために使用できる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "投石具"
+        },
+        "oCr33xAvMXEQHscv": {
+          "name": "クラブ/Club",
+          "description": "<p>これは敵を殴打するために形作られた、あるいは転用された頑丈な木材である。クラブは複雑に彫刻された武芸の品であることもあれば、木の枝や木片のように単純なものであることもある。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "クラブ"
+        },
+        "6yNn4LPSDWAbj3bd": {
+          "name": "パデッド・アーマー/Padded Armor",
+          "description": "<p>この鎧は単なる厚手のキルティング生地の層に過ぎないが、安価であるため使用されることがある。パデッド・アーマーは他の種類の鎧よりも損傷や破壊を受けやすい。重装鎧にはその価格にパデッド・アーマーのアンダーコートが含まれているが、重装鎧の下に着用すると、快眠のトレイトは失われる。重装鎧が破壊された場合、あるいはその他の理由で完全な重装鎧を着用していない場合、あなたはそのパデッド・アーマーのアンダーコートだけを着用して眠ることができる。これにより、魔法の鎧を装着し続け、関連する重装鎧にあるルーンの力から恩恵を得ることができるが、パデッド・アンダーコートなしでは他の誰もあなたの重装鎧を着用することはできない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "パデッド・アーマー"
+        },
+        "69p7AArKc2ZHuBbA": {
+          "name": "スリング・バレッツ/Sling Bullets",
+          "description": "<p>これらは小さな金属製の球体であり、通常は鉄か鉛でできており、スリングの弾薬として使用するように設計されている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "投石具用弾丸"
+        },
+        "jL2ksRd3mnetwWV2": {
+          "name": "舌/Tongue"
+        },
+        "ciulULAJZspML8du": {
+          "name": "クラブ/Club"
+        },
+        "GIxGQeMwhYMa5aqt": {
+          "name": "投石具/Sling"
+        },
+        "EY5g1It8UCuW29m3": {
+          "name": "ウォーニング・クローク/Warning Croak",
+          "description": "<p><strong>トリガー</strong>戦闘が始まる前に、ボガード・ガードが敵を見つける</p><hr /><p><strong>効果</strong>ボガード・ガードは、他のボガードが即座にそれと分かる警告の叫びを上げる。50フィート以内のボガードは、次の1分間に行うイニシアチブ判定に+2の状況ボーナスを得て、隠れようとしているクリーチャーに気づくための《知覚》に+2の状況ボーナスを得る。その後、ボガードはイニシアチブをロールする。</p>"
+        },
+        "VxA7WerDGElBkdYj": {
+          "name": "スワンプ・パッセージ/Swamp Passage",
+          "description": "<p>ボガード・スカウトは、沼地の地形特徴によって引き起こされる移動困難地形を無視する。</p>"
+        },
+        "kGQg9F0ZgW7fp4DB": {
+          "name": "タング・グラブ/Tongue Grab",
+          "description": "<p>ボガード・ガードが舌をクリーチャーに命中させた場合、そのクリーチャーは、そのボガードに@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている状態}となる。通常の〈掴み〉とは異なり、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}ではないが、ボガードの舌のリーチを越えて移動することはできない。[[/act escape dc=15]]を行うDCは15であり、またクリーチャーは、AC12に命中させて少なくとも1の斬撃ダメージを与えることで、舌を切断できる。これはボガードにダメージを与えないが、舌が再生するまで、ボガードが舌の〈ストライク〉を再び使用することを防ぐ。舌の再生には1週間かかる。</p>"
+        }
+      }
+    },
+    "Zungur": {
+      "name": "ズングール/Zungur",
+      "publicNotes": "<p>ボガードは、沼地、湿地、さらには一部の雨林に栄える、攻撃的な人型の両生類である。ボガードは卵からオタマジャクシとして孵化し、食料をめぐって激しく競い合い、その争いの中で自分の兄弟姉妹さえも食べる。3年をかけて、生き残ったボガードは腕、脚、肺を発達させながら、狩り、工芸、戦いの基礎、つまり力が正義とされる社会で生き残るのに必要なすべてを学ぶ。ほとんどのボガードの階級制度の頂点には、邪悪なディバイン魔法を宿した、巨体のスワンプシーアが君臨している。</p>",
+      "skillSpecialStealth": [
+        {
+          "base": 8,
+          "label": "水中",
+          "predicate": [
+            "地形：水"
+          ]
+        }
+      ],
+      "items": {
+        "01sTTtfvOlqY9yVo": {
+          "name": "プライマル準備呪文/Primal Prepared Spells"
+        },
+        "gJkAxsnddXaLlA4W": {
+          "name": "アシッド・グリップ/Acid Grip",
+          "description": "<p>実体のない鉤爪のある手が対象を掴み、魔法の酸で焼き付ける。対象は2d8の酸ダメージに加え、その反応セーヴに応じた@Damage[floor(@item.level/2)d6[persistent,acid]]のダメージを受ける。この呪文によって継続ダメージを受けているクリーチャーは、自身の移動速度に-10フィートのステータスペナルティを受ける。 @UUID[Compendium.pf2e.spell-effects.Item.6TGcfVyzzVHEo7ke]{呪文 効果: アシッド・グリップ}</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは半分のダメージを受け、継続ダメージは受けない。また、鉤爪はクリーチャーをあなたの選択した方向に最大5フィート移動させる。</p>\n<p><strong>失敗</strong>クリーチャーは完全なダメージを受け、継続ダメージを受ける。また、鉤爪はクリーチャーをあなたの選択した方向に最大10フィート移動させる。</p>\n<p><strong>クリティカル失敗</strong>クリーチャーは2倍のダメージと全ての継続ダメージを受ける。また、鉤爪はクリーチャーをあなたの選択した方向に最大20フィート移動させる。</p><hr /><p><strong>高位化 (+2)</strong>最初のダメージが2d8増加し、継続酸ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "アシッド・グリップ"
+        },
+        "oJiGPE01xXT6cot3": {
+          "name": "ミスト/Mist",
+          "description": "<p>あなたは霧の雲を呼び出す。霧の中のすべてのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、霧の外のすべてのクリーチャーは霧の中のクリーチャーに対して視認困難状態となる。あなたはこの雲を〈解除〉できる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "霧"
+        },
+        "gXghj3yXkt3sM5Z5": {
+          "name": "ブリーズ・ファイア/Breathe Fire",
+          "description": "<p>あなたの口から炎がほとばしる。あなたは範囲内のクリーチャーに、基本反応セーヴで2d6の火炎ダメージを与える。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ブリーズ・ファイア"
+        },
+        "kU1zBA7zdLr5NIIX": {
+          "name": "コースティック・ブラスト/Caustic Blast",
+          "description": "<p>あなたは大きな酸の塊を放り投げ、それは直ちに破裂して近くのクリーチャーに飛び散る。範囲内のクリーチャーは1d8の酸ダメージを受ける（基本反応セーヴ）。クリティカル失敗した場合、そのクリーチャーはさらに@Damage[(1+floor((@item.rank -1)/2))[persistent,acid]]ダメージを受ける。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>最初のダメージが1d8、クリティカル失敗時の継続ダメージが1増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "コースティック・ブラスト"
+        },
+        "k4YnGh08Mtk3T5mb": {
+          "name": "ジャンプ/Jump",
+          "description": "<p>あなたの両脚に力がみなぎり、高く遠くへ跳ぶ準備が整う。あなたは地面に触れることなく、任意の方向へ30フィート跳ぶ。あなたは自分から30フィート以内にある固い地面のスペースに着地しなければならず、そうしなければ、あなたが次のアクションを使用した後に落下する。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>射程は接触に、対象は接触したクリーチャー1体に、持続時間は1分に変わる。これにより、対象は@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{〈跳躍〉}アクションを行うたびに、上記のように跳ぶことができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ジャンプ"
+        },
+        "zAjIcgTksW96gMm9": {
+          "name": "ライト/Light",
+          "description": "<p>あなたは、選択した色の明るい光を20フィートの半径に（さらにその先の20フィートに薄暗い光を）放つ光の球を作り出す。同意するクリーチャーと同じスペースに光を作り出した場合、光をそのクリーチャーに取り付け、移動に合わせて近くに浮かばせることができる。この呪文を〈維持〉して、光を最大60フィート移動させることができる。この移動の一部として、光をクリーチャーに取り付けたり取り外したりできる。</p>\n<p>この呪文は〈解除〉できる。すでに<em>ライト</em>呪文が4つ有効になっている間に〈呪文の発動〉を行った場合、既存の呪文のうち1つを選択して終了させなければならない。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{呪文 効果: ライト}</p>\n<hr />\n<p><strong>高位化 (4th)</strong>光の球は60フィートの半径に明るい光を（さらにその先の60フィートに薄暗い光を）放つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "軽装"
+        },
+        "0YX9vZ04NLkeIRQj": {
+          "name": "シジル/Sigil",
+          "description": "<p>あなたは、対象としたクリーチャーや物体に、約1平方インチの大きさの、あなた独自の魔法のシジルを害を与えずに刻む。この印は見える状態にも見えない状態にもでき、あなたは〈扱う〉アクションで対象に触れることで、印の状態を切り替えることができる。この印は5分間こすったり削ったりすれば取り除くことができる。印がクリーチャーに刻まれている場合、印は1週間かけて自然に消える。印が消えるまでの時間は、あなたがこの呪文を高位化したランクに応じて増加する。</p><hr /><p><strong>高位化 (3rd)</strong>シジルは代わりに1ヶ月後に消える。</p>\n<p><strong>高位化 (5th)</strong>シジルは代わりに1年後に消える。</p>\n<p><strong>高位化 (7th)</strong>シジルは決して消えない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "シジル"
+        },
+        "FrwpbSEbTKaUyh5q": {
+          "name": "タングル・ヴァイン/Tangle Vine",
+          "description": "<p>何もない空中から蔓が現れ、あなたの手から勢いよく伸びて対象に絡みつく。対象に対する呪文攻撃ロールを試みる。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.TwtUIEyenrtAbeiX]{呪文 効果: タングル・ヴァイン}</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となり、移動速度に-10フィートの状況ペナルティを受ける。対象は、あなたの呪文DCに対する@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{〈エスケープ〉}を試みて、ペナルティと移動不能状態を取り除くことができる。</p>\n<p><strong>成功</strong>対象は1ラウンドの間、移動速度に-10フィートの状況ペナルティを受ける。対象は、あなたの呪文DCに対する〈エスケープ〉を試みて、ペナルティを取り除くことができる。</p>\n<p><strong>失敗</strong>対象は影響を受けない。</p>\n<hr />\n<p><strong>高位化 (2nd)</strong>効果は2ラウンド続く。</p>\n<p><strong>高位化 (4th)</strong>効果は1分間続く。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "タングル・ヴァイン"
+        },
+        "qSVpS4vFDrkzYdj3": {
+          "name": "トライデント/Trident",
+          "description": "<p>この三叉のスピアのような武器は、通常4フィートの柄を持つ。スピアと同様に、片手で振るうことも、投擲することもできる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "トライデント"
+        },
+        "odRmNPvEHqIBslAQ": {
+          "name": "ワンド・オブ・ヒール（1ランク）/Wand of Heal (Rank 1)",
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}</p><hr /><p>このバトンは約1フィートの長さで、単一の呪文を内包している。外見は通常、内部にある呪文に関連している。</p>\n<p><strong>起動</strong>〈呪文の発動〉</p>\n<p><strong>使用制限</strong>1日1回、加えてオーバーチャージ</p>\n<hr />\n<p><strong>効果</strong>あなたは指定されたランクでその呪文を発動する。</p>\n<p><strong>製作必要条件</strong>リストされたランクでその呪文を1回分提供すること。</p>\n<hr />\n<p><em>注: 特定の呪文のスクロールまたは杖を作成するには、コンペンディアまたはコンペンディアブラウザから呪文をPC、NPC、または戦利品アクターのインベントリへドラッグする。</em></p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "マジック・ワンド（1ランク呪文）"
+        },
+        "fVs5cj607wCkLJLw": {
+          "name": "金貨/Gold Pieces",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "金貨"
+        },
+        "U3AP0sgHGxF4Rimz": {
+          "name": "銀貨/Silver Pieces",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "銀貨"
+        },
+        "6NYrJVGEuyTzmBWM": {
+          "name": "ポーチ/Pouch"
+        },
+        "mw30E878JJp7tVVh": {
+          "name": "舌/Tongue"
+        },
+        "XxbW5ZwWjE7HK6x4": {
+          "name": "トライデント/Trident"
+        },
+        "kLr28S76ZvI3XGuU": {
+          "name": "トライデント/Trident"
+        },
+        "J5n3hC1k8g8dPwIo": {
+          "name": "フォーカシング・ドローン/Focusing Drone",
+          "description": "<p><strong>トリガー</strong>ズングールが意志セーヴィング・スローを試みる</p><hr /><p><strong>効果</strong>ズングールは、カエルの女神ゴグンタへの信仰に意識を集中する助けとするために、反射的に一連の低くリズミカルな鳴き声でうなる。ズングールは@Check[performance]判定をロールする。ズングールは、自身の意志セーヴィング・スローをトリガーした攻撃に対する効果を解決するために、《芸能》判定と意志セーヴィング・スローのうち高い方の結果を使用できる。</p>"
+        },
+        "SNfMCKhoHkCNmlRT": {
+          "name": "デストラクティブ・クローク/Destructive Croak",
+          "description": "<p>ズングールは力強い鳴き声を発し、@Template[type:emanation|distance:15]内のボガードではない者すべてに@Damage[4d6[sonic]|options:area-damage]ダメージを与える。恐れている状態のクリーチャーは、自身の恐れている状態の値の2倍に等しい追加の音波ダメージを受ける。ズングールは[[/gmr 1d4 #Recharge Destructive Croak]]{1d4ラウンド}の間、デストラクティブ・クロークを再び使用できない。</p>"
+        },
+        "momzHh7zAZRC7Hob": {
+          "name": "スワンプ・パッセージ/Swamp Passage",
+          "description": "<p>ボガード・ウォーリアは沼地の地形特徴によって引き起こされる移動困難地形を無視する。</p>"
+        },
+        "up8Xcig2FrwgbFfb": {
+          "name": "テリファイング・クローク/Terrifying Croak",
+          "description": "<p>ボガード・ウォーリアーは恐ろしい鳴き声を放つ。@Template[emanation|distance:30]{30フィート}以内のボガードではない者は、@Check[will|dc:19|options:inflicts:frightened]セーヴに成功しない限り、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1状態}となる。クリティカル成功した者は、1分間、一時的な完全耐性を得る。</p>"
+        },
+        "MEAPfylvHHHbTqOf": {
+          "name": "タング・グラブ/Tongue Grab",
+          "description": "<p>ボガード・ウォーリアが舌でクリーチャーに命中させた場合、そのクリーチャーはボガードによって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態となる。通常のGrabとは異なり、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態にはならないが、ボガードの舌のリーチを超えて移動することはできない。クリーチャーはAC 15に命中させ、少なくとも3点の斬撃ダメージを与えることで、舌を切断することができる。これはボガードにダメージを与えないが、ボガードが舌を再生する（1週間かかる）まで、ボガードは舌による〈ストライク〉を使用できなくなる。</p>"
+        }
+      }
+    },
+    "Poppy": {
+      "name": "ポピー/Poppy",
+      "tokenName": "NPC",
+      "blurb": "“ペット”のブラックボイル・アリゲーター",
+      "skillSpecialStealth": [
+        {
+          "base": 11,
+          "label": "水中",
+          "predicate": [
+            "地形：水"
+          ]
+        }
+      ],
+      "items": {
+        "MZ1dQUXkgoqaip6b": {
+          "name": "顎/Jaws"
+        },
+        "d4X0ulAK7W8GMnAM": {
+          "name": "新しい攻撃/New Attack"
+        },
+        "MHugqfazMMYcRHt5": {
+          "name": "ディープ・ブレス/Deep Breath",
+          "description": "<p>ポピーは約2時間、息を止めることができる。</p>"
+        },
+        "ZjdvKd95B10scSVO": {
+          "name": "デス・ロール/Death Roll",
+          "description": "<p><strong>必要条件</strong>ポピーが、クリーチャー1体を@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている状態}または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている状態}にしている</p><hr /><p><strong>効果</strong>ポピーは脚を引き寄せて素早く回転し、犠牲者をねじる。ポピーは、掴まれているか拘束されているそのクリーチャーに対して、攻撃ロールに+2の状況ボーナスを得て顎の〈ストライク〉を行う。それが命中した場合、ポピーはそのクリーチャーを@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている状態}にもする。それが失敗した場合、ポピーはそのクリーチャーを放す。</p>"
+        },
+        "mOEAd3yFZUZwHAVn": {
+          "name": "掴み/Grab",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Gorst Mundalew": {
+      "name": "ゴースト・マンダルー/Gorst Mundalew",
+      "blurb": "不機嫌な男性の人間の酔っぱらい",
+      "items": {
+        "RrvCLWQzyouMAgak": {
+          "name": "ピューター製のマグ/Pewter Mug",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "マグ"
+        },
+        "KXDkaUKRjeRkG0xo": {
+          "name": "拳/Fist"
+        },
+        "FKP7N9OmDDChdC4W": {
+          "name": "ピューター製のマグ/Pewter Mug"
+        },
+        "BK040c7Bed0KSYem": {
+          "name": "ドランクン・フレイリング/Drunken Flailing",
+          "description": "<p><strong>使用制限</strong>1ラウンドにつき1回</p><hr /><p><strong>効果</strong>魅了された酔っぱらいは、リーチ内の異なるクリーチャーに対して1回ずつ、2回の拳の〈ストライク〉を試みる。マルチアタック・ペナルティは、各〈ストライク〉に通常どおり適用される。</p>"
+        },
+        "gsquSbAT7Pm8oapn": {
+          "name": "アルコール《専門知識》/Alcohol Lore"
+        }
+      }
+    },
+    "Jigsaw Shark": {
+      "name": "ジグソー・シャーク/Jigsaw Shark",
+      "items": {
+        "MOCnQDc29bIDjZG9": {
+          "name": "顎/Jaws"
+        },
+        "y0LNlxfVwQEQOwgo": {
+          "name": "ブラッド・セント/Blood Scent",
+          "description": "<p>そのサメは最大1マイル先までの水中の血の匂いを嗅ぎ分けることができる。</p>"
+        }
+      }
+    },
+    "Young Monitor Lizard": {
+      "name": "ヤング・モニター・リザード/Young Monitor Lizard",
+      "items": {
+        "6VPFz1zG18HbDEXK": {
+          "name": "顎/Jaws"
+        },
+        "TlyfYqzZJqDTGPxU": {
+          "name": "ラーチング・チャージ/Lurching Charge",
+          "description": "<p>ヤング・モニター・リザードは2回〈ストライド〉を行い、その後、顎の〈ストライク〉を行う。ヤング・モニター・リザードが開始地点から少なくとも20フィート移動した場合、攻撃ロールに+2の状況ボーナスを得る。</p>"
+        },
+        "6P4BUA9nOZzW0JCM": {
+          "name": "ヤング・モニター・リザード・ヴェノム/Young Monitor Lizard Venom",
+          "description": "<p><strong>セーヴィング・スロー</strong>@Check[fortitude|dc:15]</p>\n<p><strong>最大持続時間</strong>4ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d4[poison]]ダメージ</p>\n<p><strong>第2段階</strong> @Damage[1d6[poison]]ダメージ</p>"
+        }
+      }
+    },
+    "Goblin Poppet": {
+      "name": "ゴブリン・ポペット/Goblin Poppet",
+      "items": {
+        "BWNJUhT3lZTfJfK3": {
+          "name": "ドッグスライサー/Dogslicer",
+          "description": "<p>この短く湾曲した粗末な即席の刃は、重量を減らすために穴が開けられていることが多い。これはゴブリンに好まれる武器である。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ドッグスライサー"
+        },
+        "RbzDUHtQ0UIcr40c": {
+          "name": "投石具/Sling",
+          "description": "<p>2本のストラップに取り付けられた革製のカップに過ぎないスリングは、滑らかな石やスリング・バレットを遠距離に投擲するために使用できる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "投石具"
+        },
+        "rFMlN2nv82XrVEoc": {
+          "name": "スリング・バレッツ/Sling Bullets",
+          "description": "<p>これらは小さな金属製の球体であり、通常は鉄か鉛でできており、スリングの弾薬として使用するように設計されている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "投石具用弾丸"
+        },
+        "KeT3UDLAymLYiZkV": {
+          "name": "ドッグスライサー/Dogslicer"
+        },
+        "PEYzBUWUxnOq37y1": {
+          "name": "投石具/Sling"
+        },
+        "9ODn7ztXGtPnEwiL": {
+          "name": "拳/Fist"
+        },
+        "qaOUTcfkm4t0ezl2": {
+          "name": "ピンクッション/Pincushion",
+          "description": "<p><strong>トリガー</strong>ゴブリン・ポペットが刺突ダメージを受けることになる</p><hr /><p><strong>効果</strong>ゴブリン・ポペットは、その武器を自身の体の柔らかい部分へ向けさせ、トリガーとなった刺突ダメージに対する耐性5を得る。</p>"
+        }
+      }
+    },
+    "Giant Swamp Fly": {
+      "name": "ジャイアント・スワンプ・フライ/Giant Swamp Fly",
+      "items": {
+        "D5RlrYmMR4lm5xxy": {
+          "name": "大顎/Mandibles"
+        },
+        "9NVby7hQmm8vzmDd": {
+          "name": "アボイド・ザ・スワット/Avoid the Swat",
+          "description": "<p><strong>トリガー</strong>ジャイアント・フライが、自身の見ることができる攻撃者による近接攻撃または遠隔攻撃の対象となる</p><hr /><p><strong>効果</strong>ジャイアント・フライは、トリガーとなった攻撃に対してACに+2の状況ボーナスを得る。その攻撃が外れた場合、ジャイアント・フライは自身の飛行移動速度まで移動できる。</p>"
+        },
+        "nKqw3cESrKzUhIxp": {
+          "name": "スティンギング・バイト/Stinging Bite",
+          "description": "<p>ジャイアント・スワンプ・フライの噛みつきは、傷口に刺激性の毒素を広げる。ジャイアント・スワンプ・フライに噛まれたPCは、@Check[fortitude|dc:16|options:inflicts:sickened]セーヴを試みなければならない。失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}、クリティカル失敗した場合は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2状態}となる。</p>"
+        }
+      }
+    },
+    "Leather Cap": {
+      "name": "レザー・キャップ/Leather Cap",
+      "blurb": "ノンバイナリーのファンガス・レシー",
+      "items": {
+        "tdm17EdjmqOkZS2B": {
+          "name": "拳/Fist"
+        },
+        "gdDcmjVyA2cR7NIT": {
+          "name": "スポア・ポッド/Spore Pod"
+        },
+        "4nzO0ImL2EDGlnyf": {
+          "name": "スポア・クラウド/Spore Cloud",
+          "description": "<p><strong>使用制限</strong>1日1回</p><hr /><p><strong>効果</strong>レザー・キャップは、かすかに紫色をした、きらめく胞子の雲を放つ。この胞子は、それにさらされた菌類ではないすべてのクリーチャーの目と喉を刺激する。レザー・キャップから@Template[emanation|distance:15]{15フィート}以内の各クリーチャーは、@Check[fortitude|dc:16|options:area-effect,damaging-effect,inflicts:sickened]セーヴに成功しなければならず、失敗すると@Damage[1d6[poison]|options:area-damage]ダメージを受けて@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}となる。</p>"
+        },
+        "66D7Wy3SPvkGlsGa": {
+          "name": "スポアズ/Spores",
+          "description": "<p>レザー・キャップのスポア・ポッドの〈ストライク〉からダメージを受けたクリーチャーは、周囲で弾ける胞子によって@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}となるのを避けるために、@Check[fortitude|dc:16|options:inflicts:sickened]セーヴを試みなければならない。</p>"
+        }
+      }
+    },
+    "Angry Raven": {
+      "name": "アングリー・レイブン/Angry Raven",
+      "items": {
+        "j5NT6C1OPyU9okUa": {
+          "name": "くちばし/Beak"
+        },
+        "WYSOPcilN1TiRN6p": {
+          "name": "スニーク・アタック/Sneak Attack",
+          "description": "<p>レイブンの近接の〈ストライク〉は、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}のクリーチャーに追加で1d4の精密ダメージを与える。</p>",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        }
+      }
+    },
+    "Clabberfang": {
+      "name": "クラバーファング/Clabberfang",
+      "blurb": "貪欲な男性のシンスポーン",
+      "items": {
+        "irD6rz3LLyY8NL0y": {
+          "name": "グレイブ/Glaive",
+          "description": "<p>このポールアームは、7フィートの柄の先に長い片刃の刀身が付いている。これは遠距離から致命的な切り傷を与えるのに極めて有効である。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "グレイヴ"
+        },
+        "RaM7kAcSZtY0k9Qv": {
+          "name": "グレイブ/Glaive"
+        },
+        "vw48tDrYHlByxjjF": {
+          "name": "爪/Claw"
+        },
+        "QttKov4yrQkwfyGb": {
+          "name": "顎/Jaws"
+        },
+        "uytxQ6tcTCaFksEc": {
+          "name": "魔法に対するすべてのセーヴに+1ステータス/+1 Status to All Saves vs. Magic",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "jxfFeEyPW9TzerBm": {
+          "name": "精神に対するすべてのセーヴに+4のステータスボーナス/+4 Status to All Saves vs. Mental"
+        },
+        "kT9FmgygK5rm61tL": {
+          "name": "リアクティブ・ストライク/Reactive Strike",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "WOTB4MvSFdIzRqKI": {
+          "name": "罪の嗅覚（不明瞭）30フィート/Sin Scent (Imprecise) 30 feet",
+          "description": "<p>シン・スポーンは、自身の罪を反映するクリーチャーを嗅覚能力として嗅ぎ分けることができる。GMはどのクリーチャーが適切に罪深いかを決定する。</p><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.Scent]</p>"
+        },
+        "EzaZQEYIt1vjiWHo": {
+          "name": "シンフル・バイト/Sinful Bite",
+          "description": "<p>クラバーファングの顎が命中したクリーチャーは、罪深い思考に襲われ、@Check[will|dc:18]セーヴを試みなければならない。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>失敗</strong>そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは不調2状態となり、1分間、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2状態}となる。</p>"
+        }
+      }
+    },
+    "Velour": {
+      "name": "ベロア/Velour",
+      "publicNotes": "<p>インプは、その小柄な体格にもかかわらず、意志の弱い個人に巧妙に影響を与えて、時とともに次第に邪悪な行為を行わせることが十分にできる、フィーンドの潜入者であり堕落させる者である。インプはしばしば、定命の者に仕えることに同意し、最終的に主人を死なせるかその魂を破滅させる長期的な計略として、おとなしく忠実に振る舞う。インプは定命の者の魂からではなく、アウタープレーンそのものから直接生まれるため、いかなるフィーンドの階級制度にも属さずに仕え、自身の専門を追求する自由を与えられている。身長はわずか2フィートだが、インプは凶暴な戦い手となることがあり、形勢が不利になると、手の届かない所へ飛び、透明になって逃げる。</p>",
+      "blurb": "不愉快な男性のインプ",
+      "items": {
+        "AuBndTd199sHLYXX": {
+          "name": "ディバイン生得呪文/Divine Innate Spells"
+        },
+        "VpJedVOR1dcpVdbe": {
+          "name": "インビジビリティ（回数無制限、自分自身のみ）/Invisibility (At Will, Self Only)",
+          "description": "<p>幻影が対象の周囲で光を曲げ、対象を@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態にする。これによって対象はすべてのクリーチャーに対して@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{未探知}状態となる。ただし、それらのクリーチャーは対象を発見するための判定を行い、対象を自分に対して@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{隠れている}状態にすることができる。対象が敵対行動を行うと、その敵対行動が完了した後にこの呪文は終了する。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>この呪文は1分持続するが、対象が敵対行動を行っても終了しない。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インヴィジビリティ"
+        },
+        "gUuOEtR8aYE46d1X": {
+          "name": "ノイズ・ブラスト/Noise Blast",
+          "description": "<p>耳障りな騒音が炸裂し、2d10音波ダメージを与える。各クリーチャーは頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分のダメージを受ける。</p>\n<p><strong>失敗</strong>そのクリーチャーは完全なダメージを受けるし、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる（期間は1ラウンド）。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍のダメージを受けるし、1分間、聴覚喪失状態となり、@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d10増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ノイズ・ブラスト"
+        },
+        "1dpMc0MTl3sBJ1yR": {
+          "name": "チャーム/Charm",
+          "description": "<p>対象にとって、あなたの言葉は蜜のように甘く、あなたの顔は夢のような霞に包まれているように見える。対象は意志セーヴを行わなければならない。あなたまたはあなたの味方が最近、対象を脅したり、対象に対して敵対行動を使用したりしていた場合、対象はこのセーヴに+4の状況ボーナスを得る。</p>\n<p>あなたはこの呪文を〈解除〉できる。あなたが対象に対して敵対行動を使用すると、この呪文は終了する。この呪文が終了しても、対象は、自分とあなたとの友情や、あなたに説得されて取った行動が自分の想定と食い違わない限り、必ずしも自分が魅了されていたとは気づかない。そのため、あなたは魔法を使わない手段で対象を説得し、引き続きあなたの友人でいてもらえる可能性がある。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けず、あなたが魅了しようとしたことに気づく。</p>\n<p><strong>成功</strong>対象は効果を受けないが、その呪文を識別しない限り、あなたの呪文は魅了ではなく無害なものだったと考える。</p>\n<p><strong>失敗</strong>あなたに対する対象の態度は@UUID[Compendium.pf2e.conditionitems.Item.v66R7FdOf11l94im]{友好的}となる。対象が友好的だった場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.v44P3WUcU1j0115l]{協力的}となる。対象はあなたに対して敵対行動を使用できない。</p>\n<p><strong>クリティカル失敗</strong>あなたに対する対象の態度は協力的となり、対象はあなたに対して敵対行動を使用できない。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>持続時間は、あなたが次に日課の準備を行うまでとなる。</p>\n<p><strong>高位化 (8th)</strong>持続時間は、あなたが次に日課の準備を行うまでとなり、あなたは最大10体のクリーチャーを対象にできる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "チャーム"
+        },
+        "3kk2mTRbqYBvm4Rt": {
+          "name": "ディテクト・マジック/Detect Magic",
+          "description": "<p>あなたは魔法の存在を捉える波動を放つ。あなたは、魔法があるかないか以外の情報を得られない。あなたは、自分と味方の魔法のアイテムや持続中の呪文など、完全に把握している魔法を無視することを選択できる。あなたは、幻術魔法の効果のランクがあなたの<em>ディテクト・マジック</em>呪文のランクより低い場合にのみ、その魔法を探知する。ただし、幻術のオーラを持つが見た目が人を欺くものではないアイテム（@UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{インビジビリティ・ポーション}など）は、通常どおり探知される。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたは、呪文が探知した最も強力な魔法の効果のランクまたはレベルを、GMの決定に従って知る。</p>\n<p><strong>高位化 (4th)</strong>3ランクと同様だが、あなたは最もランクの高い魔法の発生源も特定する。不明瞭な感覚と同様に、あなたには正確な位置は分からないが、あなたは発生源を一辺5フィートの立方体（発生源がそれより大きい場合は最も近い部分）の範囲まで絞り込むことができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "〈ディテクト・マジック〉"
+        },
+        "LD8TK8mGL7ubLU4I": {
+          "name": "毒針/Stinger"
+        },
+        "ah6fU0jl6IqyfBw4": {
+          "name": "テレパシー（接触）/Telepathy (Touch)",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "ATs94SggOJoPD71u": {
+          "name": "フィーンディッシュ・ヒーリング/Fiendish Healing",
+          "description": "<p><strong>使用制限</strong>1ラウンドにつき1回。</p>\n<hr />\n<p><strong>効果</strong>そのインプは@Damage[1d6[healing]]ヒットポイントを回復する。</p>"
+        },
+        "hwvMSx3qTN1uk4iN": {
+          "name": "インプ・ヴェノム/Imp Venom",
+          "description": "<p><strong>セーヴィング・スロー</strong>@Check[fortitude|dc:17]</p><hr /><p><strong>最大持続時間</strong>6ラウンド</p>\n<p><strong>第1段階</strong>@Damage[1d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}（1ラウンド）</p>\n<p><strong>第2段階</strong>@Damage[1d6[poison]]ダメージ、ぎこちない1状態、および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}（1ラウンド）</p>"
+        },
+        "7fsCk0IFfk5xAAKn": {
+          "name": "ティージング・トーント/Teasing Taunt",
+          "description": "<p>ベロアは、30フィート以内のキャラクターをからかって侮辱する。そのPCは、挑発の結果としてベロアの次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となるのを避けるために、@Check[will|dc:18]セーヴを試みなければならない。</p>"
+        }
+      }
+    },
+    "King Stankus": {
+      "name": "キング・スタンカス/King Stankus",
+      "tokenName": "NPC",
+      "blurb": "変種のゴブリン・スネーク",
+      "items": {
+        "24GwLSavCcWKy3S8": {
+          "name": "ファングズ/Fangs"
+        },
+        "9z3UrYQ3gjVt4fC6": {
+          "name": "コイルド・ストライク/Coiled Strike",
+          "description": "<p><strong>トリガー</strong>キング・スタンカスのリーチ内のクリーチャーが、操作アクションまたは移動アクションを使用するか、遠隔攻撃を行うか、使用している移動アクションの間にマスを離れる</p>\n<p><strong>必要条件</strong>キング・スタンカスがとぐろを巻いている</p><hr /><p><strong>効果</strong>キング・スタンカスは、トリガーとなったクリーチャーに対して牙の〈ストライク〉を試みる。その攻撃がクリティカルヒットし、トリガーが操作アクションであった場合、キング・スタンカスはそのアクションを阻害する。この〈ストライク〉はキング・スタンカスのマルチアタック・ペナルティに数えられず、キング・スタンカスのマルチアタック・ペナルティはこの〈ストライク〉に適用されない。</p>"
+        },
+        "At3RjhMoCS8u4FFs": {
+          "name": "コイル/Coil",
+          "description": "<p>キング・スタンカスは1アクションを使用してとぐろを巻き、自身の牙のリーチを5フィートから10フィートに増加させる。キング・スタンカスは、牙で〈ストライク〉を行った後、とぐろを巻いていない状態になる。</p>"
+        },
+        "iQlXUeyKPTvzqowG": {
+          "name": "ゴブリン・ブレス/Goblin Breath",
+          "description": "<p>キング・スタンカスは、@Template[type:cone|distance:15]に吐き気を催す蒸気の雲を吐き出す。雲の中のゴブリンではないクリーチャーは、@Check[fortitude|dc:20]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1状態}となる。クリティカル失敗した場合、クリーチャーは不調状態である限り、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1状態}にもなる（スロウ状態のルールについては、28ページの囲み記事“プスクの呪文”を参照）。セーヴに成功したクリーチャーは、24時間、ゴブリン・ブレスに対する完全耐性を得る。キング・スタンカスは[[/gmr 1d4 #Recharge Goblin Breath]]{1d4ラウンド}の間、ゴブリン・ブレスを再び使用できない。</p>"
+        }
+      }
+    }
+  }
+}

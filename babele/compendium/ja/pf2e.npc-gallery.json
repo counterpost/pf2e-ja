@@ -1,0 +1,576 @@
+{
+  "label": "NPCギャラリー",
+  "mapping": {
+    "tokenName": "prototypeToken.name",
+    "publicNotes": "system.details.publicNotes",
+    "privateNotes": "system.details.privateNotes",
+    "blurb": "system.details.blurb",
+    "description": "system.details.description",
+    "ac": "system.attributes.ac.details",
+    "hp": "system.attributes.hp.details",
+    "acDetails": "system.attributes.ac.details",
+    "hpDetails": "system.attributes.hp.details",
+    "allSaves": "system.attributes.allSaves.value",
+    "stealth": "system.attributes.stealth.details",
+    "disable": "system.details.disable",
+    "reset": "system.details.reset",
+    "routine": "system.details.routine",
+    "di": "system.traits.di.custom",
+    "dr": "system.traits.dr.custom",
+    "dv": "system.traits.dv.custom",
+    "ci": "system.traits.ci.custom",
+    "skillSpecialAcrobatics": "system.skills.acrobatics.special",
+    "skillSpecialAthletics": "system.skills.athletics.special",
+    "skillSpecialCrafting": "system.skills.crafting.special",
+    "skillSpecialDeception": "system.skills.deception.special",
+    "skillSpecialDiplomacy": "system.skills.diplomacy.special",
+    "skillSpecialStealth": "system.skills.stealth.special",
+    "skillSpecialSurvival": "system.skills.survival.special",
+    "gender": "system.details.gender.value",
+    "ethnicity": "system.details.ethnicity.value",
+    "familiarType": "system.details.creature.value",
+    "appearance": "system.details.biography.appearance",
+    "backstory": "system.details.biography.backstory",
+    "items": {
+      "path": "items",
+      "converter": "fromPack"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "Barkeep": {
+      "name": "酒場の店主/Barkeep",
+      "publicNotes": "<p>酒場の店主は、しばしば共同体の中で友人であり助言者であり、酒を振る舞いながら話に耳を傾ける。最高の酒場の店主は、物語を語り、貴重な助言を伝える才能をいくらか持っている。</p>\n<hr />\n<p>数えきれないほどの冒険が、酒場やパブで始まる。それは、そのような場所が危険を好む者を引きつけるからかもしれないし、あるいは、暴れ回るオーガの一団に立ち向かうと決める前に、誰もが酒の勢いを少し必要とするからかもしれない。</p>",
+      "items": {
+        "JRdrmOGWMBFJengY": {
+          "name": "サップ/Sap",
+          "description": "<p>サップは、密度の高い芯の周りに柔らかい包みを巻いたもので、典型的には鉛の棒の周りを革の鞘で覆っている。武器の目的は血を流させることではなく犠牲者を気絶させることであるため、打撃の衝撃を分散させるべく、その先端はグリップよりも幅広くなっている。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "サップ"
+        },
+        "HuqsExeC8DG7dt5Z": {
+          "name": "酒場の店主のエプロン/Barkeep's Apron",
+          "description": "<p>この鎧は単なる厚手のキルティング生地の層に過ぎないが、非常に安価であるため使用されることがある。パデッド・アーマーは、他の種類の鎧よりも損傷や破壊を受けやすい。重装鎧には、その価格にパデッド・アーマーのアンダーコートが含まれているが、重装鎧の下に着用すると、快眠のトレイトは失われる。重装鎧が破壊された場合、またはその他の理由で完全な重装鎧を着用していないとき、あなたはそのパデッド・アーマーまたはアンダーコートだけを着用して眠ることができる。これにより、あなたは鎧を装着したままにし、関連する重装鎧にあるルーンの力から恩恵を得ることができるが、パデッド・アーマーのアンダーコートなしでは、他の誰もあなたの重装鎧を着用できない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "パデッド・アーマー"
+        },
+        "JtEtXdQY26QW7Yh7": {
+          "name": "ピューター製のマグ/Pewter Mug",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "マグ"
+        },
+        "un2PSYOK7aGBLat2": {
+          "name": "ウイスキーのフラスク/Flask of Whiskey",
+          "description": "<p>アルコールは驚くほど多様な種類が存在する一般的な物質である。アルコール1回分の価格は、特定の飲料によって異なる。アルコールの影響を受けている間は、アルコールによる病的な状態から回復することはできない。</p>\n<p>初回のセーヴ以外のアルコールに対するセーヴィング・スローに失敗した場合、その苦難の段階は上昇しない。アルコールの苦難の段階を上昇させる唯一の方法は、さらにアルコールを摂取することである。</p>\n<hr />\n<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈扱う〉（摂取型）</p>\n<p><strong>セーヴィング・スロー</strong>@Check[fortitude|dc:12|name:Alcohol]</p>\n<p><strong>発症</strong>10分</p>\n<p><strong>第1段階</strong>恐怖に対するセーヴィング・スローに+1のアイテムボーナス（10分）</p>\n<p><strong>第2段階</strong>@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}、恐怖効果に対するセーヴィング・スローに+1のアイテムボーナス（10分）</p>\n<p><strong>第3段階</strong>@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1}、無防備、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁2}（10分）</p>\n<p><strong>第4段階</strong> ぎこちない2状態および@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2状態}（10分）</p>\n<p><strong>第5段階</strong>ぎこちない2、不調2、および混濁2（10分）</p>\n<p><strong>第6段階</strong>@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}（8時間）</p>\n<p><strong>第7段階</strong>即死</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "アルコール"
+        },
+        "MlZNOt3aiHAeXqiD": {
+          "name": "サップ/Sap"
+        },
+        "7ydMyqCO1oh7cHUR": {
+          "name": "拳/Fist"
+        },
+        "McH1gJqQMQRVSagF": {
+          "name": "ピューター製のマグ/Pewter Mug"
+        },
+        "eAaIdI0UJUrcmPzC": {
+          "name": "バー・ブロウラー/Bar Brawler",
+          "description": "<p>この酒場の店主は、パンチの打ち方を知っているだけの数の酒場の喧嘩を経験している。自分の酒場で戦い、非致死攻撃を行うとき、酒場の店主は攻撃ロールに+1の状況ボーナスを得て、追加で1d4のダメージを与える。</p>"
+        },
+        "wvyx4nEskJ9Imojt": {
+          "name": "酒場の店主の助言/Barkeep's Advice",
+          "description": "<p><strong>使用制限</strong>1日1回</p>\n<hr />\n<p><strong>効果</strong>酒場の店主は、自分以外のクリーチャー1体に適切な助言を与える。24時間の間、そのクリーチャーがスキル判定またはセーヴィング・スローに失敗したとき、そのクリーチャーはこの助言を思い出して判定を再ロールし、代わりに2回目の結果を使用できる。そのクリーチャーがこのアビリティを使用すると、その効果は終了する。</p>\n<p>酒場の店主の助言を受けたクリーチャーは、1か月間、このアビリティに対する一時的な完全耐性を得る。</p>"
+        },
+        "Rpv1wLy0PVmx5FE6": {
+          "name": "アルコール《専門知識》/Alcohol Lore"
+        }
+      }
+    },
+    "Acolyte of Nethys": {
+      "name": "ネセスのアコライト/Acolyte of Nethys",
+      "publicNotes": "<p>下位のクレリックは、まだ自身の信仰の教えを学んでいる途中であり、上位の神官に従う。その日々は、寺院に籠もって献身と学習に費やされる。</p>\n<hr />\n<p>宗教は、信心深い者たちに自身の教えを守るよう鼓舞する。これらの信奉者の多くは安らぎと希望をもたらそうとするが、より暗い動機を持つ者もいる。</p>",
+      "items": {
+        "nu42JIeBWdi2MnrN": {
+          "name": "ディバイン準備呪文/Divine Prepared Spells"
+        },
+        "ItJWnelnPHXRTb86": {
+          "name": "クレリック領域呪文/Cleric Domain Spells"
+        },
+        "g84yIhzMkq5776Ow": {
+          "name": "チル・タッチ/Chill Touch",
+          "description": "<p>虚無のエネルギーを自分の中に吸い上げると、あなたの手は青白い闇を放つ。あなたの接触は、生きている者を弱らせ、アンデッドを混乱させ、場合によってはアンデッドを逃げ出させさえする。その効果は、対象が生きているかアンデッドかによって決まる。</p>\n<ul>\n<li><strong>生きているクリーチャー</strong>この呪文は、1d4+あなたの呪文発動修正値に等しい虚無ダメージを与える。対象は基本頑健セーヴを試みるが、クリティカル失敗した場合、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1状態}にもなる。</li>\n<li><strong>アンデッド・クリーチャー</strong>頑健セーヴに失敗した場合、対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備状態}となる。クリティカル失敗した場合、対象は意志セーヴに成功しない限り、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走状態}にもなる。</li>\n</ul>\n<hr />\n<p><strong>高位化（+1）</strong>生きているクリーチャーへの虚無ダメージは1d4増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ボイド・ワープ"
+        },
+        "Z0nayRhBg1CtjLdb": {
+          "name": "クライ・オブ・デストラクション/Cry of Destruction",
+          "description": "<p>あなたの声が轟き、あなたの前にあるものを打ち砕く。範囲内の各クリーチャーと、誰も保持していない各物体は、1d8の音波ダメージを受ける。あなたがこのターンにすでに〈ストライク〉または呪文で敵にダメージを与えているなら、この呪文のダメージ・ダイスをd12に増加させる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "クライ・オブ・デストラクション"
+        },
+        "cNofOo92VvrFPBs4": {
+          "name": "ディテクト・マジック/Detect Magic",
+          "description": "<p>あなたは魔法の存在を捉える波動を放つ。あなたは、魔法があるかないか以外の情報を得られない。あなたは、自分と味方の魔法のアイテムや持続中の呪文など、完全に把握している魔法を無視することを選択できる。</p>\n<p>あなたは、幻術魔法の効果のレベルがあなたのディテクト・マジック呪文のランクより低い場合にのみ、その魔法を探知する。ただし、幻術のオーラを持つが見た目が人を欺くものではないアイテム（インビジビリティ・ポーションなど）は、通常どおり探知される。</p>\n<hr />\n<p><strong>高位化（3rd）</strong>あなたは、この呪文が探知した射程内で最も高いレベルの効果の魔法の学派を知る。複数の効果が同じ強さである場合、あなたがどれを知るかはGMが決定する。</p>\n<p><strong>高位化（4th）</strong>3レベルと同様だが、あなたは最も高いレベルの魔法の発生源も特定する。不明瞭感覚の場合と同様に、あなたは正確な場所を知ることはないが、発生源を5フィートの立方体の範囲内（発生源がそれより大きい場合は、最も近いもの）に絞り込むことができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "〈ディテクト・マジック〉"
+        },
+        "cbnAWJIOZLJkfBho": {
+          "name": "ハーム/Harm",
+          "description": "<p>あなたは虚無エネルギーを放ち、生者に害を与えるか、アンデッドを癒す。対象が生きているクリーチャーである場合、あなたはそれに1d8の虚無ダメージを与え、それは基本頑健セーヴを行う。対象が協力的なアンデッドクリーチャーである場合、その分のヒットポイントを回復する。あなたが費やすアクションの数によって、この呪文を発動する際の対象、射程、範囲、その他のパラメーターが決まる。</p>\n<p><span class=\"action-glyph\">1</span> <strong>（動作）</strong>この呪文の射程は接触となる。</p>\n<p><span class=\"action-glyph\">2</span> <strong>（音声、動作）</strong>この呪文の射程は30フィートとなる。あなたがアンデッド・クリーチャーを癒す場合、回復するヒットポイントを8増加させる。</p>\n<p><span class=\"action-glyph\">3</span> <strong>（物質、音声、動作）</strong>あなたは30フィートの放射に虚無のエネルギーを拡散させる。これは、範囲内の生きているクリーチャーとアンデッド・クリーチャーすべてを対象とする。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>治癒量またはダメージが1d8増加し、2アクション版の追加の治癒量が8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ハーム"
+        },
+        "VM96zqu2tQeuGBFo": {
+          "name": "ヒール/Heal",
+          "description": "<p>あなたは、生きている者を癒すかアンデッドにダメージを与えるために、生命エネルギーを導く。対象が同意する生きているクリーチャーの場合、あなたは対象のヒットポイントを1d8回復する。対象がアンデッドの場合、あなたは対象にその量の生命ダメージを与え、対象は基本頑健セーヴを得る。あなたがこの呪文の〈呪文の発動〉に費やすアクションの数によって、その対象、射程、範囲、その他の要素が決まる。</p>\n<p><span class=\"action-glyph\">1</span> <strong>（動作）</strong>この呪文の射程は接触となる。</p>\n<p><span class=\"action-glyph\">2</span> <strong>（音声、動作）</strong>この呪文の射程は30フィートとなる。あなたが生きているクリーチャーを癒す場合、回復するヒットポイントを8増加させる</p>\n<p><span class=\"action-glyph\">3</span> <strong>（物質、動作、音声）</strong>あなたは30フィートの放射に生命エネルギーを拡散させる。これは、爆発内の生きているクリーチャーとアンデッド・クリーチャーすべてを対象とする。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>治癒量またはダメージが1d8増加し、2アクション版の追加の治癒量が8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "回復"
+        },
+        "OdOnhl5NWzwT73iW": {
+          "name": "ライト/Light",
+          "description": "<p>その物体は光り、松明のように、20フィートの半径に明るい光を（さらにその先の20フィートに薄暗い光を）放つ。あなたが2つ目の物体にこの呪文を再び発動した場合、最初の物体にかかっているライト呪文は終了する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{呪文 効果: ライト}</p>\n<hr />\n<p><strong>高位化（4th）</strong>その物体は、60フィートの半径に明るい光を（さらにその先の60フィートに薄暗い光を）放つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "軽装"
+        },
+        "xX267FSxCboekI6V": {
+          "name": "マジック・ミサイル/Magic Missile",
+          "description": "<p>あなたは、自分が見ることができるクリーチャーに向けて、一筋に飛ぶ力の矢を放つ。それは自動的に命中し、1d4+1のフォースダメージを与える。この〈呪文の発動〉を行う際に使用する追加のアクション1つにつき、あなたが放つミサイルの数は1つ増え、3アクションで最大3つのミサイルとなる。あなたは、各ミサイルの対象を個別に選択する。同じ対象に2つ以上のミサイルを放つ場合、ダメージへのボーナスまたはペナルティ、耐性、弱点などを適用する前に、ダメージを合算する。</p>\n<hr />\n<p><strong>高位化（+2）</strong>あなたは、費やすアクション1つにつき、追加のミサイル1つを放つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "フォース・バラージ"
+        },
+        "JmzPJXCFKdwooqQe": {
+          "name": "プレスティディジテーション/Prestidigitation",
+          "description": "<p>最も単純な魔法が、あなたの意に従って働く。あなたは、〈呪文の維持〉を行う限り、単純な魔法の効果を発揮できる。あなたは〈呪文の維持〉を行うたびに、4つの選択肢から1つを選択できる。</p>\n<ul>\n<li><strong>調理</strong>生きていない物質1ポンドを冷やす、温める、または風味を付ける。</li>\n<li><strong>持ち上げる</strong>誰も保持していない軽バルク以下の物体1つを、地面から1フィートの高さまでゆっくりと持ち上げる。</li>\n<li><strong>作成</strong>凝固した魔法の物質でできた、無視できるバルクの一時的な物体を作り出す。その物体は粗雑で人工的に見え、極めて壊れやすい。道具、武器、または呪文の構成要素として使用することはできない。</li>\n<li><strong>整頓</strong>軽バルク以下の物体に色を付ける、きれいにする、または汚す。あなたは、10ラウンドの精神集中で1バルクの物体に、1バルクにつき1分でそれより大きな物体に影響を与えることができる。</li>\n</ul>\n<p>プレスティディジテーションは、ダメージを与えることや、有害な状態を引き起こすことはできない。物体への実際の変化（上記に記されたものを除く）は、あなたが〈呪文の維持〉を行う間だけ持続する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "プレスティディジテーション"
+        },
+        "eXfjh2kDkUsKy16R": {
+          "name": "リード・オーラ/Read Aura",
+          "description": "<p>あなたは対象の物体に意識を集中し、心を開いて魔法のオーラを知覚する。発動が完了したとき、あなたはそのアイテムが魔法のものかどうかを知り、魔法のものである場合、あなたはその魔法の学派を知る。</p>\n<p>その物体が幻術である場合、あなたは、その効果のレベルがあなたのリード・オーラ呪文のランクより低い場合にのみ、それを探知する。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>最大10個の物体を対象とすることができる。</p>\n<p><strong>高位化 (6th)</strong>任意の数の物体を対象とすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "リード・オーラ"
+        },
+        "wsNcu8CtHS00aLAv": {
+          "name": "盾/Shield",
+          "description": "<p>あなたはフォースでできた魔法の盾を構える。これは〈盾を構える〉アクションを使用したものとして扱われ、あなたの次のターンの開始時まで、あなたのACに+1の状況ボーナスを与えるが、使用するために手は必要ない。</p>\n<p>この呪文が効果を発揮している間、あなたは魔法の盾で@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{〈シールド・ブロック〉}リアクションを使用できる。この盾は硬度5を持つ。あなたが〈シールド・ブロック〉を使用した後、この呪文は終了し、あなたは10分間、この呪文を再び発動できない。通常の〈シールド・ブロック〉とは異なり、あなたはこの呪文のリアクションを@UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{フォース・バラージ}呪文に対して使用できる。</p>\n<p>この呪文を高位化すると、盾の硬度が増加する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{呪文効果：シールド}</p>\n<hr />\n<p><strong>高位化（3rd）</strong>この盾は硬度10を持つ。</p>\n<p><strong>高位化（5th）</strong>この盾は硬度15を持つ。</p>\n<p><strong>高位化（7th）</strong>この盾は硬度20を持つ。</p>\n<p><strong>高位化（9th）</strong>この盾は硬度25を持つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "盾"
+        },
+        "7cfxxcpOlX2DYeWU": {
+          "name": "クロスボウ/Crossbow",
+          "description": "<p>この遠隔武器は、ティラーと呼ばれる柄付きフレームに、弓のような機構が備えられている。ティラーには弦を固定する機構があり、その機構はトリガー機構に接続されて張力を解放し、ボルトを発射する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "クロスボウ"
+        },
+        "yUwl09oAkU2FmB64": {
+          "name": "スタッフ/Staff",
+          "description": "<p>この長い木の棒は歩行を助け、強力な一撃を与えられる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "スタッフ"
+        },
+        "d1CLaCtFlghOslm4": {
+          "name": "ネセスの聖印/Religious Symbol of Nethys",
+          "description": "<p>この木または銀の品には、神格を表す図像があしらわれている。クレリックのような一部のディバイン呪文の使い手は、特定のアビリティを使用し、一部の呪文を発動するために、自身の神格の聖印をディバインの焦点として使用できる。聖印を使用するには、片手に持っていなければならない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "聖印（銀製）"
+        },
+        "uf3cFRfFs23gJ4eW": {
+          "name": "ネセスの宗教書/Religious Text of Nethys",
+          "description": "<p>この写本には、特定の宗教の聖典が収められている。クレリックのような一部のディバイン呪文の使い手は、特定のアビリティを使用し、一部の呪文を発動するために、宗教書をディバインの焦点として使用できる。宗教書を使用するには、片手に持っていなければならない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "宗教書"
+        },
+        "1Ad1Nku120z1yKyj": {
+          "name": "ボルツ/Bolts",
+          "description": "<p>ボルトは昔ながらの矢より短いものの構造は似ており、クロスボウの弾として使用する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ボルト"
+        },
+        "uMvy7NgRGRADz6zB": {
+          "name": "スタッフ/Staff"
+        },
+        "zKVUU94IzSXLEDLT": {
+          "name": "クロスボウ/Crossbow"
+        }
+      }
+    },
+    "Nyctessa": {
+      "name": "ニクテッサ/Nyctessa",
+      "hp": "ボイド・ヒーリング",
+      "hpDetails": "ボイド・ヒーリング",
+      "items": {
+        "8r4FWLqkrugnXCdg": {
+          "name": "アーケイン準備呪文/Arcane Prepared Spells"
+        },
+        "znejG0YzK80NWzxU": {
+          "name": "バインド・アンデッド/Bind Undead",
+          "description": "<p>一語の力であなたは対象の支配を奪う。対象はミニオンのトレイトを得る。あなたまたは味方が対象に対して何らかの敵対アクションを使用した場合、呪文は終了する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.rVkUzqS4rpZp9LS3]{呪文 効果: バインド・アンデッド}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "バインド・アンデッド"
+        },
+        "C595i0tzELTxo5Se": {
+          "name": "ライトニング・ボルト/Lightning Bolt",
+          "description": "<p>あなたの手から稲妻が放たれ、4d12の電撃ダメージを与える。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d12増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ライトニング・ボルト"
+        },
+        "2R6tobStX1n63004": {
+          "name": "ヴァンパイアリック・フィースト/Vampiric Feast",
+          "description": "<p>あなたの接触は対象から生命力を吸い取り、自身を強化する。あなたは対象に6d6の虚無ダメージを与える。あなたは、対象が受けた（耐性などを適用した後の）虚無ダメージの半分に等しい一時的ヒットポイントを得る。1分経過後、残っている一時的ヒットポイントはすべて失われる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ヴァンパイアリック・フィースト"
+        },
+        "2kavzXJdWyIlj0bL": {
+          "name": "アシッド・アロー/Acid Arrow",
+          "description": "<p>あなたは命中後に標的を腐食し続ける酸の矢を召喚する。対象に対して呪文攻撃を行う。命中時、あなたは3d8の酸ダメージに加え、@Damage[(floor(@item.rank/2))d6[persistent,acid]]のダメージを与える。クリティカルヒット時、即時ダメージを2倍にするが、継続ダメージは2倍にしない。</p><hr /><p><strong>高位化 (+2)</strong>最初のダメージが2d8増加し、継続酸ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "アシッド・アロー"
+        },
+        "yhGwvdV1BSssB0eQ": {
+          "name": "ブラッド・ヴェンデッタ/Blood Vendetta",
+          "description": "<p><strong>必要条件</strong>あなたが出血できる。</p>\n<p><strong>トリガー</strong>クリーチャー1体があなたに刺突ダメージ、斬撃ダメージ、または継続出血ダメージを与える。</p>\n<hr />\n<p>あなたは対象を呪い、あなたの血を流させた不遜さを罰する。対象は2d6の継続出血ダメージを受け、意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は半分の継続出血ダメージを受ける。</p>\n<p><strong>失敗</strong>対象は全継続出血ダメージを受ける。出血が止まるまで、対象は刺突ダメージと斬撃ダメージに対する弱点1を持つ。@UUID[Compendium.pf2e.spell-effects.Item.buXx8Azr4BYWPtFg]{呪文効果：ブラッド・ヴェンデッタ（失敗）}</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、対象は2倍の継続出血ダメージを受ける。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>継続出血ダメージが2d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ブラッド・ヴェンデッタ"
+        },
+        "u4q28MkrHjNq5rWh": {
+          "name": "クリエイト・アンデッド/Create Undead",
+          "description": "<p>あなたは対象を、クリーチャー作成儀式の表で認められているレベルまでのアンデッド・クリーチャーに変える。この儀式には多くの種類があり、それぞれが特定の種類のアンデッドに対応している（すべてのゾンビのための儀式が1つ、スケルトンのためのものが1つ、グールのためのものが1つ、など）。レアのアンデッドを作り出す儀式もまたレアである。リッチなど、一部のアンデッドは独自の方法で形作られ、<em>クリエイト・アンデッド</em>の一種で作り出すことはできない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は、該当する種類のアンデッド・クリーチャーになる。対象のレベルがあなたより4以上低い場合、対象をミニオンにすることができる。これにより対象はミニオンのトレイトを得る。つまり、あなたが命令すると対象は2アクションを使用でき、命令することは聴覚と精神集中のトレイトを持つ1アクションである。あなたは最大で4体のミニオンを支配下に置くことができる。対象に知性があり、ミニオンにならない場合、そのアンデッドは目覚めさせてくれたあなたに対して協力的になるが、それでも恐ろしく邪悪なクリーチャーである。対象に知性がなく、ミニオンにならない場合、あなたは単純な命令を1つ与えることができる。対象はその目的をひたすら追い求め、以後のあなたの命令をすべて無視する。</p>\n<p><strong>成功</strong>クリティカル成功と同様だが、あなたのミニオンにならない、知性のあるアンデッドは、あなたに対して友好的になるだけである。あなたのミニオンにならない、知性のないアンデッドは、あなたが攻撃しない限り、あなたに手を出さない。それはあなたの命令に従わず、付近を荒らし回る。</p>\n<p><strong>失敗</strong>あなたはアンデッドを作り出すことに失敗する。</p>\n<p><strong>クリティカル失敗</strong>あなたはアンデッドを作り出すが、あなたの忌まわしい死霊術に苦しめられたその魂は、あなたへの憎悪だけに満ちている。それはあなたを滅ぼそうとする。</p>\n<h2>クリーチャー創造儀式</h2>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>クリーチャーのレベル</th>\n<th>必要な呪文ランク</th>\n<th>費用</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>-1または0</td>\n<td>2</td>\n<td>15 gp</td>\n</tr>\n<tr>\n<td>1</td>\n<td>2</td>\n<td>60 gp</td>\n</tr>\n<tr>\n<td>2</td>\n<td>3</td>\n<td>105 gp</td>\n</tr>\n<tr>\n<td>3</td>\n<td>3</td>\n<td>180 gp</td>\n</tr>\n<tr>\n<td>4</td>\n<td>4</td>\n<td>300 gp</td>\n</tr>\n<tr>\n<td>5</td>\n<td>4</td>\n<td>480 gp</td>\n</tr>\n<tr>\n<td>6</td>\n<td>5</td>\n<td>750 gp</td>\n</tr>\n<tr>\n<td>7</td>\n<td>5</td>\n<td>1,080 gp</td>\n</tr>\n<tr>\n<td>8</td>\n<td>6</td>\n<td>1,500 gp</td>\n</tr>\n<tr>\n<td>9</td>\n<td>6</td>\n<td>2,100 gp</td>\n</tr>\n<tr>\n<td>10</td>\n<td>7</td>\n<td>3,000 gp</td>\n</tr>\n<tr>\n<td>11</td>\n<td>7</td>\n<td>4,200 gp</td>\n</tr>\n<tr>\n<td>12</td>\n<td>8</td>\n<td>6,000 gp</td>\n</tr>\n<tr>\n<td>13</td>\n<td>8</td>\n<td>9,000 gp</td>\n</tr>\n<tr>\n<td>14</td>\n<td>9</td>\n<td>13,500 gp</td>\n</tr>\n<tr>\n<td>15</td>\n<td>9</td>\n<td>19,500 gp</td>\n</tr>\n<tr>\n<td>16</td>\n<td>10</td>\n<td>30,000 gp</td>\n</tr>\n<tr>\n<td>17</td>\n<td>10</td>\n<td>45,000 gp</td>\n</tr>\n</tbody>\n</table>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "クリエイト・アンデッド"
+        },
+        "xZ0tNmtk0HmHUiUn": {
+          "name": "ディスペル・マジック/Dispel Magic",
+          "description": "<p>あなたは呪文や効果を生み出す魔法を解きほぐす。対象に対して打ち消し判定を行う。あなたが魔法のアイテムの打ち消しに成功した場合、そのアイテムは10分間、同じ種類の通常のアイテムとなる。これによって、そのアイテムの非魔法的な性質が変わることはない。対象がアーティファクトやそれに類するアイテムである場合、あなたは自動的に失敗する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ディスペル・マジック"
+        },
+        "GugBAqoh5iPBA0Us": {
+          "name": "デイズ/Daze",
+          "description": "<p>あなたは対象の精神へと押し入り、精神的な衝撃で朦朧とさせる。この衝撃は1d6の精神ダメージを与える（基本意志セーヴ）。対象がセーヴにクリティカル失敗したなら、対象はさらに@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "デイズ"
+        },
+        "DgP9QhHtb29VwtoE": {
+          "name": "ディテクト・マジック/Detect Magic",
+          "description": "<p>あなたは魔法の存在を捉える波動を放つ。あなたは、魔法があるかないか以外の情報を得られない。あなたは、自分と味方の魔法のアイテムや持続中の呪文など、完全に把握している魔法を無視することを選択できる。あなたは、幻術魔法の効果のランクがあなたの<em>ディテクト・マジック</em>呪文のランクより低い場合にのみ、その魔法を探知する。ただし、幻術のオーラを持つが見た目が人を欺くものではないアイテム（@UUID[Compendium.pf2e.equipment-srd.Item.bikFUFRLwfdvX2x2]{インビジビリティ・ポーション}など）は、通常どおり探知される。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたは、呪文が探知した最も強力な魔法の効果のランクまたはレベルを、GMの決定に従って知る。</p>\n<p><strong>高位化 (4th)</strong>3ランクと同様だが、あなたは最もランクの高い魔法の発生源も特定する。不明瞭な感覚と同様に、あなたには正確な位置は分からないが、あなたは発生源を一辺5フィートの立方体（発生源がそれより大きい場合は最も近い部分）の範囲まで絞り込むことができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "〈ディテクト・マジック〉"
+        },
+        "TWIrKzUCES6UHwh3": {
+          "name": "エレクトリック・アーク/Electric Arc",
+          "description": "<p>電弧がある対象から別の対象へと跳ぶ。各対象は2d4の電撃ダメージを受け、基本反応セーヴを行う。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d4増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "エレクトリック・アーク"
+        },
+        "9jJtJWMAaYxS6PUc": {
+          "name": "恐怖/Fear",
+          "description": "<p>あなたは対象に恐怖を植え付ける。対象は意志セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となり、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>あなたは最大5体のクリーチャーを対象にすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "恐怖"
+        },
+        "01EpdoVYOuqpSLa4": {
+          "name": "グリム・テンドリルズ/Grim Tendrils",
+          "description": "<p>闇の触手があなたの指先からうねり出て、空中を駆け抜ける。あなたは直線内の生きているクリーチャーに2d4の虚無ダメージと@Damage[(@item.level)[bleed]]ダメージを与える。直線内の生きている各クリーチャーは頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>そのクリーチャーは半分の虚無ダメージを受け、継続出血ダメージは受けない。</p>\n<p><strong>失敗</strong>そのクリーチャーは完全なダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは2倍の虚無ダメージと2倍の継続出血ダメージを受ける。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>虚無ダメージが2d4増加し、継続出血ダメージが1増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "グリム・テンドリルズ"
+        },
+        "MSBsHbu4Ef6iOQwS": {
+          "name": "レイ・オブ・フロスト/Ray of Frost",
+          "description": "<p>あなたは凍てつく光線を放つ。呪文攻撃ロールを行う。この光線は2d4の冷気ダメージを与える。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は2倍のダメージを受け、1ラウンドの間、各移動速度に–10フィートのステータスペナルティを受ける。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.I4PsUAaYSUJ8pwKC]{呪文効果：レイ・オブ・フロスト}</p>\n<p><strong>成功</strong>対象は完全なダメージを受ける。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d4増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "レイ・オブ・フロスト"
+        },
+        "woFQSBajhNfLAgGs": {
+          "name": "ルーニック・ウェポン/Runic Weapon",
+          "description": "<p>一時的なルーンが武器の全長にわたって刻まれ、武器は魔法できらめく。対象は<em>+1ストライキングの武器</em>となり、攻撃ロールに+1のアイテムボーナスを得て、武器のダメージ・ダイスの数が2つに増加する。</p>\n<hr />\n<p><strong>高位化 (6th)</strong>武器は<em>+2グレーター・ストライキング</em>となる。</p>\n<p><strong>高位化 (9th)</strong>武器は<em>+3メジャー・ストライキング</em>となる。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.GnWkI3T3LYRlm3X8]{呪文 効果: ルーニック・ウェポン}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ルーニック・ウェポン"
+        },
+        "pdcaYnz1nNLu3i8G": {
+          "name": "盾/Shield",
+          "description": "<p>あなたはフォースでできた魔法の盾を構える。これは〈盾を構える〉アクションを使用したものとして扱われ、あなたの次のターンの開始時まで、あなたのACに+1の状況ボーナスを与えるが、使用するために手は必要ない。</p>\n<p>呪文の効果が続いている間、あなたは魔法の盾で@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{〈シールド・ブロック〉}リアクションを使用できる。この盾の硬度は5である。あなたはこの呪文のリアクションを使用して、あらゆる呪文や魔法効果からのダメージを軽減でき、そのダメージが物理ダメージでなくてもよい。あなたが〈シールド・ブロック〉を使用すると、呪文は終了し、あなたは10分間、この呪文を再び発動できない。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{呪文効果：シールド}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.QF6RDlCoTvkVHRo4]{効果：シールドの完全耐性}</p>\n<hr />\n<p><strong>高位化 (+2)</strong>盾の硬度が5増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "盾"
+        },
+        "XEQmTWsg9Nh0SCTB": {
+          "name": "ボイド・ワープ/Void Warp",
+          "description": "<p>あなたは虚無に呼びかけ、生命力を害する。対象は2d4の虚無ダメージを受ける（基本頑健セーヴ）。クリティカル失敗した場合、対象はさらにあなたの次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d4増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ボイド・ワープ"
+        },
+        "1A0I6oc4Km5gOOuV": {
+          "name": "ニクテッサズ・スタッフ/Nyctessa's Staff",
+          "description": "<p>この陰惨なスタッフは光り輝く白い骨から作られており、基部から螺旋状に伸びる脊柱の先端には頭蓋骨が揺れている。これはニクテッサのために、彼女の父である強力なブラッド・ロードが、彼女の人間であった母親の骨から手作りしたものだ。</p>\n<p>あなたがニクテッサのスタッフでクリーチャーにダメージを与えた場合、そのクリーチャーは虚無ダメージに対する弱点2をあなたの次のターンの終了時まで得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.HiLwUXS35dNZgnfC]{効果: 墓所の吸収}</p>\n<p><strong>起動</strong>〈呪文の発動〉</p>\n<hr />\n<p><strong>効果</strong>あなたはスタッフからチャージを消費して、そのリストにある呪文を発動する。</p>\n<ul>\n<li><strong>キャントリップ</strong>@UUID[Compendium.pf2e.spells-srd.Item.mAMEt4FFbdqoRnkN]{ボイド・ワープ}</li>\n<li><strong>1</strong>@UUID[Compendium.pf2e.spells-srd.Item.9WGeBwIIbbUuWKq0]{サモン・アンデッド}, @UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]{フィアー}</li>\n</ul>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ニクテッサズ・スタッフ"
+        },
+        "YcFotCCK3rPpfk13": {
+          "name": "エクスプローラーズ・クロージング/Explorer's Clothing",
+          "description": "<p>鎧を着用しない冒険者は、耐久性のある衣服を身にまとって旅をする。それは鎧ではなく、あなたの鎧なしの防御習熟度を使用するが、依然として敏上限があり、ポテンシールーンが刻印されていればACにアイテムボーナスを与えることができる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "冒険者の衣服"
+        },
+        "h2EmzFVIzh193RQj": {
+          "name": "呪文書/Spellbook",
+          "description": "<p>呪文の書は、様々な呪文を習得し準備するために必要な知識を書き留めたものであり、ウィザード（通常は1冊無料で入手する）にとっては必需品であり、追加の呪文を習得しようとする他の呪文の使い手にとっては便利な贅沢品である。各呪文の書は最大100個の呪文を収容できる。記載されている価格は、白紙の呪文の書に対するものである。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "呪文書（白紙）"
+        },
+        "tqYdSbeJzDXCoDjG": {
+          "name": "オイル・オブ・アンライフ（レッサー）/Oil of Unlife (Lesser)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">1</span>（手作業）</p><hr /><p>この薄く黒い液体は、アンデッド・クリーチャーの肉体的または霊的な姿を急速に修復しながら、骨の髄まで冷える寒さを与える。あなたが<em>オイル・オブ・アンライフ</em>をアンデッド・クリーチャー、またはボイド・ヒーリングを持つ生きているクリーチャーに振りかけると、オイルは素早くその体に吸収され、そのクリーチャーは@Damage[(2d8+5)[healing]]ヒットポイントを回復する。あなたは<em>オイル・オブ・アンライフ</em>を非実体のアンデッドに注ぐことができる。この場合、そのクリーチャーはオイルを自身の中に吸収する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "オイル・オブ・アンライフ（レッサー）"
+        },
+        "Dii8n9uBNqXCYTvA": {
+          "name": "ボイド・ソルツ/Void Salts",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">1</span> 想像</p>\n<hr />\n<p>この小袋は、虚無から直接蒸留されたエネルギーで沸き立つ微細な粉末で満たされている。@UUID[Compendium.pf2e.spells-srd.Item.k34hDOfIIMAxNL4a]{グリム・テンドリルズ}呪文を発動する際に使用すると、ヴォイド・ソルトは呪文の範囲を分割し、あなたを起点として合計30フィートの長さになる任意の数の直線を作り出すことができる。複数の直線が通過するクリーチャーは、一度だけ影響を受ける。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ボイド・ソルツ"
+        },
+        "w3mUZdnSGcG4CWVk": {
+          "name": "ニクテッサズ・スタッフ/Nyctessa's Staff"
+        },
+        "ECWeqa61G7ko1EgL": {
+          "name": "ファングズ/Fangs"
+        },
+        "jAda7NsHDYnZYrJv": {
+          "name": "アデプト・クラフター/Adept Crafter",
+          "description": "<p>ニクテッサは、錬金術と魔法のアイテムを作り出すために@UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{〈製作〉}アクティビティを使用できる。ニクテッサの呪文書には、自身の知っている呪文に加えて、@UUID[Compendium.pf2e.equipment-srd.Item.p4ZEGzwteCB5fz6i]{瓶詰めの夜}、@UUID[Compendium.pf2e.equipment-srd.Item.UqinuuCWePTYGhVO]{アンチプレーグ（レッサー）}、@UUID[Compendium.pf2e.equipment-srd.Item.3Klm2gPmzOw6ntVb]{コンプリヘンション・エリクサー（レッサー）}、@UUID[Compendium.pf2e.equipment-srd.Item.biHvCGfajSjUDGBS]{スティールスカウア（モデレート）}、@UUID[Compendium.pf2e.equipment-srd.Item.BSInwFNVBVkfFK0B]{オイル・オブ・アンライフ（レッサー）}、@UUID[Compendium.pf2e.equipment-srd.Item.EGhUorZhB7nV73Ev]{アンホーリー・ウォーター}、@UUID[Compendium.pf2e.equipment-srd.Item.1gBkH409yTYM6jeZ]{ボイド・ソルツ}の製法が記されている。</p>"
+        },
+        "vqqUVMi0yaoc393y": {
+          "name": "デスリー・インクィジション/Deathly Inquisition",
+          "description": "<p>ニクテッサは、1日1回、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能状態}または同意するアンデッド・クリーチャーに対して、@UUID[Compendium.pf2e.spells-srd.Item.FM3SmEW8N1FCRjqt]{トーキング・コープス}をオカルト生得呪文として発動時間1分で発動できる（DC21）。これは、アンデッドではない死体と話すよりも詳しい答えを与える。</p>"
+        },
+        "6SF8zJaD77XBIW5R": {
+          "name": "ボイド・ヒーリング/Void Healing",
+          "_sourcePack": "bestiary-ability-glossary-srd"
+        },
+        "Cn29P8X7FcXvzsb3": {
+          "name": "ドレイン・ボンデッド・スタッフ/Drain Bonded Staff",
+          "description": "<p><strong>使用制限</strong>1日1回</p>\n<hr />\n<p><strong>効果</strong>ニクテッサは、自身のスタッフに蓄えられた力を消費する。このターン、ニクテッサは、今日準備してすでに発動した呪文1つを、呪文スロットを消費せずに発動できる。</p>"
+        },
+        "4kIfAvkI20nX4Gv7": {
+          "name": "セパルクラル・ドレイン/Sepulchral Drain",
+          "description": "<p><em>ニクテッサズ・スタッフ</em>が〈ストライク〉で生きているクリーチャーにダメージを与えたとき、そのクリーチャーは、ニクテッサの次のターンの終了時まで、虚無ダメージに対する弱点2を得る。</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.HiLwUXS35dNZgnfC]{効果: 墓所の吸収}</p>"
+        },
+        "UXuZHs3lY04JOZYJ": {
+          "name": "テイスト・ブラッド/Taste Blood",
+          "description": "<p><strong>必要条件</strong>ニクテッサの直前のアクションが、対象にダメージを与えた牙の〈ストライク〉だった</p>\n<hr />\n<p><strong>効果</strong>ニクテッサは、生きているヒューマノイドでなければならない対象から血を飲み、10分間、5の一時的ヒットポイントを得る。対象は@Check[fortitude|dc:21]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1状態}となる。結果にかかわらず、対象は1日間、ニクテッサのテイスト・ブラッドに対する一時的な完全耐性を得る。</p>"
+        }
+      }
+    },
+    "Antipaladin": {
+      "name": "アンチパラディン/Antipaladin",
+      "publicNotes": "<p>おそらく、アンチパラディンほど平和に反するものはない。最も暗く最も忌まわしい神格に身を捧げた聖戦士であるアンチパラディンは、邪悪な主人の下劣な望みを叶えるために働く。暗黒の神々の計画を実行するその熱意は、善の勢力と手を組むすべての者にとって、アンチパラディンを真に恐るべき敵とする。</p>\n<hr />\n<p>悪党は利己的で残酷な目標を追い求め、愚かにも、あるいは純粋な心から立ちはだかる者を誰であれ踏みにじる。</p>",
+      "items": {
+        "YEsqZ1pmCAbdEHfI": {
+          "name": "チャンピオン献身呪文/Champion Devotion Spells"
+        },
+        "4OFNlh90eUu8uq1T": {
+          "name": "タッチ・オブ・ザ・ボイド/Touch of the Void",
+          "description": "<p>あなたは対象に虚無のエネルギーを注ぎ込む。対象が生きている場合、これは1d6の虚無ダメージ（基本頑健セーヴ）を与える。セーヴに失敗した場合、対象は1ラウンドの間、ACに-2のステータスペナルティも受ける。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.GhNVAYtoF5hK3AlD]{呪文効果：タッチ・オブ・ザ・ボイド}</p>\n<p>対象が同意するアンデッド・クリーチャーの場合、代わりに対象は6ヒットポイントを回復し、あなた自身がアンデッドの対象である場合、あなたは1ラウンドの間、ダメージロールに+2のステータスボーナスも得る。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.GhNVAYtoF5hK3AlD]{呪文効果：タッチ・オブ・ザ・ボイド（治癒）}</p>\n<hr />\n<p><strong>高位化（+1）</strong>生きているクリーチャーに与えるダメージを1d6増加させるか、アンデッドが回復するヒットポイントを6増加させる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "タッチ・オブ・ザ・ボイド"
+        },
+        "ZjgPLpEe5iol2515": {
+          "name": "グレートアックス/Greataxe",
+          "description": "<p>この大型のバトル・アックスは重すぎて、片手だけでは構えることができない。多くのグレートアックスは2枚の刃を備えており、しばしば“髭付き”で、断ち切る力を高めるために下部に鉤を持つ。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "グレートアックス"
+        },
+        "fY3wdBhx9wOA7Sim": {
+          "name": "ジャベリン/Javelin",
+          "description": "<p>この細身の槍は投擲に向くように調整されているが、近接戦闘用には設計されていない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ジャヴェリン"
+        },
+        "8YBoViifj7UjajwS": {
+          "name": "ハーフ・プレート/Half Plate",
+          "description": "<p>ハーフ・プレートは、フル・プレートに使用される上半身の板金の大部分からなり、腕と脚には、より軽いか、よりまばらな鋼鉄の板金の防護が付いている。これは、より高い柔軟性と速さとともに、フル・プレートの防護の一部を与える。この鎧一式には、パデッド・アーマーのアンダーコートとガントレット一組が付属する。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ハーフ・プレート"
+        },
+        "jzYOlfnOgSpmNWoF": {
+          "name": "チーターズ・エリクサー（レッサー）/Cheetah's Elixir (Lesser)",
+          "description": "<p><strong>起動</strong> <span class=\"action-glyph\">A</span> 〈扱う〉</p>\n<p>このエリクサーに含まれる酵素化合物が、あなたの脚の筋肉を強化し刺激する。あなたは1分間、自身の移動速度に+5フィートのステータスボーナスを得る。</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lNWACCNe9RYgaFxb]{効果: チーターズ・エリクサー（レッサー）}</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "チーターズ・エリクサー（レッサー）"
+        },
+        "ZcVfcVHFVcJZhIQI": {
+          "name": "グレートアックス/Greataxe"
+        },
+        "087PGXgVjLNGs7lG": {
+          "name": "ジャベリン/Javelin"
+        },
+        "XFo44PTU8F1rJam8": {
+          "name": "デストラクティヴ・ヴェンジェンス/Destructive Vengeance",
+          "description": "<p><strong>トリガー</strong>15フィート以内の敵がアンチパラディンにダメージを与える</p>\n<hr />\n<p><strong>効果</strong>アンチパラディンは、自身が受けるダメージの量を[[/r 2d6]]増加させ、トリガーとなった敵に、@Damage[2d6[spirit]]ダメージまたは@Damage[2d6[void]]ダメージのいずれかを選択して2d6を与える。さらに、アンチパラディンの次のターンの終了時まで、アンチパラディンは、トリガーとなったクリーチャーに対する自身の〈ストライク〉で、選択した種別の2の追加ダメージを与える。</p>"
+        },
+        "iWiQjH6UZGPhap8G": {
+          "name": "インティミデーティング・ストライク/Intimidating Strike",
+          "description": "<p>アンチパラディンは近接の〈ストライク〉を行う。命中してダメージを与えた場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1状態}、クリティカルヒットの場合は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2状態}となる。</p>"
+        }
+      }
+    },
+    "Server": {
+      "name": "給仕/Server",
+      "publicNotes": "<p>客から客へと常に動き回る給仕は、あらゆる酒場や食堂の屋台骨である。その仕事は、敏捷さと交渉の腕の両方を磨く。</p>\n<hr />\n<p>数えきれないほどの冒険が、酒場やパブで始まる。それは、そのような場所が危険を好む者を引きつけるからかもしれないし、あるいは、暴れ回るオーガの一団に立ち向かうと決める前に、誰もが酒の勢いを少し必要とするからかもしれない。</p>",
+      "items": {
+        "qX24xR2DF5OwD6iF": {
+          "name": "ピューター製のマグ/Pewter Mug",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "マグ"
+        },
+        "DsXup6n3udnCKVoX": {
+          "name": "配膳用のトレイ/Serving Tray"
+        },
+        "zecbW6qIhXuKa8Yu": {
+          "name": "拳/Fist"
+        },
+        "1dkm6dgNqE06TZD0": {
+          "name": "ピューター製のマグ/Pewter Mug"
+        },
+        "ZmfzXnEaPSxGh2J4": {
+          "name": "クイック・キャッチ/Quick Catch",
+          "description": "<p><strong>トリガー</strong>給仕が片手で持つことのできる物体が、給仕のリーチ内で落とされる</p>\n<p><strong>必要条件</strong>給仕は、少なくとも片手が空いている</p>\n<hr />\n<p><strong>効果</strong>給仕は、落とされた物体が床に当たるか自身のリーチを離れる前に、それを受け止める。</p>"
+        }
+      }
+    },
+    "Priest of Pharasma": {
+      "name": "ファラズマの神官/Priest of Pharasma",
+      "publicNotes": "<p>寺院に籠もる神官は、自身の寺院と共同体を守る。神官は、神の教えの忠実な守り手であり、その言葉を広めることに身を捧げている。その導きや癒しの奉仕を受けるには、寄付が必要である。</p>\n<hr />\n<p>宗教は、信心深い者たちに自身の教えを守るよう鼓舞する。これらの信奉者の多くは安らぎと希望をもたらそうとするが、より暗い動機を持つ者もいる。</p>",
+      "items": {
+        "3lmMOkUuWRYkYOfO": {
+          "name": "ディバイン準備呪文/Divine Prepared Spells"
+        },
+        "JCFQaCMK8sKMFgL2": {
+          "name": "クレリック領域呪文/Cleric Domain Spells"
+        },
+        "SqMg4BOmWD5UWmLB": {
+          "name": "サークル・オブ・プロテクション/Circle of Protection",
+          "description": "<p>あなたはクリーチャー1体とその近くにいる者たちを、指定した属性から守る。混沌、悪、善、秩序から1つを選ぶ。この呪文は選んだ属性と対立するトレイトを得る。範囲内のクリーチャーは、選んだ属性のクリーチャーによる攻撃に対するACと、そのようなクリーチャーによる効果に対するセーヴに+1のステータスボーナスを得る。このボーナスは、そのようなクリーチャーによる対象を直接支配する効果と、選んだ属性の召喚されたクリーチャーによる攻撃に対しては+3に増加する。選んだ属性の召喚されたクリーチャーは、意志セーヴに成功しなければ、自らの意思でこの範囲に入ることができない。繰り返し入ろうとする場合も、最初のセーヴの結果を使用する。</p>\n<hr />\n<p><strong>高位化 (4th)</strong>持続時間が1時間に増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "サークル・オブ・プロテクション"
+        },
+        "v37O7A0c2qecSGdF": {
+          "name": "シアリング・ライト/Searing Light",
+          "description": "<p>あなたは、ホーリーのエネルギーを帯びた燃え盛る光線を放つ。遠隔呪文攻撃を行う。光線は5d6の火炎ダメージを与える。対象がフィーンドまたはアンデッドの場合、あなたは追加で5d6のスピリットダメージを与える。</p>\n<p>その光が魔法の闇の範囲を通過するか、魔法の闇の影響を受けているクリーチャーを対象とする場合、<em>シアリング・ライト</em>はその闇の打ち消しを試みる。光が闇の範囲を通過するかどうかを決定する必要がある場合、あなたと呪文の対象との間に線を引く</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は2倍の火炎ダメージを受け、フィーンドまたはアンデッドの場合は2倍のスピリットダメージも受ける。</p>\n<p><strong>成功</strong>対象は完全なダメージを受ける</p>\n<hr />\n<p><strong>高位化（+1）</strong>火炎ダメージは2d6増加し、フィーンドとアンデッドに対するスピリットダメージは2d6増加する。</p>\n<p>@Damage[((@item.level*2)-1)d6[spirit]]{レベルに応じたスピリットダメージ}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ホーリー・ライト"
+        },
+        "lAIDjYWNKW7c5WXH": {
+          "name": "コンセクレイト/Consecrate",
+          "description": "<p>あなたは賛歌を唱え、神聖な空間を作り出して、自身の神格にその場所を捧げる。範囲内にいる間、あなたの神格の信徒は、攻撃ロール、スキル判定、セーヴィング・スロー、《知覚》判定に+1のステータスボーナスを得て、あなたの神格の禁忌に当たるクリーチャー（@UUID[Compendium.pf2e.deities.Item.QZD0u1jxwz0kj8uI]{ファラズマ}または@UUID[Compendium.pf2e.deities.Item.BNycwu3I21dTh4D9]{サーレンレイ}の場合はアンデッドなど）は、それらの判定に-1のステータスペナルティを受ける。範囲内であなたの神格の信徒が行う攻撃は、あなたの神格の属性種別のうち1つ（あなたが選択する）のダメージを1与える。あなたの神格が真なる中立の場合、あなたはこの恩恵を得ない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>コンセクレーションは成功し、持続時間が1年ではなく10年になるか、半径が2倍の範囲を覆う。時には、あなたの神格の恩寵により、さらに驚くべき効果が生じることもある。例えば、永続的に聖別された範囲が生まれたり、効果が大聖堂全体を覆ったりする。</p>\n<p><strong>成功</strong>コンセクレーションは成功する。</p>\n<p><strong>失敗</strong>コンセクレーションは失敗する。</p>\n<p><strong>クリティカル失敗</strong>コンセクレーションは甚だしく失敗し、あなたの神格を怒らせる。その神格は不興のしるしを送る。少なくとも1年の間、その場所を聖別するために再び儀式を行っても失敗する。</p>\n<hr />\n<p><strong>高位化（7th）</strong>聖別された範囲は@UUID[Compendium.pf2e.spells-srd.Item.XZE4BawIlTf88Yl9]{プレーナー・シール}呪文の効果も得るが、この効果は、あなたの神格の信徒による瞬間移動の打ち消しを試みない。費用は200gp×呪文のランクに増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "コンセクレイト"
+        },
+        "5xHSY8taoP1WqDJN": {
+          "name": "ジェントル・リポーズ/Gentle Repose",
+          "description": "<p>対象となった死体は腐敗せず、アンデッドに変えられることもない。その死体が、一定時間以内に死亡していることを必要とする呪文（例えばレイズ・デッド）の対象となる場合、ジェントル・リポーズの持続時間をその時間に数えない。この呪文は、普通の虫や害虫（ウジなど）が体を食べることも防ぐ。</p>\n<hr />\n<p><strong>高位化（5th）</strong>この呪文の持続時間は無制限となるが、この呪文は発動にもう1アクションを要し、物質構成要素と費用（6gp相当の防腐液）を必要とする。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "ピースフル・レスト"
+        },
+        "RQhG7ENdHZmQc76q": {
+          "name": "サイレンス/Silence",
+          "description": "<p>対象は音を立てず、クリーチャーが聴覚またはその他の感覚だけを使用して対象に気づくことを防ぐ。対象は音波攻撃を使用できず、聴覚のトレイトを持つアクションも使用できない。これにより、対象は音声構成要素を含む呪文を発動できなくなる。</p>\n<hr />\n<p><strong>高位化（4th）</strong>この呪文の効果は接触されたクリーチャーから放たれ、10フィートの半径内の、またはそこを通過するすべての音を消し、影響を受けた範囲内のあらゆる聴覚効果と音波効果を防ぐ。半径内にいる間、クリーチャーは対象と同じ効果を受ける。効果の位置によっては、クリーチャーは自分に音が届かないことに気づくかもしれない（例えば、パーティから来る物音が遮られる場合）。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "サイレンス"
+        },
+        "a17Ch5J0y1g5UOOQ": {
+          "name": "スピリチュアル・ウェポン/Spiritual Weapon",
+          "description": "<p>純粋な魔法の力でできた武器が実体化し、射程内のあなたが指定した敵を攻撃する。この武器は幽霊のような外見をしており、クラブ、ダガー、またはあなたの神格の好む武器として現れる。</p>\n<p>あなたがこの呪文を発動したとき、武器は射程内のあなたが選んだ敵の隣に出現し、それに対して〈ストライク〉を行う。あなたが〈呪文の維持〉を行うたびに、武器を（必要であれば）射程内の新たな対象へ移動させ、それに対して〈ストライク〉を行うことができる。このスピリチュアル・ウェポンはあなたのマルチアタック・ペナルティを使用し、またそれに寄与する。</p>\n<p>この武器の〈ストライク〉は近接呪文攻撃である。外見にかかわらず、この武器は2d8のフォースダメージを与える。あなたはフォースダメージの代わりに、その武器が通常与える種類のダメージ（またはバーサタイル武器が持つ利用可能なダメージ種別のいずれか）を与えることができる。武器の他の能力値やトレイトは適用されず、遠隔武器であっても隣接するクリーチャーのみを攻撃する。呪文攻撃を行うにもかかわらず、スピリチュアル・ウェポンはトリガー、耐性などの目的においては武器として扱われる。</p>\n<p>この武器は空間を占有せず、挟撃を付与せず、クリーチャーが持つ他のいかなる属性も持たない。この武器は自身の〈ストライク〉以外の攻撃を行うことはできず、武器に影響を与える特技や呪文はこの武器には適用されない。</p>\n<hr />\n<p><strong>高位化 (+2)</strong>この武器のダメージは1d8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "スピリチュアル・ウェポン"
+        },
+        "bCdTK9ufYRc959HS": {
+          "name": "デスズ・コール/Death's Call",
+          "description": "<p><strong>トリガー</strong>あなたから20フィート以内にいる生きているクリーチャーが死亡するか、あなたから20フィート以内にいるアンデッドクリーチャーが破壊される。</p>\n<hr />\n<p>他者がこの世から次の世へ旅立つのを見ることは、あなたを活気づける。あなたは、トリガーとなったクリーチャーのレベル+あなたの呪文発動能力値修正値に等しい一時的ヒットポイントを得る。トリガーとなったクリーチャーがアンデッドだった場合、あなたが得る一時的ヒットポイントの数は2倍になる。これらは呪文の持続時間の間続き、それより早くすべての一時的ヒットポイントが失われた場合、この呪文は終了する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "デスズ・コール"
+        },
+        "yoaOkSD06cEukZEd": {
+          "name": "ディテクト・マジック/Detect Magic",
+          "description": "<p>あなたは魔法の存在を捉える波動を放つ。あなたは、魔法があるかないか以外の情報を得られない。あなたは、自分と味方の魔法のアイテムや持続中の呪文など、完全に把握している魔法を無視することを選択できる。</p>\n<p>あなたは、幻術魔法の効果のレベルがあなたのディテクト・マジック呪文のランクより低い場合にのみ、その魔法を探知する。ただし、幻術のオーラを持つが見た目が人を欺くものではないアイテム（インビジビリティ・ポーションなど）は、通常どおり探知される。</p>\n<hr />\n<p><strong>高位化（3rd）</strong>あなたは、この呪文が探知した射程内で最も高いレベルの効果の魔法の学派を知る。複数の効果が同じ強さである場合、あなたがどれを知るかはGMが決定する。</p>\n<p><strong>高位化（4th）</strong>3レベルと同様だが、あなたは最も高いレベルの魔法の発生源も特定する。不明瞭感覚の場合と同様に、あなたは正確な場所を知ることはないが、発生源を5フィートの立方体の範囲内（発生源がそれより大きい場合は、最も近いもの）に絞り込むことができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "〈ディテクト・マジック〉"
+        },
+        "7gPA8q3hY7AzSLiN": {
+          "name": "ディスラプト・アンデッド/Disrupt Undead",
+          "description": "<p>あなたはエネルギーで対象を貫く。あなたは2d6の生命ダメージを与える。対象は基本頑健セーヴを試みなければならない。そのクリーチャーがセーヴにクリティカル失敗した場合、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1状態}にもなる。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>ダメージが1d6増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "バイタリティ・ラッシュ"
+        },
+        "IDxslHz9aeYUdpEE": {
+          "name": "インフューズ・バイタリティ/Infuse Vitality",
+          "description": "<p>あなたは武器に生命エネルギーを注ぎ込む。これらの武器による攻撃は、アンデッドに追加で1d4の生命ダメージを与える。</p>\n<hr />\n<p><strong>高位化（3レベル）</strong>ダメージは2d4ダメージに増加する。</p>\n<p><strong>高位化（5th）</strong>最大3つの武器を対象とし、ダメージは3d4ダメージに増加する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.X7RD0JRxhJV9u2LC]{呪文 効果: インフューズ・バイタリティ}</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "インフューズ・バイタリティ"
+        },
+        "jG2fMewuFYI9lKny": {
+          "name": "ヒール/Heal",
+          "description": "<p>あなたは、生きている者を癒すかアンデッドにダメージを与えるために、生命エネルギーを導く。対象が同意する生きているクリーチャーの場合、あなたは対象のヒットポイントを1d8回復する。対象がアンデッドの場合、あなたは対象にその量の生命ダメージを与え、対象は基本頑健セーヴを得る。あなたがこの呪文の〈呪文の発動〉に費やすアクションの数によって、その対象、射程、範囲、その他の要素が決まる。</p>\n<p><span class=\"action-glyph\">1</span> <strong>（動作）</strong>この呪文の射程は接触となる。</p>\n<p><span class=\"action-glyph\">2</span> <strong>（音声、動作）</strong>この呪文の射程は30フィートとなる。あなたが生きているクリーチャーを癒す場合、回復するヒットポイントを8増加させる</p>\n<p><span class=\"action-glyph\">3</span> <strong>（物質、動作、音声）</strong>あなたは30フィートの放射に生命エネルギーを拡散させる。これは、爆発内の生きているクリーチャーとアンデッド・クリーチャーすべてを対象とする。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>治癒量またはダメージが1d8増加し、2アクション版の追加の治癒量が8増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "回復"
+        },
+        "uqhE1HfVE7H6AfjG": {
+          "name": "ライト/Light",
+          "description": "<p>その物体は光り、松明のように、20フィートの半径に明るい光を（さらにその先の20フィートに薄暗い光を）放つ。あなたが2つ目の物体にこの呪文を再び発動した場合、最初の物体にかかっているライト呪文は終了する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{呪文 効果: ライト}</p>\n<hr />\n<p><strong>高位化（4th）</strong>その物体は、60フィートの半径に明るい光を（さらにその先の60フィートに薄暗い光を）放つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "軽装"
+        },
+        "iMun0SXqamUcAXjS": {
+          "name": "マインドリンク/Mindlink",
+          "description": "<p>あなたは自分の精神を対象の精神とリンクさせ、通常であれば10分かけて伝えられる量の情報を、一瞬のうちに対象へ精神的に伝達する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "マインドリンク"
+        },
+        "j1p6pHi706nzOFgb": {
+          "name": "リード・オーラ/Read Aura",
+          "description": "<p>あなたは対象の物体に意識を集中し、心を開いて魔法のオーラを知覚する。発動が完了したとき、あなたはそのアイテムが魔法のものかどうかを知り、魔法のものである場合、あなたはその魔法の学派を知る。</p>\n<p>その物体が幻術である場合、あなたは、その効果のレベルがあなたのリード・オーラ呪文のランクより低い場合にのみ、それを探知する。</p>\n<hr />\n<p><strong>高位化 (3rd)</strong>最大10個の物体を対象とすることができる。</p>\n<p><strong>高位化 (6th)</strong>任意の数の物体を対象とすることができる。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "リード・オーラ"
+        },
+        "TE7NB44P8iUSGGkd": {
+          "name": "盾/Shield",
+          "description": "<p>あなたはフォースでできた魔法の盾を構える。これは〈盾を構える〉アクションを使用したものとして扱われ、あなたの次のターンの開始時まで、あなたのACに+1の状況ボーナスを与えるが、使用するために手は必要ない。</p>\n<p>この呪文が効果を発揮している間、あなたは魔法の盾で@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{〈シールド・ブロック〉}リアクションを使用できる。この盾は硬度5を持つ。あなたが〈シールド・ブロック〉を使用した後、この呪文は終了し、あなたは10分間、この呪文を再び発動できない。通常の〈シールド・ブロック〉とは異なり、あなたはこの呪文のリアクションを@UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{フォース・バラージ}呪文に対して使用できる。</p>\n<p>この呪文を高位化すると、盾の硬度が増加する。</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{呪文効果：シールド}</p>\n<hr />\n<p><strong>高位化（3rd）</strong>この盾は硬度10を持つ。</p>\n<p><strong>高位化（5th）</strong>この盾は硬度15を持つ。</p>\n<p><strong>高位化（7th）</strong>この盾は硬度20を持つ。</p>\n<p><strong>高位化（9th）</strong>この盾は硬度25を持つ。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "盾"
+        },
+        "a6D8SoGjy48REdqD": {
+          "name": "スピリット・リンク/Spirit Link",
+          "description": "<p>あなたは別のクリーチャーと霊的なつながりを作り、その苦痛を引き受ける。〈呪文の発動〉を行ったとき、および自身の各ターンの開始時に、対象が最大ヒットポイント未満の場合、対象は2ヒットポイント（または、現在のヒットポイントと最大ヒットポイントの差の方が低い場合は、その差）を回復する。あなたは、対象が回復したのと同じ数のヒットポイントを失う。</p>\n<p>これは霊的な移転であるため、対象が回復するヒットポイントを増加させる効果や、あなたが失うヒットポイントを減少させる効果は適用されない。この移転は、あなたまたは対象が持つ一時的ヒットポイントも無視する。この効果には生命エネルギーも虚無のエネルギーも関わらないため、スピリット・リンクは、あなたまたは対象がアンデッドであっても機能する。持続時間が続く間、あなたはリジェネレーションまたはファスト・ヒーリングの恩恵を得ない。あなたはこの呪文を〈解除〉でき、あなたのヒットポイントが0になった場合、スピリット・リンクは自動的に終了する。</p>\n<hr />\n<p><strong>高位化 (+1)</strong>毎回移転するヒットポイントの数は2増加する。</p>",
+          "_sourcePack": "spells-srd",
+          "_sourceCanonicalName": "スピリット・リンク"
+        },
+        "Rr4yoc0Caa777jb7": {
+          "name": "ダガー/Dagger",
+          "description": "<p>この小型で刃のある武器は、片手で扱い、近接戦闘で生物を刺すために使う。投げることもできる。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "ダガー"
+        },
+        "mOC9pnzLIeqAQ8i0": {
+          "name": "ファラズマの聖印/Religious Symbol of Pharasma",
+          "description": "<p>この木または銀の品には、神格を表す図像があしらわれている。クレリックのような一部のディバイン呪文の使い手は、特定のアビリティを使用し、一部の呪文を発動するために、自身の神格の聖印をディバインの焦点として使用できる。聖印を使用するには、片手に持っていなければならない。</p>",
+          "_sourcePack": "equipment-srd",
+          "_sourceCanonicalName": "聖印（銀製）"
+        },
+        "dbDMr7uWS78nPenZ": {
+          "name": "ダガー/Dagger"
+        },
+        "ufJVnIjBde8zNbAj": {
+          "name": "ダガー/Dagger"
+        },
+        "6SS8rVfwSj7Oy7WY": {
+          "name": "ヒーリング・ハンズ/Healing Hands",
+          "description": "<p>この神官が@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{ヒール}を発動するとき、神官はd8の代わりにd10をロールする。</p>"
+        },
+        "1VRZfyweUQjfqW3F": {
+          "name": "ステディ・スペルキャスティング/Steady Spellcasting",
+          "description": "<p>他のクリーチャーのリアクションが神官の呪文発動アクションを阻害することになる場合、神官は@Check[flat|dc:15]を試みる。神官が成功した場合、そのアクションは阻害されない。</p>"
+        }
+      }
+    }
+  }
+}
