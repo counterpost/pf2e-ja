@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.38
+
+- 公式ブログのクリーチャー（31件）と Night of the Gray Death のクリーチャー（17件）を訳した。
+
 ## 0.5.37（2026-12-30）
 
 - 新しく6つのコンペンディウム（145件）に対応しました: The Enmity Cycle・Dark Archive・Malevolence・Rusthenge・War of Immortals・ワンショット・シナリオのクリーチャー。
