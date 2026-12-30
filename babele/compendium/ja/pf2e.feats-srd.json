@@ -1492,7 +1492,7 @@
     },
     "Heart of the Kaiju": {
       "name": "ハート・オブ・ザ・カイジュウ/Heart of the Kaiju",
-      "description": "<p>怪獣であるキング・モガル、アルル、トラロアの力を間近で目撃したことで、あなたの内に新たな獰猛さが目覚めた。@UUID[Compendium.pf2e.feats-srd.Item.54JzsYCx3uoj7Wlz]{モンストロシティ・シェイプ}を使用して変身するとき、あなたは怪獣の形態を取ることができる。この特技を得るとき、酸、冷気、電撃、火炎、または音波ダメージを選択する。これがあなたのブレス武器が与えるダメージとなる。後から変更することはできない。この戦闘形態は巨大サイズで、以下の固有の能力を持つ。ダメージの値には、9ランクの呪文であることによる追加のダイスがすでに含まれている。</p>\n<p><strong>怪獣</strong>移動速度40フィート; 物理への耐性5;</p>\n<p><strong>近接</strong> <span class=\"action-glyph\">1</span>顎(リーチ20フィート)、<strong>ダメージ</strong> 3d12+20刺突;</p>\n<p><strong>近接</strong> <span class=\"action-glyph\">1</span>爪(アジャイル、リーチ20フィート)、<strong>ダメージ</strong> 3d8+20斬撃;</p>\n<p><strong>ブレス武器</strong> <span class=\"action-glyph\">2</span>(力術、プライマル)@Template[cone|distance:60]内の各クリーチャーは(あなたが選択したダメージ種別の)@Damage[15d6[@item.flags.system.rulesSelections.damageType]|options:area-damage]ダメージを受ける(あなたの呪文DCに対する@Check[reflex|against:spell|basic|options:area-effect]セーヴ)。一度作動させると、ブレス武器は[[/r 1d4 #ブレス・ウェポンのリチャージ]]{1d4ラウンド}の間、再び使用できない。</p>",
+      "description": "<p>怪獣であるキング・モガル、アルル、トラロアの力を間近で目撃したことで、あなたの内に新たな獰猛さが目覚めた。@UUID[Compendium.pf2e.feats-srd.Item.54JzsYCx3uoj7Wlz]{モンストロシティ・シェイプ}を使用して変身するとき、あなたは怪獣の形態を取ることができる。この特技を得るとき、酸、冷気、電撃、火炎、または音波ダメージを選択する。これがあなたのブレス武器が与えるダメージとなる。後から変更することはできない。このバトル・フォームは巨大サイズで、以下の固有の能力を持つ。ダメージの値には、9ランクの呪文であることによる追加のダイスがすでに含まれている。</p>\n<p><strong>怪獣</strong>移動速度40フィート; 物理への耐性5;</p>\n<p><strong>近接</strong> <span class=\"action-glyph\">1</span>顎(リーチ20フィート)、<strong>ダメージ</strong> 3d12+20刺突;</p>\n<p><strong>近接</strong> <span class=\"action-glyph\">1</span>爪(アジャイル、リーチ20フィート)、<strong>ダメージ</strong> 3d8+20斬撃;</p>\n<p><strong>ブレス武器</strong> <span class=\"action-glyph\">2</span>(力術、プライマル)@Template[cone|distance:60]内の各クリーチャーは(あなたが選択したダメージ種別の)@Damage[15d6[@item.flags.system.rulesSelections.damageType]|options:area-damage]ダメージを受ける(あなたの呪文DCに対する@Check[reflex|against:spell|basic|options:area-effect]セーヴ)。一度作動させると、ブレス武器は[[/r 1d4 #ブレス・ウェポンのリチャージ]]{1d4ラウンド}の間、再び使用できない。</p>",
       "source": "Pathfinder #168: King of the Mountain",
       "prerequisites": [
         {
@@ -12681,7 +12681,7 @@
     },
     "Transcend the Azimuth": {
       "name": "トランセンド・ジ・アジマス/Transcend the Azimuth",
-      "description": "<p>大地が太陽と月の光を飲み込むように、あなたの揺るぎない誓いも天上の力を吸収し、一瞬の真言で解き放てるよう蓄える。あなたは1日1回、7ランクのプライマル生得呪文として@UUID[Compendium.pf2e.spells-srd.Item.IHUs4qn27RrdFQ5Y]{コズミック・フォーム}をあなた自身に発動できる。その際、あなたの影は長く伸び、根源的なエネルギーの曼荼羅となる。呪文の通常の効果に加えて、あなたは1ターンに1回、その呪文を〈維持〉することで、太陽の戦闘形態と月の戦闘形態を切り替えることができる。</p>",
+      "description": "<p>大地が太陽と月の光を飲み込むように、あなたの揺るぎない誓いも天上の力を吸収し、一瞬の真言で解き放てるよう蓄える。あなたは1日1回、7ランクのプライマル生得呪文として@UUID[Compendium.pf2e.spells-srd.Item.IHUs4qn27RrdFQ5Y]{コズミック・フォーム}をあなた自身に発動できる。その際、あなたの影は長く伸び、根源的なエネルギーの曼荼羅となる。呪文の通常の効果に加えて、あなたは1ターンに1回、その呪文を〈維持〉することで、太陽のバトル・フォームと月のバトル・フォームを切り替えることができる。</p>",
       "source": "Pathfinder Lost Omens Tian Xia Character Guide"
     },
     "Stonebane": {
@@ -24853,7 +24853,7 @@
     },
     "Worm Form": {
       "name": "ワーム・フォーム/Worm Form",
-      "description": "<p>あなたはパープル・ワームの姿をとるか、自分の頭部を保ちながらワームの体を持つ人型とワームの混成体に変身し、超大型の戦闘形態となる。あなたには体が広がるのに十分なスペースがなければならず、なければこの能力は失われる。あなたがこの形態である間、あなたは動物のトレイトを得る。あなたはこの形態を〈解除〉できる。</p>\n<p>あなたがどの戦闘形態を選んでも、あなたは以下の数値と能力を得る：</p>\n<ul>\n<li>AC＝20＋あなたのレベル。あなたは、自分の鎧の判定ペナルティと移動速度の減少を無視する。</li>\n<li>40の一時的ヒットポイント。</li>\n<li>暗視。</li>\n<li>あなたが選んだ戦闘形態に固有の、1つ以上の近接素手攻撃。あなたが〈ストライク〉に使用できる攻撃はこれらだけである。あなたはこれらの攻撃に訓練済みである。あなたの攻撃修正値は+25であり、あなたは記載されているダメージを用いる。近接攻撃は筋力に基づく(例えば、衰弱状態の適用において)。あなたの素手攻撃修正値の方が高ければ、あなたは代わりにそれを用いることができる。</li>\n<li>《運動》修正値は+30。ただし、あなた自身の修正値の方が高い場合を除く。</li>\n</ul>\n<p>さらに、あなたは、あなたが選んだモンスターの種類に応じて固有の能力を得る：</p>\n<ul>\n<li><strong>パープル・ワーム</strong> 移動速度40フィート、穴掘り30フィート、水泳20フィート\n<ul>\n<li><strong>近接</strong> <span class=\"action-glyph\">1</span> 顎(デッドリー2d10、リーチ15フィート)、<strong>ダメージ</strong> 3d10+15刺突</li>\n<li><strong>近接</strong> <span class=\"action-glyph\">1</span> 針(アジャイル、毒、リーチ15フィート)、<strong>ダメージ</strong> 2d12+15刺突＋2d6継続毒</li>\n<li><strong>近接</strong> <span class=\"action-glyph\">1</span> 体(リーチ15フィート) <strong>ダメージ</strong> 1d10+13殴打</li>\n</ul>\n</li>\n<li><strong>混成体</strong> 移動速度40フィート\n<ul>\n<li><strong>近接</strong> <span class=\"action-glyph\">1</span> 針(アジャイル、毒、リーチ10フィート)、<strong>ダメージ</strong> 2d12+15刺突＋1d6継続毒</li>\n<li><strong>近接</strong> <span class=\"action-glyph\">1</span> 体(リーチ10フィート)、<strong>ダメージ</strong> 1d10+13殴打</li>\n<li><strong>混成体の呪文の使い手</strong> あなたは話す能力を保ち、動作または物質の構成要素を持たない限り、呪文を発動できる。</li>\n</ul>\n</li>\n</ul>",
+      "description": "<p>あなたはパープル・ワームの姿をとるか、自分の頭部を保ちながらワームの体を持つ人型とワームの混成体に変身し、超大型のバトル・フォームとなる。あなたには体が広がるのに十分なスペースがなければならず、なければこの能力は失われる。あなたがこの形態である間、あなたは動物のトレイトを得る。あなたはこの形態を〈解除〉できる。</p>\n<p>あなたがどのバトル・フォームを選んでも、あなたは以下の数値と能力を得る：</p>\n<ul>\n<li>AC＝20＋あなたのレベル。あなたは、自分の鎧の判定ペナルティと移動速度の減少を無視する。</li>\n<li>40の一時的ヒットポイント。</li>\n<li>暗視。</li>\n<li>あなたが選んだバトル・フォームに固有の、1つ以上の近接素手攻撃。あなたが〈ストライク〉に使用できる攻撃はこれらだけである。あなたはこれらの攻撃に訓練済みである。あなたの攻撃修正値は+25であり、あなたは記載されているダメージを用いる。近接攻撃は筋力に基づく(例えば、衰弱状態の適用において)。あなたの素手攻撃修正値の方が高ければ、あなたは代わりにそれを用いることができる。</li>\n<li>《運動》修正値は+30。ただし、あなた自身の修正値の方が高い場合を除く。</li>\n</ul>\n<p>さらに、あなたは、あなたが選んだモンスターの種類に応じて固有の能力を得る：</p>\n<ul>\n<li><strong>パープル・ワーム</strong> 移動速度40フィート、穴掘り30フィート、水泳20フィート\n<ul>\n<li><strong>近接</strong> <span class=\"action-glyph\">1</span> 顎(デッドリー2d10、リーチ15フィート)、<strong>ダメージ</strong> 3d10+15刺突</li>\n<li><strong>近接</strong> <span class=\"action-glyph\">1</span> 針(アジャイル、毒、リーチ15フィート)、<strong>ダメージ</strong> 2d12+15刺突＋2d6継続毒</li>\n<li><strong>近接</strong> <span class=\"action-glyph\">1</span> 体(リーチ15フィート) <strong>ダメージ</strong> 1d10+13殴打</li>\n</ul>\n</li>\n<li><strong>混成体</strong> 移動速度40フィート\n<ul>\n<li><strong>近接</strong> <span class=\"action-glyph\">1</span> 針(アジャイル、毒、リーチ10フィート)、<strong>ダメージ</strong> 2d12+15刺突＋1d6継続毒</li>\n<li><strong>近接</strong> <span class=\"action-glyph\">1</span> 体(リーチ10フィート)、<strong>ダメージ</strong> 1d10+13殴打</li>\n<li><strong>混成体の呪文の使い手</strong> あなたは話す能力を保ち、動作または物質の構成要素を持たない限り、呪文を発動できる。</li>\n</ul>\n</li>\n</ul>",
       "selfEffect": "効果: ワームフォーム",
       "source": "Pathfinder #194: Cult of the Cave Worm",
       "prerequisites": [
@@ -26682,7 +26682,7 @@
     },
     "Form Retention": {
       "name": "フォーム・リテンション/Form Retention",
-      "description": "<p>あなたは、変化に向けて適切に準備する限り、より長い時間、ポリモーフ魔法に耐えられるように心身を鍛えてきた。持続時間が1分で、戦闘形態を与えるポリモーフ呪文を準備する際、あなたは通常より2ランク高いスロットにその呪文を準備できる。これによって呪文の高位化による通常の恩恵は一切得られないが、その呪文は最大10分持続する。例えば、あなたがフォーム・リテンションによってランク4のスロットにアニマル・フォームを準備した場合、あなたは最大10分持続するランク2の@UUID[Compendium.pf2e.spells-srd.Item.wp09USMB3GIW1qbp]{アニマル・フォーム}を発動することになる。その呪文を〈解除〉できる場合、その点は変わらない。</p>",
+      "description": "<p>あなたは、変化に向けて適切に準備する限り、より長い時間、ポリモーフ魔法に耐えられるように心身を鍛えてきた。持続時間が1分で、バトル・フォームを与えるポリモーフ呪文を準備する際、あなたは通常より2ランク高いスロットにその呪文を準備できる。これによって呪文の高位化による通常の恩恵は一切得られないが、その呪文は最大10分持続する。例えば、あなたがフォーム・リテンションによってランク4のスロットにアニマル・フォームを準備した場合、あなたは最大10分持続するランク2の@UUID[Compendium.pf2e.spells-srd.Item.wp09USMB3GIW1qbp]{アニマル・フォーム}を発動することになる。その呪文を〈解除〉できる場合、その点は変わらない。</p>",
       "source": "Pathfinder Player Core"
     },
     "Persistent Creation": {
@@ -31707,7 +31707,7 @@
     },
     "Greater Physical Evolution": {
       "name": "グレーター・フィジカル・エボリューション/Greater Physical Evolution",
-      "description": "<p>あなたは容易に形を変える。1日に1回、あなたはソーサラーの呪文スロットを使い、その呪文スロットのランクの一般的なポリモーフ戦闘形態呪文を、自分のレパートリーのシグネチャー呪文であるかのように発動できる。あなたはソーサラーの呪文スロットの代わりに、@UUID[Compendium.pf2e.feats-srd.Item.K3TasgeZLJQ84qtZ]{プライマル・エボリューション}による追加の呪文スロットを使用できる。</p>",
+      "description": "<p>あなたは容易に形を変える。1日に1回、あなたはソーサラーの呪文スロットを使い、その呪文スロットのランクの一般的なポリモーフバトル・フォーム呪文を、自分のレパートリーのシグネチャー呪文であるかのように発動できる。あなたはソーサラーの呪文スロットの代わりに、@UUID[Compendium.pf2e.feats-srd.Item.K3TasgeZLJQ84qtZ]{プライマル・エボリューション}による追加の呪文スロットを使用できる。</p>",
       "source": "Pathfinder Player Core 2",
       "prerequisites": [
         {
@@ -32420,7 +32420,7 @@
     },
     "Malleable Form": {
       "name": "マリアブル・フォーム/Malleable Form",
-      "description": "<p><strong>必要条件</strong> あなたは、複数の戦闘形態から選択できる呪文によって姿を変えている。</p>\n<hr />\n<p>あなたは巧みに姿を変え、別の外見を取る。あなたに作用している姿を変える呪文の別の戦闘形態を選択し、現在の形態からその形態へと変化する。これにより呪文の魔法が不安定になり、その持続時間が1ラウンド減少する。通常どおり、呪文のランクを使ってデータを決定する。</p>",
+      "description": "<p><strong>必要条件</strong> あなたは、複数のバトル・フォームから選択できる呪文によって姿を変えている。</p>\n<hr />\n<p>あなたは巧みに姿を変え、別の外見を取る。あなたに作用している姿を変える呪文の別のバトル・フォームを選択し、現在の形態からその形態へと変化する。これにより呪文の魔法が不安定になり、その持続時間が1ラウンド減少する。通常どおり、呪文のランクを使ってデータを決定する。</p>",
       "source": "Pathfinder Dark Archive (Remastered)",
       "prerequisites": [
         {
@@ -32733,7 +32733,7 @@
     },
     "Animal Shape": {
       "name": "アニマル・シェイプ/Animal Shape",
-      "description": "<p>あなたは自身の姿を完全に制御しており、あなた本来の動物に変身できる。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.34E7k2YRcsOU5uyl]{チェンジ・シェイプ}を使用して動物の姿になることができる。</p>\n<p>あなたがこの特技を得た際、@UUID[Compendium.pf2e.spells-srd.Item.NzXpEzcZAjuDTZjK]{エアリアル・フォーム}、@UUID[Compendium.pf2e.spells-srd.Item.wp09USMB3GIW1qbp]{アニマル・フォーム}、@UUID[Compendium.pf2e.spells-srd.Item.KhM8MhoUgoUjBMIz]{ダイナソー・フォーム}、@UUID[Compendium.pf2e.spells-srd.Item.XI6Lzd2B5pernkPd]{インセクト・フォーム}のいずれかを選択する。あなたは1度選択した形態を変更できない。</p>\n<p>あなたは動物の姿でいる間、選択した形態の呪文を5ランクで発動した際の効果を得る。ただし、あなたが変身する動物は常にあなた本来の動物と一致し、あなたの人型形態のACが動物形態によって与えられる値より高い場合、あなたは前者の値を使用できる。</p>\n<p>あなた本来の動物がその形態に記載された動物に含まれていない場合、あなたは鳥の戦闘形態、猫の戦闘形態、デイノニクスの戦闘形態、アリの戦闘形態のデータと能力を、それぞれ<em>エアリアル・フォーム</em>、<em>アニマル・フォーム、ダイナソー・フォーム</em>、<em>インセクト・フォーム</em>の標準として使用する(GMの裁量により、あなたは代わりに、あなた本来の動物に最も近い別の形態を標準として使用する)。</p>\n<p>あなたは動物の姿を無期限に維持でき、いつでも〈チェンジ・シェイプ〉を使用して、あなたの人型または混成の姿に戻ることができる。</p>\n<p>あなたが@UUID[Compendium.pf2e.feats-srd.Item.F6C25qZ9UNYPw7pj]{クリッター・シェイプ}特技を持つ場合、あなたは4ランクの@UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl]{ペスト・フォーム}の効果を得ることを選択できる。また、あなたは小動物の姿を無期限に維持でき、動物の姿と同様に、小動物の姿を解除した後もいつでもその姿に戻ることができる。</p>",
+      "description": "<p>あなたは自身の姿を完全に制御しており、あなた本来の動物に変身できる。あなたは@UUID[Compendium.pf2e.actionspf2e.Item.34E7k2YRcsOU5uyl]{チェンジ・シェイプ}を使用して動物の姿になることができる。</p>\n<p>あなたがこの特技を得た際、@UUID[Compendium.pf2e.spells-srd.Item.NzXpEzcZAjuDTZjK]{エアリアル・フォーム}、@UUID[Compendium.pf2e.spells-srd.Item.wp09USMB3GIW1qbp]{アニマル・フォーム}、@UUID[Compendium.pf2e.spells-srd.Item.KhM8MhoUgoUjBMIz]{ダイナソー・フォーム}、@UUID[Compendium.pf2e.spells-srd.Item.XI6Lzd2B5pernkPd]{インセクト・フォーム}のいずれかを選択する。あなたは1度選択した形態を変更できない。</p>\n<p>あなたは動物の姿でいる間、選択した形態の呪文を5ランクで発動した際の効果を得る。ただし、あなたが変身する動物は常にあなた本来の動物と一致し、あなたの人型形態のACが動物形態によって与えられる値より高い場合、あなたは前者の値を使用できる。</p>\n<p>あなた本来の動物がその形態に記載された動物に含まれていない場合、あなたは鳥のバトル・フォーム、猫のバトル・フォーム、デイノニクスのバトル・フォーム、アリのバトル・フォームのデータと能力を、それぞれ<em>エアリアル・フォーム</em>、<em>アニマル・フォーム、ダイナソー・フォーム</em>、<em>インセクト・フォーム</em>の標準として使用する(GMの裁量により、あなたは代わりに、あなた本来の動物に最も近い別の形態を標準として使用する)。</p>\n<p>あなたは動物の姿を無期限に維持でき、いつでも〈チェンジ・シェイプ〉を使用して、あなたの人型または混成の姿に戻ることができる。</p>\n<p>あなたが@UUID[Compendium.pf2e.feats-srd.Item.F6C25qZ9UNYPw7pj]{クリッター・シェイプ}特技を持つ場合、あなたは4ランクの@UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl]{ペスト・フォーム}の効果を得ることを選択できる。また、あなたは小動物の姿を無期限に維持でき、動物の姿と同様に、小動物の姿を解除した後もいつでもその姿に戻ることができる。</p>",
       "source": "Pathfinder Lost Omens Ancestry Guide"
     },
     "Wizard Dedication": {
@@ -39623,7 +39623,7 @@
     },
     "Rat Form": {
       "name": "ラット・フォーム/Rat Form",
-      "description": "<p>あなたは無害に見えるラットに変身できる。あなたは1ランクの@UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl]{ペスト・フォーム}の呪文の効果を得るが、超小型のラットの戦闘形態への変身を行わなければならない。</p>",
+      "description": "<p>あなたは無害に見えるラットに変身できる。あなたは1ランクの@UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl]{ペスト・フォーム}の呪文の効果を得るが、超小型のラットのバトル・フォームへの変身を行わなければならない。</p>",
       "source": "Pathfinder Player Core 2"
     },
     "Feast Planner": {
@@ -41200,7 +41200,7 @@
     },
     "Skeletal Transformation": {
       "name": "スケルタル・トランスフォーメーション/Skeletal Transformation",
-      "description": "<p>あなたは自らの骨を組み替え、獣の姿になる。あなたは1日1回、@UUID[Compendium.pf2e.spells-srd.Item.wp09USMB3GIW1qbp]{アニマル・フォーム}をディバイン生得呪文として発動できる。あなたはこれを発動する際、その呪文のランクを3、4、5ランクから選択する。あなたの戦闘形態は、その動物が骨格だけになったような外見を持つ。この形態の間も、あなたは、手の使用も意思疎通能力も必要としないスケルトン特技すべての恩恵を保持する。</p>",
+      "description": "<p>あなたは自らの骨を組み替え、獣の姿になる。あなたは1日1回、@UUID[Compendium.pf2e.spells-srd.Item.wp09USMB3GIW1qbp]{アニマル・フォーム}をディバイン生得呪文として発動できる。あなたはこれを発動する際、その呪文のランクを3、4、5ランクから選択する。あなたのバトル・フォームは、その動物が骨格だけになったような外見を持つ。この形態の間も、あなたは、手の使用も意思疎通能力も必要としないスケルトン特技すべての恩恵を保持する。</p>",
       "source": "Pathfinder Book of the Dead"
     },
     "Receive Prayers": {
@@ -50699,7 +50699,7 @@
     },
     "Rampaging Form": {
       "name": "ランペイジング・フォーム/Rampaging Form",
-      "description": "<p>1日に1回、あなたが〈チェンジ・シェイプ〉でフォックスに変身するとき、代わりに5ランクの@UUID[Compendium.pf2e.spells-srd.Item.wp09USMB3GIW1qbp]{アニマル・フォーム}の犬形態と、7ランクの@UUID[Compendium.pf2e.spells-srd.Item.XS7Wyh5YC0NWeWyB]{ファイアリー・ボディ}の両方の効果を、1分間または元の姿に戻るまでのいずれか早い方まで得ることができる。あなたは戦闘形態であるにもかかわらず、<em>ファイアリー・ボディ</em>の効果から@UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]{イグニション}を発動できる。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.DWrsDJte9sez0Ppi]{効果: ランペイジング・フォーム}</p><hr /><p><strong>特殊</strong>あなたがフローズン・ウィンド・キツネである場合、あなたの形態は火ではなく氷になる。これにより<em>ファイアリー・ボディ</em>の効果による完全耐性とダメージが冷気に変わり、弱点が火に変わり、<em>イグニション</em>が@UUID[Compendium.pf2e.spells-srd.Item.gYjPm7YwGtEa1oxh]{レイ・オブ・フロスト}に変わる。</p>",
+      "description": "<p>1日に1回、あなたが〈チェンジ・シェイプ〉でフォックスに変身するとき、代わりに5ランクの@UUID[Compendium.pf2e.spells-srd.Item.wp09USMB3GIW1qbp]{アニマル・フォーム}の犬形態と、7ランクの@UUID[Compendium.pf2e.spells-srd.Item.XS7Wyh5YC0NWeWyB]{ファイアリー・ボディ}の両方の効果を、1分間または元の姿に戻るまでのいずれか早い方まで得ることができる。あなたはバトル・フォームであるにもかかわらず、<em>ファイアリー・ボディ</em>の効果から@UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]{イグニション}を発動できる。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.DWrsDJte9sez0Ppi]{効果: ランペイジング・フォーム}</p><hr /><p><strong>特殊</strong>あなたがフローズン・ウィンド・キツネである場合、あなたの形態は火ではなく氷になる。これにより<em>ファイアリー・ボディ</em>の効果による完全耐性とダメージが冷気に変わり、弱点が火に変わり、<em>イグニション</em>が@UUID[Compendium.pf2e.spells-srd.Item.gYjPm7YwGtEa1oxh]{レイ・オブ・フロスト}に変わる。</p>",
       "source": "Pathfinder Lost Omens Ancestry Guide",
       "prerequisites": [
         {
