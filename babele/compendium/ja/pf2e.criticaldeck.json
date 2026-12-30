@@ -1,0 +1,968 @@
+{
+  "label": "クリティカルデッキ",
+  "mapping": {
+    "pages": {
+      "path": "pages",
+      "converter": "document",
+      "documentType": "JournalEntryPage",
+      "cardinality": "many"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "Critical Fumble Deck #9": {
+      "name": "クリティカルファンブルデッキ #9",
+      "pages": {
+        "Critical Fumble Deck #9": {
+          "name": "クリティカルファンブルデッキ #9",
+          "text": "<section class=\"fumble-deck\">\n<h1>暗闇への攻撃</h1>\n<blockquote>\n<p>あなたの次のターンの終了時まで、あなたの敵はあなたに対して@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>次はよく狙え</h1>\n<blockquote>\n<p>あなたの次のターンの終了時まで、あなたの攻撃は使用に追加の1アクションを必要とする。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>激しい衝突</h1>\n<blockquote>\n<p>あなたは@Check[fortitude]セーヴィング・スローを試みる。成功した場合、あなたは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。失敗した場合、あなたは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>力の移動</h1>\n<blockquote>\n<p>現在あなたに影響を及ぼしている、最もレベルの高い有益な呪文効果が、あなたの対象に移される。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #1": {
+      "name": "クリティカルファンブルデッキ #1",
+      "pages": {
+        "Critical Fumble Deck #1": {
+          "name": "クリティカルファンブルデッキ #1",
+          "text": "<section class=\"fumble-deck\"><h1>そのつもりだった</h1><blockquote><p>あなたは無作為な方向（GMが決定する）へ10フィート移動させられる。この移動はリアクションを誘発する。</p></blockquote><p><code>近接</code></p><h1>距離の見誤り</h1><blockquote><p>あなたの次のターンの終了時まで、あなたのすべての射程単位のペナルティは2倍になる。</p></blockquote><p><code>遠隔</code></p><h1>弱点ではなかった</h1><blockquote><p>あなたは@Damage[1d6[bleed]]ダメージを受け、あなたの次のターンの終了時までこの攻撃を使用できない。</p></blockquote><p><code>素手</code></p><h1>どうしてこうなった？</h1><blockquote><p>あなたは、あなたのスペースの角1つ（GMが決定する）を中心として、@UUID[Compendium.pf2e.spells-srd.Item.GKpEcy9WId6NJvtx]{スティンキング・クラウド}の効果を持つ霧を呼び起こす。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #29": {
+      "name": "クリティカルヒットデッキ #29",
+      "pages": {
+        "Critical Hit Deck #29": {
+          "name": "クリティカルヒットデッキ #29",
+          "text": "<section class=\"critical-deck\">\n<h1>陥没した頭蓋骨</h1>\n<blockquote>\n<p>3倍のダメージ。<strong>クリティカル効果：</strong>対象は@Check[fortitude]に成功しなければ死亡する。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>過剰反応</h1>\n<blockquote>\n<p>通常のダメージ。対象は、移動アクションを使用したかのようにリアクションを誘発する。また、対象は自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>紙で切った傷</h1>\n<blockquote>\n<p>対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.5gX3PZztMecmWxX9]{攻撃ロールに-2の状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>不自然淘汰</h1>\n<blockquote>\n<p>異形、セレスティアル、フィーンド、モニターには3倍のダメージ。その他のすべてのクリーチャーには2倍のダメージ。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #35": {
+      "name": "クリティカルヒットデッキ #35",
+      "pages": {
+        "Critical Hit Deck #35": {
+          "name": "クリティカルヒットデッキ #35",
+          "text": "<section class=\"critical-deck\">\n<h1>雷の一撃</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>その場に釘付け</h1>\n<blockquote>\n<p>弓のクリティカル・スペシャライゼーション効果と同様。これが近接武器である場合、この効果を得るには、あなたは武器を落とさなければならない。この攻撃がすでにその効果を持っている場合、引き抜くための《運動》判定はDC10の代わりにDC20となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>斬首</h1>\n<blockquote>\n<p>3倍のダメージ。<strong>クリティカル効果：</strong>対象は@Check[fortitude]に成功しなければ死亡する。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>戻ってくる呪文</h1>\n<blockquote>\n<p>呪文攻撃である場合、その呪文または呪文スロットは消費されない。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #18": {
+      "name": "クリティカルヒットデッキ #18",
+      "pages": {
+        "Critical Hit Deck #18": {
+          "name": "クリティカルヒットデッキ #18",
+          "text": "<section class=\"critical-deck\">\n<h1>動揺</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>守りの一撃</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>あなたは、あなたの次のターンの終了時まで、ACに+2の状況ボーナスを得る。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>切断された腱</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となり、@UUID[Compendium.pf2e.other-effects.Item.HTwG0F0LDu5ihBUm]{陸上移動速度に-5フィートのステータスペナルティ}を受ける。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>パワー・サージ</h1>\n<blockquote>\n<p>3倍のダメージ。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #44": {
+      "name": "クリティカルファンブルデッキ #44",
+      "pages": {
+        "Critical Fumble Deck #44": {
+          "name": "クリティカルファンブルデッキ #44",
+          "text": "<section class=\"fumble-deck\"><h1>手渡し</h1><blockquote><p>あなたが@Check[reflex]に成功しない限り、あなたの対象はあなたの武器を手に入れる。</p></blockquote><p><code>近接</code></p><h1>破損</h1><blockquote><p>あなたの武器の現在のヒットポイントは、その破損値まで減少する。すでに@UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{破損}状態である場合、武器は硬度を無視して@Damage[3d6]ダメージを受ける。</p></blockquote><p><code>遠隔</code></p><h1>床を叩き割る</h1><blockquote><p>あなたは土煙を巻き上げ、あなたの次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p></blockquote><p><code>素手</code></p><h1>相手を速くしてしまった</h1><blockquote><p>対象は2ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{クイック}状態となる。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #26": {
+      "name": "クリティカルファンブルデッキ #26",
+      "pages": {
+        "Critical Fumble Deck #26": {
+          "name": "クリティカルファンブルデッキ #26",
+          "text": "<section class=\"fumble-deck\"><h1>鋭いと言ったのに！</h1><blockquote><p>あなたは@Damage[1d6[bleed]]ダメージを受ける。</p></blockquote><p><code>近接</code></p><h1>不器用者</h1><blockquote><p>あなたは使用した武器を落とす。</p></blockquote><p><code>遠隔</code></p><h1>自分を殴るのをやめろ</h1><blockquote><p>あなたは対象の代わりに、あなた自身に攻撃を命中させる。</p></blockquote><p><code>素手</code></p><h1>私じゃない、この間抜け！</h1><blockquote><p>あなたは、対象に最も近い味方に攻撃を命中させる。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #6": {
+      "name": "クリティカルファンブルデッキ #6",
+      "pages": {
+        "Critical Fumble Deck #6": {
+          "name": "クリティカルファンブルデッキ #6",
+          "text": "<section class=\"fumble-deck\">\n<h1>地面を食らう</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となり、あなたの次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>過剰補正</h1>\n<blockquote>\n<p>1分間、遮蔽は、あなたの遠隔攻撃に対して@UUID[Compendium.pf2e.other-effects.Item.pbKvPM4cnmGTkDiZ]{あなたの遠隔攻撃に対するACに+4の状況ボーナス}を与える。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>ひどい味だ！</h1>\n<blockquote>\n<p>これが顎の攻撃（または類似の攻撃）だった場合、あなたは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>奇妙な転移</h1>\n<blockquote>\n<p>あなたは、GMが無作為に決定する、準備した呪文1つまたは呪文スロット1つを失う。あなたの対象は、呪文を発動できない場合でも、自身の次のターンに、あなたのレベル、呪文攻撃修正値、呪文DCを使用して、この呪文を発動できる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #39": {
+      "name": "クリティカルファンブルデッキ #39",
+      "pages": {
+        "Critical Fumble Deck #39": {
+          "name": "クリティカルファンブルデッキ #39",
+          "text": "<section class=\"fumble-deck\">\n<h1>攻撃を食らう側</h1>\n<blockquote>\n<p>あなたは対象の代わりに、あなた自身にダメージを与える。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>射線上</h1>\n<blockquote>\n<p>あなたは、あなたに最も近い味方にクリティカルヒットを与える。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>頭と壁のご対面</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>これで聞こえるか？</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #53": {
+      "name": "クリティカルファンブルデッキ #53",
+      "pages": {
+        "Critical Fumble Deck #53": {
+          "name": "クリティカルファンブルデッキ #53",
+          "text": "<section class=\"fumble-deck\"><h1>パント</h1><blockquote><p>あなたの武器は、無作為な方向（GMが決定する）[[/r 1d8#1 equals North, going clockwise]]へ[[/r 1d4*5]]フィート飛んでいく。</p></blockquote><p><code>近接</code></p><h1>なんという血の量だ</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p></blockquote><p><code>遠隔</code></p><h1>意図しない移動</h1><blockquote><p>あなたは無作為な方向（GMが決定する）[[/r 1d8#1 equals North, going clockwise]]へ10フィート移動させられる。この移動はリアクションを誘発する。</p></blockquote><p><code>素手</code></p><h1>すごくきらきらしてる！</h1><blockquote><p>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #40": {
+      "name": "クリティカルヒットデッキ #40",
+      "pages": {
+        "Critical Hit Deck #40": {
+          "name": "クリティカルヒットデッキ #40",
+          "text": "<section class=\"critical-deck\"><h1>息切れ</h1><blockquote><p>対象は@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p></blockquote><p><code>殴打</code></p><h1>ぐるりと一回転</h1><blockquote><p>対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p></blockquote><p><code>刺突</code></p><h1>切られた手</h1><blockquote><p>通常のダメージ。対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となり、自身の手の1つ（GMが無作為に決定する）を使用できない。</p></blockquote><p><code>斬撃</code></p><h1>燃焼</h1><blockquote><p>これが火炎のボムまたは呪文である場合、対象は3倍のダメージと@Damage[1d6[persistent,fire]]ダメージを受ける。その他のボムまたは呪文は2倍のダメージを与える。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #46": {
+      "name": "クリティカルファンブルデッキ #46",
+      "pages": {
+        "Critical Fumble Deck #46": {
+          "name": "クリティカルファンブルデッキ #46",
+          "text": "<section class=\"fumble-deck\"><h1>手をかすめた</h1><blockquote><p>あなたは@Damage[1d8[bleed]]ダメージを受ける。</p></blockquote><p><code>近接</code></p><h1>おっと！</h1><blockquote><p>あなたは対象の代わりに、あなた自身に攻撃を命中させる。</p></blockquote><p><code>遠隔</code></p><h1>巻き爪</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.other-effects.Item.fqk0ESqJACXqz21k]{あなたがクリティカルヒットを出すまで、攻撃ロールに-1の状況ペナルティ}を受ける。</p></blockquote><p><code>素手</code></p><h1>クラート・ヴェラータ・ネクタイ</h1><blockquote><p>あなたは、あなたに最も近い味方にクリティカルヒットを与える。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #21": {
+      "name": "クリティカルヒットデッキ #21",
+      "pages": {
+        "Critical Hit Deck #21": {
+          "name": "クリティカルヒットデッキ #21",
+          "text": "<section class=\"critical-deck\">\n<h1>つぶれた肺</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>固まるべからず</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>腹腔破裂</h1>\n<blockquote>\n<p>3倍のダメージ。対象は@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>入れ替わり</h1>\n<blockquote>\n<p>これが呪文攻撃である場合、あなたと対象は場所を入れ替える。これはテレポーテーションの効果である。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #7": {
+      "name": "クリティカルファンブルデッキ #7",
+      "pages": {
+        "Critical Fumble Deck #7": {
+          "name": "クリティカルファンブルデッキ #7",
+          "text": "<section class=\"fumble-deck\"><h1>振動</h1><blockquote><p>あなたが殴打武器を使用している場合、あなたはその武器を落とし、治癒されるまで@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となる。</p></blockquote><p><code>近接</code></p><h1>反動</h1><blockquote><p>あなたは後方へ5フィート押しやられ、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p></blockquote><p><code>遠隔</code></p><h1>穴の開いた足</h1><blockquote><p>あなたは@Damage[1d4[bleed]]ダメージを受ける。この効果が終了するまで、あなたは@UUID[Compendium.pf2e.other-effects.Item.NU5wAbJLZO6T86eB]{あなたの陸上移動速度に-10フィートの状況ペナルティ}を受ける。</p></blockquote><p><code>素手</code></p><h1>精神の反動</h1><blockquote><p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #12": {
+      "name": "クリティカルヒットデッキ #12",
+      "pages": {
+        "Critical Hit Deck #12": {
+          "name": "クリティカルヒットデッキ #12",
+          "text": "<section class=\"critical-deck\"><h1>砕けたつま先</h1><blockquote><p>通常のダメージ。対象は@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となり、@UUID[Compendium.pf2e.other-effects.Item.zDV1wo2ytNTbyTB0]{あなたの陸上移動速度に-10フィートのステータスペナルティ}を受ける。両方の効果は治癒されるまで持続する。</p></blockquote><p><code>殴打</code></p><h1>毒針</h1><blockquote><p>通常のダメージ。対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p></blockquote><p><code>刺突</code></p><h1>失われた指</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は片手の指を[[/r 1d4#Lost Fingers]]本失い、@UUID[Compendium.pf2e.spells-srd.Item.2Vkd1IxylPceUAAF]{リジェネレート}の呪文または類似の効果を受けるまで@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となる。</p></blockquote><p><code>斬撃</code></p><h1>奇妙なねばねば</h1><blockquote><p>通常のダメージ。対象は@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態となり、〈エスケープ〉のDCにはあなたのクラスDCを使用する。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #24": {
+      "name": "クリティカルファンブルデッキ #24",
+      "pages": {
+        "Critical Fumble Deck #24": {
+          "name": "クリティカルファンブルデッキ #24",
+          "text": "<section class=\"fumble-deck\"><h1>荷物が多すぎる！</h1><blockquote><p>あなたはあなたの装備に絡まり、2回の〈扱う〉アクションを費やして自由になるまで@UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{過重}状態となる。</p></blockquote><p><code>近接</code></p><h1>捻挫</h1><blockquote><p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となる。</p></blockquote><p><code>遠隔</code></p><h1>血を流す拳</h1><blockquote><p>あなたは@Damage[1d6[bleed]]ダメージを受ける。</p></blockquote><p><code>素手</code></p><h1>めまい</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #27": {
+      "name": "クリティカルヒットデッキ #27",
+      "pages": {
+        "Critical Hit Deck #27": {
+          "name": "クリティカルヒットデッキ #27",
+          "text": "<section class=\"critical-deck\"><h1>つぶれた気管</h1><blockquote><p><strong>クリティカル効果：</strong>対象は魔法による治癒を受けるまで窒息する。窒息している間、対象は話すことができない。</p></blockquote><p><code>殴打</code></p><h1>貫かれた肘</h1><blockquote><p>対象は、持っているアイテム1つ（GMが無作為に決定する）を落とす。</p></blockquote><p><code>刺突</code></p><h1>長い切り傷</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@Damage[1d4[bleed]]ダメージを受ける。この出血ダメージを取り除くためのフラットチェックのDCは、通常より5高い。</p></blockquote><p><code>斬撃</code></p><h1>脆弱性</h1><blockquote><p>対象は1分間、そのボムまたは呪文が与えるすべてのダメージ種別に対する弱点5を得る。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #48": {
+      "name": "クリティカルヒットデッキ #48",
+      "pages": {
+        "Critical Hit Deck #48": {
+          "name": "クリティカルヒットデッキ #48",
+          "text": "<section class=\"critical-deck\">\n<h1>大地の轟き</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象と、対象に隣接する各敵は、@Check[reflex]に成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>無防備な箇所</h1>\n<blockquote>\n<p>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>盾割り</h1>\n<blockquote>\n<p>対象の盾に通常のダメージを与える（硬度を通常どおり適用する）。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>荒れ狂う奔流</h1>\n<blockquote>\n<p>通常のダメージを与え、その後、無作為なエネルギー種別の通常のダメージを再び与える（[[/r 1d4#1-acid; 2-cold; 3-fire; 4-electricity]]{1d4; 1-酸; 2-冷気; 3-火炎; 4-電撃}をロールする）。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #4": {
+      "name": "クリティカルヒットデッキ #4",
+      "pages": {
+        "Critical Hit Deck #4": {
+          "name": "クリティカルヒットデッキ #4",
+          "text": "<section class=\"critical-deck\">\n<h1>ひびの入った肋骨</h1>\n<blockquote>\n<p>対象は@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>勢い</h1>\n<blockquote>\n<p>あなたはあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.HLBhINtyRcHk6d7h]{攻撃ロールに+2の状況ボーナス}を得る。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>血みどろ</h1>\n<blockquote>\n<p>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>スタン</h1>\n<blockquote>\n<p>通常のダメージ。対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #47": {
+      "name": "クリティカルヒットデッキ #47",
+      "pages": {
+        "Critical Hit Deck #47": {
+          "name": "クリティカルヒットデッキ #47",
+          "text": "<section class=\"critical-deck\"><h1>背骨折り</h1><blockquote><p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となる。</p></blockquote><p><code>殴打</code></p><h1>深い傷</h1><blockquote><p><strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p></blockquote><p><code>刺突</code></p><h1>額の切り傷</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@Damage[1d4[bleed]]ダメージを受ける。この出血が終了するまで、すべてのクリーチャーは対象に対して@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となる。</p></blockquote><p><code>斬撃</code></p><h1>神秘的な妨害</h1><blockquote><p>対象は、自身の次のターンの終了時まで、魔法のアイテムを起動することも、呪文を発動することも、クイック・アルケミーを使用することもできない。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #25": {
+      "name": "クリティカルヒットデッキ #25",
+      "pages": {
+        "Critical Hit Deck #25": {
+          "name": "クリティカルヒットデッキ #25",
+          "text": "<section class=\"critical-deck\">\n<h1>体勢の崩れ</h1>\n<blockquote>\n<p>通常のダメージ。対象は、移動アクションを使用したかのようにリアクションを誘発する。また、対象は自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>欠けた骨</h1>\n<blockquote>\n<p>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>切って切って切りまくる</h1>\n<blockquote>\n<p>3倍のダメージ。対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>シュリンクの余波</h1>\n<blockquote>\n<p>通常のダメージ。対象は、自身の次のターンの終了時まで、@UUID[Compendium.pf2e.spells-srd.Item.PjhUmyKnq6K5uDby]{シュリンク}の呪文を受けたかのように小さくなる。@UUID[Compendium.pf2e.spell-effects.Item.LXf1Cqi1zyo4DaLv]{呪文効果：シュリンク}</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #36": {
+      "name": "クリティカルヒットデッキ #36",
+      "pages": {
+        "Critical Hit Deck #36": {
+          "name": "クリティカルヒットデッキ #36",
+          "text": "<section class=\"critical-deck\">\n<h1>両耳張り</h1>\n<blockquote>\n<p>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>投げ槍の受け手</h1>\n<blockquote>\n<p>攻撃が遠隔攻撃または投擲攻撃だった場合は3倍のダメージ。その他のすべての攻撃は2倍のダメージ。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>唇の切り傷</h1>\n<blockquote>\n<p>治癒されるまで、対象は、音声要素を持つ呪文を発動するために@Check[flat|dc:5]に成功しなければならない。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>コール・オブ・ザ・ワイルド</h1>\n<blockquote>\n<p>動物、ビースト、フェイには3倍のダメージ。その他のすべてのクリーチャーには2倍のダメージ。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #32": {
+      "name": "クリティカルファンブルデッキ #32",
+      "pages": {
+        "Critical Fumble Deck #32": {
+          "name": "クリティカルファンブルデッキ #32",
+          "text": "<section class=\"fumble-deck\">\n<h1>曲がった</h1>\n<blockquote>\n<p>あなたの武器の現在のヒットポイントは、その破損値まで減少する。すでに破損状態である場合、武器は硬度を無視して[[/r 3d6]]ダメージを受ける。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>二重のミス</h1>\n<blockquote>\n<p>この攻撃が矢弾を使用する場合、あなたはこの攻撃に2倍の量の矢弾を使用する。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>攻撃を受け止められた</h1>\n<blockquote>\n<p>この攻撃は、あなたの敵に、リアクションとしての@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{〈足払い〉}または@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{〈押し出す〉}を与え、それを誘発する。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>ふらつき</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #45": {
+      "name": "クリティカルヒットデッキ #45",
+      "pages": {
+        "Critical Hit Deck #45": {
+          "name": "クリティカルヒットデッキ #45",
+          "text": "<section class=\"critical-deck\">\n<h1>急所への一撃</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となり、不調状態である限り@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>足を引きずる</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となり、@UUID[Compendium.pf2e.other-effects.Item.ScZGg91ri19H4IIc]{すべての移動速度に-10フィートの状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>まずい受け</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は@Check[reflex]に成功しなければ、持っている武器1つ（GMが無作為に決定する）を落とす。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>次元の裂け目</h1>\n<blockquote>\n<p>これが呪文である場合、対象は通常のダメージを受け、@Check[will]に成功しなければ無作為な次元界（GMが決定する）へ送られる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #4": {
+      "name": "クリティカルファンブルデッキ #4",
+      "pages": {
+        "Critical Fumble Deck #4": {
+          "name": "クリティカルファンブルデッキ #4",
+          "text": "<section class=\"fumble-deck\">\n<h1>待て、何だって？</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>私を撃つな！</h1>\n<blockquote>\n<p>あなたの次のターンの終了時まで、あなたが、あなたの味方のいずれかに隣接する敵を対象とした遠隔攻撃をミスするたびに、あなたは代わりに、隣接する味方のうち1体（GMが無作為に決定する）に攻撃を命中させる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>挟まれた神経</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.other-effects.Item.NU5wAbJLZO6T86eB]{あなたの陸上移動速度に-10フィートの状況ペナルティ}を受け、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>心の隙</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、対象によって@UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{支配}状態となる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #52": {
+      "name": "クリティカルファンブルデッキ #52",
+      "pages": {
+        "Critical Fumble Deck #52": {
+          "name": "クリティカルファンブルデッキ #52",
+          "text": "<section class=\"fumble-deck\"><h1>目を狙え</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.other-effects.Item.uwYGEeqvt8pwjhXa]{あなたの次のターンの終了時まで目が眩んだ状態}となる。</p></blockquote><p><code>近接</code></p><h1>指を挟む</h1><blockquote><p>あなたは@Damage[1d6[bleed]]ダメージを受ける。</p></blockquote><p><code>遠隔</code></p><h1>変化の風</h1><blockquote><p>あなたは、あなたの次のターンの終了時まで、同じ対象を再び攻撃することができない。</p></blockquote><p><code>素手</code></p><h1>見えていたのに……</h1><blockquote><p>あなたの対象は、自身の次のターンの終了時まで、または敵対行動を使用するまで、@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態となる。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #51": {
+      "name": "クリティカルヒットデッキ #51",
+      "pages": {
+        "Critical Hit Deck #51": {
+          "name": "クリティカルヒットデッキ #51",
+          "text": "<section class=\"critical-deck\">\n<h1>足の粉砕</h1>\n<blockquote>\n<p>対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>内臓かき混ぜ</h1>\n<blockquote>\n<p>3倍のダメージ。<strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>翼の裂傷</h1>\n<blockquote>\n<p>対象は、治癒されるまで、すべての飛行移動速度を失う。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>エネルギーの力</h1>\n<blockquote>\n<p>そのボムまたは呪文が酸、冷気、電撃、火炎、音波のダメージを与える場合、3倍のダメージを与える。その他のボムまたは呪文は2倍のダメージを与える。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #45": {
+      "name": "クリティカルファンブルデッキ #45",
+      "pages": {
+        "Critical Fumble Deck #45": {
+          "name": "クリティカルファンブルデッキ #45",
+          "text": "<section class=\"fumble-deck\"><h1>これはまずい</h1><blockquote><p>あなたは@Damage[1d10[bleed]]ダメージを受ける。</p></blockquote><p><code>近接</code></p><h1>どんな確率だ？</h1><blockquote><p>これが投擲武器による攻撃で、対象がその武器を持つことができる場合、対象は武器を空中でつかみ取り、それを構える。</p></blockquote><p><code>遠隔</code></p><h1>恥の旋風</h1><blockquote><p>あなたは、対象を除く、あなたに隣接するすべてのクリーチャーに攻撃を命中させる。</p></blockquote><p><code>素手</code></p><h1>ごちゃ混ぜの構成要素</h1><blockquote><p>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #1": {
+      "name": "クリティカルヒットデッキ #1",
+      "pages": {
+        "Critical Hit Deck #1": {
+          "name": "クリティカルヒットデッキ #1",
+          "text": "<section class=\"critical-deck\"><h1>バキッ</h1><blockquote><p><strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p></blockquote><p><code>殴打</code></p><h1>前腕の刺し傷</h1><blockquote><p><strong>クリティカル効果：</strong>対象は、持っている武器1つ（GMが無作為に選択する）を落とす。</p></blockquote><p><code>刺突</code></p><h1>思わぬ隙</h1><blockquote><p><strong>クリティカル効果：</strong>あなたは、対象に対して攻撃アクションを使用するために、あなたのターンの終了時までに使用できる1アクションを得る。</p></blockquote><p><code>斬撃</code></p><h1>アレルギー反応</h1><blockquote><p>対象は@Damage[1d8[poison]]ダメージを受ける。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #17": {
+      "name": "クリティカルヒットデッキ #17",
+      "pages": {
+        "Critical Hit Deck #17": {
+          "name": "クリティカルヒットデッキ #17",
+          "text": "<section class=\"critical-deck\">\n<h1>そのまま寝ていろ</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>風通しをよくする</h1>\n<blockquote>\n<p>3倍のダメージ。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>ノックバック</h1>\n<blockquote>\n<p>対象を最大10フィート押しやる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>凍土</h1>\n<blockquote>\n<p>これが冷気のボムまたは呪文である場合、対象は3倍のダメージを受け、1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。その他のボムまたは呪文は2倍のダメージを与える。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #5": {
+      "name": "クリティカルファンブルデッキ #5",
+      "pages": {
+        "Critical Fumble Deck #5": {
+          "name": "クリティカルファンブルデッキ #5",
+          "text": "<section class=\"fumble-deck\">\n<h1>悪い握り</h1>\n<blockquote>\n<p>あなたはあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.UZabiyynJWuUblMk]{この武器による攻撃ロールに-2の状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>あれ？</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>目の疲れ</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>発射</h1>\n<blockquote>\n<p>あなたは@Check[will]セーヴィング・スローに成功しなければ、空中へ[[/r 1d6*5]]フィート（あなたが飛行している場合は、GMが決定する無作為な方向へ）投げ飛ばされる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #43": {
+      "name": "クリティカルヒットデッキ #43",
+      "pages": {
+        "Critical Hit Deck #43": {
+          "name": "クリティカルヒットデッキ #43",
+          "text": "<section class=\"critical-deck\"><h1>私の歯が！</h1><blockquote><p>治癒されるまで、対象は、音声要素を持つ呪文を発動するために@Check[flat|dc:5]に成功しなければならない。</p></blockquote><p><code>殴打</code></p><h1>噴き出す血</h1><blockquote><p>対象は@Damage[1d6[bleed]]ダメージを受ける。</p></blockquote><p><code>刺突</code></p><h1>ひどい切り傷</h1><blockquote><p>3倍のダメージ。</p></blockquote><p><code>斬撃</code></p><h1>耐えがたい苦痛</h1><blockquote><p>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #28": {
+      "name": "クリティカルヒットデッキ #28",
+      "pages": {
+        "Critical Hit Deck #28": {
+          "name": "クリティカルヒットデッキ #28",
+          "text": "<section class=\"critical-deck\"><h1>頭蓋砕き</h1><blockquote><p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p></blockquote><p><code>殴打</code></p><h1>手の傷</h1><blockquote><p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となり、自身の手の1つ（GMが無作為に決定する）を使用できない。</p></blockquote><p><code>刺突</code></p><h1>大振りのなぎ払い</h1><blockquote><p>対象は@Damage[1d4[bleed]]ダメージを受ける。</p></blockquote><p><code>斬撃</code></p><h1>長引くダメージ</h1><blockquote><p>対象は、そのボムまたは呪文のダメージと同じ種別の@Damage[1d6[persistent]]ダメージを受ける。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #42": {
+      "name": "クリティカルヒットデッキ #42",
+      "pages": {
+        "Critical Hit Deck #42": {
+          "name": "クリティカルヒットデッキ #42",
+          "text": "<section class=\"critical-deck\">\n<h1>盾への平手打ち</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は@Check[reflex]に成功しなければ、持っている盾を落とす。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>貫通する傷</h1>\n<blockquote>\n<p>この攻撃は、すべての耐性を無視する。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>筋肉の傷</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>強烈な一撃</h1>\n<blockquote>\n<p>この攻撃は、すべての耐性を無視する。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #15": {
+      "name": "クリティカルヒットデッキ #15",
+      "pages": {
+        "Critical Hit Deck #15": {
+          "name": "クリティカルヒットデッキ #15",
+          "text": "<section class=\"critical-deck\">\n<h1>しびれる一打</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象は1分間@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となり、@Check[reflex]に成功しなければ、持っているアイテム1つを無作為に落とす。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>空気を吸い込む胸の傷</h1>\n<blockquote>\n<p>対象は@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>振り下ろし</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>1d8の継続出血ダメージ。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>ノックバック</h1>\n<blockquote>\n<p>対象を最大10フィート押しやる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #9": {
+      "name": "クリティカルヒットデッキ #9",
+      "pages": {
+        "Critical Hit Deck #9": {
+          "name": "クリティカルヒットデッキ #9",
+          "text": "<section class=\"critical-deck\">\n<h1>勢い</h1>\n<blockquote>\n<p>あなたはあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.HLBhINtyRcHk6d7h]{攻撃ロールに+2の状況ボーナス}を得る。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>吹き戻し</h1>\n<blockquote>\n<p>対象は@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>もつれ</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>あなたはフリーアクションとして、対象への@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉}を試みることができる。これは、あなたの攻撃と同じマルチアタック・ペナルティを使用し、あなたのマルチアタック・ペナルティには数えない。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>きれいな色</h1>\n<blockquote>\n<p>対象はあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #23": {
+      "name": "クリティカルファンブルデッキ #23",
+      "pages": {
+        "Critical Fumble Deck #23": {
+          "name": "クリティカルファンブルデッキ #23",
+          "text": "<section class=\"fumble-deck\">\n<h1>筋違い</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>うわっ！</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>位置取りのずれ</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、この攻撃を使用できない。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>精神の消耗</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #16": {
+      "name": "クリティカルファンブルデッキ #16",
+      "pages": {
+        "Critical Fumble Deck #16": {
+          "name": "クリティカルファンブルデッキ #16",
+          "text": "<section class=\"fumble-deck\"><h1>放り投げ</h1><blockquote><p>あなたは、攻撃に使用した武器を落とす。その武器は、あなたから無作為な方向[[/r 1d8]]へ[[/r 1d6*5]]フィート離れた場所に落ちる。</p></blockquote><p><code>近接</code></p><h1>立ちくらみ</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p></blockquote><p><code>遠隔</code></p><h1>伸ばしすぎ</h1><blockquote><p>あなたは、移動アクションを使用したかのようにリアクションを誘発する。</p></blockquote><p><code>素手</code></p><h1>リフレクション</h1><blockquote><p>その呪文は、対象の代わりにあなたに命中する。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #20": {
+      "name": "クリティカルファンブルデッキ #20",
+      "pages": {
+        "Critical Fumble Deck #20": {
+          "name": "クリティカルファンブルデッキ #20",
+          "text": "<section class=\"fumble-deck\"><h1>この剣は重い</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p></blockquote><p><code>近接</code></p><h1>狙いのずれ</h1><blockquote><p>その攻撃ロールを再ロールし、対象に最も近いクリーチャー（あなた自身を除く）を対象とする。</p></blockquote><p><code>遠隔</code></p><h1>ぎこちない攻撃</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.other-effects.Item.y1GwyXv7iOf8DhBg]{あなたの次のターンの終了時まで無防備状態}となる。</p></blockquote><p><code>素手</code></p><h1>血を流す目</h1><blockquote><p>あなたは@Damage[1d6[bleed]]ダメージを受ける。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #47": {
+      "name": "クリティカルファンブルデッキ #47",
+      "pages": {
+        "Critical Fumble Deck #47": {
+          "name": "クリティカルファンブルデッキ #47",
+          "text": "<section class=\"fumble-deck\">\n<h1>決断の麻痺</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>裂けた腱</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>刺すような失敗</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.other-effects.Item.i5WccD9u62QPRZI8]{治癒されるまで、この攻撃による攻撃ロールに-2の状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>呪われた</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅}状態となる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #21": {
+      "name": "クリティカルファンブルデッキ #21",
+      "pages": {
+        "Critical Fumble Deck #21": {
+          "name": "クリティカルファンブルデッキ #21",
+          "text": "<section class=\"fumble-deck\"><h1>バックスイング</h1><blockquote><p>あなたは、その攻撃の通常のダメージを、対象の代わりにあなた自身に与える。</p></blockquote><p><code>近接</code></p><h1>隙だらけ</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.other-effects.Item.y1GwyXv7iOf8DhBg]{あなたの次のターンの終了時まで無防備状態}となる。</p></blockquote><p><code>遠隔</code></p><h1>つまずき</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p></blockquote><p><code>素手</code></p><h1>装備に絡まった</h1><blockquote><p>あなたは、2回の@UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{〈扱う〉}アクションを費やして自由になるまで@UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{過重}状態となる。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #19": {
+      "name": "クリティカルファンブルデッキ #19",
+      "pages": {
+        "Critical Fumble Deck #19": {
+          "name": "クリティカルファンブルデッキ #19",
+          "text": "<section class=\"fumble-deck\"><h1>ぎこちない攻撃</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.other-effects.Item.y1GwyXv7iOf8DhBg]{あなたの次のターンの終了時まで無防備状態}となる。</p></blockquote><p><code>近接</code></p><h1>目を撃ち抜いた</h1><blockquote><p>あなたは対象の代わりに、あなた自身にクリティカルヒットを与える。</p></blockquote><p><code>遠隔</code></p><h1>疲れる攻撃</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p></blockquote><p><code>素手</code></p><h1>酸の反動</h1><blockquote><p>あなたは@Damage[2d6[acid]]ダメージを受ける。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #28": {
+      "name": "クリティカルファンブルデッキ #28",
+      "pages": {
+        "Critical Fumble Deck #28": {
+          "name": "クリティカルファンブルデッキ #28",
+          "text": "<section class=\"fumble-deck\">\n<h1>鎧砕き</h1>\n<blockquote>\n<p>あなたは、その攻撃の通常のダメージを、硬度を適用してあなたの鎧に与える。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>手が滑った</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>ぼろぼろ</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.other-effects.Item.c6cwOc4Zri6QiqsR]{判定とセーヴィング・スローに-2の状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>予期せぬ爆風</h1>\n<blockquote>\n<p>あなたの呪文は、あなたから30フィート以内のすべての対象に影響を及ぼす。あなたはこの効果に対する完全耐性を持つ。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #32": {
+      "name": "クリティカルヒットデッキ #32",
+      "pages": {
+        "Critical Hit Deck #32": {
+          "name": "クリティカルヒットデッキ #32",
+          "text": "<section class=\"critical-deck\">\n<h1>ガツンと一発！</h1>\n<blockquote>\n<p>3倍のダメージ。対象は@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>頭部への一射</h1>\n<blockquote>\n<p>3倍のダメージ。<strong>クリティカル効果：</strong>対象は@Check[fortitude]に成功しなければ死亡する。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>あごから股まで</h1>\n<blockquote>\n<p>3倍のダメージ。<strong>クリティカル効果：</strong>対象は@Check[fortitude]に成功しなければ死亡する。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>破滅だ！</h1>\n<blockquote>\n<p>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となり、さらに@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅}状態となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #8": {
+      "name": "クリティカルヒットデッキ #8",
+      "pages": {
+        "Critical Hit Deck #8": {
+          "name": "クリティカルヒットデッキ #8",
+          "text": "<section class=\"critical-deck\"><h1>ぱっくり開いた傷</h1><blockquote><p><strong>クリティカル効果：</strong>対象は@Damage[1d6[bleed]]ダメージを受ける。</p></blockquote><p><code>殴打</code></p><h1>ふらつかせる</h1><blockquote><p><strong>クリティカル効果：</strong>対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p></blockquote><p><code>刺突</code></p><h1>砕けた顎</h1><blockquote><p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}状態となり、話すこと、食べること、飲むこと、自身の顎による攻撃を行うことができない。</p></blockquote><p><code>斬撃</code></p><h1>守りの魔力</h1><blockquote><p>あなたはあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.sq8lhVfn0pl5WJ4t]{ACとすべてのセーヴィング・スローに+2のステータスボーナス}を得る。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #14": {
+      "name": "クリティカルヒットデッキ #14",
+      "pages": {
+        "Critical Hit Deck #14": {
+          "name": "クリティカルヒットデッキ #14",
+          "text": "<section class=\"critical-deck\">\n<h1>砕けた手</h1>\n<blockquote>\n<p>通常のダメージ。対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となり、自身の手の1つ（GMが無作為に選択する）を使用できない。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>耳にまともに</h1>\n<blockquote>\n<p>通常のダメージ。対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>どいてろ</h1>\n<blockquote>\n<p>対象を5フィート押しやる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>吸血の還流</h1>\n<blockquote>\n<p>通常のダメージ。あなたは、あなたが与えたダメージの半分に等しいヒットポイントを回復する。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #33": {
+      "name": "クリティカルファンブルデッキ #33",
+      "pages": {
+        "Critical Fumble Deck #33": {
+          "name": "クリティカルファンブルデッキ #33",
+          "text": "<section class=\"fumble-deck\">\n<h1>肘の急所</h1>\n<blockquote>\n<p>あなたは、持っているアイテム1つ（GMが無作為に決定する）を落とす。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>私のポニーが！</h1>\n<blockquote>\n<p>あなたは、最も近いアニマル・コンパニオン、乗騎、または使い魔に攻撃を命中させる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>下手な頭突き</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>術者のスランプ</h1>\n<blockquote>\n<p>あなたは、休息をとって日課の準備を行うまで、いかなるレベルでもこの呪文を再び発動できない。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #27": {
+      "name": "クリティカルファンブルデッキ #27",
+      "pages": {
+        "Critical Fumble Deck #27": {
+          "name": "クリティカルファンブルデッキ #27",
+          "text": "<section class=\"fumble-deck\">\n<h1>針のひと刺し</h1>\n<blockquote>\n<p>あなたは@Localize[PF2E.PersistentDamage.Bleed1.success]を受ける。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>こぼれた矢弾</h1>\n<blockquote>\n<p>あなたが使用している武器の矢弾が、その容器から地面に落ちる。あなたは1回の@UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{〈扱う〉}アクションを費やして、この方法でこぼれた矢弾1つを拾い上げることができる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>ほんの味見</h1>\n<blockquote>\n<p>あなたは、あなたまたは対象に隣接する味方1体に攻撃を命中させる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>疲れる呪文</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #38": {
+      "name": "クリティカルファンブルデッキ #38",
+      "pages": {
+        "Critical Fumble Deck #38": {
+          "name": "クリティカルファンブルデッキ #38",
+          "text": "<section class=\"fumble-deck\">\n<h1>自分の頭に一発</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>下がった守り</h1>\n<blockquote>\n<p>あなたは、移動アクションを使用したかのようにリアクションを誘発する。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>荒々しい大失敗</h1>\n<blockquote>\n<p>あなたは、あなたのリーチ内にいる味方1体（GMが無作為に決定する）にクリティカルヒットを与える。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>魔法は消えた</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.other-effects.Item.fqk0ESqJACXqz21k]{あなたがクリティカルヒットを出すまで、攻撃ロールに-1の状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #11": {
+      "name": "クリティカルファンブルデッキ #11",
+      "pages": {
+        "Critical Fumble Deck #11": {
+          "name": "クリティカルファンブルデッキ #11",
+          "text": "<section class=\"fumble-deck\"><h1>滑った</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p></blockquote><p><code>近接</code></p><h1>逆効果</h1><blockquote><p>あなたは対象の代わりに、あなた自身に攻撃を命中させる。</p></blockquote><p><code>遠隔</code></p><h1>傷ついた自尊心</h1><blockquote><p>あなたは、対象が打ち倒されるか、あなたの次のターンが終了するまで、別のクリーチャーを攻撃できない。</p></blockquote><p><code>素手</code></p><h1>鼻血</h1><blockquote><p>あなたは@Localize[PF2E.PersistentDamage.Bleed1.success]を受ける。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #19": {
+      "name": "クリティカルヒットデッキ #19",
+      "pages": {
+        "Critical Hit Deck #19": {
+          "name": "クリティカルヒットデッキ #19",
+          "text": "<section class=\"critical-deck\"><h1>おやすみ</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となり、自身の次のターンの終了時まで目を覚ますことができない。</p></blockquote><p><code>殴打</code></p><h1>痛いひと突き</h1><blockquote><p>対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p></blockquote><p><code>刺突</code></p><h1>跡が残るぞ！</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@Damage[2d6[bleed]]ダメージを受ける。</p></blockquote><p><code>斬撃</code></p><h1>壊滅的な一撃</h1><blockquote><p>3倍のダメージ。対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #24": {
+      "name": "クリティカルヒットデッキ #24",
+      "pages": {
+        "Critical Hit Deck #24": {
+          "name": "クリティカルヒットデッキ #24",
+          "text": "<section class=\"critical-deck\"><h1>破裂した脾臓</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@Localize[PF2E.PersistentDamage.Bleed1.success]を受ける。これは、対象が魔法による治癒を受けるまで取り除くことができない。</p></blockquote><p><code>殴打</code></p><h1>切断された筋肉</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となる。</p></blockquote><p><code>刺突</code></p><h1>打ち込みに体重を乗せる</h1><blockquote><p>3倍のダメージ。あなたは、あなたの武器を落とす。</p></blockquote><p><code>斬撃</code></p><h1>肘の急所</h1><blockquote><p>対象は、自身の次のターンの終了時まで、抑えきれずに笑い続ける。笑っている間、対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となり、リアクションを使用できない。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #38": {
+      "name": "クリティカルヒットデッキ #38",
+      "pages": {
+        "Critical Hit Deck #38": {
+          "name": "クリティカルヒットデッキ #38",
+          "text": "<section class=\"critical-deck\">\n<h1>鎧のへこみ</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象の鎧に、その鎧の硬度を無視して、同じ量のダメージを与える。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>眼帯をどうぞ</h1>\n<blockquote>\n<p>3倍のダメージ。<strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>剣の平打ち</h1>\n<blockquote>\n<p>3倍のダメージ。あなたは斬撃ダメージの代わりに殴打ダメージを与えることができる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>魔法の輝き</h1>\n<blockquote>\n<p>対象は1分間、@UUID[Compendium.pf2e.spells-srd.Item.HRb2doyaLtaoCfi3]{フェアリー・ファイア}の呪文の効果によって輝く。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #52": {
+      "name": "クリティカルヒットデッキ #52",
+      "pages": {
+        "Critical Hit Deck #52": {
+          "name": "クリティカルヒットデッキ #52",
+          "text": "<section class=\"critical-deck\">\n<h1>消灯</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>上腕の傷</h1>\n<blockquote>\n<p>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>まごつかせる見せ物</h1>\n<blockquote>\n<p>対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>轟く爆発</h1>\n<blockquote>\n<p>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #10": {
+      "name": "クリティカルヒットデッキ #10",
+      "pages": {
+        "Critical Hit Deck #10": {
+          "name": "クリティカルヒットデッキ #10",
+          "text": "<section class=\"critical-deck\"><h1>星が見える</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p></blockquote><p><code>殴打</code></p><h1>針の穴</h1><blockquote><p><strong>クリティカル効果：</strong>対象は@Localize[PF2E.PersistentDamage.Bleed1.success]を受ける。これは、対象が治癒されるまで取り除くことができない。</p></blockquote><p><code>刺突</code></p><h1>はらわた抜き</h1><blockquote><p>3倍のダメージ。</p></blockquote><p><code>斬撃</code></p><h1>導管</h1><blockquote><p>対象は、あなたの次のターンの終了時まで、ACと、あなたのボムまたは呪文に対するセーヴに、-2のステータスペナルティを受ける。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #8": {
+      "name": "クリティカルファンブルデッキ #8",
+      "pages": {
+        "Critical Fumble Deck #8": {
+          "name": "クリティカルファンブルデッキ #8",
+          "text": "<section class=\"fumble-deck\">\n<h1>今のは誰だ？</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>二重に見える</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>折れた歯</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.other-effects.Item.Ck0MQP9og75AWix7]{攻撃ロールに-2の状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>砕けた魔法</h1>\n<blockquote>\n<p>あなたの対象は、@UUID[Compendium.pf2e.spells-srd.Item.j8vIoIEWElvpwkcI]{ミラー・イメージ}の呪文の効果を得る。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #6": {
+      "name": "クリティカルヒットデッキ #6",
+      "pages": {
+        "Critical Hit Deck #6": {
+          "name": "クリティカルヒットデッキ #6",
+          "text": "<section class=\"critical-deck\">\n<h1>ひびの入った膝</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となり、@UUID[Compendium.pf2e.other-effects.Item.HTwG0F0LDu5ihBUm]{陸上移動速度に-5フィートのステータスペナルティ}を受ける。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>ふくらはぎへのひと突き</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となり、@UUID[Compendium.pf2e.other-effects.Item.zDV1wo2ytNTbyTB0]{あなたの陸上移動速度に-10フィートのステータスペナルティ}を受ける。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>醜い傷</h1>\n<blockquote>\n<p>対象は、《威圧》を除くすべての魅力に基づくスキルの判定に、-2の状況ペナルティを受ける。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>見えたと思えば……</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、またはあなたが敵対行動を使用するまで、@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #41": {
+      "name": "クリティカルファンブルデッキ #41",
+      "pages": {
+        "Critical Fumble Deck #41": {
+          "name": "クリティカルファンブルデッキ #41",
+          "text": "<section class=\"fumble-deck\"><h1>一か八か</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.other-effects.Item.fqk0ESqJACXqz21k]{あなたがクリティカルヒットを出すまで、攻撃ロールに-1の状況ペナルティ}を受ける。</p></blockquote><p><code>近接</code></p><h1>耳のそば</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.other-effects.Item.W2OF7VeLHqc7p3DO]{あなたの次のターンの終了時まで聴覚喪失状態}となる。</p></blockquote><p><code>遠隔</code></p><h1>手足のしびれ</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p></blockquote><p><code>素手</code></p><h1>なぜ私が？</h1><blockquote><p>あなたは、移動アクションを使用したかのようにリアクションを誘発する。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #51": {
+      "name": "クリティカルファンブルデッキ #51",
+      "pages": {
+        "Critical Fumble Deck #51": {
+          "name": "クリティカルファンブルデッキ #51",
+          "text": "<section class=\"fumble-deck\"><h1>戦場の霧</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.other-effects.Item.uwYGEeqvt8pwjhXa]{あなたの次のターンの終了時まで目が眩んだ状態}となる。</p></blockquote><p><code>近接</code></p><h1>的の中心</h1><blockquote><p>あなたの攻撃は跳ね返り、あなたの目の近くに当たる。あなたは、あなたの次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p></blockquote><p><code>遠隔</code></p><h1>突き指</h1><blockquote><p>あなたは対象に攻撃を命中させ、その攻撃で与えることのできる最小のダメージを与える。あなたは、その攻撃の通常のダメージを受ける。</p></blockquote><p><code>素手</code></p><h1>すべてが恐ろしい</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態となる。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #41": {
+      "name": "クリティカルヒットデッキ #41",
+      "pages": {
+        "Critical Hit Deck #41": {
+          "name": "クリティカルヒットデッキ #41",
+          "text": "<section class=\"critical-deck\">\n<h1>折れた脚</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.other-effects.Item.0r8MznJe5UugViee]{あなたの陸上移動速度に-15フィートの状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>かすり当たり</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>振り抜き</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>あなたは、元の攻撃と同じ攻撃修正値を使用して、元の対象に隣接する敵1体に対して追加の攻撃を行う。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>最大の効果</h1>\n<blockquote>\n<p>ダメージをロールしない。あなたはこの攻撃で、可能な最大のクリティカルヒットダメージを与える。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #36": {
+      "name": "クリティカルファンブルデッキ #36",
+      "pages": {
+        "Critical Fumble Deck #36": {
+          "name": "クリティカルファンブルデッキ #36",
+          "text": "<section class=\"fumble-deck\">\n<h1>ごめん！</h1>\n<blockquote>\n<p>あなたは、あなたに隣接する味方、または対象に隣接する味方に攻撃を命中させる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>対象を見失った</h1>\n<blockquote>\n<p>あなたはあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.5gX3PZztMecmWxX9]{攻撃ロールに-2の状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>捻挫</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>弱体化</h1>\n<blockquote>\n<p>あなたはあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.BjkhK1nFUw3vNKg2]{呪文攻撃ロールと呪文DCに-2の状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #20": {
+      "name": "クリティカルヒットデッキ #20",
+      "pages": {
+        "Critical Hit Deck #20": {
+          "name": "クリティカルヒットデッキ #20",
+          "text": "<section class=\"critical-deck\">\n<h1>脳天直撃</h1>\n<blockquote>\n<p>対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>腎臓への刺し傷</h1>\n<blockquote>\n<p>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>切られた指先</h1>\n<blockquote>\n<p>通常のダメージ。対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となり、自身の手の1つ（GMが無作為に選択する）を使用できない。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>目の灼熱</h1>\n<blockquote>\n<p>対象は自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #34": {
+      "name": "クリティカルヒットデッキ #34",
+      "pages": {
+        "Critical Hit Deck #34": {
+          "name": "クリティカルヒットデッキ #34",
+          "text": "<section class=\"critical-deck\"><h1>よろめかせる一打</h1><blockquote><p><strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p></blockquote><p><code>殴打</code></p><h1>心臓への一射</h1><blockquote><p>3倍のダメージ。<strong>クリティカル効果：</strong>対象は@Damage[1d4[bleed]]ダメージを受ける。</p></blockquote><p><code>刺突</code></p><h1>脚へのなぎ払い</h1><blockquote><p>対象は@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p></blockquote><p><code>斬撃</code></p><h1>恐ろしい見せ物</h1><blockquote><p>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態となる。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #7": {
+      "name": "クリティカルヒットデッキ #7",
+      "pages": {
+        "Critical Hit Deck #7": {
+          "name": "クリティカルヒットデッキ #7",
+          "text": "<section class=\"critical-deck\">\n<h1>頭に響く一打</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となり、不調状態でなくなるまで@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>串刺し</h1>\n<blockquote>\n<p>3倍のダメージ。<strong>クリティカル効果：</strong>対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>勢い</h1>\n<blockquote>\n<p>あなたはあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.HLBhINtyRcHk6d7h]{攻撃ロールに+2の状況ボーナス}を得る。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>石化</h1>\n<blockquote>\n<p>対象は10分の間、@UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{石化}状態となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #22": {
+      "name": "クリティカルファンブルデッキ #22",
+      "pages": {
+        "Critical Fumble Deck #22": {
+          "name": "クリティカルファンブルデッキ #22",
+          "text": "<section class=\"fumble-deck\"><h1>隙だらけ</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.other-effects.Item.y1GwyXv7iOf8DhBg]{あなたの次のターンの終了時まで無防備状態}となる。</p></blockquote><p><code>近接</code></p><h1>ひび割れ</h1><blockquote><p>あなたが使用している遠隔武器（矢弾ではない）は、硬度を無視して@Damage[ 1d6]ダメージを受ける。</p></blockquote><p><code>遠隔</code></p><h1>拳と顔のご対面</h1><blockquote><p>あなたは、その攻撃であなた自身にクリティカルヒットを与える。</p></blockquote><p><code>素手</code></p><h1>距離の裂け目</h1><blockquote><p>あなたは、あなたの呪文の対象に隣接する最も近いスペースへテレポートする。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #23": {
+      "name": "クリティカルヒットデッキ #23",
+      "pages": {
+        "Critical Hit Deck #23": {
+          "name": "クリティカルヒットデッキ #23",
+          "text": "<section class=\"critical-deck\"><h1>圧倒的な粉砕</h1><blockquote><p>3倍のダメージ。</p></blockquote><p><code>殴打</code></p><h1>動脈をかすめた</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@Damage[2d6[bleed]]ダメージを受ける。</p></blockquote><p><code>刺突</code></p><h1>頭文字を刻む</h1><blockquote><p>通常のダメージ。対象は屈辱のあまり、あなたを攻撃すること以外何もできなくなる。対象は自身の各ターンの終了時に、この効果を終了させるために@Check[will]を試みることができる。</p></blockquote><p><code>斬撃</code></p><h1>気の散り</h1><blockquote><p>対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #34": {
+      "name": "クリティカルファンブルデッキ #34",
+      "pages": {
+        "Critical Fumble Deck #34": {
+          "name": "クリティカルファンブルデッキ #34",
+          "text": "<section class=\"fumble-deck\">\n<h1>武器のもつれ</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、この武器を使用して攻撃することができない。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>見事な空振り</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>骨の打撲</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}状態となるか、あなたの負傷の値が1増加する。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>相手を大きくしてしまった</h1>\n<blockquote>\n<p>対象は、2レベルの@UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]{エンラージ}の呪文の効果によって大きくなる。@UUID[Compendium.pf2e.spell-effects.Item.sPCWrhUHqlbGhYSD]{呪文効果：エンラージ}</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #37": {
+      "name": "クリティカルファンブルデッキ #37",
+      "pages": {
+        "Critical Fumble Deck #37": {
+          "name": "クリティカルファンブルデッキ #37",
+          "text": "<section class=\"fumble-deck\">\n<h1>与えるほうがよい</h1>\n<blockquote>\n<p>あなたは対象の代わりに、あなた自身に攻撃を命中させる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>武器の不具合</h1>\n<blockquote>\n<p>その攻撃が射撃武器を使用した場合、武器のどこかが故障し、あなたは修理するために2回の@UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{〈扱う〉}アクションを費やす必要がある。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>くしゃみ</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>呪文のほとばしり</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #3": {
+      "name": "クリティカルファンブルデッキ #3",
+      "pages": {
+        "Critical Fumble Deck #3": {
+          "name": "クリティカルファンブルデッキ #3",
+          "text": "<section class=\"fumble-deck\"><h1>悪い転び方</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となり、あなたの次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p></blockquote><p><code>近接</code></p><h1>無理な一射</h1><blockquote><p>あなたは治癒されるまで、@UUID[Compendium.pf2e.other-effects.Item.NU5wAbJLZO6T86eB]{あなたの陸上移動速度に-10フィートの状況ペナルティ}を受け、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となる。</p></blockquote><p><code>遠隔</code></p><h1>ひどい突き指</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となる。</p></blockquote><p><code>素手</code></p><h1>爆発する頭蓋骨</h1><blockquote><p>あなたは@Check[fortitude]セーヴを試みなければならない。成功した場合、あなたは@Damage[3d6[mental]]ダメージを受ける。<strong>失敗した場合、あなたの頭は爆発し、あなたは死亡する。</strong></p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #40": {
+      "name": "クリティカルファンブルデッキ #40",
+      "pages": {
+        "Critical Fumble Deck #40": {
+          "name": "クリティカルファンブルデッキ #40",
+          "text": "<section class=\"fumble-deck\"><h1>忍び寄るためらい</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.other-effects.Item.y1GwyXv7iOf8DhBg]{あなたの次のターンの終了時まで無防備状態}となる。</p></blockquote><p><code>近接</code></p><h1>自信のなさ</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.other-effects.Item.fqk0ESqJACXqz21k]{あなたがクリティカルヒットを出すまで、攻撃ロールに-1の状況ペナルティ}を受ける。</p></blockquote><p><code>遠隔</code></p><h1>大いなる咆哮</h1><blockquote><p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失}状態となる。</p></blockquote><p><code>素手</code></p><h1>エラー！</h1><blockquote><p>あなたは、その呪文の通常のダメージを、対象の代わりにあなた自身に与える。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #3": {
+      "name": "クリティカルヒットデッキ #3",
+      "pages": {
+        "Critical Hit Deck #3": {
+          "name": "クリティカルヒットデッキ #3",
+          "text": "<section class=\"critical-deck\">\n<h1>思わぬ隙</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>あなたは、対象に対して攻撃アクションを使用するために、あなたのターンの終了時までに使用できる1アクションを得る。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>舌の刺し傷</h1>\n<blockquote>\n<p>治癒されるまで、対象は、音声要素を持つ呪文を発動するために@Check[flat|dc:5]に成功しなければならない。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>額からあごまで</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、《知覚》と遠隔攻撃ロールに-2のステータスペナルティを受ける。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>嗅覚の過負荷</h1>\n<blockquote>\n<p>対象は治癒されるまで、匂いの感覚と、あらゆる嗅覚のアビリティまたはその他の匂いによる感覚を失う。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #50": {
+      "name": "クリティカルヒットデッキ #50",
+      "pages": {
+        "Critical Hit Deck #50": {
+          "name": "クリティカルヒットデッキ #50",
+          "text": "<section class=\"critical-deck\">\n<h1>疲れさせる一打</h1>\n<blockquote>\n<p>対象は@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>脚の傷</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.other-effects.Item.HTwG0F0LDu5ihBUm]{陸上移動速度に-5フィートのステータスペナルティ}を受ける。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>ぐるりと一回転</h1>\n<blockquote>\n<p>対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>時間の渦</h1>\n<blockquote>\n<p>これが呪文である場合、通常のダメージを与え、対象は消え去り、[[/r 1d4#rounds]]{1d4ラウンド}後に再び現れる。対象はアクションを使用できず、対象が受けている、持続時間を持つ効果は、対象が消えている間は経過しない。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #50": {
+      "name": "クリティカルファンブルデッキ #50",
+      "pages": {
+        "Critical Fumble Deck #50": {
+          "name": "クリティカルファンブルデッキ #50",
+          "text": "<section class=\"fumble-deck\"><h1>折れた柄</h1><blockquote><p>あなたの武器の現在のヒットポイントは、その破損値まで減少する。すでに破損状態である場合、武器は硬度を無視して@Damage[3d6]ダメージを受ける。あなたの武器がリーチ武器である場合、その武器はリーチを失う。</p></blockquote><p><code>近接</code></p><h1>手先が不器用</h1><blockquote><p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となる。</p></blockquote><p><code>遠隔</code></p><h1>空振り</h1><blockquote><p>あなたは対象の代わりに、あなた自身に攻撃を命中させる。</p></blockquote><p><code>素手</code></p><h1>消耗させる魔法</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗}状態となる。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #37": {
+      "name": "クリティカルヒットデッキ #37",
+      "pages": {
+        "Critical Hit Deck #37": {
+          "name": "クリティカルヒットデッキ #37",
+          "text": "<section class=\"critical-deck\"><h1>脳震盪</h1><blockquote><p>通常のダメージ。対象は1分間@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となり、治癒されるまで@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p></blockquote><p><code>殴打</code></p><h1>感染</h1><blockquote><p>対象は@Check[fortitude]に成功しなければ、フィルス・フィーバー（Pathfinder Bestiary 258ページ）に感染する。</p></blockquote><p><code>刺突</code></p><h1>皮剥ぎ</h1><blockquote><p>通常のダメージ。対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となる。</p></blockquote><p><code>斬撃</code></p><h1>コローシヴ</h1><blockquote><p>これが酸のボムまたは呪文である場合、対象は3倍のダメージと@Damage[1d6[persistent,acid]]ダメージを受ける。その他のボムまたは呪文は2倍のダメージを与える。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #2": {
+      "name": "クリティカルヒットデッキ #2",
+      "pages": {
+        "Critical Hit Deck #2": {
+          "name": "クリティカルヒットデッキ #2",
+          "text": "<section class=\"critical-deck\">\n<h1>ここはどこだ？</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>思わぬ隙</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>あなたは、対象に対して攻撃アクションを使用するために、あなたのターンの終了時までに使用できる1アクションを得る。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>失われた耳</h1>\n<blockquote>\n<p>通常のダメージ。対象は治癒されるまで、《知覚》判定と、《威圧》を除く魅力に基づく判定に、-2の状況ペナルティを受ける。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>心の曇り</h1>\n<blockquote>\n<p>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #30": {
+      "name": "クリティカルファンブルデッキ #30",
+      "pages": {
+        "Critical Fumble Deck #30": {
+          "name": "クリティカルファンブルデッキ #30",
+          "text": "<section class=\"fumble-deck\">\n<h1>重大な計算違い</h1>\n<blockquote>\n<p>あなたは、その攻撃であなた自身にクリティカルヒットを与える。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>ラバのような反動</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>隙が見つからない</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、この攻撃を使用できない。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>何も思い浮かばない</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #39": {
+      "name": "クリティカルヒットデッキ #39",
+      "pages": {
+        "Critical Hit Deck #39": {
+          "name": "クリティカルヒットデッキ #39",
+          "text": "<section class=\"critical-deck\">\n<h1>魂を砕く一打</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅}状態となり、破滅状態である限り@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>ノックバック</h1>\n<blockquote>\n<p>対象は10フィート押しやられる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>鎧の損傷</h1>\n<blockquote>\n<p>対象の鎧もそのダメージを受ける（鎧の硬度を通常どおり適用する）。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>消耗させる一撃</h1>\n<blockquote>\n<p>対象は、GMが決定する、準備した無作為な呪文1つまたは呪文スロット1つを失う。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #49": {
+      "name": "クリティカルファンブルデッキ #49",
+      "pages": {
+        "Critical Fumble Deck #49": {
+          "name": "クリティカルファンブルデッキ #49",
+          "text": "<section class=\"fumble-deck\">\n<h1>尖ったほうを向こうへ</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}状態となるか、あなたの負傷の値が1増加する。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>視野狭窄</h1>\n<blockquote>\n<p>あなたは3ラウンドの間、@UUID[Compendium.pf2e.other-effects.Item.IUvO6CatanKAgmNr]{攻撃ロールに+1の状況ボーナス}を得るが、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>頭から突っ込め！</h1>\n<blockquote>\n<p>あなたは、目を覚ますか、あなたの次のターンが終了するまで、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>荒ぶる魔法</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.rollable-tables.RollTable.uYDzWM5ji52r4mSD]{ロッド・オブ・ワンダー}の表で2回ロールする。あなたはそれらの効果の対象となる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #17": {
+      "name": "クリティカルファンブルデッキ #17",
+      "pages": {
+        "Critical Fumble Deck #17": {
+          "name": "クリティカルファンブルデッキ #17",
+          "text": "<section class=\"fumble-deck\"><h1>肉離れ</h1><blockquote><p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となる。</p></blockquote><p><code>近接</code></p><h1>ぎこちない攻撃</h1><blockquote><p>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p></blockquote><p><code>遠隔</code></p><h1>舌を噛んだ！</h1><blockquote><p>あなたは@Localize[PF2E.PersistentDamage.Bleed1.success]を受ける。</p></blockquote><p><code>素手</code></p><h1>自然発火</h1><blockquote><p>あなたは@Damage[2d6[fire]]ダメージを受ける。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #18": {
+      "name": "クリティカルファンブルデッキ #18",
+      "pages": {
+        "Critical Fumble Deck #18": {
+          "name": "クリティカルファンブルデッキ #18",
+          "text": "<section class=\"fumble-deck\">\n<h1>伸ばしすぎ</h1>\n<blockquote>\n<p>あなたは、移動アクションを使用したかのようにリアクションを誘発する。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>痛む背中</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>胃のむかつき</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>クリティカルな反動</h1>\n<blockquote>\n<p>あなたは対象の代わりに、あなた自身にクリティカルヒットを与える。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #12": {
+      "name": "クリティカルファンブルデッキ #12",
+      "pages": {
+        "Critical Fumble Deck #12": {
+          "name": "クリティカルファンブルデッキ #12",
+          "text": "<section class=\"fumble-deck\">\n<h1>考え直し</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>変化をつけろ</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、遠隔攻撃を行うことができない。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>ささくれ</h1>\n<blockquote>\n<p>あなたが爪または拳で攻撃した場合、あなたは、あなたの次のターンの終了時まで、その攻撃を使用できない。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>魔法の真空</h1>\n<blockquote>\n<p>あなたに影響を及ぼしているすべての有益な呪文の効果は、即座に終了する。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #43": {
+      "name": "クリティカルファンブルデッキ #43",
+      "pages": {
+        "Critical Fumble Deck #43": {
+          "name": "クリティカルファンブルデッキ #43",
+          "text": "<section class=\"fumble-deck\"><h1>盾の衝突</h1><blockquote><p>あなたは、その攻撃の通常のダメージを、硬度を適用してあなたの盾に与える。</p></blockquote><p><code>近接</code></p><h1>持てる力のすべて</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p></blockquote><p><code>遠隔</code></p><h1>角の硬い敵</h1><blockquote><p>あなたは@Damage[2d6[piercing]]ダメージまたは@Damage[2d6[slashing]]ダメージ（GMが決定する）を受ける。</p></blockquote><p><code>素手</code></p><h1>相手を頑丈にしてしまった</h1><blockquote><p>対象は、自身の次のターンの開始時まで、@UUID[Compendium.pf2e.other-effects.Item.WqgtMWgM9nUjwQiI]{Resistance 5 to all damage}を得る。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #25": {
+      "name": "クリティカルファンブルデッキ #25",
+      "pages": {
+        "Critical Fumble Deck #25": {
+          "name": "クリティカルファンブルデッキ #25",
+          "text": "<section class=\"fumble-deck\"><h1>回転する一振り</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p></blockquote><p><code>近接</code></p><h1>かすり傷</h1><blockquote><p>あなたは@Localize[PF2E.PersistentDamage.Bleed1.success]を受ける。</p></blockquote><p><code>遠隔</code></p><h1>こんがらがった</h1><blockquote><p>あなたは、2回の@UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{〈扱う〉}アクションを費やして自由になるまで@UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{過重}状態となる。</p></blockquote><p><code>素手</code></p><h1>見習いの動き</h1><blockquote><p>その攻撃ロールを再ロールし、対象に最も近いクリーチャー（あなた自身を除く）を対象とする。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #26": {
+      "name": "クリティカルヒットデッキ #26",
+      "pages": {
+        "Critical Hit Deck #26": {
+          "name": "クリティカルヒットデッキ #26",
+          "text": "<section class=\"critical-deck\"><h1>つぶれた腸</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}状態となり、負傷状態でなくなるまで@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となる。</p></blockquote><p><code>殴打</code></p><h1>骨に食い込む</h1><blockquote><p><strong>クリティカル効果：</strong>対象は@Damage[1d6[bleed]]ダメージを受ける。</p></blockquote><p><code>刺突</code></p><h1>切断された脊椎</h1><blockquote><p><strong>クリティカル効果：</strong>対象は@Check[fortitude]に成功しなければ、治癒されるまで@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。</p></blockquote><p><code>斬撃</code></p><h1>精神力の氾濫</h1><blockquote><p>対象は@Damage[1d8[mental]]ダメージを受ける。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #44": {
+      "name": "クリティカルヒットデッキ #44",
+      "pages": {
+        "Critical Hit Deck #44": {
+          "name": "クリティカルヒットデッキ #44",
+          "text": "<section class=\"critical-deck\"><h1>ノックバック</h1><blockquote><p><strong>クリティカル効果：</strong>対象は[[/r 1d4*5#feet]]フィート押しやられる。</p></blockquote><p><code>殴打</code></p><h1>深い痛み</h1><blockquote><p><strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p></blockquote><p><code>刺突</code></p><h1>腹への切り傷</h1><blockquote><p>対象は@Damage[1d4[bleed]]ダメージを受け、対象がスワロー・ホールで呑み込んだすべてのクリーチャーは即座に解放される。</p></blockquote><p><code>斬撃</code></p><h1>激しい飛散</h1><blockquote><p>対象は通常のダメージを受け、対象に隣接するすべてのクリーチャーは、同じ種別の半分のダメージを受ける。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #11": {
+      "name": "クリティカルヒットデッキ #11",
+      "pages": {
+        "Critical Hit Deck #11": {
+          "name": "クリティカルヒットデッキ #11",
+          "text": "<section class=\"critical-deck\"><h1>折れた鼻</h1><blockquote><p>対象は@Damage[1d4[bleed]]ダメージを受ける。</p></blockquote><p><code>殴打</code></p><h1>二連続</h1><blockquote><p><strong>クリティカル効果：</strong>元の対象に隣接する追加の対象1体に、通常のダメージを与える。</p></blockquote><p><code>刺突</code></p><h1>武器への一撃</h1><blockquote><p><strong>クリティカル効果：</strong>対象の武器1つに通常のダメージを与える（硬度を通常どおり適用する）。</p></blockquote><p><code>斬撃</code></p><h1>神経の損傷</h1><blockquote><p>通常のダメージ。対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #14": {
+      "name": "クリティカルファンブルデッキ #14",
+      "pages": {
+        "Critical Fumble Deck #14": {
+          "name": "クリティカルファンブルデッキ #14",
+          "text": "<section class=\"fumble-deck\"><h1>刃こぼれ</h1><blockquote><p>あなたの武器は、硬度を無視して@Damage[1d6]ダメージを受ける。</p></blockquote><p><code>近接</code></p><h1>切れ目の入った指</h1><blockquote><p>あなたは@Damage[1d4[bleed]]ダメージを受ける。</p></blockquote><p><code>遠隔</code></p><h1>壁を殴る</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p></blockquote><p><code>素手</code></p><h1>電気の逆流</h1><blockquote><p>あなたは@Damage[2d6[electricity]]ダメージを受ける。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #13": {
+      "name": "クリティカルファンブルデッキ #13",
+      "pages": {
+        "Critical Fumble Deck #13": {
+          "name": "クリティカルファンブルデッキ #13",
+          "text": "<section class=\"fumble-deck\">\n<h1>つるつる滑る指</h1>\n<blockquote>\n<p>あなたは、攻撃に使用した武器を落とす。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>切れた弦</h1>\n<blockquote>\n<p>その攻撃が弓グループの武器を使用した場合、弦が切れ、修理するには3回の〈扱う〉アクションが必要になる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>裂けた筋肉</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>魔法疲れ</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、いかなる呪文も発動できない。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #5": {
+      "name": "クリティカルヒットデッキ #5",
+      "pages": {
+        "Critical Hit Deck #5": {
+          "name": "クリティカルヒットデッキ #5",
+          "text": "<section class=\"critical-deck\">\n<h1>弱々しい受け</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は、GMが決定する、構えている武器1つを落とす。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>肩の傷</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態かつ@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱}状態となる。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>膝裏の腱</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。また、対象は治癒されるまで@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>魔法からの遮断</h1>\n<blockquote>\n<p>通常のダメージ。対象は[[/r 1d4#rounds]]{1d4ラウンド}の間、呪文を発動することも、魔法のアイテムを起動することもできない。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #29": {
+      "name": "クリティカルファンブルデッキ #29",
+      "pages": {
+        "Critical Fumble Deck #29": {
+          "name": "クリティカルファンブルデッキ #29",
+          "text": "<section class=\"fumble-deck\">\n<h1>息を整える</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>違う武器</h1>\n<blockquote>\n<p>あなたが投擲攻撃を行った場合、あなたは代わりに、あなたの装備から物体1つ（GMが無作為に決定する）を投げる。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>近づきすぎた</h1>\n<blockquote>\n<p>この攻撃は、あなたの敵に、リアクションとしての@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{〈組み付き〉}または@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{掴み}を与え、それを誘発する。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>相手を強くしてしまった</h1>\n<blockquote>\n<p>対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.lTwF7aCtQ6napqYu]{攻撃ロールに+2のステータスボーナス}を得る。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #46": {
+      "name": "クリティカルヒットデッキ #46",
+      "pages": {
+        "Critical Hit Deck #46": {
+          "name": "クリティカルヒットデッキ #46",
+          "text": "<section class=\"critical-deck\">\n<h1>折れたすね</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となり、@UUID[Compendium.pf2e.other-effects.Item.zDV1wo2ytNTbyTB0]{あなたの陸上移動速度に-10フィートのステータスペナルティ}を受ける。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>完璧な一撃</h1>\n<blockquote>\n<p>3倍のダメージ。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>力を奪う斬撃</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>光の爆発</h1>\n<blockquote>\n<p>対象は自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #16": {
+      "name": "クリティカルヒットデッキ #16",
+      "pages": {
+        "Critical Hit Deck #16": {
+          "name": "クリティカルヒットデッキ #16",
+          "text": "<section class=\"critical-deck\">\n<h1>一石二鳥</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>元の対象に隣接する対象1体に、通常のダメージを与える。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>縫い留められた腕</h1>\n<blockquote>\n<p>弓のクリティカル・スペシャライゼーション効果と同様。さらに、対象は自由になるまで、自身の腕の1つを使用できない。近接武器を使用している場合、この効果を得るには、あなたはそれを落とさなければならない。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>切れた革紐</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象の鎧判定ペナルティは、鎧が〈修理〉されるまで（DC15）2倍になる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>感電</h1>\n<blockquote>\n<p>これが電撃の呪文またはボムである場合、対象は2倍のダメージを受け、自身の次のターンの開始時に通常のダメージを受ける。その他のボムまたは呪文は2倍のダメージを与える。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #10": {
+      "name": "クリティカルファンブルデッキ #10",
+      "pages": {
+        "Critical Fumble Deck #10": {
+          "name": "クリティカルファンブルデッキ #10",
+          "text": "<section class=\"fumble-deck\"><h1>体勢の崩れ</h1><blockquote><p>あなたはあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.5gX3PZztMecmWxX9]{攻撃ロールに-2の状況ペナルティ}を受ける。</p></blockquote><p><code>近接</code></p><h1>同士討ち</h1><blockquote><p>あなたは、対象に最も近い味方に攻撃を命中させる。</p></blockquote><p><code>遠隔</code></p><h1>何かが壊れた</h1><blockquote><p>あなたは@Damage[1d4[bludgeoning]]ダメージを受け、治癒されるまでこの攻撃を使用できない。</p></blockquote><p><code>素手</code></p><h1>力の流出</h1><blockquote><p>あなたは、準備した呪文1つまたは呪文スロット1つ（GMが無作為に決定する）を失う。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #35": {
+      "name": "クリティカルファンブルデッキ #35",
+      "pages": {
+        "Critical Fumble Deck #35": {
+          "name": "クリティカルファンブルデッキ #35",
+          "text": "<section class=\"fumble-deck\">\n<h1>ゴツン！</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>足を撃った</h1>\n<blockquote>\n<p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となり、@UUID[Compendium.pf2e.other-effects.Item.RcMZr0wSjrir1AnS]{あなたの陸上移動速度に-5フィートの状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>力みすぎ</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>副作用</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。また、あなたは治癒されるまで@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #22": {
+      "name": "クリティカルヒットデッキ #22",
+      "pages": {
+        "Critical Hit Deck #22": {
+          "name": "クリティカルヒットデッキ #22",
+          "text": "<section class=\"critical-deck\">\n<h1>骨砕き</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象は、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となって@UUID[Compendium.pf2e.other-effects.Item.zDV1wo2ytNTbyTB0]{あなたの陸上移動速度に-10フィートのステータスペナルティ}を受けるか、@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない}状態となって自身の腕の1つを使用できなくなる（あなたが選択する）。どちらの効果も治癒されるまで持続する。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>穴の開いた肺</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は魔法による治癒を受けるまで窒息する。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>ただただ痛い</h1>\n<blockquote>\n<p>3倍のダメージ。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>催眠の繋がり</h1>\n<blockquote>\n<p>これが呪文である場合、対象は通常のダメージを受け、自身の次のターンの終了時まで、あなたによって@UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{支配}状態となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #2": {
+      "name": "クリティカルファンブルデッキ #2",
+      "pages": {
+        "Critical Fumble Deck #2": {
+          "name": "クリティカルファンブルデッキ #2",
+          "text": "<section class=\"fumble-deck\"><h1>逆の端</h1><blockquote><p>あなたが斬撃武器を使用している場合、あなたは@Damage[1d6[slashing]]ダメージと1の継続出血ダメージを受ける。</p></blockquote><p><code>近接</code></p><h1>幻の風</h1><blockquote><p>あなたはあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.wVGSlZEGxsg1s8AZ]{遠隔攻撃に-2の状況ペナルティ}を受ける。</p></blockquote><p><code>遠隔</code></p><h1>考えすぎ</h1><blockquote><p>あなたの対象は、あなたの次のターンの終了時まで、あなたが対象に対して行う攻撃に対して@UUID[Compendium.pf2e.other-effects.Item.QGTMOcJ1Dq5bk0GG]{ACに+2の状況ボーナス}を得る。</p></blockquote><p><code>素手</code></p><h1>出力低下</h1><blockquote><p>あなたは治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #31": {
+      "name": "クリティカルヒットデッキ #31",
+      "pages": {
+        "Critical Hit Deck #31": {
+          "name": "クリティカルヒットデッキ #31",
+          "text": "<section class=\"critical-deck\">\n<h1>頭がぼうっとする一打</h1>\n<blockquote>\n<p>対象は@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>貫かれた頬</h1>\n<blockquote>\n<p>治癒されるまで、対象は、音声要素を持つ呪文を発動するために@Check[flat|dc:5]に成功しなければならない。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>目を横切る傷</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>減速</h1>\n<blockquote>\n<p>対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #33": {
+      "name": "クリティカルヒットデッキ #33",
+      "pages": {
+        "Critical Hit Deck #33": {
+          "name": "クリティカルヒットデッキ #33",
+          "text": "<section class=\"critical-deck\"><h1>折れた肋骨</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p></blockquote><p><code>殴打</code></p><h1>脊椎への一撃</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調}状態となる。</p></blockquote><p><code>刺突</code></p><h1>神経切断</h1><blockquote><p><strong>クリティカル効果：</strong>対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p></blockquote><p><code>斬撃</code></p><h1>力強い爆発</h1><blockquote><p>そのボムまたは呪文は、追加の@Damage[1d8[force]]ダメージを与える。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #53": {
+      "name": "クリティカルヒットデッキ #53",
+      "pages": {
+        "Critical Hit Deck #53": {
+          "name": "クリティカルヒットデッキ #53",
+          "text": "<section class=\"critical-deck\"><h1>回し打ち</h1><blockquote><p><strong>クリティカル効果：</strong>あなたは、元の攻撃と同じ攻撃修正値を使用して、元の対象に隣接する敵1体に対して追加の攻撃を1回行う。</p></blockquote><p><code>殴打</code></p><h1>ぎざぎざの傷</h1><blockquote><p>対象は@Damage[1d6[bleed]]ダメージを受ける。</p></blockquote><p><code>刺突</code></p><h1>遅れて効く傷</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は、自身の次の2ターンの終了時に、同じ量のダメージを受ける。</p></blockquote><p><code>斬撃</code></p><h1>衝撃の爆発</h1><blockquote><p>対象は最大10フィート押しやられ、@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #15": {
+      "name": "クリティカルファンブルデッキ #15",
+      "pages": {
+        "Critical Fumble Deck #15": {
+          "name": "クリティカルファンブルデッキ #15",
+          "text": "<section class=\"fumble-deck\"><h1>壊れた武器</h1><blockquote><p>あなたの武器の現在のヒットポイントは、その破損値まで減少する。すでに@UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{破損}状態である場合、武器は硬度を無視して@Damage[3d6]ダメージを受ける。</p></blockquote><p><code>近接</code></p><h1>私の脾臓が！</h1><blockquote><p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}状態となるか、あなたの負傷の値が1増加する。</p></blockquote><p><code>遠隔</code></p><h1>いらだち</h1><blockquote><p>あなたはあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.5gX3PZztMecmWxX9]{攻撃ロールに-2の状況ペナルティ}を受ける。</p></blockquote><p><code>素手</code></p><h1>獣の裂け目</h1><blockquote><p>あなたの呪文は、同じランクの@UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu]{サモン・アニマル}の呪文になる。その動物はあなたを攻撃する。</p></blockquote><p><code>呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Hit Deck #30": {
+      "name": "クリティカルヒットデッキ #30",
+      "pages": {
+        "Critical Hit Deck #30": {
+          "name": "クリティカルヒットデッキ #30",
+          "text": "<section class=\"critical-deck\">\n<h1>おつむへの一撃</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>対象は治癒されるまで、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁}状態となる。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>きれいに貫通</h1>\n<blockquote>\n<p>3倍のダメージ。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>隙だらけ</h1>\n<blockquote>\n<p>対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>溜め込む者の怒り</h1>\n<blockquote>\n<p>ドラゴンには3倍のダメージ。その他のすべてのクリーチャーには2倍のダメージ。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #13": {
+      "name": "クリティカルヒットデッキ #13",
+      "pages": {
+        "Critical Hit Deck #13": {
+          "name": "クリティカルヒットデッキ #13",
+          "text": "<section class=\"critical-deck\"><h1>崩れ落ちる一打</h1><blockquote><p>対象は@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p></blockquote><p><code>殴打</code></p><h1>貫かれた</h1><blockquote><p>対象は自身の次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p></blockquote><p><code>刺突</code></p><h1>喉への切り傷</h1><blockquote><p>通常のダメージ。<strong>クリティカル効果：</strong>対象は@Damage[1d8[bleed]]ダメージを受ける。この出血ダメージを受けている間、対象は話すことも、音声要素を持つ呪文を発動することも、呼吸することもできない。</p></blockquote><p><code>斬撃</code></p><h1>生命の吸血</h1><blockquote><p>これが呪文である場合、対象は@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅}状態となり、あなたは[[/r 1d8]]ヒットポイントを回復する。</p></blockquote><p><code>ボムまたは呪文</code></p></section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #31": {
+      "name": "クリティカルファンブルデッキ #31",
+      "pages": {
+        "Critical Fumble Deck #31": {
+          "name": "クリティカルファンブルデッキ #31",
+          "text": "<section class=\"fumble-deck\">\n<h1>刺さって抜けない</h1>\n<blockquote>\n<p>あなたの武器は、近くの表面またはアイテムに食い込む。それを引き抜くには、あなたは@UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{〈扱う〉}アクションとして行う@Check[athletics|dc:20|name:Unlodge Weapon]判定に成功しなければならない。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>射手の肘</h1>\n<blockquote>\n<p>あなたは治癒されるまで、遠隔攻撃に-2の状況ペナルティを受ける。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>体勢の崩れ</h1>\n<blockquote>\n<p>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ}状態となる。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>呪文の盾</h1>\n<blockquote>\n<p>対象は@UUID[Compendium.pf2e.other-effects.Item.PaS2kwv4vueI4PC7]{1分間、呪文に対するセーヴィング・スローに+2のステータスボーナス}を得る。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #49": {
+      "name": "クリティカルヒットデッキ #49",
+      "pages": {
+        "Critical Hit Deck #49": {
+          "name": "クリティカルヒットデッキ #49",
+          "text": "<section class=\"critical-deck\">\n<h1>手堅い一打</h1>\n<blockquote>\n<p>3倍のダメージ。</p>\n</blockquote>\n<p><code>殴打</code></p>\n<h1>しつこい傷</h1>\n<blockquote>\n<p>通常のダメージ。<strong>クリティカル効果：</strong>対象は、少なくとも8時間休息するまで、このダメージを治癒できない。</p>\n</blockquote>\n<p><code>刺突</code></p>\n<h1>受けの一撃</h1>\n<blockquote>\n<p><strong>クリティカル効果：</strong>あなたは、あなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.QGTMOcJ1Dq5bk0GG]{ACに+2の状況ボーナス}を得る。</p>\n</blockquote>\n<p><code>斬撃</code></p>\n<h1>位相のずれ</h1>\n<blockquote>\n<p>対象は、あなたの次のターンの終了時まで、非実体（Pathfinder Bestiary 346ページ）となる。</p>\n</blockquote>\n<p><code>ボムまたは呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #42": {
+      "name": "クリティカルファンブルデッキ #42",
+      "pages": {
+        "Critical Fumble Deck #42": {
+          "name": "クリティカルファンブルデッキ #42",
+          "text": "<section class=\"fumble-deck\">\n<h1>息が上がった</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲労}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>まずい並び方</h1>\n<blockquote>\n<p>あなたはあなたの次のターンの終了時まで、@UUID[Compendium.pf2e.other-effects.Item.UZabiyynJWuUblMk]{この武器による攻撃ロールに-2の状況ペナルティ}を受ける。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>拳を噛まれた</h1>\n<blockquote>\n<p>対象はあなたに顎のダメージを与える。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>割の悪い取引</h1>\n<blockquote>\n<p>あなたは攻撃を命中させるが、準備した呪文1つ、または使用可能な最も高いランクの呪文スロット1つを失う（呪文はあなたが選択する）。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #48": {
+      "name": "クリティカルファンブルデッキ #48",
+      "pages": {
+        "Critical Fumble Deck #48": {
+          "name": "クリティカルファンブルデッキ #48",
+          "text": "<section class=\"fumble-deck\">\n<h1>壊滅的な失敗</h1>\n<blockquote>\n<p>あなたは、目を覚ますか、あなたの次のターンが終了するまで、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる。</p>\n</blockquote>\n<p><code>近接</code></p>\n<h1>投げすぎ</h1>\n<blockquote>\n<p>その攻撃が投擲武器を使用した場合、武器は無作為な方向（GMが決定する）へ、その射程単位の3倍の距離を飛んでいく。</p>\n</blockquote>\n<p><code>遠隔</code></p>\n<h1>いじるんじゃない</h1>\n<blockquote>\n<p>あなたは@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{負傷}状態となるか、あなたの負傷の値が1増加する。</p>\n</blockquote>\n<p><code>素手</code></p>\n<h1>魔法の叩きのめし</h1>\n<blockquote>\n<p>あなたは、あなたの次のセーヴィング・スローに自動的に失敗する（ただし、クリティカル失敗はしない）。</p>\n</blockquote>\n<p><code>呪文</code></p>\n</section>"
+        }
+      }
+    }
+  }
+}

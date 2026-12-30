@@ -1,0 +1,330 @@
+{
+  "label": "キャンペーンの効果",
+  "mapping": {
+    "description": "system.description.value",
+    "gm": "system.description.gm",
+    "name": "name",
+    "rules": {
+      "path": "system.rules",
+      "converter": "translateRules"
+    }
+  },
+  "folders": {},
+  "entries": {
+    "Effect: Combat Mentor": {
+      "name": "効果：コンバット・メンター",
+      "description": "<p>コンバット・メンターによって付与される。</p>\n<p>攻撃ロールと呪文攻撃ロールに対するあなたのレベルバンプの修正値は2に増加する。</p>"
+    },
+    "Effect: Bickering Family": {
+      "name": "効果：ビッカリング・ファミリー",
+      "description": "<p>あなたはセーヴィング・スローに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Xenia Spirit Grand Feast": {
+      "name": "効果：ゼニア・スピリット・グランド・フィースト",
+      "description": "<p>ゼニア・スピリットは、自身の攻撃、AC、DC、《知覚》、スキルの修正値に-2のペナルティを受ける。</p>"
+    },
+    "Aura: Righteous Call": {
+      "name": "オーラ：ライチャス・コール",
+      "description": "<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.EbF9U21iMu0JkTzG]{ライチャス・コール}によって付与される。</p>\n<p>あなたの味方が、あなたから30フィート以内にいる間に行う〈ストライク〉は、ホーリーのトレイトを得る。</p>"
+    },
+    "Effect: Improved reflexes": {
+      "name": "効果：反応の向上",
+      "description": "<p>反応が向上し、8時間の間、反応セーヴに+1のアイテムボーナスを与える</p>"
+    },
+    "Effect: Heroic Inspiration": {
+      "name": "効果：ヒロイック・インスピレーション",
+      "description": "<p>ヒロイック・インスピレーションによって付与される。</p>\n<p>あなたは、この効果の発生源となった者が成功したものと同じ種類の判定に、+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Call Upon the Ancients": {
+      "name": "効果：コール・アポン・ジ・エンシェンツ",
+      "description": "<p>あなたは、ツリーレイザーが与えるすべてのダメージへの耐性5を得る。</p>"
+    },
+    "Effect: Azata's Grace": {
+      "name": "効果：アザータズ・グレース",
+      "description": "<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.p4CE62CG9S9RpU5F]{アザータズ・グレース}によって付与される。</p>\n<p>あなたは追加の50ヒットポイントを得て、あなたの最大ヒットポイントと現在のヒットポイントの両方が増加する。また、あなたはレリックのギフトであるライチャス・コールの効果を得る。</p>"
+    },
+    "Resonant Reflection: Reflection of Water": {
+      "name": "レゾナント・リフレクション：リフレクション・オブ・ウォーター",
+      "description": "<p>あなたの身体は水の精髄で満たされ、水の存在に適応する。あなたは10フィートの水泳移動速度を得て、水中で呼吸できる。さらに、あなたはこの親和性を集中させて、追加の効果を得ることもできる。</p>\n<hr />\n<p><strong>起動</strong> <span class=\"action-glyph\">2</span> 想像</p>\n<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> あなたは@UUID[Compendium.pf2e.spells-srd.Item.zfn5RqAdF63neqpP]{コントロール・ウォーター}を5ランクのディバイン生得呪文として発動する。あなたが操る水の範囲は、あなたのレベルが10レベルを2レベル超えるごとに、長さと幅が10フィートずつ増加する。</p>"
+    },
+    "Effect: Rugged Mentor": {
+      "name": "効果：ラギッド・メンター",
+      "description": "<p>ラギッド・メンターによって付与される。</p>\n<p>セーヴィング・スローに対するあなたのレベルバンプの修正値は2に増加する。</p>"
+    },
+    "Effect: Seasonal Boon (Outskirt Dweller)": {
+      "name": "効果：シーズナル・ブーン（アウトスカート・ドゥエラー）",
+      "description": "<p>あなたは、あなたのイニシアチブ・ロールに、あなたがSeason of Ghostsを開始してから経過した季節の数に等しいステータスボーナスを得る（最初の冒険の間は+1、4番目で最後の冒険の間は最大の+4）。</p>"
+    },
+    "Effect: Recruit the Recent Dead": {
+      "name": "効果：リクルート・ザ・リーセント・デッド",
+      "description": "<p>ツリーレイザーのACを51に、ブラックアックスによる〈ストライク〉の修正値を+44に、顎による〈ストライク〉の修正値を+42に減少させる。</p>"
+    },
+    "Effect: Blessed Coins": {
+      "name": "効果：ブレスド・コインズ",
+      "description": "<p>あなたは、その神格たちの神格のスキルを用いてあなたが試みるスキル判定に、+1のアイテムボーナスを与えられる。</p>"
+    },
+    "Effect: Heroic Aegis": {
+      "name": "効果：ヒロイック・イージス",
+      "description": "<p>ヒロイック・イージスによって付与される。</p>\n<p>あなたはACとセーヴィング・スローに+2のステータスボーナスを得る。</p>"
+    },
+    "Effect: Pompous Rage": {
+      "name": "効果：ポンパス・レイジ",
+      "description": "<p>フォロキシックスは顎の攻撃に-2の状況ペナルティを受けるが、命中するたびに追加の刺突ダメージを与える。</p>"
+    },
+    "Malevolence": {
+      "name": "マレヴォレンス",
+      "description": "<p>マレヴォレンスがクリーチャーを捕らえ始めると、そのクリーチャーの身体、精神、魂は、ザーウィン・マナーにはびこる超自然の力にますます取り憑かれていく。マレヴォレンスは、この冒険でプレイするPCに影響を及ぼし得る特殊な状態である。マレヴォレンス状態には常に値が付く。あなたは、ハーントが生み出す効果に対するすべてのセーヴィング・スローと、すべての呪いおよび憑依の効果に対するセーヴィング・スローに、この値に等しいステータスペナルティを受ける。マレヴォレンス状態はレストレーションによって減少させることができる。</p>\n<p>マレヴォレンスの値が4を超えて増加することは決してない。効果によってクリーチャーのマレヴォレンスの値が4より高く増加する場合、代わりに、マレヴォレンスがそのクリーチャーの無作為な短期記憶をいくつか食い尽くし、そのクリーチャーは24時間の間@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。マレヴォレンス4状態のクリーチャーは、自発的にザーウィン・マナーの敷地を離れようとはしない。</p>\n<p>あなたがマレヴォレンス状態の影響を受けていない地域で一晩の完全な休息をとるたびに、あなたのマレヴォレンスの値は1減少する。</p>"
+    },
+    "Effect: Magical Mentor": {
+      "name": "効果：マジカル・メンター",
+      "description": "<p>マジカル・メンターによって付与される。</p>\n<p>そのメンターと同じ伝統の、あなたの呪文DCに対するあなたのレベルバンプの修正値のボーナスは、2に増加する。</p>"
+    },
+    "Mixed Drink: Guidance": {
+      "name": "ミックスド・ドリンク：ガイダンス",
+      "description": "<p>あなたは次の1日以内に1回、@UUID[Compendium.pf2e.spells-srd.Item.izcxFQFwf3woCnFs]{ガイダンス}をプライマルのキャントリップとして発動できる。</p>"
+    },
+    "Effect: Chthonic Mucus (1-2)": {
+      "name": "効果：クトニック・ミューカス（1～2）",
+      "description": "<p>そのクリーチャーは、1ラウンドの間、自身の移動速度に-5フィートのステータスペナルティを受ける。</p>",
+      "rules": [
+        {
+          "label": "効果：クトニック・ミューカス"
+        }
+      ]
+    },
+    "Effect: Burned Mouth and Throat (No Singing or Yelling)": {
+      "name": "効果：口と喉の火傷（歌唱と叫びは不可）",
+      "description": "<p>飲んだ者は、8時間の間、叫ぶことも歌うこともできない。</p>"
+    },
+    "Effect: Reflection of Life (Fast Healing)": {
+      "name": "効果：リフレクション・オブ・ライフ（ファスト・ヒーリング）",
+      "description": "<p>あなたは1分間、ファスト・ヒーリングを得る。このファスト・ヒーリングの量は3から始まり、あなたのレベルが5レベルを2レベル超えるごとに1増加する。</p>"
+    },
+    "Effect: Crownhold Consecration": {
+      "name": "効果：クラウンホールド・コンセクレーション",
+      "description": "<p>ゴルムの崇拝者は、攻撃ロール、スキル判定、セーヴィング・スロー、《知覚》判定に+1のステータスボーナスを得る。</p>\n<p>さらに、PCたちの卑劣な性質により、PCたちは攻撃ロール、スキル判定、セーヴィング・スロー、《知覚》に-1のステータスペナルティを受ける。</p>"
+    },
+    "Mixed Drink: Luck": {
+      "name": "ミックスド・ドリンク：ラック",
+      "description": "<p>あなたは少しばかりの幸運を得る。次の8時間の間に1回、あなたがセーヴィング・スローまたはスキル判定を試みるとき、あなたは2回ロールし、高い方の結果を採用できる。これは幸運の効果である。</p>"
+    },
+    "Effect: Spirit Power (Passion)": {
+      "name": "効果：スピリット・パワー（パッション）",
+      "description": "<p>あなたの身体は、あなたが選んだ色の火に包まれ、半径40フィートに明るい光を（さらにその先40フィートに薄暗い光を）放つ。あなたの近接の〈ストライク〉は追加で1d6の火炎ダメージを与え、あなたは火炎への耐性10を得て、@UUID[Compendium.pf2e.adventure-specific-actions.Item.kfmEGGs8DbIL9JuF]{リアクティブ・スコーチ}のリアクションを得る。</p>"
+    },
+    "Resonant Reflection: Reflection of Life": {
+      "name": "レゾナント・リフレクション：リフレクション・オブ・ライフ",
+      "description": "<p>あなたは休息をとるとき、通常の2倍のヒットポイントを回復する（つまり、あなたの耐久力修正値にあなたのレベルを掛けた値の2倍を回復する）。あなたが長期の休息から得る治癒も、同様に2倍になる。さらに、あなたはこの治癒のエネルギーを集中させて、あなたの身体の自然治癒の過程をいっそう早めることができる。</p>\n<hr />\n<p><strong>起動</strong> <span class=\"action-glyph\">2</span> 想像</p>\n<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> あなたは1分間、ファスト・ヒーリング3を得る。このファスト・ヒーリングの量は、あなたのレベルが5レベルを2レベル超えるごとに1増加する。</p>\n<p>@UUID[Compendium.pf2e.campaign-effects.Item.DOxl0FDd21VMDOMP]{効果：リフレクション・オブ・ライフ（ファスト・ヒーリング）}</p>"
+    },
+    "Effect: Resist Corruption": {
+      "name": "効果：レジスト・コラプション",
+      "description": "<p>レジスト・コラプションによって付与される。</p>\n<p>あなたは、ヴィジラント・シール派閥におけるあなたの名声の段階に等しい、アンホーリーへの耐性を得る。</p>"
+    },
+    "Effect: Utter Treerazer's Name": {
+      "name": "効果：アター・ツリーレイザーズ・ネーム",
+      "description": "<p>ツリーレイザーのセーヴィング・スロー修正値、《知覚》判定修正値、スキル判定修正値を3減少させる。</p>"
+    },
+    "Resonant Reflection: Reflection of Storm": {
+      "name": "レゾナント・リフレクション：リフレクション・オブ・ストーム",
+      "description": "<p>あなたの身体は、自然の力がもたらす破壊に慣れている。あなたは、あなたのレベルに等しい電撃ダメージへの耐性を得る。あなたは飛行している間、風を移動困難地形や重度の移動困難地形として扱わず、あなたがそう選ばない限り、風によって移動させられることもない。あなたはプライマル魔法に対するセーヴに+1のステータスボーナスを得る。さらに、あなたはこの活力を呼び起こすエネルギーをあなたの身体に吸収し、以下の効果を得ることができる。</p>\n<hr />\n<p><strong>起動</strong> <span class=\"action-glyph\">2</span> 想像</p>\n<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> あなたは@UUID[Compendium.pf2e.spells-srd.Item.4MOew29Z1oCX8O28]{モーメント・オブ・リニューアル}を8ランクのディバイン生得呪文として（自身のみを対象として）発動し、1フォーカスポイントを回復する。</p>"
+    },
+    "Effect: Favor of a Past Benefactor": {
+      "name": "効果：フェイバー・オブ・ア・パスト・ベネファクター",
+      "description": "<p>あなたは、あなたの呪文DCと攻撃修正値に-5のペナルティを受ける。</p>"
+    },
+    "Effect: Little Ripple's Blessing": {
+      "name": "効果：リトル・リップルズ・ブレッシング",
+      "description": "<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.31uM8IkenDZdeid6]{リトル・リップルズ・ブレッシング}によって付与される。</p>\n<p>あなたは意志セーヴに+1のステータスボーナスを得る。</p>"
+    },
+    "Effect: Favor of a Present Foe": {
+      "name": "効果：フェイバー・オブ・ア・プレゼント・フォー",
+      "description": "<p>あなたは、スキル判定、セーヴィング・スロー、《知覚》に-4のペナルティを受ける。</p>"
+    },
+    "Effect: Heroic Hustle": {
+      "name": "効果：ヒロイック・ハッスル",
+      "description": "<p>ヒロイック・ハッスルによって付与される。</p>\n<p>あなたは、あなたの移動速度に+10フィートのステータスボーナスを得る。</p>"
+    },
+    "Effect: Worldly Mentor": {
+      "name": "効果：ワールドリー・メンター",
+      "description": "<p>ワールドリー・メンターによって付与される。</p>\n<p>《知覚》判定に対するあなたのレベルバンプのボーナスの修正値は2増加する。</p>"
+    },
+    "Effect: Protective Mentor": {
+      "name": "効果：プロテクティブ・メンター",
+      "description": "<p>プロテクティブ・メンターによって付与される。</p>\n<p>あなたの最大ヒットポイントは、レベルバンプが与えるボーナスに加えて、さらに増加する。</p>"
+    },
+    "Effect: Stoop": {
+      "name": "効果：身をかがめる",
+      "description": "<p>中型クリーチャーは身をかがめ、武器の振り方をぎこちなく調整することを強いられる。その結果、これらのクリーチャーは攻撃ロールに-1の状況ペナルティを受け、ぎこちない1状態となる。</p>"
+    },
+    "Effect: Light in the Dark": {
+      "name": "効果：ライト・イン・ザ・ダーク",
+      "description": "<p>S1-18 - ライト・イン・ザ・ダークによって付与される。</p>\n<p>あなたは、ラズミランで冒険している間、@UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{支援を求める}または@UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{〈印象の改善〉}ための《交渉》判定に+1の状況ボーナスを得る。</p>"
+    },
+    "Mixed Drink: Prestidigitation": {
+      "name": "ミックスド・ドリンク：プレスティディジテーション",
+      "description": "<p>あなたは次の1日以内に1回、@UUID[Compendium.pf2e.spells-srd.Item.Qw3fnUlaUbnn7ipC]{プレスティディジテーション}をプライマルのキャントリップとして発動できる。</p>"
+    },
+    "Mixed Drink: Dancing Lights": {
+      "name": "ミックスド・ドリンク：ダンシング・ライツ",
+      "description": "<p>あなたは次の1日以内に1回、@UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{ライト}をプライマルのキャントリップとして発動できる。</p>"
+    },
+    "Effect: Memories of Failure": {
+      "name": "効果：メモリーズ・オブ・フェイラー",
+      "description": "<p>あなたは、印を付けられたクリーチャーが生み出す感情の効果に対するすべてのセーヴィング・スローに-1のペナルティを受ける。</p>"
+    },
+    "Effect: Attitude": {
+      "name": "効果：態度",
+      "description": "<p>@UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.CtFrwkS2yJ64080e]{態度}を参照</p>\n<p>この効果を使用して、関連するNPCの態度を記録し、必要に応じて効果のバッジの値を増減させる。</p>"
+    },
+    "Effect: Call Upon the Sovyrian Stone": {
+      "name": "効果：コール・アポン・ザ・ソヴィリアン・ストーン",
+      "description": "<p>ツリーレイザーのプライマル生得呪文とデフォリエーションのアビリティのDCをDC46に、オーラ・オブ・コラプションのDCをDC43に、呪文攻撃修正値を+38に減少させる。</p>"
+    },
+    "Effect: Grand Finale": {
+      "name": "効果：グランド・フィナーレ",
+      "description": "<p>グランド・フィナーレによって付与される。</p>\n<p>あなたは《芸能》判定に+2の状況ボーナス、20一時的ヒットポイント、頑健セーヴに+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Boar Form": {
+      "name": "効果：ボア・フォーム",
+      "description": "<p>ポリモーフしたキャラクターは大型の動物に変身する。ポリモーフした各キャラクターは、どの形態を選んだかにかかわらず、以下のデータとアビリティを得る。</p>\n<ul>\n<li>AC = 36。</li>\n<li>30の一時的ヒットポイント。</li>\n<li>低光量視野と嗅覚（不明瞭）30フィート。</li>\n<li>そのバトル・フォームに固有の1つ以上の素手の近接攻撃。これらは、あなたが使用できる唯一の攻撃である。（あなたはこれらに訓練済みである。）あなた自身の素手攻撃の修正値の方が高い場合、あなたはそれを使用できる。</li>\n<li>《運動》の修正値+26。ただし、あなたの修正値の方が高い場合を除く。</li>\n<li><strong>@UUID[Compendium.pf2e.adventure-specific-actions.Item.LVSGvlzI1rGWtGJA]{ラリイング・ディスプレイ}</strong> <span class=\"action-glyph\">1</span>（聴覚、視覚）あなたは吠えるか、その他の方法で獣の力を見せつける。あなたは、あなたのチームのために観衆を沸かせるロールに自動的に成功する。</li>\n<li><strong>@UUID[Compendium.pf2e.adventure-specific-actions.Item.oUP8jylH97ZbRvfw]{リポジション・チェインズ}</strong> <span class=\"action-glyph\">1</span> あなたは鎖を引き、鎖でつながれた同意する味方1体を、あなたのリーチ内のスペースへ最大10フィート移動させる。</li>\n</ul>\n<hr />\n<p><strong>移動速度</strong> 40フィート</p>\n<p><strong>近接</strong> <span class=\"action-glyph\">1</span> 牙 +25、ダメージ 3d10+16 刺突</p>\n<p><strong>@UUID[Compendium.pf2e.adventure-specific-actions.Item.71ypBixnbV4bE5Hv]{チェインド・チャージ}</strong> <span class=\"action-glyph\">2</span> あなたは〈ストライド〉し、その移動の終了時に牙による〈ストライク〉を行う。あなたが、鎖でつながれたあなたの味方から15フィートより遠くへ移動する場合、あなたは味方を、あなたの15フィート後方にある最も近い空いているスペースまで引っ張っていく。あなたが命中させたクリーチャーは、@Check[reflex|dc:35]セーヴに成功しなければ@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>"
+    },
+    "Effect: Extreme stomach cramps": {
+      "name": "効果：激しい腹痛",
+      "description": "<p>あなたは8時間の間、他の飲み物でさえ、自発的に口にすることができない</p>"
+    },
+    "Effect: Burned Tongue (Linguistic)": {
+      "name": "効果：舌の火傷（言語）",
+      "description": "<p>舌を火傷し、1分間、言語に基づく判定とDCに-1のアイテムペナルティを与える。</p>"
+    },
+    "Effect: Hope or Despair (Critical Success)": {
+      "name": "効果：希望か絶望か（クリティカル成功）",
+      "description": "<p>シェリンはそのクリーチャーに、祠に栄光を取り戻す好機を見いだし、ハーントはそのクリーチャーを絶望ではなく希望で満たす。祠にはびこる邪悪を打ち倒したいという衝動に満たされることに加えて、そのクリーチャーは祠を修復したいという衝動を抱く。祠にはびこる邪悪の性質についての正確な詳細は明らかにならず、祠の壁の内側に間違いなく何か恐ろしいものがいるとそのキャラクターに警告するだけである。そのクリーチャーはこれらの衝動に従って行動する必要はないが、いずれかの目標を追い求める限り、祠の区域内にとどまっている間、すべての判定に+1のステータスボーナスを得る。判定がこの目標に当てはまるかどうかはGMが決定する（少なくとも、この冒険の残りの部分で敵に対して行うすべての戦闘の判定は当てはまる）。</p>"
+    },
+    "Effect: Wind Barrier": {
+      "name": "効果：ウィンド・バリア",
+      "description": "<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.UEBVXi4VSQf70ggQ]{ウィンド・バリア}によって付与される。</p>\n<p>あなたは遠隔攻撃に対するACに+2の状況ボーナスを得る。13レベルの時点で、これは遠隔攻撃に対するACへの+3の状況ボーナスに増加する。</p>"
+    },
+    "Persona Trait": {
+      "name": "ペルソナトレイト",
+      "description": "<p>あなたたちのPCのような有名な冒険者を含む著名人は、必ずしも自分の本当の姿を正確に映す形で公衆の前に現れるわけではない。Curtain Callでは、各PCがペルソナトレイトを1つ選択する。あなたのキャラクターの性格、動機、目標にかかわらず、噂、誤解された出来事、空想、あるいは別のペルソナを育てようとするキャラクターの意図的な試みの結果として、その伝説に対する公衆の認識は大きく異なるものになるかもしれない。</p>\n<p>あなたのPCのために、あなたが選択できるペルソナトレイトは8つある。あなたが採用するトレイトは、あなたのキャラクターの実際の性格や役割と一致している必要はないが、的外れなものをあなたが選んだ場合は、あなたが出会うNPCたちがあなたのキャラクターについて奇妙な思い込みをすることを覚悟しておくこと！　各ペルソナトレイトには良い面と悪い面があるが、これらの要素はどちらも純粋に物語上のものであり、あなたのキャラクターのアビリティにルール上の効果を及ぼさないことに注意。これらは、キャンペーンの間、あなたのPCの行動を導く助けとしてあなたが使用できるロールプレイの道具だと考えること。ただし、これらのトレイトは冒険に影響を与える。Curtain Callの特定の場面では、特定のペルソナトレイトを持つキャラクターが特定の難題に立ち向かうのに特に適しており、その遭遇を切り抜ける助けとなる1回限りの恩恵やボーナスを得る。あなたのGMはこの情報をすべて持っており、ペルソナトレイトが関わるときにはいつでもパーティーに知らせる。</p>\n<p>8つのペルソナトレイトは以下のとおりである。</p>\n<p><strong>フラート</strong>：公衆はあなたをグループで最もロマンチックな人物と認識しており、あなたは、誘惑者、あるいは見た目だけで世を渡り、パーティーに何の価値ももたらさない中身のない見せかけの人物と思われているかもしれない。</p>\n<p><strong>ガーディアン</strong>：公衆はあなたをグループの癒し手かつ守り手と認識しているが、あなたは心が優しすぎ、おとなしすぎて“真の英雄”にはなれないと考える者もいるかもしれない。</p>\n<p><strong>リーダー</strong>：公衆はあなたをグループのリーダーと認識しているが、同様に、あなたは強引すぎる、あるいは尊大でさえあると考える者もいる。</p>\n<p><strong>スカラー</strong>：公衆はあなたをグループの問題解決役かつ頭脳と考えているが、あなたを傲慢だ、あるいは体を使う作業ができないと認識している者もいる。</p>\n<p><strong>スカウンドレル</strong>：公衆は、あなたがグループの“不良”であり、不快だが必要なことを片付ける人物だと確信しているが、時には犯罪者、あるいはパーティーを裏切りかねない者と思われている。</p>\n<p><strong>アンダードッグ</strong>：公衆はあなたを“場違いな者”、つまり、たまたまグループに巻き込まれながらもなお勝利を収める人物と認識しているが、時には弱点や負け犬と思われている。</p>\n<p><strong>ウォーリアー</strong>：公衆は、あなたがグループの腕力担当、つまり戦いに秀でた人物だと信じているが、時には残酷、粗野、あるいは乱暴者とさえ考えられている。</p>\n<p><strong>ワイルドカード</strong>：公衆はあなたを、グループにおける気まぐれ、突飛な発想、笑いの源と認識しているが、あなたをお荷物、あるいは当てにならないと考える者もいるため、その評判は諸刃の剣である。</p>"
+    },
+    "Resonant Reflection: Reflection of Stone": {
+      "name": "レゾナント・リフレクション：リフレクション・オブ・ストーン",
+      "description": "<p>あなたの身体は、石の強靭さと頑丈さで満たされる。あなたは厳しい寒さと厳しい暑さの影響から守られる。さらに、あなたはこの頑丈さを集中させて、追加の効果を得ることもできる。</p><hr /><p><strong>起動</strong> <span class=\"action-glyph\">2</span> 想像</p>\n<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong> あなたは@UUID[Compendium.pf2e.spells-srd.Item.2BV2yYPfVJ5zirZt]{マウンテン・レジリエンス}を、あなたのレベルの半分（端数切り上げ）に等しい呪文ランクに高位化されたディバイン生得呪文として発動する。</p>"
+    },
+    "Resonant Reflection: Reflection of Light": {
+      "name": "レゾナント・リフレクション：リフレクション・オブ・ライト",
+      "description": "<p>あなたの目には内なる光が宿る。その光は外からは見えないが、あなたに暗視と、暗闇の中で色を見分ける能力を与える。あなたはまた、この内なる光を集中させて、あなたの目から放たれる輝くエネルギーの光線として発現させることができる。</p>\n<hr />\n<p><strong>起動</strong> <span class=\"action-glyph\">2</span> 想像</p>\n<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong> あなたは@UUID[Compendium.pf2e.spells-srd.Item.DyiD239dNS7RIxZE]{ホーリー・ライト}を、あなたのレベルの半分（端数切り上げ）に等しい呪文ランクに高位化されたディバイン生得呪文として発動する。</p>"
+    },
+    "Effect: Skillful Mentor": {
+      "name": "効果：スキルフル・メンター",
+      "description": "<p>スキルフル・メンターによって付与される。</p>\n<p>スキル判定に対するあなたのレベルバンプの修正値は2に増加する。</p>"
+    },
+    "Effect: Meditate Among the Stones (Success)": {
+      "name": "効果：メディテート・アマング・ザ・ストーンズ（成功）",
+      "description": "<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.j6MnMZ8ADhhEiUTA]{メディテート・アマング・ザ・ストーンズ}によって付与される。</p>\n<p>あなたは、知力に基づくあなたの次のスキル判定に+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Spore Feedback": {
+      "name": "効果：スポア・フィードバック",
+      "description": "<p>ツリーレイザーの最大ヒットポイントは500に減少し、リジェネレーションは30に減少する。</p>"
+    },
+    "Effect: Burned Mouth and Throat (Linguistic)": {
+      "name": "効果：口と喉の火傷（言語）",
+      "description": "<p>口と喉を火傷し、1時間の間、言語に基づく判定とDCに-1のアイテムペナルティを与える。</p>"
+    },
+    "Effect: Practiced Medic": {
+      "name": "効果：プラクティスト・メディック",
+      "description": "<p>プラクティスト・メディックによって付与される。</p>\n<p>あなたは、〈応急手当〉、〈病気の手当て〉、〈毒の手当て〉、または〈傷の手当て〉を行うための《医術》判定の成功段階を1段階向上させることができる。</p>"
+    },
+    "Effect: Exotic Edge": {
+      "name": "効果：エキゾチック・エッジ",
+      "description": "<p>エキゾチック・エッジによって付与される。</p>\n<p>あなたは、あなたのすべての攻撃ロール、またはあなたのすべてのスキル判定のいずれかに、+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Tiger Form": {
+      "name": "効果：タイガー・フォーム",
+      "description": "<p>ポリモーフしたキャラクターは大型の動物に変身する。ポリモーフした各キャラクターは、どの形態を選んだかにかかわらず、以下のデータとアビリティを得る。</p>\n<ul>\n<li>AC = 36。</li>\n<li>30の一時的ヒットポイント。</li>\n<li>低光量視野と嗅覚（不明瞭）30フィート。</li>\n<li>そのバトル・フォームに固有の1つ以上の素手の近接攻撃。これらは、あなたが使用できる唯一の攻撃である。（あなたはこれらに訓練済みである。）あなた自身の素手攻撃の修正値の方が高い場合、あなたはそれを使用できる。</li>\n<li>《運動》の修正値+26。ただし、あなたの修正値の方が高い場合を除く。</li>\n<li><strong>@UUID[Compendium.pf2e.adventure-specific-actions.Item.LVSGvlzI1rGWtGJA]{ラリイング・ディスプレイ}</strong> <span class=\"action-glyph\">1</span>（聴覚、視覚）あなたは吠えるか、その他の方法で獣の力を見せつける。あなたは、あなたのチームのために観衆を沸かせるロールに自動的に成功する。</li>\n<li><strong>@UUID[Compendium.pf2e.adventure-specific-actions.Item.oUP8jylH97ZbRvfw]{リポジション・チェインズ}</strong> <span class=\"action-glyph\">1</span> あなたは鎖を引き、鎖でつながれた同意する味方1体を、あなたのリーチ内のスペースへ最大10フィート移動させる。</li>\n</ul>\n<hr />\n<p><strong>移動速度</strong> 30フィート</p>\n<p><strong>近接</strong> <span class=\"action-glyph\">1</span> 顎 +25、ダメージ 3d6+16 刺突、加えて@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{掴み}</p>\n<p><strong>近接</strong> <span class=\"action-glyph\">1</span> 爪 +25（機敏）、ダメージ 2d8+16 斬撃</p>\n<p><strong>@UUID[Compendium.pf2e.adventure-specific-actions.Item.GSLSCo0OWDUtET4e]{レッスル}</strong> <span class=\"action-glyph\">1</span> あなたは、あなたによって@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}状態または@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}状態になっているクリーチャーに対して、爪による〈ストライク〉を行う。命中した場合、あなたは通常どおりダメージを与え、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態となる。</p>"
+    },
+    "Effect: Hope or Despair (Failure or Critical Failure)": {
+      "name": "効果：希望か絶望か（失敗またはクリティカル失敗）",
+      "description": "<p><strong>失敗</strong> 悲しみと絶望の感情がそのクリーチャーの心に湧き上がる。次の1時間の間、そのクリーチャーは精神の効果に対するすべてのセーヴィング・スローに-1のペナルティを受ける。このペナルティは、感情かつ精神の効果に対しては-2のペナルティに増加する。この効果は呪いのトレイトを持つ。</p>\n<p><strong>クリティカル失敗</strong> 失敗と同様だが、グリーン・ハグのタルヴァクが祠を支配し続けている限り、この効果は持続する。</p>"
+    },
+    "Effect: Immediate and Intense Headache": {
+      "name": "効果：即座に起こる激しい頭痛",
+      "description": "<p>即座に起こる激しい頭痛により、8時間の間、精神ダメージに対する弱点5を引き起こす</p>"
+    },
+    "Effect: Nexian Researcher": {
+      "name": "効果：ネクシアン・リサーチャー",
+      "description": "<p>S1-00 - ネクシアン・リサーチャーによって付与される。</p>\n<p>あなたがパスファインダー協会《専門知識》に未訓練である場合、あなたは、あなたのボーナスを決定する際に、あなたの知力修正値にあなたのレベルを加えることができる。あなたがパスファインダー協会《専門知識》に少なくとも訓練済みである場合、あなたは代わりに、この判定に+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Favor of a Future Ally": {
+      "name": "効果：フェイバー・オブ・ア・フューチャー・アライ",
+      "description": "<p>あなたは、ACに-3のペナルティ、〈ストライク〉の攻撃ロールに-5のペナルティを受ける。</p>"
+    },
+    "Effect: Heightened Awareness": {
+      "name": "効果：高まった警戒心",
+      "description": "<p>警戒心が高まり、8時間の間、@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}ための《知覚》判定に+1のアイテムボーナスを与える</p>"
+    },
+    "Effect: Spirit Powers": {
+      "name": "効果：スピリット・パワーズ",
+      "description": "<p>第3幕の間にPCたちが生者の世界へ@UUID[Compendium.pf2e.spells-srd.Item.8Lk9K3tRnV68MQPW]{トランスマイグレート}するとき、PCたちは生とアンデッドの間のどこかに囚われた存在として現れる。この状態にある間、PCたちはおおむね通常どおりに行動するが、自分自身の半固体のエクトプラズムの姿として現れる。PCたちは完全に透明というわけではないが、その固体の身体は輪郭に沿って揺らめき、きらめいているように見え、不気味で不安をかき立てる外見となる。この状態にある間、PCたちは生きているクリーチャーだが、アンデッド・クリーチャーが共有するものに似た、以下のアビリティのいくつかを得る。ファントムにより近い、生きているクリーチャーとして、PCたちは虚無ダメージの影響を受けるままであり、生命力の効果によって治癒される。</p>\n<p><strong>アンデッド・ビジョン</strong>：PCたちは低光量視野を得る。そのアンセストリーがすでに低光量視野を持っている場合は、暗視を得る。</p>\n<p><strong>トランスマイグレーテッド・サバイバル</strong>：この状態にあるPCは決して負傷状態にならず、代わりに、瀕死状態から回復したときにソウル・デグラデーションにさらされる（下記参照）。PCがトランスマイグレートしている間に死亡した場合、そのPCはウィローショアの精神世界で生きた状態で目覚め、@UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{破滅1}状態となる。</p>\n<p><strong>トランスマイグレーテッド・プロテクション</strong>：PCたちは、病気、毒、睡眠、および@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態を課すあらゆる効果に対するセーヴィング・スロー（またはその他の防御）に、+2の状況ボーナスを得る。</p>\n<p><strong>スピリット・パワーズ</strong>：この状態にある間、PCたちは新たに得たスピリット・パワーを通じて生者の世界に干渉できる。PCたちがトランスマイグレートした自分の身体を生者の世界に現すとき、各PCは、以下のページに列挙されたスピリット・パワーから、マイナー・スピリット・パワー2つとメジャー・スピリット・パワー1つを得る。PCたちは日課の準備を行うたびに、選択したスピリット・パワーを選び直すことができる。スピリット・パワーがセーヴィング・スローを必要とする場合、そのPCのクラスDCと呪文DCのうち高い方を使用する。攻撃ロールを必要とするスピリット・パワーは、このDC - 10を使用する。対抗判定の効果を決定する際は、そのPC自身のレベルを使用する。</p>\n<p><strong>ソウル・デグラデーション</strong>：最初のうち、PCたちは新たに得たスピリット・パワーを大いに楽しむだろう。しかし、トランスマイグレートしたPCが死に近づくたびに、そのPCは自身の幽霊としての性質に自分を完全に奪われる危険を冒す。瀕死状態のトランスマイグレートしたPCが通常なら負傷状態になるたびに、そのPCは代わりにソウル・デグラデーションにさらされ、この呪いの段階の増加に抵抗するために新たなセーヴィング・スローを試みなければならない。</p><h3>マイナー・スピリット・パワーズ</h3><p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.VMpc8QWEZxSH8Mr4]{キュリオシティ}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.fsxCcyWpag5iuWOU]{デリュージョン}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.ekiKKfsBDFEeVmun]{デューティー}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.w4t0ElpqNQRFCaPJ]{ラブ}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.g6iKvH7Y3InQtZ8K]{オブセッション}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.w1nzN61S6NfkDH7Y]{パッション}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.YdG3UwVBia5AyLjO]{スパイト}</p><h3>メジャー・スピリット・パワーズ</h3><p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.DVILYNQVB2hx9Chl]{チリング・パラリシス}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.pHXGTgjwWY3OBRF2]{ディマテリアライズ}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.0HChyDaXdpXN11q4]{フリッカリング・フィギュア}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.SnIvcCNASDzgevQK]{フライト}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.3yYlHV7GBrafsDwE]{グラッジ}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.KtqDsKBuOmCkbDcR]{レジスト・デス}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.KbQXDTBi5MKtHbpU]{リバーズ・リフレクション}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.sjLNgLFyDvTt6VVV]{サップ・ライフ}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.UnQ8oHYc0dBJHZv9]{アンダイイング・フレッシュ}</p>",
+      "gmnote": "<h2>ソウル・デグラデーション（呪い7）</h2><section class=\"traits\"><p>レア</p><p>呪い</p><p>魔法</p></section><p>PCの自我は幽霊の欲望に飲み込まれ、最終的にそのPCは意識のない抜け殻となる。ソウル・デグラデーションの段階は、時間の経過によって増加も減少もしない。代わりに、トランスマイグレートしたPCが瀕死状態から回復するたびに、そのPCはこの呪いに対して新たなセーヴィング・スローを試みなければならない。第10章でPCたちが遭遇する可能性のある特定の出来事や効果も、PCたちにソウル・デグラデーションに対するセーヴを強いることがある。PCに対するトランスマイグレートの儀式の効果が終了すると、そのPCは即座に、完全にソウル・デグラデーションから回復する。</p><p><strong>セーヴィング・スロー</strong> @Check[will|dc:23|traits:curse,magical]</p><p><strong>段階1</strong> スピリットに対する弱点5</p><p><strong>段階2</strong> スピリットに対する弱点10</p><p><strong>段階3</strong> スピリットに対する弱点10。また、PCが攻撃ロールまたはスキル判定にクリティカル失敗するたびに、そのPCの心がその失敗に囚われ、そのPCは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる</p><p><strong>段階4</strong> 段階3と同様</p><p><strong>段階5</strong> 段階3と同様</p><p><strong>段階6</strong> PCは思考を持たないハーントと化す。呪いが取り除かれるか、トランスマイグレートの儀式の持続時間が終了するまで、そのPCは短い一連の行動を繰り返し、もはやプレイヤーの操作下にはない（持続時間無制限）。</p>"
+    },
+    "Geb's Blessing": {
+      "name": "ゲブズ・ブレッシング",
+      "description": "<p>各キャラクターは、以下のダメージ種別のうち自身が選択した2つに対する耐性20を得る：酸、殴打、冷気、電撃、火炎、刺突、毒、斬撃、音波、生命力、虚無。また、各キャラクターは24時間の間、40一時的ヒットポイントを得る。最後に、各キャラクターは以下の2つの特殊アビリティを得る。それぞれ1回使用できる。</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.MgSwLes5lp3TE1ZV]{メンタル・ウォード}</p>\n<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.TM4pOPSM9r7XEM64]{ソウル・ウォード}</p>"
+    },
+    "Effect: Forgive Foe": {
+      "name": "効果：フォーギブ・フォー",
+      "description": "<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.764EVGVADrDSbdqu]{フォーギブ・フォー}によって付与される。</p>\n<p>対象は、あなたの次のターンの終了時まで、すべての攻撃、効果のDC、およびさらなるフォーギブ・フォーの試みに対する自身の意志DCに、-2のステータスペナルティを受ける。</p>"
+    },
+    "Effect: Consecrated Altar to Ydersius": {
+      "name": "効果：イェデルシウスの聖別された祭壇",
+      "description": "<p>イェデルシウスを崇拝するクリーチャーは、攻撃ロール、スキル判定、セーヴィング・スロー、《知覚》判定に+1のステータスボーナスを得て、その〈ストライク〉はアンホーリーのトレイトを得る。</p>"
+    },
+    "Effect: Spirit Power (Flight)": {
+      "name": "効果：スピリット・パワー（フライト）",
+      "description": "<p>あなたは、あなたの移動速度または30フィートのうち、大きい方に等しい飛行移動速度を得る。</p>"
+    },
+    "Effect: Chthonic Mucus": {
+      "name": "効果：クトニック・ミューカス",
+      "description": "<p>そのクリーチャーは、自身の移動速度に-5フィートのステータスペナルティを受ける。この減少は、継続スピリットダメージとともに終了する。</p>",
+      "rules": [
+        {
+          "label": "効果：クトニック・ミューカス"
+        }
+      ]
+    },
+    "Effect: Favor of the Oliphaunt": {
+      "name": "効果：フェイバー・オブ・ジ・オリファント",
+      "description": "<p>あなたの最大HPは110減少する。</p>"
+    },
+    "Effect: Technological Defence": {
+      "name": "効果：テクノロジカル・ディフェンス",
+      "description": "<p>テクノロジカル・ディフェンスによって付与される。</p>\n<p>あなたは、技術的な武器または効果に対するセーヴィング・スロー1回に+1の状況ボーナスを得る。</p>"
+    },
+    "Effect: Meditate Among the Stones (Critical Success)": {
+      "name": "効果：メディテート・アマング・ザ・ストーンズ（クリティカル成功）",
+      "description": "<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.j6MnMZ8ADhhEiUTA]{メディテート・アマング・ザ・ストーンズ}によって付与される。</p>\n<p>あなたは、知力に基づくあなたの次のスキル判定に+2の状況ボーナスを得る。</p>"
+    },
+    "Effect: Burned Tongue (No Singing or Yelling)": {
+      "name": "効果：舌の火傷（歌唱と叫びは不可）",
+      "description": "<p>飲んだ者は、1時間の間、叫ぶことも歌うこともできない。</p>"
+    },
+    "Effect: Keen insight": {
+      "name": "効果：鋭い洞察力",
+      "description": "<p>洞察力が鋭くなり、8時間の間、@UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{〈真意看破〉}ための《知覚》判定に+1のアイテムボーナスを与える</p>"
+    },
+    "Effect: Righteous Call": {
+      "name": "効果：ライチャス・コール",
+      "description": "<p>@UUID[Compendium.pf2e.adventure-specific-actions.Item.EbF9U21iMu0JkTzG]{ライチャス・コール}によって付与される。</p>\n<p>あなたの〈ストライク〉はホーリーのトレイトを得る。</p>"
+    },
+    "Effect: Invoke the Witchbole's Spirit": {
+      "name": "効果：インボーク・ザ・ウィッチボールズ・スピリット",
+      "description": "<p>PCたちは、ウィッチボールの崩壊の効果に対するすべてのセーヴィング・スローに+4の状況ボーナスを得る。逆に、ツリーレイザーは同じ効果に対する自身のセーヴィング・スローに-4の状況ペナルティを受ける。</p>"
+    },
+    "Effect: Tarnbreaker Champions": {
+      "name": "効果：ターンブレーカー・チャンピオンズ",
+      "description": "<p>ターンブレーカー・チャンピオンズによって付与される。</p>\n<p>あなたは、主にリンノームの王たちの地で行われる冒険をプレイしている間、@UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{要請を行う}ためのすべての《交渉》判定に+1の状況ボーナスを得る。</p>"
+    }
+  }
+}
