@@ -1168,7 +1168,7 @@
     },
     "Entity's Strike": {
       "name": "エンティティズ・ストライク/Entity's Strike",
-      "description": "<p>あなたが自分の体を自分のものに留めようとすればするほど、あなたの体はあなたの中を流れるエネルギーを通すために歪んでいく。あなたの内にいるワイルド・ハントのフェイに似た角が生えるにせよ、あなたの魂を共有する裏切りのデーモンのような爪が生じるにせよ、あなたのプシュケーに己を刻み込んだ外なる存在の触手があなたの体を突き破って現れるのを感じるにせよ、あなたの内なる存在は閉じ込められることを拒む。あなたは任意の素手攻撃を1つ得て、その種類はあなたの内なる存在によって決まる。その素手攻撃は、その攻撃にふさわしいダメージ種別の1d6ダメージを与える(触手なら殴打など)。この素手攻撃は剛腕の武器種に属し、アジャイル、フィネス、魔法のトレイトを持つ。</p>",
+      "description": "<p>あなたが自分の体を自分のものに留めようとすればするほど、あなたの体はあなたの中を流れるエネルギーを通すために歪んでいく。あなたの内にいるワイルド・ハントのフェイに似た角が生えるにせよ、あなたの魂を共有する裏切りのデーモンのような爪が生じるにせよ、あなたの心に己を刻み込んだ外なる存在の触手があなたの体を突き破って現れるのを感じるにせよ、あなたの内なる存在は閉じ込められることを拒む。あなたは任意の素手攻撃を1つ得て、その種類はあなたの内なる存在によって決まる。その素手攻撃は、その攻撃にふさわしいダメージ種別の1d6ダメージを与える(触手なら殴打など)。この素手攻撃は剛腕の武器種に属し、アジャイル、フィネス、魔法のトレイトを持つ。</p>",
       "source": "Pathfinder Dark Archive (Remastered)",
       "prerequisites": [
         {
@@ -17630,7 +17630,7 @@
     },
     "Dark Persona's Presence": {
       "name": "ダーク・ペルソナズ・プレゼンス/Dark Persona's Presence",
-      "description": "<p><strong>トリガー</strong>あなたは@UUID[Compendium.pf2e.actionspf2e.Item.7GeguyqyD1TjoC4r]{〈アンリーシュ・サイキ〉}を行う。</p><hr /><p>あなたがサイキを解き放つとき、あなたのすべての怒りと痛み――残酷な報復に捧げられた、あなたのサイキの一部――がそれに伴って現れる。</p>\n<p>あなたがサイキを解き放ったとき、およびサイキが解き放たれている間ずっと、あなたのダーク・ペルソナの負の力が@Template[emanation|distance:30]内のすべてのクリーチャーを絶えず打ち据える。クリーチャーは、その放射に初めて入ったとき、またはあなたがこのアクションを行ったときに放射内にいた場合、あなたの呪文DCに対する@Check[will|against:occult|options:area-effect,inflicts:frightened]セーヴを試みなければならない。一度放射を離れて戻ってきたとしても、再びセーヴを試みる必要はない。あなたのダーク・ペルソナズ・プレゼンスによって恐れている状態になったクリーチャーは、放射内にいる間、恐れている状態の値を1未満に減少させることができない。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>\n<p>あなたのプシュケーが解放されている間、あなたのダーク・ペルソナは破壊のことしか考えていない。あなたは、敵や物体に直接ダメージを与えることができるか、あるいは敵や物体に有害な状態やペナルティを課すことができる場合にのみ、〈呪文の発動〉を行うことができる。</p>",
+      "description": "<p><strong>トリガー</strong>あなたは@UUID[Compendium.pf2e.actionspf2e.Item.7GeguyqyD1TjoC4r]{〈アンリーシュ・サイキ〉}を行う。</p><hr /><p>あなたがサイキを解き放つとき、あなたのすべての怒りと痛み――残酷な報復に捧げられた、あなたのサイキの一部――がそれに伴って現れる。</p>\n<p>あなたがサイキを解き放ったとき、およびサイキが解き放たれている間ずっと、あなたのダーク・ペルソナの負の力が@Template[emanation|distance:30]内のすべてのクリーチャーを絶えず打ち据える。クリーチャーは、その放射に初めて入ったとき、またはあなたがこのアクションを行ったときに放射内にいた場合、あなたの呪文DCに対する@Check[will|against:occult|options:area-effect,inflicts:frightened]セーヴを試みなければならない。一度放射を離れて戻ってきたとしても、再びセーヴを試みる必要はない。あなたのダーク・ペルソナズ・プレゼンスによって恐れている状態になったクリーチャーは、放射内にいる間、恐れている状態の値を1未満に減少させることができない。</p><hr /><p><strong>クリティカル成功</strong>そのクリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態となる。</p>\n<p>あなたのサイキが解放されている間、あなたのダーク・ペルソナは破壊のことしか考えていない。あなたは、敵や物体に直接ダメージを与えることができるか、あるいは敵や物体に有害な状態やペナルティを課すことができる場合にのみ、〈呪文の発動〉を行うことができる。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Drilled Reflexes": {
@@ -20956,7 +20956,7 @@
     },
     "Bodyguard": {
       "name": "ボディガード/Bodyguard",
-      "description": "<p>あなたは、自分にどれほどの危険が及ぶとしても、仲間の一人をあらゆる代償を払って守ると誓う。日課の準備の間に、仲間の一人をあなたの護衛対象として選ぶ。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb]{〈挑発〉}を行ったとき、トーントされた敵があなたの護衛対象に対して受けるペナルティは-2に増加する。</p>\n<p>あなたは次の日課の準備の前に、10分をかけて護衛対象を変更できる。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.6QFg5v5iW4I3rcAm]{効果: ボディガード}</p>",
+      "description": "<p>あなたは、自分にどれほどの危険が及ぶとしても、仲間の一人をあらゆる代償を払って守ると誓う。日課の準備の間に、仲間の一人をあなたの護衛対象として選ぶ。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb]{〈挑発〉}を行ったとき、挑発された敵があなたの護衛対象に対して受けるペナルティは-2に増加する。</p>\n<p>あなたは次の日課の準備の前に、10分をかけて護衛対象を変更できる。</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.6QFg5v5iW4I3rcAm]{効果: ボディガード}</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Tooth and Claw": {
@@ -21157,7 +21157,7 @@
     },
     "Wandering Thoughts": {
       "name": "ワンダリング・ソーツ/Wandering Thoughts",
-      "description": "<p><strong>使用制限</strong> 1ラウンド1回</p>\n<p><strong>必要条件</strong> あなたは直前のアクションで@UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{〈呪文の発動〉}を使用した。</p>\n<hr />\n<p>あなたのプシュケーが解放されている間、あなたが魔法を発動するたびに、周囲のスペースも折り畳まれ、あなたはその折り目の1つを通り抜ける。あなたは、あなたが見ることのできるマスへ15フィートまでテレポートする。</p>",
+      "description": "<p><strong>使用制限</strong> 1ラウンド1回</p>\n<p><strong>必要条件</strong> あなたは直前のアクションで@UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{〈呪文の発動〉}を使用した。</p>\n<hr />\n<p>あなたのサイキが解放されている間、あなたが魔法を発動するたびに、周囲のスペースも折り畳まれ、あなたはその折り目の1つを通り抜ける。あなたは、あなたが見ることのできるマスへ15フィートまでテレポートする。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Sheltering Pulse": {
@@ -21970,7 +21970,7 @@
     },
     "Group Taunt": {
       "name": "グループ・トーント/Group Taunt",
-      "description": "<p>あなたの挑発は、複数の敵の注意を同時に引きつける。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb]{〈挑発〉}を使用する際、あなたは射程内の対象を最大3体まで選ぶことができ、一度に最大3体の敵にトーントの効果を与えておくことができる。あなたがトーントを行うたびに、あなたはどの敵にトーントの効果が残り、どの敵に対して効果が終了するかを選ぶことができる。あなたは、この上限を超えないようにしなければならない。</p>",
+      "description": "<p>あなたの挑発は、複数の敵の注意を同時に引きつける。あなたが@UUID[Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb]{〈挑発〉}を使用する際、あなたは射程内の対象を最大3体まで選ぶことができ、一度に最大3体の敵に挑発の効果を与えておくことができる。あなたが挑発を行うたびに、あなたはどの敵に挑発の効果が残り、どの敵に対して効果が終了するかを選ぶことができる。あなたは、この上限を超えないようにしなければならない。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Elite Dracomancer": {
@@ -30168,7 +30168,7 @@
     },
     "Violent Unleash": {
       "name": "ヴァイオレント・アンリーシュ/Violent Unleash",
-      "description": "<p><strong>必要条件</strong> あなたの直前のアクションが@UUID[Compendium.pf2e.actionspf2e.Item.7GeguyqyD1TjoC4r]{〈プシュケーの解放〉}であった。</p><hr /><p>あなたの精神が解き放たれる力は、敵を打ち据える激しい衝撃波によってあなたの敵を苦しめる。あなたは@Damage[ceil(@actor.level/2)d6[force]|options:area-damage]ダメージを@Template[emanation|distance:20]内のすべてのクリーチャーに与える。これには@Check[reflex|against:occult|basic|options:area-effect]セーヴが適用される。</p>\n<p>5レベルと、以降2レベルごとに、ダメージは1d6増加する。</p>",
+      "description": "<p><strong>必要条件</strong> あなたの直前のアクションが@UUID[Compendium.pf2e.actionspf2e.Item.7GeguyqyD1TjoC4r]{〈アンリーシュ・サイキ〉}であった。</p><hr /><p>あなたの精神が解き放たれる力は、敵を打ち据える激しい衝撃波によってあなたの敵を苦しめる。あなたは@Damage[ceil(@actor.level/2)d6[force]|options:area-damage]ダメージを@Template[emanation|distance:20]内のすべてのクリーチャーに与える。これには@Check[reflex|against:occult|basic|options:area-effect]セーヴが適用される。</p>\n<p>5レベルと、以降2レベルごとに、ダメージは1d6増加する。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Fox Arson": {
@@ -30939,7 +30939,7 @@
     },
     "Thoughtsense": {
       "name": "ソートセンス/Thoughtsense",
-      "description": "<p>あなたは、思考するすべてのクリーチャーが発する精神活動のかすかな揺らめきを感知できる。あなたは射程30フィートの曖昧な感覚として@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.JcaIJLGGmst79f1Y]{ソートセンス}を得る。他のすべての曖昧な感覚と同様に、この感覚は平均的な人間の嗅覚程度の精度しか持たず、通常、あなたはクリーチャーが存在するかどうかしか推測できない。あなたのソートセンスは思考するクリーチャーのみを感知するため、思考しないクリーチャーや、その他の理由で精神効果への完全耐性を持つクリーチャー(多くのコンストラクトやウーズなど)を、あなたのソートセンスで知覚することはできない。これは、その精度がどれほど高くても変わらない。</p>\n<p>あなたのプシュケーが解放されている間、あなたのソートセンスは不明瞭な感覚に強化され、あなたはこれを用いてクリーチャーを@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}ことができる。</p>",
+      "description": "<p>あなたは、思考するすべてのクリーチャーが発する精神活動のかすかな揺らめきを感知できる。あなたは射程30フィートの曖昧な感覚として@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.JcaIJLGGmst79f1Y]{ソートセンス}を得る。他のすべての曖昧な感覚と同様に、この感覚は平均的な人間の嗅覚程度の精度しか持たず、通常、あなたはクリーチャーが存在するかどうかしか推測できない。あなたのソートセンスは思考するクリーチャーのみを感知するため、思考しないクリーチャーや、その他の理由で精神効果への完全耐性を持つクリーチャー(多くのコンストラクトやウーズなど)を、あなたのソートセンスで知覚することはできない。これは、その精度がどれほど高くても変わらない。</p>\n<p>あなたのサイキが解放されている間、あなたのソートセンスは不明瞭な感覚に強化され、あなたはこれを用いてクリーチャーを@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{〈見回す〉}ことができる。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Inertial Barrier": {
@@ -34149,7 +34149,7 @@
     },
     "Constant Levitation": {
       "name": "コンスタント・レビテーション/Constant Levitation",
-      "description": "<p>あなたの力は、あなたを足元の大地から解き放った。あなたは常時@UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]{飛行}の呪文の効果を受けており、あなたのプシュケーが解放されている間、あなたは飛行移動速度に+10フィートのステータスボーナスを得る。</p>",
+      "description": "<p>あなたの力は、あなたを足元の大地から解き放った。あなたは常時@UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]{飛行}の呪文の効果を受けており、あなたのサイキが解放されている間、あなたは飛行移動速度に+10フィートのステータスボーナスを得る。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Impeccable Crafting": {
@@ -34764,7 +34764,7 @@
     },
     "Twin Psyche": {
       "name": "ツイン・サイキ/Twin Psyche",
-      "description": "<p>あなたはプシュケーを分割し、連動して働けるようにしている。あなたがプシュケーを解き放つ際、あなたはその持続時間を2倍にできる。</p>",
+      "description": "<p>あなたはサイキを分割し、連動して働けるようにしている。あなたがサイキを解き放つ際、あなたはその持続時間を2倍にできる。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Ancient Memories": {
@@ -35482,7 +35482,7 @@
     },
     "Shielding Taunt": {
       "name": "シールディング・トーント/Shielding Taunt",
-      "description": "<p><strong>必要条件</strong> あなたが盾を構えている。</p><hr /><p>あなたは盾を大きな音で打ち鳴らし、どれほど頑固な敵の注意も引きつける。@UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{〈盾を構える〉}を行い、その後、クリーチャー1体に@UUID[Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb]{〈挑発〉}を行う。あなたのトーントは聴覚のトレイトを得る。</p>",
+      "description": "<p><strong>必要条件</strong> あなたが盾を構えている。</p><hr /><p>あなたは盾を大きな音で打ち鳴らし、どれほど頑固な敵の注意も引きつける。@UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{〈盾を構える〉}を行い、その後、クリーチャー1体に@UUID[Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb]{〈挑発〉}を行う。あなたの挑発は聴覚のトレイトを得る。</p>",
       "source": "Pathfinder Battlecry!"
     },
     "Greater Lesson": {
@@ -36373,7 +36373,7 @@
     },
     "No!!!": {
       "name": "ノー！！！/No!!!",
-      "description": "<p><strong>トリガー</strong> 60フィート以内にいる、ミニオンではない味方のヒットポイントが0に減少する。</p>\n<hr />\n<p>死に瀕した味方を目にした衝撃が、あなたの精神にあるあらゆる限界を打ち破り、あなたの力をあふれ出させる。あなたのプシュケーが現在解放されている場合、あなたは使用に必要なアクションが1アクション以下のプシュケー・アクションを即座に使用できる。あなたのプシュケーが現在解放されていない場合、あなたはプシュケーを解放し、その解放はあなたの次のターンの終了時まで続く。あなたは、直前のターンに@UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{〈呪文の発動〉}を行っていなければならないというプシュケーの解放の必要条件を無視できる。ただし、あなたが知性低下状態である場合や、あなたのプシュケーの解放が収まってから2ラウンドの間は、依然としてプシュケーを解放できない。</p>",
+      "description": "<p><strong>トリガー</strong> 60フィート以内にいる、ミニオンではない味方のヒットポイントが0に減少する。</p>\n<hr />\n<p>死に瀕した味方を目にした衝撃が、あなたの精神にあるあらゆる限界を打ち破り、あなたの力をあふれ出させる。あなたのサイキが現在解放されている場合、あなたは使用に必要なアクションが1アクション以下のサイキ・アクションを即座に使用できる。あなたのサイキが現在解放されていない場合、あなたはサイキを解放し、その解放はあなたの次のターンの終了時まで続く。あなたは、直前のターンに@UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{〈呪文の発動〉}を行っていなければならないというサイキの解放の必要条件を無視できる。ただし、あなたが知性低下状態である場合や、あなたのサイキの解放が収まってから2ラウンドの間は、依然としてサイキを解放できない。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Immortal Techniques": {
@@ -42482,7 +42482,7 @@
     },
     "Psi Strikes": {
       "name": "サイ・ストライクス/Psi Strikes",
-      "description": "<p><strong>使用制限</strong> 各ターンに1回</p>\n<p><strong>必要条件</strong> あなたの直前のアクションが〈呪文の発動〉か@UUID[Compendium.pf2e.actionspf2e.Item.7GeguyqyD1TjoC4r]{〈プシュケーを解放する〉}であった。</p><hr /><p>あなたは呪文に残ったサイキックのエネルギーを、あなたが構えている武器1つか、あなたの素手攻撃1つに流し込む。あなたが精神を解放すると、そのエネルギーも呼応して燃え上がる。その攻撃は、現在のターンの終了時まで追加で1d6のフォースダメージを与える。あなたのプシュケーが解放されている場合、この恩恵は代わりにあなたのプシュケーが鎮まるまで持続する。</p>",
+      "description": "<p><strong>使用制限</strong> 各ターンに1回</p>\n<p><strong>必要条件</strong> あなたの直前のアクションが〈呪文の発動〉か@UUID[Compendium.pf2e.actionspf2e.Item.7GeguyqyD1TjoC4r]{〈アンリーシュ・サイキ〉}であった。</p><hr /><p>あなたは呪文に残ったサイキックのエネルギーを、あなたが構えている武器1つか、あなたの素手攻撃1つに流し込む。あなたが精神を解放すると、そのエネルギーも呼応して燃え上がる。その攻撃は、現在のターンの終了時まで追加で1d6のフォースダメージを与える。あなたのサイキが解放されている場合、この恩恵は代わりにあなたのサイキが鎮まるまで持続する。</p>",
       "selfEffect": "効果: サイストライク",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
@@ -43073,7 +43073,7 @@
     },
     "Mental Buffer": {
       "name": "メンタル・バッファー/Mental Buffer",
-      "description": "<p>あなたの精神は、苦痛を引き起こしたり、あなたの精神を直接操作したりする攻撃による害をある程度そらす。あなたは、あなたのレベルの半分に等しい精神ダメージに対する耐性を得る(最低1)。あなたがプシュケーを解放している間、この耐性はあなたのレベルに等しい値まで増加する。</p>",
+      "description": "<p>あなたの精神は、苦痛を引き起こしたり、あなたの精神を直接操作したりする攻撃による害をある程度そらす。あなたは、あなたのレベルの半分に等しい精神ダメージに対する耐性を得る(最低1)。あなたがサイキを解放している間、この耐性はあなたのレベルに等しい値まで増加する。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Boaster's Challenge": {
@@ -43910,7 +43910,7 @@
     },
     "Cranial Detonation": {
       "name": "クレーニアル・デトネーション/Cranial Detonation",
-      "description": "<p><strong>使用制限</strong> 1ラウンドに1回</p>\n<p><strong>トリガー</strong> あなたが呪文により、精神を持たないわけではない敵のヒットポイントを0に減少させる。該当する敵の数は1体以上でよい。</p><hr /><p>あなたの圧倒的なプシュケーがクリーチャーを倒すとき、あなたはそのクリーチャーの消えかけた意識を利用し、そのクリーチャーの頭部から精神エネルギーを爆発させる。あなたがヒットポイントを0に減少させた各敵は死亡し、その頭部が爆発する。爆発する各頭部は、その敵の周囲の@Template[emanation|distance:15]に衝撃波を発生させる。いずれかの放射内にいる各クリーチャーは、@Check[reflex|against:occult|basic|options:area-effect]を適用して@Damage[10d6[bludgeoning]|options:area-damage]ダメージを受ける。このダメージによって敵のヒットポイントが0に減少すると、その敵の頭部も爆発し、さらに多くのクリーチャーにダメージを与え、さらなる爆発を引き起こす可能性がある。同じクリーチャーがクレーニアル・デトネーションの1回の使用からダメージを受けることができるのは1回のみである。</p>",
+      "description": "<p><strong>使用制限</strong> 1ラウンドに1回</p>\n<p><strong>トリガー</strong> あなたが呪文により、精神を持たないわけではない敵のヒットポイントを0に減少させる。該当する敵の数は1体以上でよい。</p><hr /><p>あなたの圧倒的なサイキがクリーチャーを倒すとき、あなたはそのクリーチャーの消えかけた意識を利用し、そのクリーチャーの頭部から精神エネルギーを爆発させる。あなたがヒットポイントを0に減少させた各敵は死亡し、その頭部が爆発する。爆発する各頭部は、その敵の周囲の@Template[emanation|distance:15]に衝撃波を発生させる。いずれかの放射内にいる各クリーチャーは、@Check[reflex|against:occult|basic|options:area-effect]を適用して@Damage[10d6[bludgeoning]|options:area-damage]ダメージを受ける。このダメージによって敵のヒットポイントが0に減少すると、その敵の頭部も爆発し、さらに多くのクリーチャーにダメージを与え、さらなる爆発を引き起こす可能性がある。同じクリーチャーがクレーニアル・デトネーションの1回の使用からダメージを受けることができるのは1回のみである。</p>",
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Command Corpse": {
@@ -44167,7 +44167,7 @@
     },
     "Armored Counterattack": {
       "name": "アーマード・カウンターアタック/Armored Counterattack",
-      "description": "<p><strong>トリガー</strong> あなたが近接の〈ストライク〉に対して@UUID[Compendium.pf2e.actionspf2e.Item.vhO1f7oTD2s3Ncg9]{〈インターセプト・アタック〉}を使用し、その〈ストライク〉を行ったそのクリーチャーに隣接している。</p><hr /><p>あなたはあなたの鎧の力を頼りに、あなたの味方を傷つけようとする敵に反撃する。あなたは〈インターセプト・アタック〉の後、トリガーとなった敵に対してあなた自身の〈ストライク〉を行う。あなたの〈ストライク〉が命中した場合、あなたは対象に@UUID[Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb]{〈挑発〉}を行う。このトーントは視覚トレイトを得る。</p>",
+      "description": "<p><strong>トリガー</strong> あなたが近接の〈ストライク〉に対して@UUID[Compendium.pf2e.actionspf2e.Item.vhO1f7oTD2s3Ncg9]{〈インターセプト・アタック〉}を使用し、その〈ストライク〉を行ったそのクリーチャーに隣接している。</p><hr /><p>あなたはあなたの鎧の力を頼りに、あなたの味方を傷つけようとする敵に反撃する。あなたは〈インターセプト・アタック〉の後、トリガーとなった敵に対してあなた自身の〈ストライク〉を行う。あなたの〈ストライク〉が命中した場合、あなたは対象に@UUID[Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb]{〈挑発〉}を行う。この挑発は視覚トレイトを得る。</p>",
       "source": "Pathfinder Battlecry!",
       "prerequisites": [
         {
