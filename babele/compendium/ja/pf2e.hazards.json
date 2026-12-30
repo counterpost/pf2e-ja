@@ -5,7 +5,7 @@
       "items": {
         "j3QvHDCU1gvOInG4": {
           "name": "デッドフォール/Deadfall",
-          "description": "<p><strong>トリガー</strong> クリーチャーがウェブ・トリップワイヤーのあるマスに足を踏み入れる。</p>\n<hr />\n<p><strong>効果</strong> この罠の10フィート四方にいるすべてのクリーチャーは@Damage[2d6[bludgeoning]]ダメージを受ける（@Check[reflex|dc:20|basic]セーヴ）。</p>"
+          "description": "<p><strong>トリガー</strong> クリーチャーがウェブ・トリップワイヤーのあるマスに足を踏み入れる。</p>\n<hr />\n<p><strong>効果</strong> このトラップの10フィート四方にいるすべてのクリーチャーは@Damage[2d6[bludgeoning]]ダメージを受ける（@Check[reflex|dc:20|basic]セーヴ）。</p>"
         }
       },
       "stealth": "<p>@Check[stealth|dc:23]</p>",
@@ -39,7 +39,7 @@
       "items": {
         "FzfgLXTt6R8bYmTP": {
           "name": "エレクトロキューション/Electrocution",
-          "description": "<p><strong>トリガー</strong>クリーチャーがドアのラッチを直接、あるいは道具を使って掴む。</p>\n<hr />\n<p><strong>効果</strong>この罠はトリガーとなったクリーチャーに@Damage[3d12[electricity]]ダメージを与える(@Check[reflex|dc:22|basic]セーヴ)。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーがドアのラッチを直接、あるいは道具を使って掴む。</p>\n<hr />\n<p><strong>効果</strong>このトラップはトリガーとなったクリーチャーに@Damage[3d12[electricity]]ダメージを与える(@Check[reflex|dc:22|basic]セーヴ)。</p>"
         }
       },
       "stealth": "<p>(訓練済み)</p>",
@@ -67,7 +67,7 @@
       "items": {
         "34y07VryqAVeJhfG": {
           "name": "強制閉鎖/Slam Shut",
-          "description": "<p><strong>トリガー</strong>どの床タイルにも圧力がかかる。</p>\n<hr />\n<p><strong>効果</strong>ドアが落下し、廊下を塞ぐ。石板は落下した際にその下または隣接する場所にいる誰にでも@Damage[3d8[bludgeoning]]ダメージを与え、そのスペースからランダムな方向に押し出す。@Check[reflex|dc:17|traits:damaging-effect]セーヴに成功したクリーチャーはダメージを受けず、ランダムな方向に転がり出て回避する。クリティカル成功の場合、そのクリーチャーは方向を選択できる。</p>\n<p>落下した石板を持ち上げるには、@Check[athletics|dc:25|name:Lift a Slab Athletics|showDC:all]判定に成功する必要がある。</p>\n<p>床のパネルを叩くと罠が作動する。石板は罠と同じACとセーヴを使用するが、硬度12、HP 48(BT 24)を持つ。</p>"
+          "description": "<p><strong>トリガー</strong>どの床タイルにも圧力がかかる。</p>\n<hr />\n<p><strong>効果</strong>ドアが落下し、廊下を塞ぐ。石板は落下した際にその下または隣接する場所にいる誰にでも@Damage[3d8[bludgeoning]]ダメージを与え、そのスペースからランダムな方向に押し出す。@Check[reflex|dc:17|traits:damaging-effect]セーヴに成功したクリーチャーはダメージを受けず、ランダムな方向に転がり出て回避する。クリティカル成功の場合、そのクリーチャーは方向を選択できる。</p>\n<p>落下した石板を持ち上げるには、@Check[athletics|dc:25|name:Lift a Slab Athletics|showDC:all]判定に成功する必要がある。</p>\n<p>床のパネルを叩くとトラップが作動する。石板はトラップと同じACとセーヴを使用するが、硬度12、HP 48(BT 24)を持つ。</p>"
         }
       },
       "stealth": "<p>(訓練済み)</p>",
@@ -100,7 +100,7 @@
       "disable": "<p>@Check[survival|dc:22|name:Mislead the Flytrap's Senses] (訓練済み)を行ってハエトリグサの重さと圧力の感知を誤認させる</p>"
     },
     "Scythe Blades": {
-      "reset": "<p>この罠は15分後にリセットされる。</p>",
+      "reset": "<p>このトラップは15分後にリセットされる。</p>",
       "items": {
         "0fjRyLkdj1a2kfGM": {
           "name": "フォーリング・サイズズ/Falling Scythes",
@@ -132,7 +132,7 @@
       "stealth": "<p>（マスター）</p>",
       "name": "フローズン・モーメント/Frozen Moment",
       "description": "<p>防御魔法が、侵入者や泥棒になろうとする者を乱れた時間の流れの中に閉じ込めようとする。</p>",
-      "disable": "<p>@Check[thievery|dc:38|name:Disassemble Spell Components|traits:action:disable-a-device] (レジェンダリー)を行って、瞬きする間に呪文の無数の構成要素を急速に分解する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (9レベル; 打ち消し DC 36)を行って、罠が作動する前にそれを打ち消すか、罠が作動した後に1体のクリーチャーに対する効果を打ち消す。</p>"
+      "disable": "<p>@Check[thievery|dc:38|name:Disassemble Spell Components|traits:action:disable-a-device] (レジェンダリー)を行って、瞬きする間に呪文の無数の構成要素を急速に分解する。あるいは、@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (9レベル; 打ち消し DC 36)を行って、トラップが作動する前にそれを打ち消すか、トラップが作動した後に1体のクリーチャーに対する効果を打ち消す。</p>"
     },
     "Hampering Web": {
       "items": {
@@ -164,17 +164,17 @@
     },
     "Telekinetic Swarm Trap": {
       "hpDetails": "テレキネティック・クラウドと同様",
-      "reset": "<p>この罠は、対象となるクリーチャーがいなくなってから (クリーチャーが遠くに移動したか死亡したため) 10分後に非活性化し、リセットされる。</p>",
+      "reset": "<p>このトラップは、対象となるクリーチャーがいなくなってから (クリーチャーが遠くに移動したか死亡したため) 10分後に非活性化し、リセットされる。</p>",
       "items": {
         "SvVSBExFgbjDrBvW": {
           "name": "アジテート/Agitate",
-          "description": "<p><strong>トリガー</strong>クリーチャーがその部屋に6秒以上留まる。</p>\n<hr />\n<p><strong>効果</strong>各念動力の装飾品はその部屋に物体で構成された雲を作り出し(合計3つの雲)、その罠はイニシアチブをロールする。罠が作動した時点で部屋にいたクリーチャーは、その後部屋を離れたか、あるいは他のクリーチャーが後から部屋に入ってきたかに関わらず、その罠の対象となる。各装飾品は可能であれば異なるクリーチャーを対象とする。対象となったクリーチャーが罠から1マイル以上離れると対象であることをやめ、その時点で装飾品は新たな対象を指定する。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーがその部屋に6秒以上留まる。</p>\n<hr />\n<p><strong>効果</strong>各念動力の装飾品はその部屋に物体で構成された雲を作り出し(合計3つの雲)、そのトラップはイニシアチブをロールする。トラップが作動した時点で部屋にいたクリーチャーは、その後部屋を離れたか、あるいは他のクリーチャーが後から部屋に入ってきたかに関わらず、そのトラップの対象となる。各装飾品は可能であれば異なるクリーチャーを対象とする。対象となったクリーチャーがトラップから1マイル以上離れると対象であることをやめ、その時点で装飾品は新たな対象を指定する。</p>"
         },
         "aJouqXgwCGFTWYHD": {
           "name": "オブジェクツ/Objects"
         }
       },
-      "routine": "<p>(9アクション)各装飾は毎ターン、この罠のアクションのうち3つを使用する。また、この罠は無力化された装飾1つにつき、毎ターン3アクションを失う。装飾は1つ目のアクションを使用して自身の物体雲を最大200フィート移動させ、2つ目のアクションを使用してその物体で〈ストライク〉を行い、3つ目のアクションを使用して雲にさらに物体を追加し、ダメージを1d12増加させる(最大で4d12+10まで)。装飾の雲がすでに最大ダメージに達している場合、その装飾は3つ目のアクションで何もしない。</p>\n<p>装飾の雲が破壊されていた場合、その装飾は代わりに1つ目のアクションを消費して部屋の中に新しい物体雲を作成し(開始時のダメージ値を使用する)、その後2つ目と3つ目のアクションを使用してその雲を移動させ、攻撃させる。</p>",
+      "routine": "<p>(9アクション)各装飾は毎ターン、このトラップのアクションのうち3つを使用する。また、このトラップは無力化された装飾1つにつき、毎ターン3アクションを失う。装飾は1つ目のアクションを使用して自身の物体雲を最大200フィート移動させ、2つ目のアクションを使用してその物体で〈ストライク〉を行い、3つ目のアクションを使用して雲にさらに物体を追加し、ダメージを1d12増加させる(最大で4d12+10まで)。装飾の雲がすでに最大ダメージに達している場合、その装飾は3つ目のアクションで何もしない。</p>\n<p>装飾の雲が破壊されていた場合、その装飾は代わりに1つ目のアクションを消費して部屋の中に新しい物体雲を作成し(開始時のダメージ値を使用する)、その後2つ目と3つ目のアクションを使用してその雲を移動させ、攻撃させる。</p>",
       "stealth": "<p>(エキスパート)</p>",
       "name": "テレキネティック・スウォーム・トラップ/Telekinetic Swarm Trap",
       "description": "<p>念動術の魔力を宿した無害に見える飾りが三つ、部屋の物や部屋そのものの破片を引き寄せて回転する破片の雲にし、部屋のすべての生物を攻撃する。</p>",
@@ -202,7 +202,7 @@
       "disable": "<p>@Check[survival|dc:18] (訓練済み)を行い、そのカビを安全に除去する</p>"
     },
     "Hidden Pit": {
-      "reset": "<p>クリーチャーは依然として罠に落ちる可能性があるが、罠が再び隠れている状態に戻るには、落とし戸を手動でリセットする必要がある。</p>",
+      "reset": "<p>クリーチャーは依然として罠に落ちる可能性があるが、トラップが再び隠れている状態に戻るには、落とし戸を手動でリセットする必要がある。</p>",
       "items": {
         "lY83oUjx0DLxDByK": {
           "name": "ピット・フォール/Pitfall",
@@ -292,7 +292,7 @@
       "disable": "<p>@Check[survival|dc:20|name:Navigate Safe Path] (訓練済み)で、安全な小径を進む</p>"
     },
     "Wheel Of Misery": {
-      "reset": "<p>クリーチャーがセンサーの射程内を移動することなく1分が経過した場合、その罠は作動を停止してリセットされる。</p>",
+      "reset": "<p>クリーチャーがセンサーの射程内を移動することなく1分が経過した場合、そのトラップは作動を停止してリセットされる。</p>",
       "items": {
         "ZS4b3rYv9jOgbMzm": {
           "name": "ウィール・スピン/Wheel Spin",
@@ -313,11 +313,11 @@
     },
     "Spinning Blade Pillar": {
       "hpDetails": "パネル硬度: 5、パネルHP: 20 (BT 10)",
-      "reset": "<p>この罠は1分後に無効化されリセットされる。</p>",
+      "reset": "<p>このトラップは1分後に無効化されリセットされる。</p>",
       "items": {
         "F0I1pLJQm1AQtXPH": {
           "name": "ライジング・ピラー/Rising Pillar",
-          "description": "<p><strong>トリガー</strong>クリーチャーが罠の仕掛けられた床タイルの1つに足を踏み入れる。</p>\n<hr />\n<p><strong>効果</strong>罠がグリッドの交差点に飛び出し、隣接するクリーチャー1体(もし存在すれば)に対して回転刃で〈ストライク〉を行い、その後イニシアチブをロールする。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーがトラップの仕掛けられた床タイルの1つに足を踏み入れる。</p>\n<hr />\n<p><strong>効果</strong>トラップがグリッドの交差点に飛び出し、隣接するクリーチャー1体(もし存在すれば)に対して回転刃で〈ストライク〉を行い、その後イニシアチブをロールする。</p>"
         },
         "6wV9i41Jd4HThaAi": {
           "name": "移動速度/Speed",
@@ -327,11 +327,11 @@
           "name": "スピニング・ブレイド/Spinning Blade"
         }
       },
-      "routine": "<p>(3アクション)この罠は1つ目のアクションを使用して隣接する各クリーチャーに対して回転刃による〈ストライク〉を行い、2つ目のアクションを使用してランダムな方向に直進し(方向を決定するために[[/gmr 1d4 #Direction]]をロールする)、3つ目のアクションを使用して隣接する各クリーチャーに対して回転刃による〈ストライク〉を行う。この罠はマルチアタック・ペナルティを受けない。</p>",
+      "routine": "<p>(3アクション)このトラップは1つ目のアクションを使用して隣接する各クリーチャーに対して回転刃による〈ストライク〉を行い、2つ目のアクションを使用してランダムな方向に直進し(方向を決定するために[[/gmr 1d4 #Direction]]をロールする)、3つ目のアクションを使用して隣接する各クリーチャーに対して回転刃による〈ストライク〉を行う。このトラップはマルチアタック・ペナルティを受けない。</p>",
       "stealth": "<p>(訓練済み)または@Check[perception|dc:26|traits:action:seek](エキスパート)でコントロールパネルに気づく</p>",
       "name": "スピニング・ブレイド・ピラー/Spinning Blade Pillar",
       "description": "<p>3枚の剃刀のように鋭い回転刃を備えた金属製のポールが床に隠されており、最大8枚の床タイルにあるトリガープレートと、30フィート以内にある隠されたコントロールパネルに接続されている。</p>",
-      "disable": "<p>@Check[thievery|dc:21|name:Disable Pillar|traits:action:disable-a-device](訓練済み)を柱に対して2回行うか、@Check[thievery|dc:19|name:Disable Trap (Control Panel)|traits:action:disable-a-device](エキスパート)をコントロールパネルに対して1回行うと、罠全体が無効化される。コントロールパネルを破壊すると、コントロールパネルを使用して罠を無効化することができなくなり、罠が自動的に無効化されることもなくなる。</p>"
+      "disable": "<p>@Check[thievery|dc:21|name:Disable Pillar|traits:action:disable-a-device](訓練済み)を柱に対して2回行うか、@Check[thievery|dc:19|name:Disable Trap (Control Panel)|traits:action:disable-a-device](エキスパート)をコントロールパネルに対して1回行うと、トラップ全体が無効化される。コントロールパネルを破壊すると、コントロールパネルを使用してトラップを無効化することができなくなり、トラップが自動的に無効化されることもなくなる。</p>"
     },
     "Jealous Abjurer": {
       "reset": "<p>1時間</p>",
@@ -348,7 +348,7 @@
     },
     "Vorpal Executioner": {
       "hpDetails": "ジャンクションごとに",
-      "reset": "<p>その罠はラウンドの間にリセットされ、1ラウンド後に再び作動させることができる。</p>",
+      "reset": "<p>そのトラップはラウンドの間にリセットされ、1ラウンド後に再び作動させることができる。</p>",
       "items": {
         "4QF1yNgj2FX7rO4C": {
           "name": "トータル・デキャピテーション/Total Decapitation",
@@ -399,8 +399,8 @@
       "disable": "<p>@Check[survival|dc:33|name:Peel the Slime Off the Ceiling](エキスパート)を行い、接触せずに注意深く天井からスライムを剥がす</p>"
     },
     "Poisoned Dart Gallery": {
-      "hpDetails": "コントロールパネルを破壊して罠を無効化する。",
-      "reset": "<p>この罠は1分後に無効化され、リセットされる。</p>",
+      "hpDetails": "コントロールパネルを破壊してトラップを無効化する。",
+      "reset": "<p>このトラップは1分後に無効化され、リセットされる。</p>",
       "items": {
         "KFCwJINs8Uu4riRs": {
           "name": "ダート・ヴォリー/Dart Volley",
@@ -419,35 +419,35 @@
           "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:22]</p>\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない1} (1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない2} (1ラウンド)</p>\n<p><strong>第3段階</strong> @Damage[3d6[poison]]ダメージおよび@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{ぎこちない3} (1ラウンド)</p>"
         }
       },
-      "routine": "<p>(1アクション) この罠はギャラリー内のすべてのクリーチャーそれぞれに対してダーツを1本発射する。継続的にダーツを発射するため、コンティニュアス・バラージのフリーアクション（下記参照）を使用して、各クリーチャーのターン中にそのクリーチャーへダーツを発射することもできる。</p>",
+      "routine": "<p>(1アクション) このトラップはギャラリー内のすべてのクリーチャーそれぞれに対してダーツを1本発射する。継続的にダーツを発射するため、コンティニュアス・バラージのフリーアクション（下記参照）を使用して、各クリーチャーのターン中にそのクリーチャーへダーツを発射することもできる。</p>",
       "stealth": "<p>@Check[perception|dc:31|traits:action:seek]（エキスパート）または（マスター）で、コントロールパネルに気づく</p>",
       "name": "ポイズンド・ダート・ギャラリー/Poisoned Dart Gallery",
       "description": "<p>毒矢を発射するための無数の穴が長い廊下に並んでおり、その突き当たりには隠された操作パネルがある。</p>",
-      "disable": "<p>@Check[thievery|dc:21|name:Disable Trap (Control Panel)|traits:action:disable-a-device](エキスパート)をコントロールパネルに対して行い、罠を無効化する。</p>"
+      "disable": "<p>@Check[thievery|dc:21|name:Disable Trap (Control Panel)|traits:action:disable-a-device](エキスパート)をコントロールパネルに対して行い、トラップを無効化する。</p>"
     },
     "Pharaoh's Ward": {
-      "reset": "<p>扉が閉まると罠はリセットされる。</p>",
+      "reset": "<p>扉が閉まるとトラップはリセットされる。</p>",
       "stealth": "<p>(エキスパート)</p>",
       "name": "ファラオズ・ウォード/Pharaoh's Ward",
       "description": "<p>入口の敷居に呪いが吹き込まれている。</p>",
       "disable": "<p>@Check[thievery|dc:27|name:Remove the Lintel](マスター)を行い、魔法を誘発させずに注意深くまぐさを取り除くか、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4ランク；打ち消し DC 25)でルーンを打ち消す</p>"
     },
     "Banshee's Symphony": {
-      "reset": "<p>罠がクリーチャーを叫ばせることができなくなると(通常は前のターンにセーヴに失敗したクリーチャーがいなかったか、すべてのクリーチャーが過去にクリティカル成功したため)、罠は終了する。その後、ミイラ化した喉頭の中で新たな叫びが蓄積され、24時間かけてリセットされる。</p>",
+      "reset": "<p>トラップがクリーチャーを叫ばせることができなくなると(通常は前のターンにセーヴに失敗したクリーチャーがいなかったか、すべてのクリーチャーが過去にクリティカル成功したため)、トラップは終了する。その後、ミイラ化した喉頭の中で新たな叫びが蓄積され、24時間かけてリセットされる。</p>",
       "items": {
         "nqcgUfOiRWy6Kti7": {
           "name": "スクリーム/Scream",
           "description": "<p><strong>トリガー</strong> 3体以上の生きたクリーチャーが、6秒間以上、トラップの100フィート以内にとどまる。</p>\n<hr />\n<p><strong>効果</strong>トラップは、40フィートの代わりに半径100フィートの放射を持つ、秘術の<em>バンシーの叫び</em> (DC 40)を放ち、範囲内のすべての生きたクリーチャーを対象とし、イニシアチブをロールする。</p>"
         }
       },
-      "routine": "<p>(1アクション)この罠はそのアクションを使用して、前のターンに<em>バンシーの叫び</em>に対するセーヴに失敗したランダムなクリーチャー1体を、元のものと同じ統計を持つ<em>バンシーの叫び</em>を放つよう強制する。そのクリーチャーは、たとえ死亡していても、あるいは話すことができなくても、罠からどれだけ離れていようと叫ぶ。呪文の発動とは異なり、この罠の<em>バンシーの叫び</em>呪文による消耗状態は、対象の消耗状態の値を増加させる。いずれかのセーヴにクリティカル成功したクリーチャーは、将来のラウンドで罠の影響を受ける可能性はあるが、罠によって叫ぶことを強制されることはない。</p>",
+      "routine": "<p>(1アクション)このトラップはそのアクションを使用して、前のターンに<em>バンシーの叫び</em>に対するセーヴに失敗したランダムなクリーチャー1体を、元のものと同じ統計を持つ<em>バンシーの叫び</em>を放つよう強制する。そのクリーチャーは、たとえ死亡していても、あるいは話すことができなくても、トラップからどれだけ離れていようと叫ぶ。呪文の発動とは異なり、このトラップの<em>バンシーの叫び</em>呪文による消耗状態は、対象の消耗状態の値を増加させる。いずれかのセーヴにクリティカル成功したクリーチャーは、将来のラウンドでトラップの影響を受ける可能性はあるが、トラップによって叫ぶことを強制されることはない。</p>",
       "stealth": "<p>(レジェンダリー)</p>",
       "name": "バンシー・シンフォニー/Banshee's Symphony",
       "description": "<p>魔法的に伝染する<em>バンシーの嘆き</em>呪文が、不可視でミイラ化したエルフの喉頭に閉じ込められている。</p>",
       "disable": "<p>@Check[thievery|dc:42|name:Pierce Larynx|traits:action:disable-a-device] (マスター)で不可視の喉頭を正確に貫き、トラップが作動する前に魔法を少量ずつ解放する。あるいは@Check[thievery|dc:44|name:Deconstruct Larynx|traits:action:disable-a-device] (レジェンダリー)を3回行い、トラップが作動している間に喉頭を分解して呪文を引き裂く。もしくは呪文DC38 (9レベル)でトラップが作動する前に<em>ウェイル・オブ・ザ・バンシー</em>を打ち消す。</p>"
     },
     "Insistent Privacy Fence": {
-      "reset": "<p>この罠は1分後に無効化されリセットされる。</p>",
+      "reset": "<p>このトラップは1分後に無効化されリセットされる。</p>",
       "items": {
         "HhzDfHd26GkdqhME": {
           "name": "ショック/Shock",
@@ -460,20 +460,20 @@
       "disable": "<p>@Check[thievery|dc:28|name:Disconnect the coil from the fence|traits:electricity,hazard,trap,mechanical] (エキスパート)でフェンスからコイルを慎重に取り外すか、@Check[crafting|dc:30|name:Jury-rig a grounding device|traits:electricity,hazard,trap,mechanical] (マスター)で接地装置を即席で作って電撃を無効化する。</p>"
     },
     "Summoning Rune": {
-      "reset": "<p>罠は毎日夜明けにリセットされる。</p>",
+      "reset": "<p>トラップは毎日夜明けにリセットされる。</p>",
       "items": {
         "1M9OasbKWAPME9IC": {
           "name": "サモン・モンスター/Summon Monster",
-          "description": "<p><strong>トリガー</strong>クリーチャーが魔法のセンサーの雲の中に入る</p>\n<hr />\n<p><strong>効果</strong>この罠は、罠が作成された時に決定された特定の1レベルのクリーチャーを召喚する。そのクリーチャーはイニシアチブをロールし、[[/br 2d6 #rounds]]{2d6ラウンド}の間留まる。その後、呪文は終了し、クリーチャーは消滅する。持続時間が終了する前に誰かが罠を無力化した場合も、クリーチャーは消滅する。召喚されたクリーチャーは、ほとんどの召喚されたクリーチャーとは異なり、各ラウンドに3アクションを使用でき、リアクションも使用できる。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーが魔法のセンサーの雲の中に入る</p>\n<hr />\n<p><strong>効果</strong>このトラップは、トラップが作成された時に決定された特定の1レベルのクリーチャーを召喚する。そのクリーチャーはイニシアチブをロールし、[[/br 2d6 #rounds]]{2d6ラウンド}の間留まる。その後、呪文は終了し、クリーチャーは消滅する。持続時間が終了する前に誰かがトラップを無力化した場合も、クリーチャーは消滅する。召喚されたクリーチャーは、ほとんどの召喚されたクリーチャーとは異なり、各ラウンドに3アクションを使用でき、リアクションも使用できる。</p>"
         }
       },
       "stealth": "<p>(訓練済み)</p>",
       "name": "サモニング・ルーン/Summoning Rune",
       "description": "<p>召喚されるクリーチャーのサイズと同じ大きさの不可視の壁または床のルーンを、10フィートの半径の不可視の魔法のセンサーの雲が取り囲んでいる。</p>",
-      "disable": "<p>@Check[acrobatics|dc:15|name:Approach Rune]で罠を作動させずに接近し、続いて@Check[thievery|dc:17|name:Erase Rune|traits:action:disable-a-device] (訓練済み)でルーンを消去する。あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (1ランク; 打ち消し DC 15)でルーンを打ち消す。</p>"
+      "disable": "<p>@Check[acrobatics|dc:15|name:Approach Rune]でトラップを作動させずに接近し、続いて@Check[thievery|dc:17|name:Erase Rune|traits:action:disable-a-device] (訓練済み)でルーンを消去する。あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック} (1ランク; 打ち消し DC 15)でルーンを打ち消す。</p>"
     },
     "Eternal Flame": {
-      "reset": "<p>すべての生きている生物がその区域を離れてから1分で炎は消えるが、1時間後には怒りと痛みが再び煮え返り、怨念は再び発動する準備が整う。</p>",
+      "reset": "<p>すべての生きている生物がその区域を離れてから1分で炎は消えるが、1時間後には怒りと痛みが再び煮え返り、ハーントは再び発動する準備が整う。</p>",
       "items": {
         "E8X8ETVNwXuUF08C": {
           "name": "シアリング・アゴニー/Searing Agony",
@@ -488,29 +488,29 @@
     },
     "Drowning Pit": {
       "hpDetails": "スパウト硬度8、スパウト HP 32 (BT 16)",
-      "reset": "<p>扉を手動で再係合し、水タンクを補充すれば罠をリセットできる。穴の水を抜かずにリセットすることも可能だが、そうすると穴の効果は低下する。</p>",
+      "reset": "<p>扉を手動で再係合し、水タンクを補充すればトラップをリセットできる。穴の水を抜かずにリセットすることも可能だが、そうすると穴の効果は低下する。</p>",
       "items": {
         "iji2yCS44gpqc5p3": {
           "name": "ピット・フォール/Pitfall",
           "description": "<p><strong>トリガー</strong> クリーチャーが落とし戸の上を歩く</p>\n<hr />\n<p><strong>効果</strong> トリガーとなったクリーチャーは落下し、落下によるダメージを受ける。水の中に落下するため、このダメージは5フィート分軽減される(通常は@Damage[12[bludgeoning]|options:fall-damage]ダメージ)。クリーチャーは落下を避けるために@UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{〈縁にしがみつく〉}ことができる。その後、落とし戸はバタンと閉まり、ハザードがイニシアチブをロールする。</p>"
         }
       },
-      "routine": "<p>(4アクション)この罠は、無力化された噴水口1つにつき、毎ターン1アクションを失う。この罠がアクションを行うたびに、噴水口から水が噴き出し、水位が5フィート上昇する。穴が水で満たされると、この穴はアクションの使用を停止するが、穴の中にいるクリーチャーは溺れ始める。</p>",
+      "routine": "<p>(4アクション)このトラップは、無力化された噴水口1つにつき、毎ターン1アクションを失う。このトラップがアクションを行うたびに、噴水口から水が噴き出し、水位が5フィート上昇する。穴が水で満たされると、この穴はアクションの使用を停止するが、穴の中にいるクリーチャーは溺れ始める。</p>",
       "stealth": "<p>(訓練済み); @Check[perception|dc:22|traits:action:seek] (エキスパート)で穴が開いた際に噴水口に気づく。</p>",
       "name": "ドラウニングピット/Drowning Pit",
       "description": "<p>落とし戸が、深さ30フィートで底に5フィートの水がある10フィート四方の穴を覆っている。壁にある4つの噴水口は、隠された水槽につながっている。各噴水口は、穴の上部から6インチの場所で、それぞれ異なる壁から突き出ている。</p>",
       "disable": "<p>@Check[thievery|dc:18] (訓練済み)で各噴水口を封印するか、@Check[thievery|dc:22] (訓練済み)で落とし戸を開けるか、あるいは@Check[athletics|dc:22]で落とし戸を@UUID[Compendium.pf2e.action-macros.Macro.yMTKMnaYSGtDz4wk]{〈こじ開ける〉: 《運動》}する。</p>"
     },
     "Lava Flume Tube": {
-      "hpDetails": "水路の門を破壊する（これにより、その水路が無効化されるのを防ぎ、罠のリセットが停止する）；<strong>床硬度</strong> 18; <strong>床 HP</strong> 72 (BT 36)",
-      "reset": "<p>罠は1時間後に床が引き込まれて、固まった溶岩（および内部に閉じ込められたあらゆるクリーチャー）がひび割れて下の部屋に落ちることで停止してリセットされる。クリーチャーは40フィート落下し、落下ダメージ（通常@Damage[17[bludgeoning]|options:fall-damage]ダメージ）を受ける。</p>",
+      "hpDetails": "水路の門を破壊する（これにより、その水路が無効化されるのを防ぎ、トラップのリセットが停止する）；<strong>床硬度</strong> 18; <strong>床 HP</strong> 72 (BT 36)",
+      "reset": "<p>トラップは1時間後に床が引き込まれて、固まった溶岩（および内部に閉じ込められたあらゆるクリーチャー）がひび割れて下の部屋に落ちることで停止してリセットされる。クリーチャーは40フィート落下し、落下ダメージ（通常@Damage[17[bludgeoning]|options:fall-damage]ダメージ）を受ける。</p>",
       "items": {
         "slQb54KbvJ8vJpRb": {
           "name": "フルーム・アクティベーション/Flume Activation",
-          "description": "<p><strong>トリガー</strong>クリーチャーが部屋から出ようとする。</p>\n<hr />\n<p><strong>効果</strong>出口が即座に封鎖され、罠がイニシアチブをロールする。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーが部屋から出ようとする。</p>\n<hr />\n<p><strong>効果</strong>出口が即座に封鎖され、トラップがイニシアチブをロールする。</p>"
         }
       },
-      "routine": "<p>(4アクション)この罠は、無力化された通路1つにつき、毎ターン1アクションを失う。各アクションで、異なる通路が溶岩を噴出し、その通路から10フィート以内にいる各クリーチャーに@Damage[4d6[fire]]ダメージを与え(@Check[reflex|dc:27|basic]セーヴ)、部屋の溶岩の深さを1フィート増加させる(すべての通路が活性化している場合はラウンドごとに4フィート)。</p><p>溶岩の中でターンを開始したクリーチャーは、@Damage[8d6[fire]]ダメージを受け、硬化する溶岩から@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{エスケープ}(DC 27)するまで@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。そのクリーチャーは、溶岩に覆われると窒息する可能性がある。</p><p>前回のラウンドの溶岩は、罠のターンの開始時に完全に硬化し、実質的に部屋の床を上昇させる。部屋が溶岩で満たされると、罠はアクションを行うのを停止するが、床が開いて罠がリセットされるまで、部屋にいるクリーチャーは動けないままである。</p>",
+      "routine": "<p>(4アクション)このトラップは、無力化された通路1つにつき、毎ターン1アクションを失う。各アクションで、異なる通路が溶岩を噴出し、その通路から10フィート以内にいる各クリーチャーに@Damage[4d6[fire]]ダメージを与え(@Check[reflex|dc:27|basic]セーヴ)、部屋の溶岩の深さを1フィート増加させる(すべての通路が活性化している場合はラウンドごとに4フィート)。</p><p>溶岩の中でターンを開始したクリーチャーは、@Damage[8d6[fire]]ダメージを受け、硬化する溶岩から@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{エスケープ}(DC 27)するまで@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。そのクリーチャーは、溶岩に覆われると窒息する可能性がある。</p><p>前回のラウンドの溶岩は、トラップのターンの開始時に完全に硬化し、実質的に部屋の床を上昇させる。部屋が溶岩で満たされると、トラップはアクションを行うのを停止するが、床が開いてトラップがリセットされるまで、部屋にいるクリーチャーは動けないままである。</p>",
       "stealth": "<p>(訓練済み)</p>",
       "name": "ラヴァ・フルーム・チューブ/Lava Flume Tube",
       "description": "<p>石に彫られた四つの門付きの水路が溶岩を15-フィートの高さの部屋へ流し込み、床は引き下げて硬化した溶岩を下の室へ落とすことができる。</p>",
@@ -601,7 +601,7 @@
     },
     "Hammer Of Forbiddance": {
       "hpDetails": "接合部硬度：16、接合部HP：64(BT 32)",
-      "reset": "<p>罠はラウンドの間にリセットされ、1ラウンド後に再び振り下ろす準備ができる。</p>",
+      "reset": "<p>トラップはラウンドの間にリセットされ、1ラウンド後に再び振り下ろす準備ができる。</p>",
       "items": {
         "caUgV11OydLsLw1j": {
           "name": "フォービド・エントリー/Forbid Entry",
@@ -688,7 +688,7 @@
       "items": {
         "0KrOaCLFSEcIdcej": {
           "name": "スピア/Spear",
-          "description": "<p><strong>トリガー</strong> 床タイルに圧力がかかる。</p>\n<hr />\n<p><strong>効果</strong> この罠は槍を発射し、床タイル上のクリーチャーまたは物体に対して〈ストライク〉を行う。</p>"
+          "description": "<p><strong>トリガー</strong> 床タイルに圧力がかかる。</p>\n<hr />\n<p><strong>効果</strong> このトラップは槍を発射し、床タイル上のクリーチャーまたは物体に対して〈ストライク〉を行う。</p>"
         },
         "B486xwl3ZYYCqNyw": {
           "name": "スピア/Spear"
@@ -715,7 +715,7 @@
       "items": {
         "8yNeU3TLczTIlFjP": {
           "name": "ランジング・デッド/Lunging Dead",
-          "description": "<p><strong>トリガー</strong> 生きているクリーチャーがトンネルの中間地点を横切る。</p>\n<hr />\n<p><strong>効果</strong> 死者たちが壁や天井から手を伸ばし、うめき声を上げながら、のたうち回るウジ虫を吐き出す。部屋にいるクリーチャーは@Check[will|dc:21]セーヴを行わなければならない。その後、この罠はイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態となる。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。対象は罠の範囲内にいる間、自身の恐怖の値を1未満に減らすことはできない。</p>\n<p><strong>クリティカル失敗</strong> 失敗時と同様の効果に加え、対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となり、1ラウンドの間持続する。</p>"
+          "description": "<p><strong>トリガー</strong> 生きているクリーチャーがトンネルの中間地点を横切る。</p>\n<hr />\n<p><strong>効果</strong> 死者たちが壁や天井から手を伸ばし、うめき声を上げながら、のたうち回るウジ虫を吐き出す。部屋にいるクリーチャーは@Check[will|dc:21]セーヴを行わなければならない。その後、このトラップはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている}状態となる。</p>\n<p><strong>失敗</strong> 対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。対象はトラップの範囲内にいる間、自身の恐怖の値を1未満に減らすことはできない。</p>\n<p><strong>クリティカル失敗</strong> 失敗時と同様の効果に加え、対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となり、1ラウンドの間持続する。</p>"
         }
       },
       "routine": "<p>(1アクション)アンデッドの拳が広間内のすべてのクリーチャーを襲い、@Damage[4d6[bludgeoning]]ダメージを与える。広間内のクリーチャーは@Check[reflex|dc:21]を行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は半分のダメージを受ける。</p>\n<p><strong>失敗</strong>対象は全てのダメージを受ける。さらに、対象の移動速度は1ラウンドの間、10フィート減少する(最低でも5フィート)。</p>\n<p><strong>クリティカル失敗</strong>対象は2倍のダメージを受けるし、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。</p>",
@@ -724,7 +724,7 @@
       "disable": "<p>@Check[thievery|dc:24|name:Disrupt Magical Trigger|traits:action:disable-a-device](エキスパート)を行ってハザードがイニシアチブをロールする前に魔法のトリガーを妨害する。あるいは、@Check[religion|dc:18|name:Overwhelm the Area with Vitality Energy](訓練済み)を行ってその範囲を生命エネルギーで圧倒し、ハザードが1ラウンドの間ルーチンを使用するのを防ぐ。3回目の《宗教》判定に成功すると、死霊術的なエネルギーは妨害され、ハザードは破壊される。</p>"
     },
     "Bottomless Pit": {
-      "reset": "<p>この罠は依然として、クリーチャーが落ちれば永遠に落下させるが、罠が再び隠れている状態になるためには、落とし戸を手動でリセットしなければならない。</p>",
+      "reset": "<p>このトラップは依然として、クリーチャーが落ちれば永遠に落下させるが、トラップが再び隠れている状態になるためには、落とし戸を手動でリセットしなければならない。</p>",
       "items": {
         "WJtDPJzNrJO19H6k": {
           "name": "インフィニットピットフォール/Infinite Pitfall",

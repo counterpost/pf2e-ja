@@ -37,7 +37,7 @@
       },
       "name": "コロクサス/Coloxus",
       "publicNotes": "<p>Although the coloxus has the hideous head of a monstrous fly, these demons are fastidious and clean, always dressing in stylish clothing without a blemish on them. Coloxuses are manipulators and schemers born from destructively vain souls. Evil mortals are fond of conjuring them to serve as emissaries or spies, but they also make excellent assassins. Even in the role of murderer, the demon remains cloyingly polite and formal, reveling in the irony of perpetuating such a horrible crime under the guise of good etiquette, as if it were a delicate bit of diplomacy.</p>\n<h2>Enemies Of Filth</h2>\n<p>Filth is often inescapable in the Abyss, and as a result, coloxus demons are particularly eager to be conjured away from that plane to work their evils in cleaner realities. When one uses <em>planar ally</em> or <em>planar binding</em> to conjure a coloxus, summoning it into a clean environment and promising you won't compel it to serve under filthy conditions may make the demon easier to bargain with. At the GM's discretion, the demon may agree to serve you for longer or at a lower cost than normal.</p>",
-      "allSaves": "魔法に対するすべてのセーヴに＋1の状況ボーナス"
+      "allSaves": "魔法に対するすべてのセーヴに＋1のステータスボーナス"
     },
     "Iazmilor": {
       "items": {
@@ -166,7 +166,7 @@
       "blurb": "女性の変種ドライダー",
       "name": "ジォンドリエル/Ziondriel",
       "publicNotes": "<p>The first fleshwarping process mastered by the drow remains both their most successful and most infamous: the drider. Fusing the body of a drow with that of a giant spider, driders are a sexually dimorphic fleshwarp-the only fleshwarp known to be able to produce young. While female driders have the upper torsos of elegant drow women with mouths featuring sharp poisoned fangs, male driders have hideous, mutated countenances that further blend the humanoid form with that of a spider; the difference in appearance is perhaps a reflection on the matriarchal nature of drow society. In combat, all driders are equally dangerous.</p>\n<p>Although the fleshwarping process was originally intended to be a punishment for drow who fell from grace, the significant powers and strengths gained from the horrifying transformation are attractive to some drow, and an increasing number of lower-ranking citizens in drow cities volunteer themselves for the painful procedure. In return for mandatory time serving as a guardian, soldier, or other public servant, such volunteer driders are later allowed to lead their own lives, typically in caverns located in a city's periphery. The painful truth is that for most driders, they do not live long enough to see this reward, for the drow have a penchant for working their fleshwarped slaves to death or deploying them in deadly war missions in which survival is a only a remote possibility.</p>\n<p>Most driders use arcane magic, but driders who use divine magic are well known, while a rare few use occult or primal magic. A drider's innate spells remain the same regardless of the magical tradition, but those who use different types of magic as prepared spells may well have entirely different spells prepared than the drider presented below.</p>\n<hr />\n<p>Some creatures, notably drow, are not happy with merely killing their enemies. They revel in the total degradation of their foes through the horrifying transformative technique known as fleshwarping. Though the fleshwarping process was not created by the drow, many believe they perfected it. The drow torture their enemies in vats of churning magical reagents, reshaping their flesh and psyche alike into horrid and monstrous things. The reconstitution of flesh results in countless variations of fleshwarps, and the following are just a couple of examples of these horrors.</p>",
-      "allSaves": "魔法に対するすべてのセーヴに＋1の状況ボーナス"
+      "allSaves": "魔法に対するすべてのセーヴに＋1のステータスボーナス"
     },
     "Scarhorn": {
       "items": {
@@ -221,7 +221,7 @@
       },
       "blurb": "女性の老齢のブラック・ドラゴン",
       "name": "スカーホーン/Scarhorn",
-      "allSaves": "魔法に対するすべてのセーヴに＋1の状況ボーナス"
+      "allSaves": "魔法に対するすべてのセーヴに＋1のステータスボーナス"
     },
     "Nualia": {
       "hpDetails": "虚無の回復、若返り",
@@ -362,7 +362,7 @@
       "name": "アセンデッド・ディサイプル/Ascended Disciple"
     },
     "The Watching Lords": {
-      "reset": "<p>監視する君主たちが一度起動すると、この罠はエネルギーを再充填するのに1時間を必要とし、その後再び起動できるようになる。</p>",
+      "reset": "<p>監視する君主たちが一度起動すると、このトラップはエネルギーを再充填するのに1時間を必要とし、その後再び起動できるようになる。</p>",
       "items": {
         "Zk9jd1JV2SF2rRTh": {
           "name": "守護者召喚/Conjure the Guardians",
@@ -372,7 +372,7 @@
       "stealth": "<p>(訓練済み)</p>",
       "name": "ザ・ウォッチング・ラーズ/The Watching Lords",
       "description": "<p>壁の凹みにある半神の彫像が動き、侵入者が通り過ぎるのを見守るように頭を巡らせているように見える。</p>",
-      "disable": "<p>@Check[thievery|dc:31](彫像に監視能力を与えている隠されたルーンを削り取る)、@Check[religion|dc:28](アビスの君主たちの注目から保護されるよう祈る)、または罠を打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消しDC26)</p>"
+      "disable": "<p>@Check[thievery|dc:31](彫像に監視能力を与えている隠されたルーンを削り取る)、@Check[religion|dc:28](アビスの君主たちの注目から保護されるよう祈る)、またはトラップを打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消しDC26)</p>"
     },
     "Serpentfolk Cultist": {
       "items": {
@@ -413,25 +413,25 @@
       "blurb": "変種サーペントフォークのボーン・プロフェット",
       "name": "サーペントフォーク・カルティスト/Serpentfolk Cultist",
       "publicNotes": "<p>The speakers for the dead known as bone prophets hold an esteemed place as voices for their decapitated god. Burial rites, necromantic rituals, and the delivery of cryptic utterances supposedly whispered to them by Ydersius all fall under the dominion of these priests. Bone prophets often raise fallen aapophs as skeletons.</p>",
-      "allSaves": "精神に対する意志セーヴに＋4の状況ボーナス"
+      "allSaves": "精神に対する意志セーヴに＋4のステータスボーナス"
     },
     "Skulls of Fear and Flame": {
       "hpDetails": "髑髏",
-      "reset": "<p>視線が通る対象がいない場合、この罠は自身のターンの終了時に非活性化し、その後自動的にリセットされる。</p>",
+      "reset": "<p>視線が通る対象がいない場合、このトラップは自身のターンの終了時に非活性化し、その後自動的にリセットされる。</p>",
       "items": {
         "c3gUtrnAh1QoPfD4": {
           "name": "恐るべき叫び/Fearful Cry",
-          "description": "<p><strong>トリガー</strong>クリーチャーが頭蓋骨の視界に入り、頭蓋骨に発見される。</p>\n<hr />\n<p><strong>効果</strong> 6つすべての頭蓋骨の上にあるろうそくが燃え上がり、頭蓋骨は恐ろしく精神を麻痺させるような遠吠えを上げる。エリア<strong>F6</strong>、階段、または東の桶にいるすべてのクリーチャーは、@Check[will|dc:25]セーヴを行わなければならない。その後、この罠はイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となり、恐れている状態である限り@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、クリーチャーが恐れている状態ではなくなると、過去1分間の記憶が消去される。これにより、エリア<strong>E7a</strong>の階段の最上部にある隠し扉の知識がおそらく失われる。残るのは、そのエリアに戻ることに対する奇妙で長引く恐怖だけである。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーが頭蓋骨の視界に入り、頭蓋骨に発見される。</p>\n<hr />\n<p><strong>効果</strong> 6つすべての頭蓋骨の上にあるろうそくが燃え上がり、頭蓋骨は恐ろしく精神を麻痺させるような遠吠えを上げる。エリア<strong>F6</strong>、階段、または東の桶にいるすべてのクリーチャーは、@Check[will|dc:25]セーヴを行わなければならない。その後、このトラップはイニシアチブをロールする。</p>\n<hr />\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>クリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となり、恐れている状態である限り@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃走}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、クリーチャーが恐れている状態ではなくなると、過去1分間の記憶が消去される。これにより、エリア<strong>E7a</strong>の階段の最上部にある隠し扉の知識がおそらく失われる。残るのは、そのエリアに戻ることに対する奇妙で長引く恐怖だけである。</p>"
         },
         "W9IiKDTv9Q49e7Hh": {
           "name": "ファイアー・ビーム/Fire Beam"
         }
       },
-      "routine": "<p>(6アクション)イニシアチブの時点で、この罠は最初のアクションを使用して、対象を視認できない髑髏を丸々360度回転させ、その髑髏が対象を発見した時点で停止する。このアクションを6つすべての髑髏が対象を見るまで繰り返し、残りのアクションを使用してそれらの眼から火炎の光線を放つ。この罠はクリーチャー1体を1ラウンドにつき1回しか対象にできないため、対象の数がアクション数より少ない場合、罠が持つ追加のアクションは失われる。髑髏が1つ破壊されるたびに、この罠は1アクションを失う。</p>",
+      "routine": "<p>(6アクション)イニシアチブの時点で、このトラップは最初のアクションを使用して、対象を視認できない髑髏を丸々360度回転させ、その髑髏が対象を発見した時点で停止する。このアクションを6つすべての髑髏が対象を見るまで繰り返し、残りのアクションを使用してそれらの眼から火炎の光線を放つ。このトラップはクリーチャー1体を1ラウンドにつき1回しか対象にできないため、対象の数がアクション数より少ない場合、トラップが持つ追加のアクションは失われる。髑髏が1つ破壊されるたびに、このトラップは1アクションを失う。</p>",
       "stealth": "<p>(エキスパート)(髑髏の上の火のついていない蝋燭から、小さな煙が立ち上り始めるのに気づく)</p>",
       "name": "スカルズ・オブ・フィアー・アンド・フレイム/Skulls of Fear and Flame",
       "description": "<p>黒いろうそくで飾られた頭蓋骨の列が床に置かれており、侵入者を発見するために暗視を使用する。地図上の赤い矢印は、頭蓋骨が向いている方向を示している。</p>",
-      "disable": "<p>髑髏に見つからずに部屋を移動するための@Check[stealth|dc:27](これは罠を無効化しないが、起動を防ぐことはできる)、眼窩の内側から隠されたルーンを巧みに削り取って隣接する髑髏を「盲目」にするための3回の@Check[thievery|dc:27]、または罠を打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消しDC25)</p>"
+      "disable": "<p>髑髏に見つからずに部屋を移動するための@Check[stealth|dc:27](これはトラップを無効化しないが、起動を防ぐことはできる)、眼窩の内側から隠されたルーンを巧みに削り取って隣接する髑髏を「盲目」にするための3回の@Check[thievery|dc:27]、またはトラップを打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消しDC25)</p>"
     },
     "Divine Warden Of Haagenti": {
       "items": {
@@ -453,11 +453,11 @@
         },
         "MKArQIqeRcZmRwMf": {
           "name": "フェイス・バウンド/Faith Bound",
-          "description": "<p>ディバイン・ワーデンは、自身が信仰する神格の聖印を公然と身につけている、または表示しているクリーチャーを攻撃できない。ただし、そのクリーチャーが最初にディバイン・ワーデンに対して敵対的アクションを使用した場合を除く。ディバイン・ワーデンに知性がある場合、自身の神格に対して不誠実であると信じるクリーチャーや、欺瞞として聖印を身につけているクリーチャーを攻撃することもできる(通常は、@UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{〈真意看破〉}を行うための《知覚》判定に成功した後)。</p>"
+          "description": "<p>ディバイン・ワーデンは、自身が信仰する神格の聖印を公然と身につけている、または表示しているクリーチャーを攻撃できない。ただし、そのクリーチャーが最初にディバイン・ワーデンに対して敵対行動を使用した場合を除く。ディバイン・ワーデンに知性がある場合、自身の神格に対して不誠実であると信じるクリーチャーや、欺瞞として聖印を身につけているクリーチャーを攻撃することもできる(通常は、@UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{〈真意看破〉}を行うための《知覚》判定に成功した後)。</p>"
         },
         "7NvFdNeBt7AssuX2": {
           "name": "フェイスフル・ウェポン/Faithful Weapon",
-          "description": "<p>@UUID[Compendium.pf2e.equipment-srd.Item.War0uyLBx1jA0Ge7]{バトル・アックス}、<em>ストライキング</em>・ルーン</p>\n<hr />\n<p>ディバイン・ワーデンは常に、自身が信仰する神格の好む武器を振るう。その武器が遠隔武器である場合、ディバイン・ワーデンは攻撃のたびに自動的に新しい弾薬を生成する。4レベル以上のディバイン・ワーデンの場合、ディバイン・ワーデンがそれを振るっている間、その神格の好む武器は<em>@UUID[Compendium.pf2e.equipment-srd.Item.DxCuJKynlnMQZHgp]{ストライキング}</em>・ルーンの効果を得る。12レベルではこれらの効果は<em>@UUID[Compendium.pf2e.equipment-srd.Item.KCQRFvUgbyclvOGi]{グレーター・ストライキング}</em>・ルーンのものとなり、19レベルでは代わりに<em>@UUID[Compendium.pf2e.equipment-srd.Item.woxl2FrrgAcJDu0t]{メジャー・ストライキング}</em>・ルーンのものとなる。</p>"
+          "description": "<p>@UUID[Compendium.pf2e.equipment-srd.Item.War0uyLBx1jA0Ge7]{バトル・アックス}、<em>ストライキング</em>・ルーン</p>\n<hr />\n<p>ディバイン・ワーデンは常に、自身が信仰する神格の好む武器を振るう。その武器が遠隔武器である場合、ディバイン・ワーデンは攻撃のたびに自動的に新しい弾薬を生成する。4レベル以上のディバイン・ワーデンの場合、ディバイン・ワーデンがそれを構えている間、その神格の好む武器は<em>@UUID[Compendium.pf2e.equipment-srd.Item.DxCuJKynlnMQZHgp]{ストライキング}</em>・ルーンの効果を得る。12レベルではこれらの効果は<em>@UUID[Compendium.pf2e.equipment-srd.Item.KCQRFvUgbyclvOGi]{グレーター・ストライキング}</em>・ルーンのものとなり、19レベルでは代わりに<em>@UUID[Compendium.pf2e.equipment-srd.Item.woxl2FrrgAcJDu0t]{メジャー・ストライキング}</em>・ルーンのものとなる。</p>"
         },
         "J3Ldbu2TKyrPVZBY": {
           "name": "インストゥルメント・オブ・フェイス/Instrument of Faith",
@@ -486,11 +486,11 @@
       "disable": "<p>@Check[diplomacy|dc:30](マスター)で、殺害された冒険者たちが残した不穏な恐怖をなだめて落ち着かせるか、あるいは@Check[religion|dc:30](マスター)で、守護の祈りによってこのハザードを妨害する(どちらかのスキルで2回成功すると、このハザードは無効化される)</p>"
     },
     "Flesh for the Hollow Star": {
-      "reset": "<p>アザトースの信者がその前で祈りを捧げて1時間を過ごすと、この罠は作動を停止し、再充填される。</p>",
+      "reset": "<p>アザトースの信者がその前で祈りを捧げて1時間を過ごすと、このトラップは作動を停止し、再充填される。</p>",
       "items": {
         "XBiFbokC9xNtRiK5": {
           "name": "開眼/Open Eyes",
-          "description": "<p><strong>トリガー</strong>アザトースの信者ではない者が5フィート以内に近づくか、アザトースの信者ではない者がこの部屋にいるジラディニを攻撃する</p>\n<hr />\n<p><strong>効果</strong>球体の上に1ダースの目がまばたきながら開き、トリガーとなったクリーチャーを睨みつける。対象は@Check[will|dc:22]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}(クリティカル失敗なら@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2})となる。その後、この罠はイニシアチブをロールする。</p>"
+          "description": "<p><strong>トリガー</strong>アザトースの信者ではない者が5フィート以内に近づくか、アザトースの信者ではない者がこの部屋にいるジラディニを攻撃する</p>\n<hr />\n<p><strong>効果</strong>球体の上に1ダースの目がまばたきながら開き、トリガーとなったクリーチャーを睨みつける。対象は@Check[will|dc:22]セーヴに成功しなければならず、失敗すると@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}(クリティカル失敗なら@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2})となる。その後、このトラップはイニシアチブをロールする。</p>"
         }
       },
       "routine": "<p>(2アクション；死霊術、オカルト)目が口のように開き、鞭打つように絡み合う繊維を押し出し、エリア<strong>F19</strong>内、または部屋への入り口から10フィート以内にいる標的1体を攻撃する。この繊維は、単一の標的に対して1ラウンドにつき1回を超えて攻撃することはできない。繊維の標的となったクリーチャーは、@Check[fortitude|traits:necromancy,occult|dc:22]セーヴを行わなければならない。このハザードによる毒ダメージで死亡したクリーチャーの体は溶けて山となり、その後裂けて開き、ギバリング・ムーサーが滑り出てくる。このクリーチャーは目に入ったアザトースの信者以外の者を攻撃するか、さもなければエリア<strong>F20</strong>へと滑り去り、湖の水の中で水しぶきを上げて旋回する。</p>\n<hr>\n<p><strong>クリティカル成功</strong>クリーチャーは影響を受けない。</p>\n<p><strong>成功</strong>クリーチャーは@Damage[2d6[poison]]ダメージを受ける。</p>\n<p><strong>失敗</strong>クリーチャーは@Damage[(2d6+7)[poison]]ダメージを受け、肉体と筋肉が弛緩してたるむため、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、@Damage[(4d6+14)[poison]]ダメージを受け、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。</p>",
@@ -543,7 +543,7 @@
       "blurb": "性別なき変種ソーガシ",
       "name": "ムノゴス/Mnoghoth",
       "publicNotes": "<p>The most common seugathis spawned by neothelids are seugathi servants. Their masters equip them with tools useful in their tasks (often a wand and a weapon), and they rarely value other material things beyond their usefulness in completing their imprinted mission.</p>\n<hr />\n<p>The wicked, alien @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.wxBQsGLdti2xcGVT]{Neothelids} impregnate themselves through ritualistic magic to produce wormlike servitor creatures called seugathis. These creatures spawn with a strong psychic drive to complete some task on behalf of the neothelids' far-reaching plans. These directives are diverse, strange, and usually cruel toward humanoid life.</p>",
-      "allSaves": "魔法に対するすべてのセーヴに＋1の状況ボーナス"
+      "allSaves": "魔法に対するすべてのセーヴに＋1のステータスボーナス"
     },
     "Fungus-Covered Sinkhole": {
       "items": {
@@ -562,7 +562,7 @@
       "stealth": "<p>(エキスパート)</p>",
       "name": "ライトロック/Lightlock",
       "description": "<p>壁の上の奇妙な霧の層が渦を巻いて激しく揺れ、突然、暗い霧の光線を部屋の中に数本発射する。</p>",
-      "disable": "<p>@Check[thievery|dc:27](マスター)で、罠のエネルギーを集中させている隠されたルーンの一部を乱すか、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消し DC25)またはライトトレイトを持つ呪文で罠を打ち消す。</p>"
+      "disable": "<p>@Check[thievery|dc:27](マスター)で、トラップのエネルギーを集中させている隠されたルーンの一部を乱すか、あるいは@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4階位、打ち消し DC25)またはライトトレイトを持つ呪文でトラップを打ち消す。</p>"
     },
     "Minargul": {
       "items": {
@@ -880,7 +880,7 @@
         },
         "49xv61tdfV6J6P29": {
           "name": "ディスコーポレート/Discorporate",
-          "description": "<p>ワーム・ザット・ウォークスが0 HPに減少したとき、それは肉体を解体し、その体を構成する虫たちが四方八方に散り散りになる。もし一匹の虫でも逃げ延びたなら、ワーム・ザット・ウォークスは通常[[/gmr 1d10 #Re-Form]]{1d10日}かかるプロセスを経て、最終的に再形成される。</p>\n<p>正確な状況や周囲の環境によって、ワーム・ザット・ウォークスの敵が逃げる虫たちを逃げ切る前に仕留めるためにどれだけの時間があるかが決まるが、通常、敵にはわずか1ラウンドしか与えられない。一般的に、これにはワーム・ザット・ウォークスが倒れたスペースに対して、1ラウンド以内に範囲効果またはスプラッシュ武器を適用する必要がある。そのスペースに任意の量の範囲ダメージまたは飛散ダメージが与えられた後、ダメージを与えたキャラクターは@Check[flat|dc:15]判定を行わなければならない。その範囲に対して行われるその後の範囲ダメージまたは飛散ダメージ効果ごとに、この難易度判定の DCは2減少し、最低で DC 5になる。これらの判定のいずれかに成功した場合、虫は一匹も逃げられず、ワーム・ザット・ウォークスは永久に破壊される。</p>\n<p>GMの裁量により、虫を罠にかけるなどの賢い手段によって、ワーム・ザット・ウォークスにとどめを刺すための猶予時間が延長される場合がある。</p>"
+          "description": "<p>ワーム・ザット・ウォークスが0 HPに減少したとき、それは肉体を解体し、その体を構成する虫たちが四方八方に散り散りになる。もし一匹の虫でも逃げ延びたなら、ワーム・ザット・ウォークスは通常[[/gmr 1d10 #Re-Form]]{1d10日}かかるプロセスを経て、最終的に再形成される。</p>\n<p>正確な状況や周囲の環境によって、ワーム・ザット・ウォークスの敵が逃げる虫たちを逃げ切る前に仕留めるためにどれだけの時間があるかが決まるが、通常、敵にはわずか1ラウンドしか与えられない。一般的に、これにはワーム・ザット・ウォークスが倒れたスペースに対して、1ラウンド以内に範囲効果またはスプラッシュ武器を適用する必要がある。そのスペースに任意の量の範囲ダメージまたは飛散ダメージが与えられた後、ダメージを与えたキャラクターは@Check[flat|dc:15]判定を行わなければならない。その範囲に対して行われるその後の範囲ダメージまたは飛散ダメージ効果ごとに、このフラットチェックの DCは2減少し、最低で DC 5になる。これらの判定のいずれかに成功した場合、虫は一匹も逃げられず、ワーム・ザット・ウォークスは永久に破壊される。</p>\n<p>GMの裁量により、虫を罠にかけるなどの賢い手段によって、ワーム・ザット・ウォークスにとどめを刺すための猶予時間が延長される場合がある。</p>"
         },
         "ssgjITHPLsYfGEn3": {
           "name": "クイックンド・キャスティング/Quickened Casting",
@@ -988,7 +988,7 @@
       "blurb": "ゴスレグの異能個体",
       "name": "プシュミニン/Pthuminin",
       "publicNotes": "<p>Gosregs are agents of the Dominion of the Black that insinuate themselves into humanoid societies to foster the goals of their sinister alien masters. They act as spies and special forces that can mingle with humanoid society while enacting plans for the rest of the Dominion in secret.</p>\n<p>In their natural forms, gosregs dart about in a jerky gallop due to their stumpy legs and gangly arms. They take on the appearances of humanoids to infiltrate societies, and they drop their disguises only when they feel they are ultimately compromised and must resort to physical violence to protect their agendas. Their brain-like heads and bestial legs suggest a potential link with a similar Dominion of the Black agent: the dreaded intellect devourer.</p>",
-      "allSaves": "魔法に対するすべてのセーヴに＋1の状況ボーナス"
+      "allSaves": "魔法に対するすべてのセーヴに＋1のステータスボーナス"
     },
     "Vizmivool": {
       "items": {
@@ -1027,7 +1027,7 @@
       },
       "blurb": "女性、サーペントフォーク、イェデルシウスのクレリック",
       "name": "ヴィズミヴール/Vizmivool",
-      "allSaves": "精神に対する意志セーヴに＋4の状況ボーナス"
+      "allSaves": "精神に対する意志セーヴに＋4のステータスボーナス"
     },
     "Ghast Cultist": {
       "hpDetails": "虚無の回復",
@@ -1117,27 +1117,27 @@
       },
       "name": "ファンガス・タイラント/Fungus Tyrant",
       "publicNotes": "<p>Hundreds of years ago, a cadre of powerful succubus assassins invaded the Abyssal realm of the demon lord of disease and fungus, Cyth-V'sug. These succubi sought to slay a powerful witch who had befouled a profane temple the assassins served. The succubi failed at their mission, but from their corpses grew the first fungus tyrants. Pleased with this development, the witch then seeded numerous worlds on the Material Plane with fungus tyrant spores, who have since grown and thrived in their new environments as rot thrives in a corpse. Today, hundreds of fungus tyrants inhabit the fouler locales of the Material Plane. They're particularly fond of large cave systems and ruined cities, but also can be found in corrupted woodlands where blighted fey rule or in the sewers of active cities that spew vast amounts of magical waste.</p>\n<p>An encounter with a normally unintelligent plant monster acting with methodical intent can be evidence of a fungus tyrant's manipulations, but fungus tyrants are equally fond of keeping other types of creatures as pets and thralls—particularly attractive humanoids. Especially favored minions are given the gift of the fungus tyrant's embrace and are transformed into fungoid minions forever loyal to their pallid ruler. Yet most fungus tyrants realize that a diverse array of guardians is best, and they often choose to keep some non-fungus minions on hand to protect their lair.</p>\n<p>Fungus tyrants are violently jealous. Any who attempt to lure away their dominated pets or cure those who have been infected by them earns their eternal ire. Yet it's succubi who enrage fungus tyrants the most. In these demons, the fungus tyrant sees a former glamour and power they no longer have access to, and only the brutal destruction of these mocking memories can salve a fungus tyrant's anger. A fungus tyrant faced with someone whom they suspect might be a succubus is terrible indeed, for in such battles, the fiendish fungal beings abandon their normal approach of subtle mental trickery and bring all of their power to bear in an attempt to rip the offending creature apart. Fungus tyrants also take great delight in transforming succubi into fungoid creatures under their control.</p>\n<p>While their jealousy doesn't compel them to do battle with other fungus tyrants, they're always careful to maintain their own territories apart from any nearby kin, and they take great pains not to \"poach\" other tyrant's charmed and infested pets.</p>\n<p>A fungus tyrant is 6 feet tall and weighs 150 pounds.</p>\n<h2>Spore Thralls</h2>\n<p>When a creature becomes a spore thrall, it rises from death with the same statistics it had in life, but gains the fungus trait, as well as immunity to death effects, disease, @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}, and poison, and its alignment switches to match that of the fungus tyrant who created them. When a spore thrall is slain, its soul finally travels to the Boneyard for judgment, but the fungus-encrusted physical remains often spawn new fungal creatures, such as myceloids, violet fungi, or drakauthixes. These fungal spawn are not controlled by the fungus tyrant but generally regard them as an ally or, more often, a divinity.</p>",
-      "allSaves": "魔法に対するすべてのセーヴに＋1の状況ボーナス"
+      "allSaves": "魔法に対するすべてのセーヴに＋1のステータスボーナス"
     },
     "Whispers from Long Ago": {
-      "reset": "<p>この罠は1ラウンドかけて再装填され、1ラウンド後に次に扉を開けようとした者に対して囁く準備が整う。</p>",
+      "reset": "<p>このトラップは1ラウンドかけて再装填され、1ラウンド後に次に扉を開けようとした者に対して囁く準備が整う。</p>",
       "items": {
         "Aow1y5tVJE1v7Dng": {
           "name": "石を守る/Protect the Stone",
-          "description": "<p><strong>トリガー</strong>クリーチャーが扉を開けようとするか、〈ストライク〉や呪文で扉にダメージを与える</p>\n<hr />\n<p><strong>効果</strong>扉はトリガーとなったクリーチャーの耳元で囁き、次の3つの言語のいずれかで話しかける：ショアンティ語、サーシロン語、またはヴァリシア語。対象のクリーチャーがこれらの言語のいずれかを話す場合、最も話し慣れている言語で囁きを聞く。対象がこれらの言語を話さない場合、罠の囁きは効果を持たない。対象が囁きを理解した場合、罠は対象にサジェスチョンを発動し(@Check[will|dc:25]セーヴ)、女主人であるリララルーが到着するまで、「扉の前で衛兵として立ち、その先にある部屋に入ろうと通り抜けようとする者と戦う」よう提案する。かつては、この囁きはリララルーにも警告を送っていたが、彼女はとうの昔に去っているため、PC達は強力なルーンロードの弟子の到来を恐れる必要はない。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーが扉を開けようとするか、〈ストライク〉や呪文で扉にダメージを与える</p>\n<hr />\n<p><strong>効果</strong>扉はトリガーとなったクリーチャーの耳元で囁き、次の3つの言語のいずれかで話しかける：ショアンティ語、サーシロン語、またはヴァリシア語。対象のクリーチャーがこれらの言語のいずれかを話す場合、最も話し慣れている言語で囁きを聞く。対象がこれらの言語を話さない場合、トラップの囁きは効果を持たない。対象が囁きを理解した場合、トラップは対象にサジェスチョンを発動し(@Check[will|dc:25]セーヴ)、女主人であるリララルーが到着するまで、「扉の前で衛兵として立ち、その先にある部屋に入ろうと通り抜けようとする者と戦う」よう提案する。かつては、この囁きはリララルーにも警告を送っていたが、彼女はとうの昔に去っているため、PC達は強力なルーンロードの弟子の到来を恐れる必要はない。</p>"
         }
       },
       "stealth": "<p>(エキスパート)</p>",
       "name": "ウィスパーズ・フロム・ロング・アゴー/Whispers from Long Ago",
       "description": "<p>扉が開けられると、不穏な囁きが外に向かって広がり、侵入を企てた者の精神に入り込む。</p>",
-      "disable": "<p>扉の周囲に巧妙に隠されたトリガーのルーンを削り取るための@Check[thievery|dc:27](マスター)、または罠を打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4ランク、打ち消し DC23)</p>"
+      "disable": "<p>扉の周囲に巧妙に隠されたトリガーのルーンを削り取るための@Check[thievery|dc:27](マスター)、またはトラップを打ち消すための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第4ランク、打ち消し DC23)</p>"
     },
     "Devil's Breath": {
       "reset": "<p>デヴィルズ・ブレスは1時間後に自動的に再装填される。</p>",
       "items": {
         "DoFn41kj4boZ6xAp": {
           "name": "煙の吐息/Exhale Smoke",
-          "description": "<p><strong>トリガー</strong>ゴブリン以外のクリーチャーが、剥製のサンドポイント・デヴィルから10フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>剥製のサンドポイント・デヴィルが前方に突進し、顎を開け、血も凍るような遠吠えと悪臭を放つ灰色の煙を吐き出す。罠の南側(ピットへと通じる扉まで届く範囲)に向けられた@Template[cone|distance:30]の中にいるすべてのクリーチャーは、@Check[fortitude|dc:22|options:area-effect,inflicts:enfeebled]セーヴを行わなければならず、失敗すると1時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となり(クリティカル失敗の場合は8時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる)。</p>"
+          "description": "<p><strong>トリガー</strong>ゴブリン以外のクリーチャーが、剥製のサンドポイント・デヴィルから10フィート以内に近づく</p>\n<hr />\n<p><strong>効果</strong>剥製のサンドポイント・デヴィルが前方に突進し、顎を開け、血も凍るような遠吠えと悪臭を放つ灰色の煙を吐き出す。トラップの南側(ピットへと通じる扉まで届く範囲)に向けられた@Template[cone|distance:30]の中にいるすべてのクリーチャーは、@Check[fortitude|dc:22|options:area-effect,inflicts:enfeebled]セーヴを行わなければならず、失敗すると1時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となり(クリティカル失敗の場合は8時間の間@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる)。</p>"
         }
       },
       "name": "デヴィルズ・ブレス",
@@ -1305,7 +1305,7 @@
       "name": "カンカー/Kanker"
     },
     "Fires of Abraxas": {
-      "reset": "<p>この罠は1時間後に自動的に再装填される。</p>",
+      "reset": "<p>このトラップは1時間後に自動的に再装填される。</p>",
       "items": {
         "3JlyScGStT5wN9NV": {
           "name": "火炎光線/Fiery Beam",
@@ -1315,7 +1315,7 @@
       "stealth": "<p>(訓練済み)</p>",
       "name": "ファイアズ・オブ・アブラクザス/Fires of Abraxas",
       "description": "<p>サーシロン語でアブラクザスへの祈りを唱えない限り、シヘドロンの中の炎から火炎光線が放たれ、部屋を薙ぎ払う。</p>",
-      "disable": "<p>壁にある小さなトリガー・ルーンの1つを削り取るための@Check[thievery|dc:23]、または善の神格への祈りで罠を圧倒するための@Check[religion|dc:23]</p>\n<p><strong>バイパス</strong>サーシロン語で書かれたアブラクザスへの祈りが壁に刻まれている。この祈りの1つを唱えることで、罠を1時間の間無効化できる。</p>"
+      "disable": "<p>壁にある小さなトリガー・ルーンの1つを削り取るための@Check[thievery|dc:23]、または善の神格への祈りでトラップを圧倒するための@Check[religion|dc:23]</p>\n<p><strong>バイパス</strong>サーシロン語で書かれたアブラクザスへの祈りが壁に刻まれている。この祈りの1つを唱えることで、トラップを1時間の間無効化できる。</p>"
     },
     "Narlo Nyrell": {
       "hpDetails": "虚無の回復",
@@ -1501,7 +1501,7 @@
         },
         "cYzNZC3Tju4useHD": {
           "name": "ファントム・マウント/Phantom Mount",
-          "description": "<p>リプナゲットの騎乗獣は、スティックフットという名のジャイアント・ゲッコー(HP 37、AC 19、頑健+11、反応+8、意志+7)である。</p>\n<hr />\n<p>グレイブナイトは@UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{マーベラス・マウント}に準じて超自然的な騎乗獣を召喚する。この呪文の効果はグレイブナイトのレベルの半分に等しいレベルまで上昇したものとして扱う。</p>\n<p><em>ファントム・スティード</em>とは異なり、その騎乗獣のACとセーヴィング・スロー・ボーナスはすべてグレイブナイトよりも4低く、騎乗獣のヒットポイントはグレイブナイトの3分の1(端数切り捨て)となる。</p>\n<p>騎乗獣が破壊された場合、グレイブナイトはこの能力を再度使用するまでに1時間待たなければならない。</p>"
+          "description": "<p>リプナゲットの騎乗獣は、スティックフットという名のジャイアント・ゲッコー(ヒットポイント 37、AC 19、頑健+11、反応+8、意志+7)である。</p>\n<hr />\n<p>グレイブナイトは@UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{マーベラス・マウント}に準じて超自然的な騎乗獣を召喚する。この呪文の効果はグレイブナイトのレベルの半分に等しいレベルまで上昇したものとして扱う。</p>\n<p><em>ファントム・スティード</em>とは異なり、その騎乗獣のACとセーヴィング・スロー・ボーナスはすべてグレイブナイトよりも4低く、騎乗獣のヒットポイントはグレイブナイトの3分の1(端数切り捨て)となる。</p>\n<p>騎乗獣が破壊された場合、グレイブナイトはこの能力を再度使用するまでに1時間待たなければならない。</p>"
         },
         "t6KHJCiZXdNJnqxB": {
           "name": "ウェポン・マスター/Weapon Master",
@@ -1716,17 +1716,17 @@
       "name": "ジャーヴィス・ストゥート/Jervis Stoot"
     },
     "The Three Steps": {
-      "reset": "<p>各罠は10分で自動的に再装填される。</p>",
+      "reset": "<p>各トラップは10分で自動的に再装填される。</p>",
       "items": {
         "iKBkndIrL6R367bc": {
           "name": "憤怒の爆発/Wrathful Blast",
-          "description": "<p><strong>トリガー</strong>クリーチャーがこの部屋でターンを終了する。</p>\n<hr />\n<p><strong>効果</strong>東と西の壁にあるシヘドロンからエネルギーの光線が扇状に放射され、部屋の中のすべてのクリーチャーに9d6のエネルギーダメージ(@Check[reflex|dc:22|basic]セーヴ)を与える。エリア<strong>B4a</strong>の罠は@Damage[9d6[fire]]ダメージ、<strong>B4b</strong>の罠は@Damage[9d6[cold]]ダメージ、<strong>B4c</strong>の罠は@Damage[9d6[poison]]ダメージを与える。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーがこの部屋でターンを終了する。</p>\n<hr />\n<p><strong>効果</strong>東と西の壁にあるシヘドロンからエネルギーの光線が扇状に放射され、部屋の中のすべてのクリーチャーに9d6のエネルギーダメージ(@Check[reflex|dc:22|basic]セーヴ)を与える。エリア<strong>B4a</strong>のトラップは@Damage[9d6[fire]]ダメージ、<strong>B4b</strong>のトラップは@Damage[9d6[cold]]ダメージ、<strong>B4c</strong>のトラップは@Damage[9d6[poison]]ダメージを与える。</p>"
         }
       },
       "stealth": "<p>(訓練済み)</p>",
       "name": "ザ・スリー・ステップス/The Three Steps",
       "description": "<p>魔法のエネルギー光線がシヘドロンから発射され、部屋を扇状に一掃する。</p>",
-      "disable": "<p>@Check[thievery|dc:23](ドアノブのバスケットに適切なビーズが入っていると誤認させるため)、または罠に感知されるのを避けるための毎ラウンドの@Check[stealth|dc:18]</p>"
+      "disable": "<p>@Check[thievery|dc:23](ドアノブのバスケットに適切なビーズが入っていると誤認させるため)、またはトラップに感知されるのを避けるための毎ラウンドの@Check[stealth|dc:18]</p>"
     },
     "Shadows of Everglut": {
       "reset": "<p>このハザードは、すべてのクリーチャーが部屋を出てから1ラウンド後に落ち着きを取り戻し、次のラウンドの開始時に再び起動できるようになる。</p>",
@@ -1740,7 +1740,7 @@
       "stealth": "<p>(マスター)</p>",
       "name": "シャドウズ・オブ・エヴァーグラット/Shadows of Everglut",
       "description": "<p>意思を持つインクの溜まりのように振る舞う渦巻く影が、この部屋の奥へと足を踏み入れすぎた者の手足に飛び散り、這い上がる。</p>",
-      "disable": "<p>負のエネルギーをそれ自体へと逆流させて危険の動力源を乱すための3回の@Check[arcana|dc:33]または@Check[occultism|dc:33]判定、カブリーリへの神聖な繋がりを断ち切る祈りを捧げるための@Check[religion|dc:36]判定、あるいは危険を10分不活性化するための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第6階位、打ち消しDC29)</p>"
+      "disable": "<p>負のエネルギーをそれ自体へと逆流させてハザードの動力源を乱すための3回の@Check[arcana|dc:33]または@Check[occultism|dc:33]判定、カブリーリへの神聖な繋がりを断ち切る祈りを捧げるための@Check[religion|dc:36]判定、あるいはハザードを10分不活性化するための@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{ディスペル・マジック}(第6階位、打ち消しDC29)</p>"
     },
     "Cruncher": {
       "items": {
@@ -1886,7 +1886,7 @@
       },
       "name": "グリードスポーン/Greedspawn",
       "publicNotes": "<p>Sinspawn were created by one of seven ancient wizards known collectively as runelords-each of whom embraced and embodied one of seven sins. The first sinspawn was created by the Runelord of Wrath, utilizing techniques that have since gone on to influence fleshwarping practices. It wasn't long before the technique used to create sinspawn fell into the hands of the other runelords, and while each tried their own hand at crafting variants of their own design, today sinspawn of wrath remain the most numerous and notorious of their kind. Bearing only a vague resemblance to the humanoids from whose flesh they were formed, sinspawn generally appear horrifically emaciated and have unnaturally long arms and digitigrade legs, each with a trio of stubby, taloned digits. Veins bulge across sinspawn's bodies in sanguine patterns that suspiciously resemble twisted runes, and their flesh is pale and hairless. Their heads are elongated, bearing only slits for a nose, red eyes, and disturbing lower jaws that split in half at the chin, revealing pedipalps that end in tiny, three-fingered hands and framing a long, lolling tongue. Sinspawn stand 6-1/2 feet tall and typically weigh as much as an emaciated human of their size. They behave in a manner consistent with their associated sin and have physical characteristics that hint at these qualities. For example, greedspawn's veins appear to run with gold while envyspawn appear even more wasted than the rest of their kin.</p>\n<hr />\n<p>Greedspawn are the tallest of sinspawn, often 7 feet in height, and with gold-tinged veins.</p>",
-      "allSaves": "魔法に対するすべてのセーヴに＋1の状況ボーナス、精神に対するすべてのセーヴに＋4の状況ボーナス"
+      "allSaves": "魔法に対するすべてのセーヴに＋1のステータスボーナス、精神に対するすべてのセーヴに＋4のステータスボーナス"
     },
     "Devil's Disciple": {
       "items": {
