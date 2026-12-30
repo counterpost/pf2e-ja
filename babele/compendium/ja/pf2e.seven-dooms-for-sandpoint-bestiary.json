@@ -125,7 +125,7 @@
         },
         "LNrD5BuON3DvjDr3": {
           "name": "口笛の脅威/Whistling Threat",
-          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ガールンクは、30フィート以内に見えている中型以上の動物またはビーストに向かって鋭く口笛を吹き、その声を使ってクリーチャーの知性を鈍らせ、防御を下げさせる。対象は@Check[will|dc:21]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は恐怖で震え、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>"
+          "description": "<p><strong>使用制限</strong> 1日1回</p>\n<hr />\n<p><strong>効果</strong>ガールンクは、30フィート以内に見えている中型以上の動物またはビーストに向かって鋭く口笛を吹き、その声を使ってクリーチャーの知性を鈍らせ、防御を下げさせる。対象は@Check[will|dc:21]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている2}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は恐怖で震え、1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている3}状態および@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p>"
         }
       },
       "blurb": "男性のゴブリンのレンジャー",
@@ -403,7 +403,7 @@
         },
         "pkqZFkDwe6SFvUXX": {
           "name": "サーペントフォーク・ヴェノム/Serpentfolk Venom",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:25]</p>\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d4[poison]]ダメージ、および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d4[poison]]ダメージ、およびエンフィーブルド1(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:25]</p>\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d4[poison]]ダメージ、および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d4[poison]]ダメージ、および衰弱1(1ラウンド)</p>"
         },
         "Z9o0w0dnDFg7Nxqg": {
           "name": "スニーク・アタック",
@@ -784,7 +784,7 @@
         },
         "0kFvLnwknjQuvKn6": {
           "name": "ランジ/Lunge",
-          "description": "<p>チェルタスは素手で〈ストライク〉を行い、この〈ストライク〉の間、自身の間合いを5フィート増加させる。</p>"
+          "description": "<p>チェルタスは素手で〈ストライク〉を行い、この〈ストライク〉の間、自身のリーチを5フィート増加させる。</p>"
         },
         "KJpdd8KkjcqEPnoa": {
           "name": "パメリング・フラリー/Pummeling Flurry",
@@ -937,7 +937,7 @@
         },
         "Wm8dymSLkG00xtyc": {
           "name": "恐怖を抽出する/Extract Fear",
-          "description": "<p>レッド・ビショップは30フィート以内にいる視認できる@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態のクリーチャーに片手を伸ばし、そのクリーチャーの恐怖を引き抜いて喰らうために掴み取るような動作をする。レッド・ビショップは自身のヒットポイントを@Damage[(7d8+8)[healing]]回復し、対象のクリーチャーは恐れている状態を失うが、他の感情も心から引き出されて無駄に消え去るため、精神的トラウマと心自体に奇妙な麻痺が生じ、@Check[will|dc:34]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@Damage[3d6[mental]]ダメージを受ける。</p>\n<p><strong>失敗</strong>対象は@Damage[6d6[mental]]ダメージを受け、自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@Damage[12d6[mental]]ダメージを受け、レストレーションなどの効果によって状態が取り除かれるまで混濁1状態となる。</p>"
+          "description": "<p>レッド・ビショップは30フィート以内にいる視認できる@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{恐れている1}状態のクリーチャーに片手を伸ばし、そのクリーチャーの恐怖を引き抜いて喰らうために掴み取るような動作をする。レッド・ビショップは自身のヒットポイントを@Damage[(7d8+8)[healing]]回復し、対象のクリーチャーは恐れている状態を失うが、他の感情も心から引き出されて無駄に消え去るため、精神的トラウマと心自体に奇妙な麻痺が生じ、@Check[will|dc:34]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は@Damage[3d6[mental]]ダメージを受ける。</p>\n<p><strong>失敗</strong>対象は@Damage[6d6[mental]]ダメージを受け、自身の次のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は@Damage[12d6[mental]]ダメージを受け、レストレーションなどの効果によって状態が取り除かれるまで混濁1状態となる。</p>"
         },
         "iommO8SU4yNamwC1": {
           "name": "フォーカス・ゲイズ/Focus Gaze",
@@ -1022,7 +1022,7 @@
         },
         "pkqZFkDwe6SFvUXX": {
           "name": "サーペントフォーク・ヴェノム",
-          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:28]</p>\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d4[poison]]ダメージ、および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d4[poison]]ダメージ、および弱体化1(1ラウンド)</p>"
+          "description": "<p><strong>セーヴィング・スロー</strong> @Check[fortitude|dc:28]</p>\n<p><strong>最大持続時間</strong> 6ラウンド</p>\n<p><strong>第1段階</strong> @Damage[1d4[poison]]ダメージ、および@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}(1ラウンド)</p>\n<p><strong>第2段階</strong> @Damage[2d4[poison]]ダメージ、および衰弱1(1ラウンド)</p>"
         }
       },
       "blurb": "女性、サーペントフォーク、イェデルシウスのクレリック",

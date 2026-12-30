@@ -178,7 +178,7 @@
     },
     "Drink Blood": {
       "name": "ドリンク・ブラッド/Drink Blood",
-      "description": "<p><strong>必要条件</strong> @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}、あるいは同意するクリーチャーのいずれかであるクリーチャーが、あなたのリーチ内にいる。</p>\n<hr />\n<p><strong>効果</strong>あなたはそのクリーチャーに牙を突き立て、その血を吸う。対象が掴まれている場合、これには対象の頑健 DCに対する@Check[athletics|defense:fortitude]判定が必要となるが、その他の状態であれば自動的に成功する。成功した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となり、あなたは対象のレベルに等しい一時的HPを得る。この一時的HPは10分持続する。対象に対してこの能力をさらに使用しても、消耗状態が増加したり、追加の一時的HPを得たりすることはない。</p>",
+      "description": "<p><strong>必要条件</strong> @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{掴まれている}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{拘束されている}、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}、あるいは同意するクリーチャーのいずれかであるクリーチャーが、あなたのリーチ内にいる。</p>\n<hr />\n<p><strong>効果</strong>あなたはそのクリーチャーに牙を突き立て、その血を吸う。対象が掴まれている場合、これには対象の頑健 DCに対する@Check[athletics|defense:fortitude]判定が必要となるが、その他の状態であれば自動的に成功する。成功した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{消耗1}状態となり、あなたは対象のレベルに等しい一時的ヒットポイントを得る。この一時的ヒットポイントは10分持続する。対象に対してこの能力をさらに使用しても、消耗状態が増加したり、追加の一時的ヒットポイントを得たりすることはない。</p>",
       "source": "Pathfinder Book of the Dead"
     },
     "Subsist": {
@@ -220,7 +220,7 @@
     },
     "Tenacious Stance": {
       "name": "テネーシャス・スタンス/Tenacious Stance",
-      "description": "<p><strong>必要条件</strong>あなたは鎧を着用していること。</p>\n<hr />\n<p><strong>効果</strong>あなたは石のように頑強で不変なものとして、あなた自身を安定させる。あなたはレベルの半分(最低1)に等しい一時的ヒットポイントを得て、突き飛ばしや足払いに対するDCに+2の状況ボーナスを得る。ただし、この構えの間は、高い筋力によって鎧の判定ペナルティや移動速度ペナルティを打ち消すことはできなくなる。テナシャス・スタンスを終了した後、あなたはその構えによる残りの一時的ヒットポイントをすべて失い、1分の間、テナシャス・スタンスから一時的ヒットポイントを得ることに対する一時的な完全耐性を得る。</p>",
+      "description": "<p><strong>必要条件</strong>あなたは鎧を着用していること。</p>\n<hr />\n<p><strong>効果</strong>あなたは石のように頑強で不変なものとして、あなた自身を安定させる。あなたはレベルの半分(最低1)に等しい一時的ヒットポイントを得て、〈押し出す〉や〈足払い〉に対するDCに+2の状況ボーナスを得る。ただし、この構えの間は、高い筋力によって鎧の判定ペナルティや移動速度ペナルティを打ち消すことはできなくなる。テナシャス・スタンスを終了した後、あなたはその構えによる残りの一時的ヒットポイントをすべて失い、1分の間、テナシャス・スタンスから一時的ヒットポイントを得ることに対する一時的な完全耐性を得る。</p>",
       "selfEffect": "構え: 粘り強き構え",
       "source": "Pathfinder Lost Omens Highhelm"
     },
@@ -689,7 +689,7 @@
     },
     "Tangle in Riddle": {
       "name": "タングル・イン・リドル/Tangle in Riddle",
-      "description": "<p>あなたは言語の壁を超える奇妙な公案を語り、30フィート以内にいる1体のクリーチャーだけがそれを理解する。対象はあなたのクラスDCに対する@Check[will|against:exemplar]セーヴを行わなければならない。その後、対象はこの能力に対する完全耐性を1時間得る。</p><hr /><p><strong>クリティカル成功</strong> 対象は効果を受けない。</p>\n<p><strong>成功</strong> 対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>失敗</strong> 対象は[[/gmr 1d4 #rounds]]{1d4ラウンド}の間、混濁1状態となる。</p>\n<p><strong>クリティカル失敗</strong> 対象は[[/gmr 1d4 #rounds]]{1d4ラウンド}の間、混濁1状態と@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>",
+      "description": "<p>あなたは言語の壁を超える奇妙な公案を語り、30フィート以内にいる1体のクリーチャーだけがそれを理解する。対象はあなたのクラスDCに対する@Check[will|against:exemplar]セーヴを行わなければならない。その後、対象はこの能力に対する完全耐性を1時間得る。</p><hr /><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong> 対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{混濁1}状態となる。</p>\n<p><strong>失敗</strong> 対象は[[/gmr 1d4 #rounds]]{1d4ラウンド}の間、混濁1状態となる。</p>\n<p><strong>クリティカル失敗</strong> 対象は[[/gmr 1d4 #rounds]]{1d4ラウンド}の間、混濁1状態と@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。</p>",
       "source": "Pathfinder #217: Death Sails a Wine-Dark Sea"
     },
     "Practical Research": {
@@ -1141,7 +1141,7 @@
     },
     "Arcane Cascade": {
       "name": "アーケイン・カスケード/Arcane Cascade",
-      "description": "<p>あなたは特殊な型、呼吸法、または足運びを用いて、あなたの身体と武器にアーケインの力を循環させる。あなたがこの構えをとっている間、あなたの近接の〈ストライク〉はアーケインのトレイトを得て(これにより魔法となる)、追加で1のフォースダメージを与え、あなたは呪文によるダメージに対する耐性1を得る。あなたがクラス特徴の@UUID[Compendium.pf2e.classfeatures.Item.9EqIasqfI8YIM3Pt]{ウェポン・スペシャライゼーション}を持つ場合、このダメージと耐性は2に増加し、あなたが@UUID[Compendium.pf2e.classfeatures.Item.Z7HX6TeFsaup7Dx9]{グレーター・ウェポン・スペシャライゼーション}を持つ場合、これらは3に増加する。</p>\n<p>あなたが〈呪文の発動〉を行い、その後同じターン中にアーケインカスケードの構えに入る場合、あなたはこの構えによるダメージを、力場の代わりに、その呪文が与えうる任意の1種類のダメージ種別に変更できる。</p>",
+      "description": "<p>あなたは特殊な型、呼吸法、または足運びを用いて、あなたの身体と武器にアーケインの力を循環させる。あなたがこの構えをとっている間、あなたの近接の〈ストライク〉はアーケインのトレイトを得て(これにより魔法となる)、追加で1のフォースダメージを与え、あなたは呪文によるダメージに対する耐性1を得る。あなたがクラス特徴の@UUID[Compendium.pf2e.classfeatures.Item.9EqIasqfI8YIM3Pt]{ウェポン・スペシャライゼーション}を持つ場合、このダメージと耐性は2に増加し、あなたが@UUID[Compendium.pf2e.classfeatures.Item.Z7HX6TeFsaup7Dx9]{グレーター・ウェポン・スペシャライゼーション}を持つ場合、これらは3に増加する。</p>\n<p>あなたが〈呪文の発動〉を行い、その後同じターン中にアーケイン・カスケードの構えに入る場合、あなたはこの構えによるダメージを、フォースの代わりに、その呪文が与えうる任意の1種類のダメージ種別に変更できる。</p>",
       "selfEffect": "構え: 秘術の奔流アーケイン",
       "source": "Pathfinder Impossible Magic"
     },
@@ -1243,7 +1243,7 @@
     },
     "Visions of Sin": {
       "name": "ビジョンズ・オブ・シン/Visions of Sin",
-      "description": "<p><strong>使用制限</strong>10分に1回</p><hr /><p><strong>効果</strong>あなたのアイドロンは、30フィート以内にいる対象のクリーチャーの精神にその罪の光景を呼び起こし、対象を苦しめ、惑わせる。対象はあなたの呪文DCに対して意志セーヴを行わなければならず、以下の効果を受ける。効果はあなたの次のターン終了時まで持続するが、あなたのアイドロンは効果を〈維持〉することで、持続時間を最大1分まで延長できる。対象がアンホーリーなら、そのセーヴに–2の状況ペナルティを受ける。成功したかどうかにかかわらず、対象は1日の間、一時的な完全耐性となる。</p><hr /><p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象はリアクションを使用できない。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ 1}状態となり、リアクションを使用できない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、さらに対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。混乱状態の持続時間は延長できないが、他の効果の持続時間は延長できる。</p>",
+      "description": "<p><strong>使用制限</strong>10分に1回</p><hr /><p><strong>効果</strong>あなたのアイドロンは、30フィート以内にいる対象のクリーチャーの精神にその罪の光景を呼び起こし、対象を苦しめ、惑わせる。対象はあなたの呪文DCに対して意志セーヴを行わなければならず、以下の効果を受ける。効果はあなたの次のターン終了時まで持続するが、あなたのアイドロンは効果を〈維持〉することで、持続時間を最大1分まで延長できる。対象がアンホーリーなら、そのセーヴに–2の状況ペナルティを受ける。成功したかどうかにかかわらず、対象は1日の間、一時的な完全耐性となる。</p><hr /><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong>対象はリアクションを使用できない。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ 1}状態となり、リアクションを使用できない。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、さらに対象は1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{混乱}状態となる。混乱状態の持続時間は延長できないが、他の効果の持続時間は延長できる。</p>",
       "source": "Pathfinder Impossible Magic"
     },
     "Palm an Object": {
@@ -1422,7 +1422,7 @@
     },
     "Stonestrike Stance": {
       "name": "ストーンストライク・スタンス/Stonestrike Stance",
-      "description": "<p><strong>必要条件</strong>あなたが地面に立っていること</p><hr /><p><strong>効果</strong>あなたは揺るぎなき石の構えを取り、生きている岩の力を引き出し、拳を石で覆うことで、ストーンストライク攻撃を行えるようになる。これらは1d8の殴打ダメージを与え、剛腕グループに属し、フォースフル、魔法、素手のトレイトを持つ。</p>",
+      "description": "<p><strong>必要条件</strong>あなたが地面に立っていること</p><hr /><p><strong>効果</strong>あなたは揺るぎなき石の構えを取り、生きている岩の力を引き出し、拳を石で覆うことで、ストーンストライク攻撃を行えるようになる。これらは1d8の殴打ダメージを与え、剛腕の武器種に属し、フォースフル、魔法、素手のトレイトを持つ。</p>",
       "selfEffect": "構え: 岩砕きの構え",
       "source": "Pathfinder #195: Heavy is the Crown"
     },
@@ -1776,7 +1776,7 @@
     },
     "Barbed Quills": {
       "name": "バーブド・クィルズ/Barbed Quills",
-      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong>素手によるストライク、または間合いの特性を持たない近接武器によるストライクがあなたに命中した。</p>\n<hr />\n<p>あなたは攻撃者の肉に針を折って突き刺す。あなたはトリガーとなったクリーチャーに@Damage[ceil(@actor.level/2)d8[piercing]]ダメージを与える(@Check[reflex|against:class-spell|basic]セーヴ。難易度はあなたのクラスDCまたは呪文DCのうち高い方を用いる)。クリティカル失敗時、そのクリーチャーは針が肉に食い込むため、追加で@Damage[(1d4+ceil(@actor.level/2)-1)[bleed]]を受ける。3レベル、およびそれ以降2レベルごとに、このダメージは1d8増加し、継続刺突ダメージは1増加する。</p>",
+      "description": "<p><strong>使用制限</strong> 1日1回</p>\n<p><strong>トリガー</strong>素手によるストライク、またはリーチのトレイトを持たない近接武器によるストライクがあなたに命中した。</p>\n<hr />\n<p>あなたは攻撃者の肉に針を折って突き刺す。あなたはトリガーとなったクリーチャーに@Damage[ceil(@actor.level/2)d8[piercing]]ダメージを与える(@Check[reflex|against:class-spell|basic]セーヴ。難易度はあなたのクラスDCまたは呪文DCのうち高い方を用いる)。クリティカル失敗時、そのクリーチャーは針が肉に食い込むため、追加で@Damage[(1d4+ceil(@actor.level/2)-1)[bleed]]を受ける。3レベル、およびそれ以降2レベルごとに、このダメージは1d8増加し、継続刺突ダメージは1増加する。</p>",
       "source": "Pathfinder Lost Omens The Mwangi Expanse"
     },
     "Fleeting Arc through Heaven and Earth": {
@@ -2066,7 +2066,7 @@
     },
     "Master Strike": {
       "name": "マスター・ストライク/Master Strike",
-      "description": "<p><strong>トリガー</strong>あなたの〈ストライク〉が@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のクリーチャーに命中し、ダメージを与えるを与えた。</p>\n<hr />\n<p>対象はあなたのクラスDCに対して@Check[fortitude|against:rogue]セーヴィング・スローを行う。その後、対象はあなたのマスター〈ストライク〉に対して1日の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象はあなたの次のターン終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる(期間は4ラウンド)。</p>\n<p><strong>クリティカル失敗</strong>対象は麻痺状態となる(期間は4ラウンド)、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる(期間は2時間)、あるいは死亡する(あなたの選択)。</p>",
+      "description": "<p><strong>トリガー</strong>あなたの〈ストライク〉が@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態のクリーチャーに命中し、ダメージを与えるを与えた。</p>\n<hr />\n<p>対象はあなたのクラスDCに対して@Check[fortitude|against:rogue]セーヴィング・スローを行う。その後、対象はあなたのマスター〈ストライク〉に対して1日の間、一時的な完全耐性を得る。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong>対象はあなたの次のターン終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となる。</p>\n<p><strong>失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる(期間は4ラウンド)。</p>\n<p><strong>クリティカル失敗</strong>対象は麻痺状態となる(期間は4ラウンド)、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となる(期間は2時間)、あるいは死亡する(あなたの選択)。</p>",
       "source": "Pathfinder Player Core"
     },
     "Craft": {
@@ -2249,7 +2249,7 @@
     },
     "Field of Roots": {
       "name": "フィールド・オブ・ルーツ/Field of Roots",
-      "description": "<p>あなたのアイドロンは地中に根を伸ばして付近のすべての敵に絡みつき、ダメージを与えることがある。あなたのアイドロンの間合い内にいるすべての敵は、あなたの呪文DCに対する@Check[reflex|options:area-effect,damaging-effect]セーヴの結果に応じて、あなたのアイドロンの最も大きなダメージを与える〈ストライク〉と同じ種別および量のダメージを受ける。このセーヴによる継続的な効果は、その敵が脱出するか、あなたのアイドロンの間合いの外に出るまで持続する。〈フィールド・オブ・ルーツ〉の使用後、あなたのアイドロンは、地面から離れるための〈扱う〉アクションを行うまで、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。このアクションにより、〈フィールド・オブ・ルーツ〉が敵に及ぼしている残りの効果もすべて終了する。</p><hr /><p><strong>クリティカル成功</strong>敵は影響を受けない。</p>\n<p><strong>成功</strong>敵はダメージを受けないが、すべての移動速度に–10フィートの状況ペナルティを受ける。</p>\n<p><strong>失敗</strong>敵は半分のダメージを受け、すべての移動速度に–10フィートの状況ペナルティを受ける。さらに、敵は自身の各ターンの終了時に、再び半分のダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>敵は移動不能状態となり、全量のダメージを受ける。さらに、敵は自身の各ターンの終了時に、再び全量のダメージを受ける。</p>",
+      "description": "<p>あなたのアイドロンは地中に根を伸ばして付近のすべての敵に絡みつき、ダメージを与えることがある。あなたのアイドロンのリーチ内にいるすべての敵は、あなたの呪文DCに対する@Check[reflex|options:area-effect,damaging-effect]セーヴの結果に応じて、あなたのアイドロンの最も大きなダメージを与える〈ストライク〉と同じ種別および量のダメージを受ける。このセーヴによる継続的な効果は、その敵が脱出するか、あなたのアイドロンのリーチの外に出るまで持続する。〈フィールド・オブ・ルーツ〉の使用後、あなたのアイドロンは、地面から離れるための〈扱う〉アクションを行うまで、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{移動不能}状態となる。このアクションにより、〈フィールド・オブ・ルーツ〉が敵に及ぼしている残りの効果もすべて終了する。</p><hr /><p><strong>クリティカル成功</strong>敵は影響を受けない。</p>\n<p><strong>成功</strong>敵はダメージを受けないが、すべての移動速度に–10フィートの状況ペナルティを受ける。</p>\n<p><strong>失敗</strong>敵は半分のダメージを受け、すべての移動速度に–10フィートの状況ペナルティを受ける。さらに、敵は自身の各ターンの終了時に、再び半分のダメージを受ける。</p>\n<p><strong>クリティカル失敗</strong>敵は移動不能状態となり、全量のダメージを受ける。さらに、敵は自身の各ターンの終了時に、再び全量のダメージを受ける。</p>",
       "source": "Pathfinder Impossible Magic"
     },
     "Inured to Death": {
@@ -2477,7 +2477,7 @@
     },
     "Dragon Breath (Eidolon)": {
       "name": "ドラゴン・ブレス（アイドロン）/Dragon Breath (Eidolon)",
-      "description": "<p>あなたのアイドロンは破壊的なエネルギーを吐き出し、範囲内のすべてのクリーチャーに、あなたの呪文DCに対する基本反応セーヴで@Damage[(ceil(@actor.level / 2))d6[untyped]|options:area-damage]のダメージを与える。その後、あなたのアイドロンは[[/r 1d4 #rounds]]{1d4ラウンド}の間、ドラゴン・ブレスを再び使用することができない。3レベルの時点と、以降2レベルごとに、このダメージは1d6増加する。</p>\n<p>アイドロンがこの能力を得たとき、あなたは範囲を@Template[type:line|distance:60]または@Template[type:cone|distance:30]から選び、ダメージ種別を酸、冷気、雷撃、火炎、刺突、毒、虚無から選ぶ。あなたのアイドロンがアーケインのトレイトを持つ場合、あなたは代わりに力場を選ぶことができる。アイドロンがディバインのトレイトを持つ場合はスピリットを、オカルトのトレイトを持つ場合は精神を、あなたは代わりに選ぶことができる。あなたが特定の種類のドラゴンをモデルにあなたのアイドロンを作る場合、あなたのGMは、あなたが追加のダメージ種別から選ぶことを認めるかもしれない。</p>\n<p>ドラゴン・ブレスは、あなたのアイドロンの系統のトレイトと、選んだダメージ種別に対応するトレイトを持つ(あなたが刺突ダメージを選んだ場合を除く)。</p>",
+      "description": "<p>あなたのアイドロンは破壊的なエネルギーを吐き出し、範囲内のすべてのクリーチャーに、あなたの呪文DCに対する基本反応セーヴで@Damage[(ceil(@actor.level / 2))d6[untyped]|options:area-damage]のダメージを与える。その後、あなたのアイドロンは[[/r 1d4 #rounds]]{1d4ラウンド}の間、ドラゴン・ブレスを再び使用することができない。3レベルの時点と、以降2レベルごとに、このダメージは1d6増加する。</p>\n<p>アイドロンがこの能力を得たとき、あなたは範囲を@Template[type:line|distance:60]または@Template[type:cone|distance:30]から選び、ダメージ種別を酸、冷気、電撃、火炎、刺突、毒、虚無から選ぶ。あなたのアイドロンがアーケインのトレイトを持つ場合、あなたは代わりにフォースを選ぶことができる。アイドロンがディバインのトレイトを持つ場合はスピリットを、オカルトのトレイトを持つ場合は精神を、あなたは代わりに選ぶことができる。あなたが特定の種類のドラゴンをモデルにあなたのアイドロンを作る場合、あなたのGMは、あなたが追加のダメージ種別から選ぶことを認めるかもしれない。</p>\n<p>ドラゴン・ブレスは、あなたのアイドロンの系統のトレイトと、選んだダメージ種別に対応するトレイトを持つ(あなたが刺突ダメージを選んだ場合を除く)。</p>",
       "source": "Pathfinder Impossible Magic"
     },
     "Spread Propaganda": {
@@ -2795,7 +2795,7 @@
     },
     "Overload Vision": {
       "name": "オーバーロード・ビジョン/Overload Vision",
-      "description": "<p><strong>トリガー</strong> 60フィート以内にいるクリーチャーがあなたに対して攻撃ロールを行おうとする。</p>\n<hr />\n<p><strong>効果</strong>そのトリガーとなったクリーチャーは頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は現在のターン終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n<p><strong>失敗</strong>対象は現在のターン終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は現在のターン終了時まで盲目状態となり、1分の間、目が眩んだ状態となる。</p>",
+      "description": "<p><strong>トリガー</strong> 60フィート以内にいるクリーチャーがあなたに対して攻撃ロールを行おうとする。</p>\n<hr />\n<p><strong>効果</strong>そのトリガーとなったクリーチャーは頑健セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は現在のターン終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n<p><strong>失敗</strong>対象は現在のターン終了時まで、@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となる。</p>\n<p><strong>クリティカル失敗</strong>対象は現在のターン終了時まで盲目状態となり、1分の間、目が眩んだ状態となる。</p>",
       "source": "Pathfinder Secrets of Magic"
     },
     "Break Free": {
@@ -2810,7 +2810,7 @@
     },
     "Claw Stance": {
       "name": "クロー・スタンス/Claw Stance",
-      "description": "<p><strong>効果</strong>あなたは手の爪を伸ばし、単一の対象を倒すことに注意を集中させる。あなたが行える〈ストライク〉は、フレンジード・クローの素手攻撃のみである。これらは@Damage[1d6[slashing]]ダメージを与え、剛腕グループに属し、アジャイル、フィネス、組み付き、素手、およびバーサタイル刺突のトレイトを持つ。</p>",
+      "description": "<p><strong>効果</strong>あなたは手の爪を伸ばし、単一の対象を倒すことに注意を集中させる。あなたが行える〈ストライク〉は、フレンジード・クローの素手攻撃のみである。これらは@Damage[1d6[slashing]]ダメージを与え、剛腕の武器種に属し、アジャイル、フィネス、組み付き、素手、およびバーサタイル刺突のトレイトを持つ。</p>",
       "selfEffect": "構え: 鉤爪の構え",
       "source": "Pathfinder Howl of the Wild"
     },
@@ -2973,7 +2973,7 @@
     },
     "Inflict Punishment": {
       "name": "インフリクト・パニッシュメント/Inflict Punishment",
-      "description": "<p><strong>トリガー</strong>あなたが素手の〈ストライク〉、または間合いを持たない近接武器による〈ストライク〉があなたに命中する</p>\n<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong>あなたは体をひねり、攻撃者の攻撃を骨や鎧の硬い縁に当てさせて、攻撃者自身を負傷させる。あなたはトリガーとなったクリーチャーに@Damage[(floor(@actor.level/2))d8[piercing]]のダメージを与える(あなたのクラスDCと呪文DCのうち高い方を用いた基本反応セーヴ)。3レベル時と、それ以降2レベルごとに、このダメージは1d8増加する。</p>",
+      "description": "<p><strong>トリガー</strong>あなたが素手の〈ストライク〉、またはリーチを持たない近接武器による〈ストライク〉があなたに命中する</p>\n<p><strong>使用制限</strong> 1日1回</p><hr /><p><strong>効果</strong>あなたは体をひねり、攻撃者の攻撃を骨や鎧の硬い縁に当てさせて、攻撃者自身を負傷させる。あなたはトリガーとなったクリーチャーに@Damage[(floor(@actor.level/2))d8[piercing]]のダメージを与える(あなたのクラスDCと呪文DCのうち高い方を用いた基本反応セーヴ)。3レベル時と、それ以降2レベルごとに、このダメージは1d8増加する。</p>",
       "source": "Pathfinder Lost Omens Cheliax, Infernal Inheritance"
     },
     "Plaintive Plea": {

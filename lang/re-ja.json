@@ -41,15 +41,15 @@
       "MeteorShot": {
         "CriticalFailureText": "クリティカル失敗の場合、武器は不発となる。",
         "Greater": {
-          "Text": "武器の通常のダメージに加えて、メテオ・ショットは火炎ダメージを与え、範囲内の地面は移動困難な地形になる。この弾薬は対象を中心とした@Template[emanation|distance:10]に@Damage[6d6[fire]]ダメージを与える(@Check[reflex|dc:29|basic|name:Meteor Shot]セーヴ)。",
+          "Text": "武器の通常のダメージに加えて、メテオ・ショットは火炎ダメージを与え、範囲内の地面は移動困難地形になる。この弾薬は対象を中心とした@Template[emanation|distance:10]に@Damage[6d6[fire]]ダメージを与える(@Check[reflex|dc:29|basic|name:Meteor Shot]セーヴ)。",
           "Title": "メテオ・ショット(グレーター)"
         },
         "Major": {
-          "Text": "武器の通常のダメージに加えて、メテオ・ショットは火炎ダメージを与え、範囲内の地面は移動困難な地形になる。この弾薬は対象を中心とした@Template[emanation|distance:20]に@Damage[9d6[fire]]ダメージを与える(@Check[reflex|dc:37|basic|name:Meteor Shot]セーヴ)。",
+          "Text": "武器の通常のダメージに加えて、メテオ・ショットは火炎ダメージを与え、範囲内の地面は移動困難地形になる。この弾薬は対象を中心とした@Template[emanation|distance:20]に@Damage[9d6[fire]]ダメージを与える(@Check[reflex|dc:37|basic|name:Meteor Shot]セーヴ)。",
           "Title": "メテオ・ショット(メジャー)"
         },
         "Normal": {
-          "Text": "武器の通常のダメージに加えて、メテオ・ショットは火炎ダメージを与え、範囲内の地面は移動困難な地形になる。この弾薬は対象を中心とした@Template[emanation|distance:5]に@Damage[3d6[fire]]ダメージを与える(@Check[reflex|dc:23|basic|name:Meteor Shot]セーヴ)。",
+          "Text": "武器の通常のダメージに加えて、メテオ・ショットは火炎ダメージを与え、範囲内の地面は移動困難地形になる。この弾薬は対象を中心とした@Template[emanation|distance:5]に@Damage[3d6[fire]]ダメージを与える(@Check[reflex|dc:23|basic|name:Meteor Shot]セーヴ)。",
           "Title": "メテオ・ショット"
         }
       },
@@ -582,24 +582,24 @@
       },
       "PerniciousSporeBomb": {
         "Greater": {
-          "criticalSuccess": "<strong>効果</strong>この爆弾はまた、@Damage[(2*3d4)[persistent,piercing]]および@Damage[(3[splash])[poison]]{3の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1ラウンドの間、移動困難な地形となる。",
-          "success": "<strong>効果</strong>この爆弾はまた、@Damage[3d4[persistent,piercing]]および@Damage[(3[splash])[poison]]{3の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1ラウンドの間、移動困難な地形となる。"
+          "criticalSuccess": "<strong>効果</strong>この爆弾はまた、@Damage[(2*3d4)[persistent,piercing]]および@Damage[(3[splash])[poison]]{3の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1ラウンドの間、移動困難地形となる。",
+          "success": "<strong>効果</strong>この爆弾はまた、@Damage[3d4[persistent,piercing]]および@Damage[(3[splash])[poison]]{3の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1ラウンドの間、移動困難地形となる。"
         },
         "Lesser": {
-          "criticalSuccess": "<strong>効果</strong>この爆弾はまた、@Damage[(2*1d4)[persistent,piercing]]および@Damage[(1[splash])[poison]]{1の毒飛散ダメージ}を与える。対象のクリーチャーのスペースのうち1マスが植物に覆われ、1ラウンドの間、移動困難な地形となる。",
-          "success": "<strong>効果</strong>この爆弾はまた、@Damage[1d4[persistent,piercing]]および@Damage[(1[splash])[poison]]{1の毒飛散ダメージ}を与える。対象のクリーチャーのスペースのうち1マスが植物に覆われ、1ラウンドの間、移動困難な地形となる。"
+          "criticalSuccess": "<strong>効果</strong>この爆弾はまた、@Damage[(2*1d4)[persistent,piercing]]および@Damage[(1[splash])[poison]]{1の毒飛散ダメージ}を与える。対象のクリーチャーのスペースのうち1マスが植物に覆われ、1ラウンドの間、移動困難地形となる。",
+          "success": "<strong>効果</strong>この爆弾はまた、@Damage[1d4[persistent,piercing]]および@Damage[(1[splash])[poison]]{1の毒飛散ダメージ}を与える。対象のクリーチャーのスペースのうち1マスが植物に覆われ、1ラウンドの間、移動困難地形となる。"
         },
         "Major": {
-          "criticalSuccess": "<strong>効果</strong>この爆弾はまた、@Damage[(2*4d4)[persistent,piercing]]および@Damage[(4[splash])[poison]]{4の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1分の間、移動困難な地形となる。",
-          "success": "<strong>効果</strong>この爆弾はまた、@Damage[4d4[persistent,piercing]]および@Damage[(4[splash])[poison]]{4の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1分の間、移動困難な地形となる。"
+          "criticalSuccess": "<strong>効果</strong>この爆弾はまた、@Damage[(2*4d4)[persistent,piercing]]および@Damage[(4[splash])[poison]]{4の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1分の間、移動困難地形となる。",
+          "success": "<strong>効果</strong>この爆弾はまた、@Damage[4d4[persistent,piercing]]および@Damage[(4[splash])[poison]]{4の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1分の間、移動困難地形となる。"
         },
         "Moderate": {
-          "criticalSuccess": "<strong>効果</strong>この爆弾はまた、@Damage[(2*2d4)[persistent,piercing]]および@Damage[(2[splash])[poison]]{2の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1ラウンドの間、移動困難な地形となる。",
-          "success": "<strong>効果</strong>この爆弾はまた、@Damage[2d4[persistent,piercing]]および@Damage[(2[splash])[poison]]{2の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1ラウンドの間、移動困難な地形となる。"
+          "criticalSuccess": "<strong>効果</strong>この爆弾はまた、@Damage[(2*2d4)[persistent,piercing]]および@Damage[(2[splash])[poison]]{2の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1ラウンドの間、移動困難地形となる。",
+          "success": "<strong>効果</strong>この爆弾はまた、@Damage[2d4[persistent,piercing]]および@Damage[(2[splash])[poison]]{2の毒飛散ダメージ}を与える。爆弾の飛散範囲は植物に覆われ、1ラウンドの間、移動困難地形となる。"
         },
-        "Terrain": "クリティカル失敗の場合を除き、爆弾の飛散範囲は植物に覆われ、1ラウンドの間、移動困難な地形となる。",
-        "TerrainLesser": "クリティカル失敗の場合を除き、対象クリーチャーのスペースの1マスが植物に覆われ、1ラウンドの間、移動困難な地形となる。",
-        "TerrainMajor": "クリティカル失敗の場合を除き、爆弾の飛散範囲が植物に覆われ、1分の間、移動困難な地形となる。"
+        "Terrain": "クリティカル失敗の場合を除き、爆弾の飛散範囲は植物に覆われ、1ラウンドの間、移動困難地形となる。",
+        "TerrainLesser": "クリティカル失敗の場合を除き、対象クリーチャーのスペースの1マスが植物に覆われ、1ラウンドの間、移動困難地形となる。",
+        "TerrainMajor": "クリティカル失敗の場合を除き、爆弾の飛散範囲が植物に覆われ、1分の間、移動困難地形となる。"
       },
       "PeshspineGrenade": {
         "Greater": {
@@ -653,16 +653,16 @@
       },
       "SkunkBomb": {
         "Greater": {
-          "success": "<strong>効果</strong>爆弾が命中したクリーチャー、またはその飛散範囲内にいるクリーチャーは、@Check[fortitude|dc:28]のセーヴィング・スローを行わなければならない。飛散範囲内にいるクリーチャーは、自身のセーヴィング・スローの結果を1段階良いものとして扱う。<hr><p><strong>クリティカル成功</strong>対象は影響を受けない。</p><p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p><p><strong>失敗</strong>対象は不調1状態となり、不調状態の間は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p><p><strong>クリティカル失敗</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となり、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、不調状態の間はスロウ1状態となる。</p>"
+          "success": "<strong>効果</strong>爆弾が命中したクリーチャー、またはその飛散範囲内にいるクリーチャーは、@Check[fortitude|dc:28]のセーヴィング・スローを行わなければならない。飛散範囲内にいるクリーチャーは、自身のセーヴィング・スローの結果を1段階良いものとして扱う。<hr><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p><p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p><p><strong>失敗</strong>対象は不調1状態となり、不調状態の間は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p><p><strong>クリティカル失敗</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となり、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、不調状態の間はスロウ1状態となる。</p>"
         },
         "Lesser": {
-          "success": "<strong>効果</strong>爆弾が命中したクリーチャー、またはその飛散範囲内にいるクリーチャーは、@Check[fortitude|dc:15]のセーヴィング・スローを行わなければならない。飛散範囲内にいるクリーチャーは、自身のセーヴィング・スローの結果を1段階良いものとして扱う。<hr><p><strong>クリティカル成功</strong>対象は影響を受けない。</p><p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p><p><strong>失敗</strong>対象は不調1状態となり、不調状態の間は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p><p><strong>クリティカル失敗</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となり、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、不調状態の間はスロウ1状態となる。</p>"
+          "success": "<strong>効果</strong>爆弾が命中したクリーチャー、またはその飛散範囲内にいるクリーチャーは、@Check[fortitude|dc:15]のセーヴィング・スローを行わなければならない。飛散範囲内にいるクリーチャーは、自身のセーヴィング・スローの結果を1段階良いものとして扱う。<hr><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p><p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p><p><strong>失敗</strong>対象は不調1状態となり、不調状態の間は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p><p><strong>クリティカル失敗</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となり、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、不調状態の間はスロウ1状態となる。</p>"
         },
         "Major": {
-          "success": "<strong>効果</strong>爆弾が命中したクリーチャー、またはその飛散範囲内にいるクリーチャーは、@Check[fortitude|dc:37]のセーヴィング・スローを行わなければならない。飛散範囲内にいるクリーチャーは、自身のセーヴィング・スローの結果を1段階良いものとして扱う。<hr><p><strong>クリティカル成功</strong>対象は影響を受けない。</p><p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p><p><strong>失敗</strong>対象は不調1状態となり、不調状態の間は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p><p><strong>クリティカル失敗</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となり、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、不調状態の間はスロウ1状態となる。</p>"
+          "success": "<strong>効果</strong>爆弾が命中したクリーチャー、またはその飛散範囲内にいるクリーチャーは、@Check[fortitude|dc:37]のセーヴィング・スローを行わなければならない。飛散範囲内にいるクリーチャーは、自身のセーヴィング・スローの結果を1段階良いものとして扱う。<hr><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p><p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p><p><strong>失敗</strong>対象は不調1状態となり、不調状態の間は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p><p><strong>クリティカル失敗</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となり、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、不調状態の間はスロウ1状態となる。</p>"
         },
         "Moderate": {
-          "success": "<strong>効果</strong>この爆弾が命中したクリーチャー、またはその飛散範囲内にいるクリーチャーは、@Check[fortitude|dc:17]セーヴィング・スローを行わなければならない。飛散範囲内にいるクリーチャーは、自身のセーヴィング・スローの結果を1段階良いものとして扱う。<hr><p><strong>クリティカル成功</strong>対象は影響を受けない。</p><p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p><p><strong>失敗</strong>対象は不調1状態となり、不調状態の間は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p><p><strong>クリティカル失敗</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となり、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、不調状態の間はスロウ1状態となる。</p>"
+          "success": "<strong>効果</strong>この爆弾が命中したクリーチャー、またはその飛散範囲内にいるクリーチャーは、@Check[fortitude|dc:17]セーヴィング・スローを行わなければならない。飛散範囲内にいるクリーチャーは、自身のセーヴィング・スローの結果を1段階良いものとして扱う。<hr><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p><p><strong>成功</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p><p><strong>失敗</strong>対象は不調1状態となり、不調状態の間は@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p><p><strong>クリティカル失敗</strong>対象は1ラウンドの間@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{盲目}状態となり、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調2}状態となり、不調状態の間はスロウ1状態となる。</p>"
         }
       },
       "SulfurBomb": {
@@ -3010,7 +3010,7 @@
           "Assertive": "「大洪水」は「泳ぐ」を行い、その後近接の〈ストライク〉を行う。",
           "Capricious": "気まぐれな頭は、自身に対する各精神効果を、[[/r 1d20+32 #Counteract]]{＋32}の打ち消し修正値を持つ10レベルの効果として対抗判定を行う。",
           "NoHeadSelected": "「大洪水」が出現するたびに、戦闘が開始されると1つの頭が主導権を握る。これはイニシアチブがロールされたときにGMが選択する。どの頭が主導権を握っているかによって、「大洪水」が各ラウンドの最初のターンの間に使用できる異なるアクションが提供される(「連携アクション」を参照)。",
-          "PeoplePleaser": "頭たちは議論し、標的とするクリーチャーについて声に出して合意する。彼らが再び「合意形成」を行うまで、彼らの〈ストライク〉はそのクリーチャーに20の追加高精度ダメージを与える。",
+          "PeoplePleaser": "頭たちは議論し、標的とするクリーチャーについて声に出して合意する。彼らが再び「合意形成」を行うまで、彼らの〈ストライク〉はそのクリーチャーに20の追加精密ダメージを与える。",
           "Perfectionist": "完璧主義の頭は、自身のオーラ内にいるクリーチャーを批判する。そのクリーチャーは@Check[will|dc:42]セーヴに成功しなければならず、失敗すると@Damage[9d6[persistent,mental]]ダメージを受ける。",
           "Playful": "お調子者の頭は、命の無常さについて場違いな皮肉を言う。彼らは自身のオーラ内にいる各クリーチャーを@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{〈怯ませる〉}ことを試みる。",
           "Secretive": "「大洪水」は自身のターンの終了時まで@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{不可視}状態となり、自身のオーラ内の空いているスペースにテレポートする。",
@@ -3530,7 +3530,7 @@
     },
     "OracleCurses": {
       "Ancestor": {
-        "AncestralInfluence": "祖先の感化",
+        "AncestralInfluence": "祖先の影響",
         "Label": {
           "ExtremeBattle": "極度の戦闘",
           "ExtremeSkillful": "極度の器用",
@@ -4664,7 +4664,7 @@
           "Prompt": "要求された呪文は少なくとも7ランク以上だったか？"
         },
         "RoaringHeart": {
-          "Prompt": "「突き飛ばし」に成功したクリーチャーの数は？"
+          "Prompt": "〈押し出す〉に成功したクリーチャーの数は？"
         }
       },
       "ApocalypseRider": {
@@ -4714,7 +4714,7 @@
           "RollTwiceToggle": "昇華せしセレスティアル — 意志セーヴで2回ロールする"
         },
         "ScouringSpark": {
-          "DamageReceivedNote": "素手の近接攻撃、または間合いを持たない近接武器であなたにダメージを与えたクリーチャーは、@Damage[3d6[fire]]ダメージを受ける。",
+          "DamageReceivedNote": "素手の近接攻撃、またはリーチを持たない近接武器であなたにダメージを与えたクリーチャーは、@Damage[3d6[fire]]ダメージを受ける。",
           "DoubleDamageNote": "この特技によるダメージは、異形、フィーンド、またはアンデッドのトレイトを持つクリーチャーに対しては2倍になる。"
         }
       },
@@ -4923,10 +4923,10 @@
           "Prompt": "あなたの生得の動物が使用できる感覚を1つ選択する。"
         },
         "Senses": {
-          "EcholocationImprecise": "反響定位(不正確)30フィート",
-          "EcholocationPrecise": "あなたの反響定位を正確な感覚に向上させる",
-          "Scent": "嗅覚(不正確)30フィート",
-          "TremorsenseImprecise": "震動感知(不正確)30フィート",
+          "EcholocationImprecise": "エコーロケーション(不明瞭な)30フィート",
+          "EcholocationPrecise": "あなたのエコーロケーションを明瞭な感覚に向上させる",
+          "Scent": "嗅覚(不明瞭な)30フィート",
+          "TremorsenseImprecise": "震動感知(不明瞭な)30フィート",
           "TremorsensePrecise": "あなたの振動感知を「精確」に向上させる。"
         }
       },
@@ -5084,7 +5084,7 @@
           "Activation": "あなたの感情のフォーカスは、あなたのレベルの半分(端数切り上げ)に等しい値の一時的ヒットポイントを得る。この一時的ヒットポイントは1分持続する。",
           "Description": "あなたの献身はあなたが尽くす人々を守るが、依存につながることもある。あなたの感情のフォーカスは、あなたが結びついている個々のクリーチャーである。",
           "Fallout": "あなたが「感情を落ち着かせる」まで、あなたは感情のフォーカスに隣接していない限り呪文を鋳造できない。",
-          "Fervor": "あなたの感情のフォーカスを対象とする呪文は、呪文射程延長の恩恵を得る。あなたが感情のフォーカスに影響を与える回復呪文を鋳造したとき、あなたの感情のフォーカスは呪文の効果に加えて、その呪文のランクに等しい一時的HPも得る。この一時的HPは1分持続する。呪文：@UUID[Compendium.pf2e.spells-srd.Item.yHujiDQPdtXW797e]{スピリット・リンク}",
+          "Fervor": "あなたの感情のフォーカスを対象とする呪文は、呪文射程延長の恩恵を得る。あなたが感情のフォーカスに影響を与える回復呪文を鋳造したとき、あなたの感情のフォーカスは呪文の効果に加えて、その呪文のランクに等しい一時的ヒットポイントも得る。この一時的ヒットポイントは1分持続する。呪文：@UUID[Compendium.pf2e.spells-srd.Item.yHujiDQPdtXW797e]{スピリット・リンク}",
           "Focus": "@UUID[Compendium.pf2e.spells-srd.Item.rQYob0QMJ0I1U2sU]{プロテクターズ・サクリファイス}",
           "Label": "デディケーション",
           "Trigger": "あなたの感情のフォーカスが、あなたから30フィート以内にいる間に敵からダメージを受ける。"
@@ -5253,7 +5253,7 @@
         "Beastkin": "あなたは人型生物またはハイブリッドの形態に変化する。それぞれの形態は特定の固定された外見を持ち、ほとんどのビーストキンはデフォルトでハイブリッドの形態を維持する。ハイブリッドの形態では、あなたはアンセストリーと固有の動物が混ざり合った姿になる。ハイブリッドの形態の間、あなたは固有の動物の特徴に類似した顎の素手の〈ストライク〉(コウモリなら牙、ワシなら嘴、ハチなら大顎など)を得る。あなたの顎は1d4の刺突ダメージを与え、アジャイル、フィネス、素手のトレイトを持ち、剛腕の武器種に属する。人型生物の形態では、あなたは元のアンセストリーの外見を維持する。",
         "Kitsune": "あなたは自身の伝承によって決定される特定の代替形態に変身する。もしあなたの伝承に形態が記載されていない場合、あなたの代替形態は尾のない形態であり、これはあなたが育った場所で一般的な中型の人型生物のアンセストリー(通常は人間)となる。この形態は、あなたの真の形態と同じ年齢および体型であり、髪の色など、ほぼ類似した身体的特徴を持つ。「形態変化」を使用することは、《欺瞞》の@UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{〈なりすます〉}の使用において変装を作り出すこととして扱われる。この形態では、キツネのヘリテージやアンセストリー特技から得た素手の〈ストライク〉をすべて失う。あなたは無期限に代替形態にとどまることができ、このアクションを再度使用することで真のキツネの形態に戻ることができる。",
         "Tanuki": "あなたは一般的なタヌキに変身することができ、@UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl]{ペスト・フォーム}のデータを使用する。これはあなたの真の形態と同じ年齢および体型であり、髪の色など、ほぼ類似した身体的特徴を持つ特定のタヌキの形態である。「形態変化」を使用することは、《欺瞞》の@UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{〈なりすます〉}の使用において変装を作り出すこととして扱われる。この形態では、タヌキのヘリテージやアンセストリー特技から得た素手の〈ストライク〉をすべて失う。あなたは無期限にタヌキの形態にとどまることができ、このアクションを再度使用することでタヌキの形態に戻ることができる。",
-        "Werecreature": "あなたはハイブリッドまたは動物の形態に変身する。あなたの装備品はあなたと一緒に変化し、ボーナスを提供し続けるが、動物の形態では武器、盾、またはその他の保持するアイテムを使用できず、手作業アクションも使用できない。あなたはウェアクリーチャーの種別に基づいて、移動速度、素手攻撃、そして場合によってはその他の能力を得る。これらの素手攻撃は剛腕グループに属する。あなたは効果を〈解除〉して人型生物の形態に戻ることができ、ヒットポイントが0に減少した場合は自動的に人型生物の形態に戻る。",
+        "Werecreature": "あなたはハイブリッドまたは動物の形態に変身する。あなたの装備品はあなたと一緒に変化し、ボーナスを提供し続けるが、動物の形態では武器、盾、またはその他の保持するアイテムを使用できず、手作業アクションも使用できない。あなたはウェアクリーチャーの種別に基づいて、移動速度、素手攻撃、そして場合によってはその他の能力を得る。これらの素手攻撃は剛腕の武器種に属する。あなたは効果を〈解除〉して人型生物の形態に戻ることができ、ヒットポイントが0に減少した場合は自動的に人型生物の形態に戻る。",
         "Yaoguai": "あなたは真のヤオグアイの形態から、またはその形態へと、あなたが生まれた場所で一般的な中型の人型生物のアンセストリー(通常は人間)である人型生物の代替形態に変身する。この形態は、あなたのヤオグアイの形態と見かけの年齢および体型が同じであり、髪の色など、ほぼ類似した身体的特徴を持つ。「形態変化」を使用することは、《欺瞞》の@UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{〈なりすます〉}の使用において変装を作り出すこととして扱われる。あなたは人型生物の形態に無期限にとどまることができるが、気絶してから1時間、または死亡してから1分が経過すると、ヤオグアイの形態に戻る。"
       },
       "CharmOfResistance": {
@@ -6570,7 +6570,7 @@
           "WhoseCryIsThunder": {
             "CriticalSpecialization": "あなたが〈ストライク〉でクリティカル成功を収めたとき、対象はあなたのクラスDCに対して@Check[fortitude|against:exemplar|traits:sonic]セーヴィング・スローを行わなければならない。失敗すると、対象は1分の間、伏せている状態(@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている})かつ耳が聞こえない状態(@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{聴覚喪失})となる。これは音波効果である。",
             "DamageNote": "攻撃者は@Damage[1d6[electricity]]ダメージを受ける",
-            "Description": "あなたがスパーク・トランセンデンスを行ったとき、あなたはあなたの次のターン開始時まで帯電状態になることを選択できる。あなたが帯電している間、あなたに接触するか、素手攻撃または間合いを持たない近接武器であなたにダメージを与えたクリーチャーは、電撃が逆流して@Damage[1d6[electricity]]ダメージを受ける。@UUID[Compendium.pf2e.feat-effects.Item.nP3k4N52NzrR3KKf]{効果:フーズ・クライ・イズ・サンダー}"
+            "Description": "あなたがスパーク・トランセンデンスを行ったとき、あなたはあなたの次のターン開始時まで帯電状態になることを選択できる。あなたが帯電している間、あなたに接触するか、素手攻撃またはリーチを持たない近接武器であなたにダメージを与えたクリーチャーは、電撃が逆流して@Damage[1d6[electricity]]ダメージを受ける。@UUID[Compendium.pf2e.feat-effects.Item.nP3k4N52NzrR3KKf]{効果:フーズ・クライ・イズ・サンダー}"
           }
         },
         "EternityIncineratingBlaze": {
@@ -7498,7 +7498,7 @@
           "ImpulseJunction": {
             "Air": "そのインパルスの他の効果の前または後に、あなたは自分の移動速度の半分まで〈ストライド〉するか、〈ステップ〉することができる。あなたに飛行移動速度がある場合、代わりに自分の飛行移動速度の半分まで〈飛行〉することができる。",
             "Earth": "石の破片があなたの周囲に浮遊し、あなたの次のターン開始時まで、あなたにACへの＋1の状況ボーナスを与える。@UUID[Compendium.pf2e.feat-effects.Item.09oP0FBBAhXOS4JW]{効果: 地のインパルス・ジャンクション}",
-            "Metal": "酸、電撃、刺突から1つ選択する。あなたの次のターンの開始時まで、クリーチャーがあなたに接触するか、素手近接攻撃または間合いを持たない近接武器であなたにダメージを与えるたび、そのクリーチャーは選択した種別の、あなたのレベルの半分(最低1ダメージ)に等しいダメージをダメージを受ける。",
+            "Metal": "酸、電撃、刺突から1つ選択する。あなたの次のターンの開始時まで、クリーチャーがあなたに接触するか、素手近接攻撃またはリーチを持たない近接武器であなたにダメージを与えるたび、そのクリーチャーは選択した種別の、あなたのレベルの半分(最低1ダメージ)に等しいダメージをダメージを受ける。",
             "Title": "インパルス・ジャンクション",
             "Water": "インパルスの他の効果の後、あなたはインパルスの対象となった、またはその範囲内にいるクリーチャー1体を、任意の方向に5フィート移動させることができる。そのクリーチャーが水中にいる場合は10フィート移動させることができる。これによってクリーチャーを空中へ移動させることはできない。あなたが移動させることを選択できるのは、移動することに同意しているクリーチャー、インパルスに対するセーヴに失敗したクリーチャー、またはあなたがインパルス攻撃ロールに成功したクリーチャーのみである。",
             "Wood": "あなたは自分のレベルに等しい、あなたの次のターン開始時まで持続する一時的ヒットポイントを得る。@UUID[Compendium.pf2e.feat-effects.Item.rCsmv66TzQhte4Gp]{効果: 木のインパルス・ジャンクション}"
@@ -8252,8 +8252,8 @@
               "Title": "護衛"
             },
             "Push": {
-              "Text": "(攻撃)武器は対象を「突き飛ばし」しようとする。突き飛ばしの結果を決定する際、《運動》の判定の代わりにあなたの呪文攻撃修正値を使用する。",
-              "Title": "突き飛ばし"
+              "Text": "(攻撃)武器は対象に〈プッシュ〉を試みる。〈プッシュ〉の結果を決定する際、《運動》の判定の代わりにあなたの呪文攻撃修正値を使用する。",
+              "Title": "プッシュ"
             }
           },
           "Daze": {
@@ -8542,7 +8542,7 @@
           },
           "Critical": {
             "Label": "クリティカル",
-            "Note": "対象はあなたのクラスDCに対して@Check[fortitude|against:rogue]セーヴを行う。効果は以下の通り。<hr><p><strong>クリティカル成功</strong>対象は影響を受けない。</p><p><strong>成功</strong>対象はあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p><p><strong>失敗</strong>対象はあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる。</p><p><strong>クリティカル失敗</strong>対象はあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。</p>"
+            "Note": "対象はあなたのクラスDCに対して@Check[fortitude|against:rogue]セーヴを行う。効果は以下の通り。<hr><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p><p><strong>成功</strong>対象はあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ1}状態となる。</p><p><strong>失敗</strong>対象はあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{スロウ2}状態となる。</p><p><strong>クリティカル失敗</strong>対象はあなたの次のターン終了時まで@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痺}状態となる。</p>"
           },
           "Enfeebled": {
             "Label": "衰弱",
@@ -8559,7 +8559,7 @@
           },
           "PrecisionDamage": {
             "Label": "精密ダメージ",
-            "Note": "対象はあなたの攻撃から追加で2d6の精度ダメージを受ける。@UUID[Compendium.pf2e.feat-effects.Item.ZZXIUvZqqIxkMfYa]{効果:プリサイス・デビリテーションズ}"
+            "Note": "対象はあなたの攻撃から追加で2d6の精密ダメージを受ける。@UUID[Compendium.pf2e.feat-effects.Item.ZZXIUvZqqIxkMfYa]{効果:プリサイス・デビリテーションズ}"
           },
           "PreventFlanking": {
             "Label": "挟撃妨害",
@@ -8763,7 +8763,7 @@
         },
         "Bloodline": {
           "BloodMagicDescription": {
-            "Aberrant": "1体の対象が1ラウンドの間、意志セーヴィング・スローに-1のステータスペナルティを被るか、あるいはあなたが1ラウンドの間、意志セーヴィング・スローに+2のステータスボーナスを得るかのどちらか。",
+            "Aberrant": "対象1体が意志セーヴィング・スローに-1のステータスペナルティを1ラウンド受けるか、あるいはあなたが意志セーヴィング・スローに+2のステータスボーナスを1ラウンド得る。",
             "Aesir": "あなたが1ラウンドの間、反応セーヴィング・スローに+2のステータスボーナスを得るか、あるいは対象が@Damage[@item.level[electricity]]{呪文ランクごとに1の電撃ダメージ}を受ける(呪文がすでに初期電撃ダメージを与える場合、弱点や耐性を決定する前に、これを呪文の即時ダメージと合算する)かのどちらか。",
             "AncestralBloodMagic": "祖先の呪文の発動",
             "Angelic": "あなたまたは1体の対象が、1ラウンドの間、セーヴィング・スローに+1のステータスボーナスを得る。",
@@ -8985,7 +8985,7 @@
         "Prompt": "防護対象とする属性の系統を選択する。"
       },
       "SpellEffectSparkleskin": {
-        "DamageNote": "あなたがダメージを受けたとき、傷口からグリッターが噴き出し、@Template[emanation|distance:5]に広がっていく。範囲内のクリーチャーは頑健セーヴを行わなければならない。</p>\n<p><strong>失敗</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n<p><strong>クリティカル失敗</strong>そのクリーチャーは3ラウンドの間、ぼやけ状態となる。"
+        "DamageNote": "あなたがダメージを受けたとき、傷口からグリッターが噴き出し、@Template[emanation|distance:5]に広がっていく。範囲内のクリーチャーは頑健セーヴを行わなければならない。</p>\n<p><strong>失敗</strong>そのクリーチャーは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目が眩んだ}状態となる。</p>\n<p><strong>クリティカル失敗</strong> そのクリーチャーは3ラウンドの間、目が眩んだ状態となる。"
       },
       "SpellEffectSpiritOfTheBeast": {
         "AspectOfInsight": "洞察の相",
@@ -9244,7 +9244,7 @@
         "TimelineSplittingSpell": "あなたは発動に1アクションまたは2アクションかかる呪文を2つ発動する。これらは、異なる2つのレベルに高レベル化された同じ呪文であってはならない。あなたは呪文スロット、フォーカスポイント、物質要素など、両方の呪文の資源を消費する。攻撃ロール、セーヴィング・スロー、ダメージ、およびその他のダイス・ロールを含め、両方の呪文の即時結果を決定する。その後、事前に作成したロールを使用して、2つの呪文のうちどちらが効果を発揮するかを選択する。もう一方の呪文の資源も消費されるが、魔法がもう一方の時間線に消え去るため、その呪文は効果を発揮しない。",
         "UnlimitedPotential": "あなたの次のアクションが、持続時間のない5レベル以下の〈呪文の発動〉である場合、あなたは発動時にその準備された呪文を消費しない。",
         "UnusualComposition": "あなたの次のアクションが、聴覚または視覚の構成呪文を発動することである場合、系統が示す感覚だけでなく、振動感知のような特殊な感覚を含め、それを目撃できるあらゆる感覚を持つクリーチャーに影響を与えることができる。あなたは任意の感覚を除外することを選択できる。",
-        "VigorousAnthem": "あなたと影響を受けるすべての味方は、3＋あなたの魅力修正値に等しい一時的HPを獲得する。これは1分の間持続する。@UUID[Compendium.pf2e.feat-effects.Item.7AzGhIOx4Df5Cicr]{効果:ヴィゴラス・アンセム}",
+        "VigorousAnthem": "あなたと影響を受けるすべての味方は、3＋あなたの魅力修正値に等しい一時的ヒットポイントを獲得する。これは1分の間持続する。@UUID[Compendium.pf2e.feat-effects.Item.7AzGhIOx4Df5Cicr]{効果:ヴィゴラス・アンセム}",
         "WhatCouldHaveBeen": "あなたの次の判定がクリーチャーを召喚する〈呪文の発動〉である場合、そのクリーチャーはあなたのもう一つの姿となる。このクリーチャーは召喚されたクリーチャーの種類のままであり、ほぼ同じ能力を持つ(さらに以下の調整が加わる)が、明らかにあなたに酷似しており、物腰、話し方、刺青、衣服などの特徴的な要素を共有している可能性が高い。この召喚されたクリーチャーは、あなたが訓練済みであるスキルのあらゆるスキル判定に＋1のステータスボーナス、専門家なら＋2のステータスボーナス、達人なら＋3のステータスボーナス、伝説的なら＋4のステータスボーナスを得る。また、このクリーチャーはあなたが未訓練であるすべてのスキルに－2のペナルティを受ける。",
         "WidenSpell": "あなたが次に行うアクションが、爆発、円錐、または直線の範囲を持ち、持続時間を持たない〈呪文の発動〉である場合、その呪文の範囲を増加させる。通常、少なくとも10フィートの半径を持つ爆発の半径に5フィートを加算する(これより小さい半径の爆発は影響を受けない)。通常、長さが15フィート以下の円錐または直線の長さに5フィートを加算し、それより大きい円錐または直線の長さに10フィートを加算する。",
         "WindTossedSpell": "あなたは対象の@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}(視認困難)状態と、対象があなたに対して得ているあらゆる遮蔽を無視する。この呪文は風属性を得る。",
@@ -9265,7 +9265,7 @@
         },
         "OverburdeningSpell": "あなたが次に使用するアクションが、単体のクリーチャーを対象とする〈呪文の発動〉である場合、対象がその呪文の影響を受けない場合を除き、対象は1ラウンドの間、自身の各移動速度に–15フィートのステータスペナルティを受ける(このペナルティは、登攀移動速度、飛行移動速度、および水泳移動速度に対しては2倍となる)。@UUID[Compendium.pf2e.feat-effects.Item.RT4mBRa3UlnALH3O]{効果: オーバーバーデニング・スペル}",
         "ReachOfTheDead": "あなたは60フィート以内にいるあなたのスロールのうち1体から、その呪文を発動する。そのスロールがあなたの呪文の起点となる。射程と遮蔽は、あなたの接敵面ではなく、その接敵面から算出する。その後、そのスロールは破壊される。",
-        "SkeletalExtension": "あなたが次に行うアクションが、スロールを破壊するグレイブ呪文を発動するものであるなら、そのターンの終了まで、あなたの間合いが10フィート増加し、あなたは〈ステップ〉するたびに15フィート移動できる。@UUID[Compendium.pf2e.feat-effects.Item.CM7kDXU9Mf06oT4A]{効果: スケルタル・エクステンション}",
+        "SkeletalExtension": "あなたが次に行うアクションが、スロールを破壊するグレイブ呪文を発動するものであるなら、そのターンの終了まで、あなたのリーチが10フィート増加し、あなたは〈ステップ〉するたびに15フィート移動できる。@UUID[Compendium.pf2e.feat-effects.Item.CM7kDXU9Mf06oT4A]{効果: スケルタル・エクステンション}",
         "VampiricSpell": "あなたは、1体のクリーチャーがこの呪文から受ける即時ダメージの半分に等しい一時的ヒットポイントを得る。この一時的ヒットポイントは、その呪文から最も多くのダメージを受けたクリーチャーを用いて算出する。この一時的ヒットポイントは1分持続する。"
       },
       "SpiritPower": {
@@ -9749,7 +9749,7 @@
         }
       },
       "VitalityManipulationStance": {
-        "Note": "あなたがスタニング・フィストを使用する際、スタン状態に対するセーヴを行う代わりに、対象にあなたのクラスDCに対する@Check[fortitude|against:class]セーヴを行わせることを選択できる。この選択は、対象がセーヴをロールする前に行わなければならない。</p><hr><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p><p><strong>成功</strong> 対象の筋肉が一時的に弱くなる。1ラウンドの間、対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱 2}状態となり、対象が手作業トレイトを持つアクションを行おうとするたび、5＋自身の衰弱状態の値に等しいDCのフラットチェックに成功しなければ、そのアクションは妨害される。</p><p><strong>失敗</strong> 成功と同様だが、持続時間は1分となる。</p><p><strong>クリティカル失敗</strong> 成功と同様だが、持続時間は1分となり、フラットチェックはDC 11となり、対象は持続時間中、すべての移動速度に–10フィートのステータスペナルティを受ける。</p>",
+        "Note": "あなたがスタニング・フィストを使用する際、スタン状態に対するセーヴを行う代わりに、対象にあなたのクラスDCに対する@Check[fortitude|against:class]セーヴを行わせることを選択できる。この選択は、対象がセーヴをロールする前に行わなければならない。</p><hr><p><strong>クリティカル成功</strong> 対象は影響を受けない。</p><p><strong>成功</strong> 対象の筋肉は一時的に弱まる。1ラウンドの間、対象は@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱2}状態となり、手作業のトレイトを持つアクションを行おうとするたびに、5＋その衰弱の値に等しいDCでのフラットチェックに成功しなければ、そのアクションは妨害される。</p><p><strong>失敗</strong> 成功と同様だが、持続時間は1分である。</p><p><strong>クリティカル失敗</strong> 成功と同様だが、持続時間は1分となり、フラットチェックはDC 11となり、対象は持続時間中、すべての移動速度に–10フィートのステータスペナルティを受ける。</p>",
         "StrikeLabel": "生命力炸裂"
       },
       "WanderingChef": {
@@ -9872,7 +9872,7 @@
               "Title": "洞察に満ちた観察の使い魔"
             },
             "KeenSenses": {
-              "Description": "あなたがヘックスを「発動」するか〈維持〉したとき、あなたの使い魔は不正確な「嗅覚」、「震動感知」、「波紋感知」のいずれかを、60フィートの射程であなたの次のターン開始時まで獲得し、即座にフリーアクションとして@UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{〈指し示す〉}を行うことができる。",
+              "Description": "あなたがヘックスを「発動」するか〈維持〉したとき、あなたの使い魔は不明瞭な「嗅覚」、「震動感知」、「波紋感知」のいずれかを、60フィートの射程であなたの次のターン開始時まで獲得し、即座にフリーアクションとして@UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{〈指し示す〉}を行うことができる。",
               "Title": "鋭敏な感覚の使い魔"
             },
             "NimbleFlight": {
@@ -10042,7 +10042,7 @@
           "Prompt": "追加の恩恵を1つ選択する",
           "RollOptionLabel": "レジェンダリーの怪物を使用する",
           "Text": {
-            "Damage": "あなたの霊的な力が噴出して敵を罰する。あなたはすべての〈ストライク〉と攻撃呪文で追加の1d4スピリットダメージを与え、あなたの〈ストライク〉と攻撃呪文はスピリットのトレイトを得る。",
+            "Damage": "あなたの霊的な力が噴き出し、あなたの敵を罰する。あなたはすべての〈ストライク〉と攻撃呪文で追加の1d4のスピリットダメージを与え、あなたの〈ストライク〉と攻撃呪文はスピリットのトレイトを得る。",
             "Description": "1日に1回、あなたが「ヤオグアイの怪力解放」を行うとき、あなたは以下の追加の恩恵のいずれか1つを得ることができ、これは1分の間、またはあなたが再び「形態変化」するまで持続する。",
             "Enlarge": "あなたの体はあり得ない高さまで成長する。あなたのエンラージ効果は4ランクに高められる。",
             "Fly": "あなたは空気そのものを蹴って跳び上がることができる。あなたはフライ呪文の効果を得る。",
@@ -10172,7 +10172,7 @@
           },
           "Reaper": {
             "ThrallTeamwork": {
-              "Addendum": "あなたは、_クリエイト・スロール_を発動した後、1ラウンドにつき1回、あなたのスロールの少なくとも1体に隣接し、かつあなたの近接間合い内にいるクリーチャーに対して、フリーアクションとして近接の〈ストライク〉を行うことができる。",
+              "Addendum": "あなたは、_クリエイト・スロール_を発動した後、1ラウンドにつき1回、あなたのスロールの少なくとも1体に隣接し、かつあなたの近接リーチ内にいるクリーチャーに対して、フリーアクションとして近接の〈ストライク〉を行うことができる。",
               "Label": "スロール・チームワーク"
             }
           }

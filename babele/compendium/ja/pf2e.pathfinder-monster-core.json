@@ -478,7 +478,7 @@
         },
         "JQcN49zNIu4wTuSg": {
           "name": "ディフェンシブ・クイルズ/Defensive Quills",
-          "description": "<p>パクウッジーに対して素手による〈ストライク〉または間合いを持たない近接の〈ストライク〉で命中させたクリーチャーは、@Damage[3d8[piercing]]ダメージを受ける(@Check[reflex|dc:22|basic]セーヴ)。クリティカル失敗した場合、そのクリーチャーは毒の針によってさらに@Damage[1d6[persistent,poison]]のダメージを受ける。</p>\n<hr />\n<p><em>注： Paizoはこの能力のDCを提供していない。ここに記載されているDCは、GM Coreのクリーチャー作成テーブルに基づく、そのクリーチャーのレベルに対する標準的なDCである。</em></p>"
+          "description": "<p>パクウッジーに対して素手による〈ストライク〉またはリーチを持たない近接の〈ストライク〉で命中させたクリーチャーは、@Damage[3d8[piercing]]ダメージを受ける(@Check[reflex|dc:22|basic]セーヴ)。クリティカル失敗した場合、そのクリーチャーは毒の針によってさらに@Damage[1d6[persistent,poison]]のダメージを受ける。</p>\n<hr />\n<p><em>注： Paizoはこの能力のDCを提供していない。ここに記載されているDCは、GM Coreのクリーチャー作成テーブルに基づく、そのクリーチャーのレベルに対する標準的なDCである。</em></p>"
         },
         "e81mjeZGp9mKBDKv": {
           "name": "チェンジ・シェイプ",
@@ -1274,7 +1274,7 @@
         },
         "kq0boAEZsA01NsEH": {
           "name": "パワフル・ダイヴ/Powerful Dive",
-          "description": "<p>そのワイバーンは自身の飛行移動速度まで飛行し、前方へ少なくとも20フィート移動し、かつ少なくとも10フィート降下しなければならない。もしその移動を、自身のサイズ以下の敵少なくとも1体の近接間合い以内で終了したなら、その敵に対して爪による〈ストライク〉を行える。爪が命中した場合、フリーアクションとして、そのワイバーンは対象を自動的に掴むか、あるいは対象を@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態にすることができる。</p>"
+          "description": "<p>そのワイバーンは自身の飛行移動速度まで飛行し、前方へ少なくとも20フィート移動し、かつ少なくとも10フィート降下しなければならない。もしその移動を、自身のサイズ以下の敵少なくとも1体の近接リーチ以内で終了したなら、その敵に対して爪による〈ストライク〉を行える。爪が命中した場合、フリーアクションとして、そのワイバーンは対象を自動的に掴むか、あるいは対象を@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態にすることができる。</p>"
         },
         "2ECIwvcXVQ6w8vi5": {
           "name": "パニッシング・モメンタム/Punishing Momentum",
@@ -2398,7 +2398,7 @@
         },
         "6OspJylC319MBk17": {
           "name": "チェンジ・シェイプ",
-          "description": "<ul><li><p><strong>リザード</strong></p><ul><li><strong>移動速度</strong> 20フィート</li><li><strong>近接</strong>顎 +8 (アジャイル、フィネス)、<strong>ダメージ</strong> 1d8+1刺突</li></ul></li><li><p><strong>オクトパス</strong></p><ul><li><strong>サイズ</strong>小型</li><li><strong>移動速度</strong> 20フィート、水泳30フィート</li><li><strong>スキル</strong> 《運動》 +6</li><li><strong>近接</strong>触手 +8 (フィネス)、<strong>ダメージ</strong> 1d8+1殴打加えて@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{掴み}</li><li><strong>近接</strong>嘴 +8 (アジャイル、フィネス)、<strong>ダメージ</strong> 1d6刺突加えて2毒</li></ul></li><li><p><strong>スコーピオン</strong></p><ul><li><strong>サイズ</strong>小型</li><li><strong>移動速度</strong> 30フィート</li><li><strong>スキル</strong> 《運動》 +6</li><li><strong>近接</strong>鋏 +8 (アジャイル、フィネス)、<strong>ダメージ</strong> 1d6+1殴打加えてグラブ</li><li><strong>近接</strong>毒針 +8 (アジャイル、フィネス)、<strong>ダメージ</strong> 1d6+1刺突加えて1d4毒</li></ul></li></ul><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+          "description": "<ul><li><p><strong>リザード</strong></p><ul><li><strong>移動速度</strong> 20フィート</li><li><strong>近接</strong>顎 +8 (アジャイル、フィネス)、<strong>ダメージ</strong> 1d8+1刺突</li></ul></li><li><p><strong>オクトパス</strong></p><ul><li><strong>サイズ</strong> 小型</li><li><strong>移動速度</strong> 20フィート、水泳30フィート</li><li><strong>スキル</strong> 《運動》 +6</li><li><strong>近接</strong>触手 +8 (フィネス)、<strong>ダメージ</strong> 1d8+1殴打加えて@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{掴み}</li><li><strong>近接</strong>嘴 +8 (アジャイル、フィネス)、<strong>ダメージ</strong> 1d6刺突加えて2毒</li></ul></li><li><p><strong>スコーピオン</strong></p><ul><li><strong>サイズ</strong> 小型</li><li><strong>移動速度</strong> 30フィート</li><li><strong>スキル</strong> 《運動》 +6</li><li><strong>近接</strong>鋏 +8 (アジャイル、フィネス)、<strong>ダメージ</strong> 1d6+1殴打加えてグラブ</li><li><strong>近接</strong>毒針 +8 (アジャイル、フィネス)、<strong>ダメージ</strong> 1d6+1刺突加えて1d4毒</li></ul></li></ul><hr /><p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
         },
         "glwIs2UR3O1wG0tc": {
           "name": "ソウル・ロック/Soul Lock",
@@ -5155,11 +5155,11 @@
         },
         "uAKDE9WbARcraQJx": {
           "name": "クラバリング・チャージ/Clobbering Charge",
-          "description": "<p>パキケファロサウルスはその移動速度までストライドを行う。もし移動をターゲットの近接リーチ内で終了させたなら、そのターゲットに対して頭蓋骨の〈ストライク〉を行うことができる。もしパキケファロサウルスがこの〈ストライク〉でクリティカルヒットしたなら、命中したクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>"
+          "description": "<p>パキケファロサウルスはその移動速度までストライドを行う。もし移動を対象の近接リーチ内で終了させたなら、その対象に対して頭蓋骨の〈ストライク〉を行うことができる。もしパキケファロサウルスがこの〈ストライク〉でクリティカルヒットしたなら、命中したクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{スタン1}状態となる。</p>"
         },
         "aFiPts0pbbuzRaLf": {
           "name": "サドゥン・シャヴ/Sudden Shove",
-          "description": "<p><strong>トリガー</strong>パキケファロサウルスが中型以下の敵に頭蓋骨の〈ストライク〉でダメージを与える。</p>\n<hr />\n<p><strong>効果</strong>パキケファロサウルスは踏ん張って頭を跳ね上げ、敵を突き飛ばす。それはターゲットの頑健 DCに対して@Check[athletics|defense:fortitude]判定を行う。</p>\n<hr />\n<p><strong>クリティカル成功</strong>パキケファロサウルスは相手を自身から最大10フィート押しやり、ターゲットを@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態にする。</p>\n<p><strong>成功</strong>パキケファロサウルスは相手を5フィート押し戻す。</p>\n<p><strong>失敗</strong>パキケファロサウルスは相手を押しやることに失敗する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、この試みの失敗により、パキケファロサウルスは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
+          "description": "<p><strong>トリガー</strong>パキケファロサウルスが中型以下の敵に頭蓋骨の〈ストライク〉でダメージを与える。</p>\n<hr />\n<p><strong>効果</strong>パキケファロサウルスは踏ん張って頭を跳ね上げ、敵を突き飛ばす。それは対象の頑健 DCに対して@Check[athletics|defense:fortitude]判定を行う。</p>\n<hr />\n<p><strong>クリティカル成功</strong>パキケファロサウルスは相手を自身から最大10フィート押しやり、対象を@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態にする。</p>\n<p><strong>成功</strong>パキケファロサウルスは相手を5フィート押し戻す。</p>\n<p><strong>失敗</strong>パキケファロサウルスは相手を押しやることに失敗する。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様だが、この試みの失敗により、パキケファロサウルスは1ラウンドの間、@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>"
         }
       },
       "name": "パキケファロサウルス/Pachycephalosaurus",
@@ -6510,7 +6510,7 @@
         },
         "ERGEti8Jc1RonWRj": {
           "name": "チェンジ・シェイプ",
-          "description": "<ul>\n<li><strong>人間</strong>\n<ul>\n<li><strong>サイズ</strong>中型</li>\n<li><strong>近接</strong>拳 +13 <strong>ダメージ</strong> 1d4+7</li>\n</ul>\n</li>\n<li><strong>グリズリーベア</strong>\n<ul>\n<li><strong>移動速度</strong> 35フィート</li>\n</ul>\n</li>\n</ul>\n<hr />\n<p>そのウェアクリーチャーはヒューマノイド、ハイブリッド、または動物の姿に変身する。各形態は固有の不変の外見を持つ。真のウェアクリーチャーの本来の姿はハイブリッド形態である。</p>\n<p>ヒューマノイド形態では、そのウェアクリーチャーは元のヒューマノイドのサイズを使用し、顎と鉤爪の〈ストライク〉を失い、鉤爪が与える斬撃ダメージに等しい殴打ダメージを与える近接拳の〈ストライク〉を得る。</p>\n<p>動物形態では、その移動速度とサイズはその動物のものに変化し、まだ持っていないその動物の特別な〈ストライク〉効果(掴みなど)を得て、武器による〈ストライク〉を失う。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+          "description": "<ul>\n<li><strong>人間</strong>\n<ul>\n<li><strong>サイズ</strong> 中型</li>\n<li><strong>近接</strong>拳 +13 <strong>ダメージ</strong> 1d4+7</li>\n</ul>\n</li>\n<li><strong>グリズリーベア</strong>\n<ul>\n<li><strong>移動速度</strong> 35フィート</li>\n</ul>\n</li>\n</ul>\n<hr />\n<p>そのウェアクリーチャーはヒューマノイド、ハイブリッド、または動物の姿に変身する。各形態は固有の不変の外見を持つ。真のウェアクリーチャーの本来の姿はハイブリッド形態である。</p>\n<p>ヒューマノイド形態では、そのウェアクリーチャーは元のヒューマノイドのサイズを使用し、顎と鉤爪の〈ストライク〉を失い、鉤爪が与える斬撃ダメージに等しい殴打ダメージを与える近接拳の〈ストライク〉を得る。</p>\n<p>動物形態では、その移動速度とサイズはその動物のものに変化し、まだ持っていないその動物の特別な〈ストライク〉効果(掴みなど)を得て、武器による〈ストライク〉を失う。</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
         },
         "8fKFzS7zqR9XbC5k": {
           "name": "カース・オブ・ザ・ウェアベア/Curse of the Werebear",
@@ -8822,7 +8822,7 @@
         },
         "icLxIb3X2O6Mjd9K": {
           "name": "呪文効果: シー・ザ・アンシーン/Spell Effect: See the Unseen",
-          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される。</p>\n<p>あなたは透明なクリーチャーを、透明でないかのように見ることができる。ただし、その姿はぼやけており、彼らは@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を不信と判断するための判定に+2のステータスボーナスを得る。</p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される。</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に+2のステータスボーナスを得る。</p>"
         },
         "qqpgMalbjoAykhjP": {
           "name": "キーン・サイズ"
@@ -9647,7 +9647,7 @@
         },
         "bd9A71MM15jeQARz": {
           "name": "呪文効果: シー・ザ・アンシーン/Spell Effect: See the Unseen",
-          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に＋2のステータスボーナスを得る。</p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に+2のステータスボーナスを得る。</p>"
         },
         "hsDNG89JDWAbCW9D": {
           "name": "ビーク"
@@ -10820,7 +10820,7 @@
         },
         "4QNftOG1O0v3IrVA": {
           "name": "トリップ・アップ/Trip Up",
-          "description": "<p><strong>トリガー</strong>クリーチャーがギマーリングに命中させるための近接攻撃でクリティカル失敗するか、ギマーリングの危険なオーラ内のマスに移動した時</p>\n<hr />\n<p><strong>効果</strong>トリガーとなったクリーチャーは@Check[reflex|dc:32|options:damaging-effect,inflicts:off-guard,inflicts:prone]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は自身の次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<p><strong>失敗</strong>対象は@Damage[2d10[bludgeoning]]ダメージを受け、自身の次のターンの開始時まで無防備状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様の効果に加え、対象は@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になる。</p>"
+          "description": "<p><strong>トリガー</strong>クリーチャーがギマーリングに命中させるための近接攻撃でクリティカル失敗するか、ギマーリングの危険なオーラ内のマスに移動した時</p>\n<hr />\n<p><strong>効果</strong>トリガーとなったクリーチャーは@Check[reflex|dc:32|options:damaging-effect,inflicts:off-guard,inflicts:prone]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は自身の次のターンの開始時まで@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{無防備}状態となる。</p>\n<p><strong>失敗</strong>対象は@Damage[2d10[bludgeoning]]ダメージを受け、自身の次のターンの開始時まで無防備状態となる。</p>\n<p><strong>クリティカル失敗</strong>失敗と同様の効果に加え、対象は@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{伏せている}状態になる。</p>"
         },
         "0uxUMo5bNxKA5eIg": {
           "name": "チェンジ・シェイプ",
@@ -11830,7 +11830,7 @@
         },
         "Krwsa6qyEvFeGi6R": {
           "name": "呪文効果: シー・ザ・アンシーン/Spell Effect: See the Unseen",
-          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に＋2のステータスボーナスを得る。</p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に+2のステータスボーナスを得る。</p>"
         },
         "TfNCbBu8oaMSaeTO": {
           "name": "爪"
@@ -13419,7 +13419,7 @@
         },
         "nBbFutvNlcdf1cgZ": {
           "name": "ドラウン/Drown",
-          "description": "<p>サルグラゴンは濁った水を召喚し、自身から30フィート以内にいて水中で呼吸できないクリーチャーの肺を満たす。対象は@Check[fortitude|dc:26]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong>対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は水を吐き出し、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>失敗</strong>対象は息を止めている。対象が行える唯一のアクションは、水を排出するために溺れに対する頑健セーヴを行うことである。これは1回のアクションである。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となり、窒息し始める。窒息中にその対象が頑健セーヴに成功した場合、対象は水を吐き出し、再び呼吸できるようになる。</p>"
+          "description": "<p>サルグラゴンは濁った水を召喚し、自身から30フィート以内にいて水中で呼吸できないクリーチャーの肺を満たす。対象は@Check[fortitude|dc:26]セーヴを行わなければならない。</p>\n<hr />\n<p><strong>クリティカル成功</strong> 対象は影響を受けない。</p>\n<p><strong>成功</strong>対象は水を吐き出し、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{不調1}状態となる。</p>\n<p><strong>失敗</strong>対象は息を止めている。対象が行える唯一のアクションは、水を排出するために溺れに対する頑健セーヴを行うことである。これは1回のアクションである。</p>\n<p><strong>クリティカル失敗</strong>対象は@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となり、窒息し始める。窒息中にその対象が頑健セーヴに成功した場合、対象は水を吐き出し、再び呼吸できるようになる。</p>"
         },
         "5Vw9VTB3I1sie1g1": {
           "name": "サグラゴン・ヴェノム/Sarglagon Venom",
@@ -14684,7 +14684,7 @@
         },
         "XWOy6q9q9gQmQjZq": {
           "name": "呪文効果: シー・ザ・アンシーン/Spell Effect: See the Unseen",
-          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に＋2のステータスボーナスを得る。</p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{シー・ジ・アンシーン}により付与される</p>\n<p>あなたは不可視のクリーチャーを、まるで不可視ではないかのように見ることができる。ただし、その姿はぼやけており、@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{視認困難}状態となり、識別が困難になる。また、あなたは幻影を信じないために行う判定に+2のステータスボーナスを得る。</p>"
         },
         "q9A4hwlPK1sYF6p1": {
           "name": "キーン・サイズ"
@@ -16542,7 +16542,7 @@
         },
         "BBK6VRtgLyiTZvrD": {
           "name": "ソポリフィック・タッチ/Soporific Touch",
-          "description": "<p>スウィート・ハグの爪でダメージを受けたクリーチャーは、@Check[fortitude|dc:20]セーヴに成功しなければならず、失敗すると1日の間、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>\n<p>そのクリーチャーがソポリフィック・ストライクによってすでにエンフィーブル状態である間にこのセーヴにクリティカル失敗または失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となり、美味しい菓子を食べる夢を見る。これは精神の睡眠効果である。1分が経過する前に起こされなければ、そのクリーチャーは自動的に目を覚ます。</p>"
+          "description": "<p>スウィート・ハグの爪でダメージを受けたクリーチャーは、@Check[fortitude|dc:20]セーヴに成功しなければならず、失敗すると1日の間、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{衰弱1}状態となる。</p>\n<p>そのクリーチャーがソポリフィック・ストライクによってすでに衰弱状態である間にこのセーヴにクリティカル失敗または失敗した場合、そのクリーチャーは@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{気絶}状態となり、美味しい菓子を食べる夢を見る。これは精神の睡眠効果である。1分が経過する前に起こされなければ、そのクリーチャーは自動的に目を覚ます。</p>"
         }
       },
       "name": "スウィート・ハグ/Sweet Hag",
