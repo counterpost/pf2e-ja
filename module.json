@@ -5,7 +5,7 @@
   "authors": [
     { "name": "counterpost" }
   ],
-  "version": "0.5.38",
+  "version": "0.5.39",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -15,7 +15,7 @@
       {
         "id": "babele",
         "type": "module",
-        "manifest": "https://github.com/League-of-Foundry-Developers/fvtt-module-babele/releases/latest/download/module.json"
+        "manifest": "https://gitlab.com/riccisi/foundryvtt-babele/-/jobs/artifacts/2.9.1/raw/module/module.json?job=build"
       },
       {
         "id": "lib-wrapper",
@@ -34,7 +34,9 @@
     "styles/pf2e-ja.css"
   ],
   "languages": [
-    { "lang": "ja", "name": "日本語", "path": "lang/ja.json" }
+    { "lang": "ja", "name": "日本語", "path": "lang/ja.json" },
+    { "lang": "ja", "name": "日本語", "path": "lang/action-ja.json" },
+    { "lang": "ja", "name": "日本語", "path": "lang/re-ja.json" }
   ],
   "url": "https://github.com/counterpost/pf2e-ja",
   "readme": "https://github.com/counterpost/pf2e-ja/blob/main/README.md",

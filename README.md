@@ -14,7 +14,7 @@
 
 3. ワールドを開き、「モジュール管理」で次の3つを有効にする
    - Pathfinder 2e 日本語化モジュール
-   - [Babele](https://github.com/League-of-Foundry-Developers/fvtt-module-babele)（必須）
+   - [Babele](https://gitlab.com/riccisi/foundryvtt-babele)（必須）
    - [libWrapper](https://github.com/ruipin/fvtt-lib-wrapper)（必須）
 4. 設定で言語を「日本語」にする
 
